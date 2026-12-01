@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-11-30",
- "count": 10013,
+ "generated": "2026-12-01",
+ "count": 10325,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -2613,6 +2613,24 @@
    "url": "https://www.memorial-object.jp/03919/"
   },
   {
+   "name": "『Fuijin』",
+   "lat": 35.6604532,
+   "lng": 138.6334276,
+   "address": "山梨県笛吹市石和町松本",
+   "access": "石和温泉駅から北西へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "山梨県",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10323/"
+  },
+  {
    "name": "『GGG 高二十八回生　奥克彦君を偲ぶ』",
    "lat": 34.798982,
    "lng": 135.4088724,
@@ -3495,6 +3513,28 @@
    "url": "https://www.memorial-object.jp/04534/"
   },
   {
+   "name": "『Nihonium』",
+   "lat": 35.7866491,
+   "lng": 139.6147734,
+   "address": "埼玉県和光市丸山台２丁目",
+   "access": "和光市駅から南東へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "和光市",
+    "地下鉄",
+    "埼玉県",
+    "東京メトロ",
+    "東京メトロ副都心線",
+    "東京メトロ有楽町線",
+    "東武東上線",
+    "東武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10084/"
+  },
+  {
    "name": "『Nurikabe Statue』",
    "lat": 35.6544669,
    "lng": 139.544817,
@@ -3602,6 +3642,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01949/"
+  },
+  {
+   "name": "『Raijin』",
+   "lat": 35.6604597,
+   "lng": 138.6335215,
+   "address": "山梨県笛吹市石和町松本",
+   "access": "石和温泉駅から北西へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "山梨県",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10324/"
   },
   {
    "name": "『Ruins of the Uzurano Airfield anti-aircraft machine gun emplacement』",
@@ -5377,6 +5435,24 @@
    "url": "https://www.memorial-object.jp/09318/"
   },
   {
+   "name": "『あしがくぼの氷柱』",
+   "lat": 35.9755235,
+   "lng": 139.1321135,
+   "address": "埼玉県秩父郡横瀬町大字芦ケ久保",
+   "access": "芦ヶ久保駅から西へ約440m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "横瀬町",
+    "西武西武秩父線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10089/"
+  },
+  {
    "name": "『あしたのジョー像』",
    "lat": 35.7254961,
    "lng": 139.7966214,
@@ -5697,6 +5773,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07719/"
+  },
+  {
+   "name": "『いろは橋の親柱』",
+   "lat": 35.8365803,
+   "lng": 139.5819647,
+   "address": "埼玉県志木市中宗岡１丁目",
+   "access": "志木駅から直線で約1.7km（最寄りのバス停：いろは橋 約50m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "志木市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10155/"
   },
   {
    "name": "『いろは歌頌徳碑』",
@@ -6572,6 +6665,23 @@
    "url": "https://www.memorial-object.jp/03463/"
   },
   {
+   "name": "『お玉ケ井』",
+   "lat": 35.6336852,
+   "lng": 139.0611868,
+   "address": "山梨県上野原市野田尻",
+   "access": "四方津駅から直線で約2.4km（最寄りのバス停：中央道野田尻 約300m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "上野原市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10365/"
+  },
+  {
    "name": "『お玉ヶ池跡』",
    "lat": 35.6939339,
    "lng": 139.7759747,
@@ -6956,6 +7066,22 @@
    "url": "https://www.memorial-object.jp/01519/"
   },
   {
+   "name": "『かかし』",
+   "lat": 35.7572698,
+   "lng": 138.3980758,
+   "address": "山梨県韮崎市円野町下円井",
+   "access": "穴山駅から直線で約1.6km（最寄りのバス停：穴山橋 約550m）",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "山梨県",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10342/"
+  },
+  {
    "name": "『かくれ薬師』",
    "lat": 34.7554415,
    "lng": 135.3630159,
@@ -7107,6 +7233,22 @@
    "url": "https://www.memorial-object.jp/02994/"
   },
   {
+   "name": "『かっちゃ岩』",
+   "lat": 35.5334654,
+   "lng": 138.9519565,
+   "address": "山梨県都留市戸沢",
+   "access": "谷村町駅から直線で約4.7km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "都留市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10335/"
+  },
+  {
    "name": "『かっつん、デミーちゃん石像』",
    "lat": 34.7657332,
    "lng": 134.8372351,
@@ -7146,6 +7288,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01688/"
+  },
+  {
+   "name": "『かっぴー』",
+   "lat": 35.8327885,
+   "lng": 139.5792275,
+   "address": "埼玉県志木市本町２丁目",
+   "access": "志木駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "志木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10156/"
   },
   {
    "name": "『かながわの公園50選』",
@@ -7431,6 +7589,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10051/"
+  },
+  {
+   "name": "『かんかん地蔵』",
+   "lat": 35.6596439,
+   "lng": 138.5626693,
+   "address": "山梨県甲府市丸の内３丁目２７",
+   "access": "甲府駅から約1.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "地蔵",
+    "山梨県",
+    "甲府市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10247/"
   },
   {
    "name": "『かんがい排水事業完成記念碑』",
@@ -10169,6 +10344,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06871/"
+  },
+  {
+   "name": "『ふれあいの塔』",
+   "lat": 35.5758842,
+   "lng": 138.551161,
+   "address": "山梨県中央市大鳥居",
+   "access": "甲斐上野駅から直線で約2.9km（最寄りのバス停：作興橋（すぐ近く））",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "中央市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10384/"
   },
   {
    "name": "『ふれあいの門』",
@@ -13355,6 +13546,22 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/01/00047_grimm11.png",
    "url": "https://www.memorial-object.jp/00047_grimm/"
+  },
+  {
+   "name": "『グリーンメモリアル川島』",
+   "lat": 35.9887142,
+   "lng": 139.4942166,
+   "address": "埼玉県比企郡川島町大字畑中",
+   "access": "北本駅から直線で約6.0km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10197/"
   },
   {
    "name": "『コアラの親子』",
@@ -19533,6 +19740,23 @@
    "url": "https://www.memorial-object.jp/07723/"
   },
   {
+   "name": "『七社』",
+   "lat": 35.6480264,
+   "lng": 138.6973765,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約610m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10258/"
+  },
+  {
    "name": "『七福神マニコロ』",
    "lat": 34.6493904,
    "lng": 135.1121197,
@@ -20028,6 +20252,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05180/"
+  },
+  {
+   "name": "『三光亭文堂会元禅師之像』",
+   "lat": 35.7289944,
+   "lng": 138.7136907,
+   "address": "山梨県甲州市塩山小屋敷２２９８",
+   "access": "塩山駅から直線で約3.2km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10278/"
   },
   {
    "name": "『三光天子』",
@@ -20652,6 +20892,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08348/"
+  },
+  {
+   "name": "『三嶽社移動記念碑』",
+   "lat": 36.0453887,
+   "lng": 139.5751309,
+   "address": "埼玉県久喜市菖蒲町上栢間",
+   "access": "北本駅から直線で約4.0km（最寄りのバス停：農協直売センター 約720m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10163/"
   },
   {
    "name": "『三平井記念碑』",
@@ -21744,6 +22002,24 @@
    "url": "https://www.memorial-object.jp/08254/"
   },
   {
+   "name": "『上分道路改修記念碑』",
+   "lat": 35.8429013,
+   "lng": 139.2332888,
+   "address": "埼玉県飯能市大字上直竹上分",
+   "access": "軍畑駅から直線で約4.5km（最寄りのバス停：間野黒指（すぐ近く））",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "記念碑",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10114/"
+  },
+  {
    "name": "『上大市庚申塔』",
    "lat": 34.7660391,
    "lng": 135.3615644,
@@ -21833,6 +22109,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09949/"
+  },
+  {
+   "name": "『上尾賛歌』",
+   "lat": 35.9920534,
+   "lng": 139.592868,
+   "address": "埼玉県上尾市大字南",
+   "access": "北上尾駅から直線で約1.6km（最寄りのバス停：西門前 約340m）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上尾市",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10146/"
   },
   {
    "name": "『上島鬼貫の句碑』",
@@ -22197,6 +22489,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09207/"
+  },
+  {
+   "name": "『上行寺』",
+   "lat": 35.6603603,
+   "lng": 138.7336376,
+   "address": "山梨県甲州市勝沼町勝沼２０７４",
+   "access": "勝沼ぶどう郷駅から直線で約1.6km（最寄りのバス停：上町 約130m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10279/"
   },
   {
    "name": "『上野大仏』",
@@ -23242,6 +23551,24 @@
    "url": "https://www.memorial-object.jp/04541/"
   },
   {
+   "name": "『不弐大神』",
+   "lat": 35.9827275,
+   "lng": 139.743013,
+   "address": "埼玉県春日部市粕壁",
+   "access": "八木崎駅から北へ約500m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市",
+    "東武アーバンパークライン",
+    "東武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10073/"
+  },
+  {
    "name": "『不忍池』",
    "lat": 35.7123024,
    "lng": 139.7718226,
@@ -23433,6 +23760,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07920/"
+  },
+  {
+   "name": "『丑』",
+   "lat": 35.9918673,
+   "lng": 139.4873924,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10198/"
   },
   {
    "name": "『世界に一つ！加東遺産 光明寺』",
@@ -23852,6 +24195,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03783/"
+  },
+  {
+   "name": "『中双里分校記念碑』",
+   "lat": 35.9864578,
+   "lng": 138.834199,
+   "address": "埼玉県秩父市中津川",
+   "access": "三峰口駅から直線で約13.3km（最寄りのバス停：中双里 約120m）",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "秩父市",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10093/"
   },
   {
    "name": "『中国人殉難烈士慰霊塔』",
@@ -24575,6 +24936,23 @@
    "url": "https://www.memorial-object.jp/08010/"
   },
   {
+   "name": "『中畑道祖神』",
+   "lat": 35.5741961,
+   "lng": 138.5947813,
+   "address": "山梨県甲府市中畑町６９７",
+   "access": "東花輪駅から直線で約6.5km（徒歩では遠く、車などでの移動が必要です）／開業予定のリニア中央新幹線 山梨県駅（仮称）から約4.5km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "山梨県",
+    "甲府市",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10248/"
+  },
+  {
    "name": "『中白清水』",
    "lat": 35.7988147,
    "lng": 140.4671303,
@@ -25138,6 +25516,24 @@
    "url": "https://www.memorial-object.jp/01709/"
   },
   {
+   "name": "『久喜菖蒲工業団地造成事業 完成記念碑』",
+   "lat": 36.0584147,
+   "lng": 139.6434376,
+   "address": "埼玉県久喜市河原井町",
+   "access": "久喜駅から直線で約3.2km（最寄りのバス停：広岡鉄工 約160m）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10164/"
+  },
+  {
    "name": "『久左衛門橋』",
    "lat": 35.6713891,
    "lng": 139.6514989,
@@ -25436,6 +25832,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03187/"
+  },
+  {
+   "name": "『乾德山惠林禪寺』",
+   "lat": 35.7266793,
+   "lng": 138.7141185,
+   "address": "山梨県甲州市塩山三日市場",
+   "access": "塩山駅から直線で約3.0km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10372/"
   },
   {
    "name": "『亀の像』",
@@ -26210,6 +26623,42 @@
   },
   {
    "name": "『二十三夜塔』",
+   "lat": 35.6143773,
+   "lng": 138.9677951,
+   "address": "山梨県大月市猿橋町殿上",
+   "access": "猿橋駅から北へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "二十三夜塔",
+    "大月市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10311/"
+  },
+  {
+   "name": "『二十三夜塔』",
+   "lat": 35.6953881,
+   "lng": 138.4736833,
+   "address": "山梨県甲斐市宇津谷４８８２",
+   "access": "塩崎駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "二十三夜塔",
+    "山梨県",
+    "甲斐市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10256/"
+  },
+  {
+   "name": "『二十三夜塔』",
    "lat": 35.8425369,
    "lng": 140.485982,
    "address": "千葉県香取市福田",
@@ -26312,6 +26761,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08770/"
+  },
+  {
+   "name": "『二十二夜塔』",
+   "lat": 35.6888436,
+   "lng": 138.4831354,
+   "address": "山梨県甲斐市志田４３３",
+   "access": "塩崎駅から西へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "山梨県",
+    "甲斐市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10243/"
   },
   {
    "name": "『二十五番 十一面観世音』",
@@ -27564,6 +28031,22 @@
    "url": "https://www.memorial-object.jp/00196/"
   },
   {
+   "name": "『交通安全の木』",
+   "lat": 35.575818,
+   "lng": 138.5511571,
+   "address": "山梨県中央市大鳥居",
+   "access": "甲斐上野駅から直線で約2.9km（最寄りのバス停：作興橋 約30m）",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "中央市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10385/"
+  },
+  {
    "name": "『交通安全の誓い』",
    "lat": 35.6919697,
    "lng": 139.7067632,
@@ -27685,6 +28168,22 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/06/00108_1.png",
    "url": "https://www.memorial-object.jp/00108/"
+  },
+  {
+   "name": "『亥』",
+   "lat": 35.9918445,
+   "lng": 139.4872041,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10199/"
   },
   {
    "name": "『享保16年の庚申塔』",
@@ -29077,6 +29576,23 @@
    "url": "https://www.memorial-object.jp/07645/"
   },
   {
+   "name": "『仲町子育地蔵尊』",
+   "lat": 35.8320913,
+   "lng": 139.3882643,
+   "address": "埼玉県入間市豊岡３丁目",
+   "access": "入間市駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "入間市",
+    "地蔵",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10151/"
+  },
+  {
    "name": "『伊丹市南野・安堂寺土地区画整理事業竣工記念碑』",
    "lat": 34.7675937,
    "lng": 135.4042659,
@@ -29216,6 +29732,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10014/"
+  },
+  {
+   "name": "『伊勢大々御神楽奉奏記念』",
+   "lat": 36.0452243,
+   "lng": 139.5756261,
+   "address": "埼玉県久喜市菖蒲町上栢間",
+   "access": "北本駅から直線で約4.0km（最寄りのバス停：農協直売センター 約670m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10165/"
+  },
+  {
+   "name": "『伊勢太々御神楽奉奏記念』",
+   "lat": 36.0451764,
+   "lng": 139.5756206,
+   "address": "埼玉県久喜市菖蒲町上栢間",
+   "access": "北本駅から直線で約4.0km（最寄りのバス停：農協直売センター 約670m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10166/"
   },
   {
    "name": "『伊勢山碑』",
@@ -30900,6 +31450,24 @@
    "url": "https://www.memorial-object.jp/08101/"
   },
   {
+   "name": "『修築記念碑』",
+   "lat": 35.4713639,
+   "lng": 138.7927649,
+   "address": "山梨県富士吉田市上吉田",
+   "access": "富士山駅から約1.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "富士吉田市",
+    "山梨県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10331/"
+  },
+  {
    "name": "『修行大師』",
    "lat": 34.8216359,
    "lng": 135.3523879,
@@ -31581,6 +32149,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07397/"
+  },
+  {
+   "name": "『元荒川架線記念碑』",
+   "lat": 36.0164895,
+   "lng": 139.6502203,
+   "address": "埼玉県白岡市西５丁目",
+   "access": "白岡駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "白岡市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10179/"
   },
   {
    "name": "『元親清一頌徳碑』",
@@ -32627,6 +33213,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00613/"
+  },
+  {
+   "name": "『八幡宮奉造替乃記』",
+   "lat": 36.0455563,
+   "lng": 139.5750129,
+   "address": "埼玉県久喜市菖蒲町上栢間",
+   "access": "北本駅から直線で約4.0km（最寄りのバス停：農協直売センター 約740m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10167/"
   },
   {
    "name": "『八幡宮旧跡』",
@@ -34028,6 +34631,22 @@
    "url": "https://www.memorial-object.jp/08232/"
   },
   {
+   "name": "『六所大神』",
+   "lat": 35.6480354,
+   "lng": 138.6974006,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約610m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10259/"
+  },
+  {
    "name": "『六所神社跡』",
    "lat": 35.5058757,
    "lng": 140.2919475,
@@ -34151,6 +34770,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02226/"
+  },
+  {
+   "name": "『六臂観音塔』",
+   "lat": 35.9532931,
+   "lng": 139.2465261,
+   "address": "埼玉県入間郡越生町大字龍ケ谷",
+   "access": "越生駅から直線で約4.8km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "越生町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10186/"
   },
   {
    "name": "『六賢台上山紫水明』",
@@ -35052,6 +35687,38 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05639/"
+  },
+  {
+   "name": "『冨士山大社 冨士小御嶺神社』",
+   "lat": 35.3946541,
+   "lng": 138.7335169,
+   "address": "山梨県富士吉田市上吉田",
+   "access": "富士山駅から直線で約11.3km（最寄りのバス停：富士五合目バス停 約120m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "富士吉田市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10332/"
+  },
+  {
+   "name": "『冨士山頂上淺間大社奥宮』",
+   "lat": 35.3657229,
+   "lng": 138.7329565,
+   "address": "富士山頂付近",
+   "access": "富士山駅から直線で約14.2km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10333/"
   },
   {
    "name": "『冨士道』",
@@ -36510,6 +37177,22 @@
    "url": "https://www.memorial-object.jp/00614/"
   },
   {
+   "name": "『加具土大神』",
+   "lat": 35.6480362,
+   "lng": 138.6973945,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約610m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10260/"
+  },
+  {
    "name": "『加古川地蔵尊』",
    "lat": 34.771051,
    "lng": 134.8295142,
@@ -37420,6 +38103,23 @@
    "url": "https://www.memorial-object.jp/04584/"
   },
   {
+   "name": "『勤皇殉難大芝宗十郎先生碑』",
+   "lat": 35.8250602,
+   "lng": 138.4054469,
+   "address": "山梨県北杜市高根町村山西割",
+   "access": "長坂駅から直線で約3.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10345/"
+  },
+  {
    "name": "『勧学の碑』",
    "lat": 35.6828314,
    "lng": 139.6380717,
@@ -37798,6 +38498,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07445/"
+  },
+  {
+   "name": "『北向地蔵』",
+   "lat": 35.9083442,
+   "lng": 139.2824253,
+   "address": "埼玉県入間郡毛呂山町大字権現堂",
+   "access": "武蔵横手駅から直線で約2.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "埼玉県",
+    "毛呂山町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10185/"
   },
   {
    "name": "『北向地蔵』",
@@ -38375,6 +39092,22 @@
    "url": "https://www.memorial-object.jp/06938/"
   },
   {
+   "name": "『十一夜』",
+   "lat": 35.6799005,
+   "lng": 138.5053012,
+   "address": "山梨県甲斐市竜王新町",
+   "access": "竜王駅から直線で約1.8km（最寄りのバス停：中央道双葉東 約480m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲斐市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10361/"
+  },
+  {
    "name": "『十一面観世音』",
    "lat": 35.5066501,
    "lng": 134.6736551,
@@ -38526,6 +39259,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03797/"
+  },
+  {
+   "name": "『十二支まいり』",
+   "lat": 35.6479316,
+   "lng": 138.6974828,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約610m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10261/"
   },
   {
    "name": "『十二支参り』",
@@ -39118,6 +39868,22 @@
    "url": "https://www.memorial-object.jp/04438/"
   },
   {
+   "name": "『午』",
+   "lat": 35.9916039,
+   "lng": 139.487331,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10200/"
+  },
+  {
    "name": "『半七塚碑』",
    "lat": 35.7145532,
    "lng": 139.7954757,
@@ -39195,6 +39961,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02659/"
+  },
+  {
+   "name": "『南アルプスの開祖』",
+   "lat": 35.697324,
+   "lng": 138.2705457,
+   "address": "山梨県南アルプス市芦安芦倉",
+   "access": "穴山駅から直線で約14.3km（最寄りのバス停：広河原 約60m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "南アルプス市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10344/"
   },
   {
    "name": "『南北橋』",
@@ -40006,6 +40788,22 @@
    "url": "https://www.memorial-object.jp/07388/"
   },
   {
+   "name": "『卯』",
+   "lat": 35.9917167,
+   "lng": 139.4874627,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10201/"
+  },
+  {
    "name": "『印章供養碑』",
    "lat": 34.7423298,
    "lng": 135.3030366,
@@ -40481,6 +41279,22 @@
    "url": "https://www.memorial-object.jp/09941/"
   },
   {
+   "name": "『参拝記念』",
+   "lat": 36.0107622,
+   "lng": 139.2299578,
+   "address": "埼玉県比企郡ときがわ町大字西平",
+   "access": "明覚駅から直線で約5.4km（最寄りのバス停：慈光寺 約120m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "ときがわ町",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10213/"
+  },
+  {
    "name": "『参産多運こやす地蔵尊』",
    "lat": 34.7522251,
    "lng": 135.4167191,
@@ -40501,6 +41315,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06533/"
+  },
+  {
+   "name": "『参道敷石』",
+   "lat": 36.0453689,
+   "lng": 139.5749097,
+   "address": "埼玉県久喜市菖蒲町上栢間",
+   "access": "北本駅から直線で約4.0km（最寄りのバス停：農協直売センター 約740m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10168/"
+  },
+  {
+   "name": "『参道敷石奉納碑』",
+   "lat": 36.0452725,
+   "lng": 139.5755793,
+   "address": "埼玉県久喜市菖蒲町上栢間",
+   "access": "北本駅から直線で約4.0km（最寄りのバス停：農協直売センター 約680m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10169/"
   },
   {
    "name": "『参道橋』",
@@ -41421,6 +42269,26 @@
    "url": "https://www.memorial-object.jp/06325/"
   },
   {
+   "name": "『史跡 新府城跡』",
+   "lat": 35.7360156,
+   "lng": 138.4267406,
+   "address": "山梨県韮崎市中田町中條",
+   "access": "新府駅から西へ約600m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "山梨県",
+    "歴史",
+    "碑文",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10317/"
+  },
+  {
    "name": "『史跡 有子山城跡』",
    "lat": 35.4596016,
    "lng": 134.8749661,
@@ -41460,6 +42328,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07167/"
+  },
+  {
+   "name": "『史跡 武田氏館跡』",
+   "lat": 35.6859168,
+   "lng": 138.5770711,
+   "address": "山梨県甲府市古府中町２６１０",
+   "access": "甲府駅から直線で約2.2km（最寄りのバス停：武田神社 約40m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "歴史",
+    "甲府市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10249/"
   },
   {
    "name": "『史跡 江戸城外濠跡』",
@@ -41524,6 +42409,28 @@
    "url": "https://www.memorial-object.jp/06993/"
   },
   {
+   "name": "『史跡 甲府城跡』",
+   "lat": 35.6657147,
+   "lng": 138.5710443,
+   "address": "山梨県甲府市丸の内１丁目５",
+   "access": "甲府駅から南東へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "JR東海",
+    "中央線",
+    "山梨県",
+    "歴史",
+    "甲府市",
+    "碑文",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10230/"
+  },
+  {
    "name": "『史跡 笠間城八幡台櫓跡』",
    "lat": 36.3824524,
    "lng": 140.266276,
@@ -41564,6 +42471,24 @@
    "url": "https://www.memorial-object.jp/06786/"
   },
   {
+   "name": "『史跡 要害山』",
+   "lat": 35.7037463,
+   "lng": 138.5928384,
+   "address": "山梨県甲府市上積翠寺町",
+   "access": "甲府駅から直線で約4.6km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "歴史",
+    "甲府市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10326/"
+  },
+  {
    "name": "『史跡 足利學校跡』",
    "lat": 36.3353232,
    "lng": 139.4538785,
@@ -41601,6 +42526,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08305/"
+  },
+  {
+   "name": "『史跡 鉢形城址』",
+   "lat": 36.1108256,
+   "lng": 139.1977473,
+   "address": "埼玉県大里郡寄居町大字鉢形",
+   "access": "玉淀駅から南へ約730m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "寄居町",
+    "東武東上線",
+    "東武鉄道",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10090/"
   },
   {
    "name": "『史跡 銚子山古墳』",
@@ -41922,6 +42867,26 @@
    "url": "https://www.memorial-object.jp/06260/"
   },
   {
+   "name": "『史跡鉢形城跡と四十八釜』",
+   "lat": 36.1107571,
+   "lng": 139.1986861,
+   "address": "埼玉県大里郡寄居町大字鉢形",
+   "access": "玉淀駅から南へ約720m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "寄居町",
+    "東武東上線",
+    "東武鉄道",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10091/"
+  },
+  {
    "name": "『史蹟 三浦按針屋敷跡』",
    "lat": 35.6852799,
    "lng": 139.7757391,
@@ -42123,6 +43088,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07302/"
+  },
+  {
+   "name": "『史蹟 杉山城阯』",
+   "lat": 36.0626407,
+   "lng": 139.3120775,
+   "address": "埼玉県比企郡嵐山町大字杉山",
+   "access": "武蔵嵐山駅から直線で約2.5km（最寄りのバス停：小川パークヒル 約770m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "嵐山町",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10192/"
   },
   {
    "name": "『史蹟 楠木正成墓碑』",
@@ -42551,6 +43534,24 @@
    "url": "https://www.memorial-object.jp/00371/"
   },
   {
+   "name": "『史蹟名勝惠林寺庭園』",
+   "lat": 35.7295515,
+   "lng": 138.7140944,
+   "address": "山梨県甲州市塩山小屋敷",
+   "access": "塩山駅から直線で約3.2km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山梨県",
+    "歴史",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10373/"
+  },
+  {
    "name": "『史蹟姫路城 中濠』",
    "lat": 34.8375898,
    "lng": 134.6994116,
@@ -42842,6 +43843,47 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09634/"
+  },
+  {
+   "name": "『合同歌碑』",
+   "lat": 35.7681836,
+   "lng": 139.4146406,
+   "address": "埼玉県所沢市大字上山口",
+   "access": "西武球場前駅から南西へ約470m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "歌碑",
+    "碑文",
+    "西武山口線",
+    "西武狭山線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10062/"
+  },
+  {
+   "name": "『合社由来之碑』",
+   "lat": 35.9783388,
+   "lng": 139.7997471,
+   "address": "埼玉県春日部市米島",
+   "access": "南桜井駅から西へ約780m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市",
+    "東武アーバンパークライン",
+    "東武鉄道",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10074/"
   },
   {
    "name": "『合祀記念碑』",
@@ -43172,6 +44214,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00619/"
+  },
+  {
+   "name": "『名栗武州世直し一揆』",
+   "lat": 35.8727594,
+   "lng": 139.1855802,
+   "address": "埼玉県飯能市大字下名栗",
+   "access": "吾野駅から直線で約5.4km（最寄りのバス停：ノーラ名栗・さわらびの湯 約190m）",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10115/"
   },
   {
    "name": "『名水白水屋の井戸』",
@@ -44023,6 +45081,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04603/"
+  },
+  {
+   "name": "『吽形』",
+   "lat": 35.9070567,
+   "lng": 139.1893024,
+   "address": "埼玉県飯能市大字南",
+   "access": "西吾野駅から直線で約2.4km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10116/"
   },
   {
    "name": "『吽形』",
@@ -45742,6 +46816,24 @@
    "url": "https://www.memorial-object.jp/04930/"
   },
   {
+   "name": "『団体営土地改良総合整備事業 竣工記念碑』",
+   "lat": 35.8632664,
+   "lng": 139.3393872,
+   "address": "埼玉県飯能市大字下加治",
+   "access": "東飯能駅から直線で約1.6km（最寄りのバス停：飯能靖和病院 約400m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "記念碑",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10117/"
+  },
+  {
    "name": "『困っている道祖神』",
    "lat": 34.6891184,
    "lng": 135.1967378,
@@ -47218,6 +48310,26 @@
    "url": "https://www.memorial-object.jp/00788/"
   },
   {
+   "name": "『土木学会技術賞受賞記念碑(山口貯水池堤体強化工事)』",
+   "lat": 35.7748879,
+   "lng": 139.4148057,
+   "address": "埼玉県所沢市大字勝楽寺",
+   "access": "西武球場前駅から北西へ約620m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "西武山口線",
+    "西武狭山線",
+    "西武鉄道",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10063/"
+  },
+  {
    "name": "『土木学会賞』",
    "lat": 35.7657946,
    "lng": 139.3290035,
@@ -47584,6 +48696,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00470/"
+  },
+  {
+   "name": "『地神』",
+   "lat": 35.6079902,
+   "lng": 138.5240448,
+   "address": "山梨県中央市布施１９６６",
+   "access": "小井川駅から北西へ約530m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "JR東海",
+    "中央市",
+    "山梨県",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10245/"
   },
   {
    "name": "『地神供養塔』",
@@ -48674,6 +49804,42 @@
   },
   {
    "name": "『地蔵尊』",
+   "lat": 35.6028298,
+   "lng": 138.530871,
+   "address": "山梨県中央市上三條４９８",
+   "access": "小井川駅から南東へ約310m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東海",
+    "中央市",
+    "地蔵",
+    "山梨県",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10246/"
+  },
+  {
+   "name": "『地蔵尊』",
+   "lat": 35.7942581,
+   "lng": 139.4049511,
+   "address": "埼玉県所沢市三ケ島５丁目",
+   "access": "狭山ヶ丘駅から直線で約2.1km（最寄りのバス停：芸術総合高校 約480m）",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "地蔵",
+    "埼玉県",
+    "所沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10105/"
+  },
+  {
+   "name": "『地蔵尊』",
    "lat": 35.8729733,
    "lng": 139.5364036,
    "address": "埼玉県ふじみ野市仲３丁目４",
@@ -49137,6 +50303,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03715/"
+  },
+  {
+   "name": "『地蔵菩薩』",
+   "lat": 35.9534562,
+   "lng": 139.2455269,
+   "address": "埼玉県入間郡越生町大字龍ケ谷",
+   "access": "西吾野駅から直線で約4.9km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "埼玉県",
+    "越生町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10187/"
+  },
+  {
+   "name": "『地蔵菩薩』",
+   "lat": 35.9072064,
+   "lng": 139.1894297,
+   "address": "埼玉県飯能市大字南",
+   "access": "西吾野駅から直線で約2.4km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10118/"
   },
   {
    "name": "『地蔵菩薩』",
@@ -49719,6 +50919,22 @@
    "url": "https://www.memorial-object.jp/04865/"
   },
   {
+   "name": "『坂東第九番』",
+   "lat": 36.0109441,
+   "lng": 139.2300238,
+   "address": "埼玉県比企郡ときがわ町大字西平",
+   "access": "明覚駅から直線で約5.4km（最寄りのバス停：慈光寺 約120m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "ときがわ町",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10214/"
+  },
+  {
    "name": "『埋立記念碑』",
    "lat": 35.6509974,
    "lng": 134.6583146,
@@ -50028,6 +51244,24 @@
    "url": "https://www.memorial-object.jp/09052/"
   },
   {
+   "name": "『埼玉県指定史跡 菅谷館跡』",
+   "lat": 36.0359486,
+   "lng": 139.3226963,
+   "address": "埼玉県比企郡嵐山町大字菅谷",
+   "access": "武蔵嵐山駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "嵐山町",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10193/"
+  },
+  {
    "name": "『埼玉県第二代県令白根多助頌徳碑』",
    "lat": 35.9167864,
    "lng": 139.63219,
@@ -50153,6 +51387,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08415/"
+  },
+  {
+   "name": "『堂平沢道路改修碑』",
+   "lat": 35.8437669,
+   "lng": 139.2209629,
+   "address": "埼玉県飯能市大字上直竹上分",
+   "access": "軍畑駅から直線で約4.2km（最寄りのバス停：高土戸 約680m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10119/"
   },
   {
    "name": "『堅固意菩薩』",
@@ -50850,6 +52101,23 @@
    "url": "https://www.memorial-object.jp/01733/"
   },
   {
+   "name": "『墜落事故殉職者慰霊碑』",
+   "lat": 35.9121334,
+   "lng": 138.8182668,
+   "address": "埼玉県秩父市大滝",
+   "access": "三峰口駅から直線で約15.4km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10094/"
+  },
+  {
    "name": "『墨小盛田古墳』",
    "lat": 35.7214887,
    "lng": 140.2792726,
@@ -50936,6 +52204,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05932/"
+  },
+  {
+   "name": "『夏の思い出』",
+   "lat": 36.055148,
+   "lng": 139.6460849,
+   "address": "埼玉県久喜市河原井町",
+   "access": "新白岡駅から直線で約3.0km（最寄りのバス停：広岡鉄工 約300m）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10170/"
   },
   {
    "name": "『夏の思い出』",
@@ -52360,6 +53644,25 @@
    "url": "https://www.memorial-object.jp/05245/"
   },
   {
+   "name": "『大塚 長篠役陣歿将士之墓』",
+   "lat": 35.7362219,
+   "lng": 138.4251313,
+   "address": "山梨県韮崎市中田町中條",
+   "access": "新府駅から西へ約740m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "山梨県",
+    "碑文",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10318/"
+  },
+  {
    "name": "『大塚古墳』",
    "lat": 34.9645556,
    "lng": 134.7576967,
@@ -53037,6 +54340,39 @@
    "url": "https://www.memorial-object.jp/01735/"
   },
   {
+   "name": "『大平地蔵』",
+   "lat": 35.9948519,
+   "lng": 139.3527888,
+   "address": "埼玉県比企郡鳩山町松ヶ丘３丁目",
+   "access": "高坂駅から直線で約4.1km（最寄りのバス停：ニュータウン北 約280m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "埼玉県",
+    "鳩山町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10212/"
+  },
+  {
+   "name": "『大平山の役行者像』",
+   "lat": 35.9350883,
+   "lng": 139.2419258,
+   "address": "埼玉県入間郡越生町大字黒山",
+   "access": "吾野駅から直線で約3.3km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "越生町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10188/"
+  },
+  {
    "name": "『大広村道路元標』",
    "lat": 34.9827704,
    "lng": 134.4178037,
@@ -53181,6 +54517,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02944/"
+  },
+  {
+   "name": "『大日如来』",
+   "lat": 35.7857835,
+   "lng": 139.3866011,
+   "address": "埼玉県入間市宮寺",
+   "access": "西武球場前駅から直線で約3.4km（最寄りのバス停：糀谷 約630m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "入間市",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10152/"
   },
   {
    "name": "『大日如来』",
@@ -53893,6 +55245,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02123/"
+  },
+  {
+   "name": "『大椚一里塚跡』",
+   "lat": 35.6322888,
+   "lng": 139.0911089,
+   "address": "山梨県上野原市大椚１８３",
+   "access": "四方津駅から直線で約2.6km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "上野原市",
+    "山梨県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10277/"
   },
   {
    "name": "『大楠公像』",
@@ -56957,6 +58328,23 @@
    "url": "https://www.memorial-object.jp/07030/"
   },
   {
+   "name": "『天皇陛下御巡幸之處』",
+   "lat": 35.6590887,
+   "lng": 138.7233178,
+   "address": "山梨県甲州市勝沼町下岩崎１０６８",
+   "access": "勝沼ぶどう郷駅から直線で約2.3km（最寄りのバス停：阿部医院 約120m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10280/"
+  },
+  {
    "name": "『天皇陛下御製』",
    "lat": 35.6712912,
    "lng": 139.7994336,
@@ -57137,6 +58525,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09830/"
+  },
+  {
+   "name": "『天覧葡萄宮光園』",
+   "lat": 35.6593394,
+   "lng": 138.7229812,
+   "address": "山梨県甲州市勝沼町下岩崎１０６８",
+   "access": "勝沼ぶどう郷駅から直線で約2.3km（最寄りのバス停：阿部医院 約120m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10281/"
   },
   {
    "name": "『天谷川改修記念碑』",
@@ -57489,6 +58894,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09636/"
+  },
+  {
+   "name": "『太田道灌公像』",
+   "lat": 35.9542013,
+   "lng": 139.2450948,
+   "address": "埼玉県入間郡越生町大字龍ケ谷",
+   "access": "西吾野駅から直線で約4.9km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "埼玉県",
+    "越生町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10189/"
   },
   {
    "name": "『太田道灌公像』",
@@ -58419,6 +59840,23 @@
    "url": "https://www.memorial-object.jp/02830/"
   },
   {
+   "name": "『奥秩父遭難者慰霊碑』",
+   "lat": 35.907469,
+   "lng": 138.7306171,
+   "address": "埼玉県秩父市大滝",
+   "access": "三峰口駅から直線で約23.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10095/"
+  },
+  {
    "name": "『奥谷村道路元標』",
    "lat": 35.2055763,
    "lng": 134.5176892,
@@ -59174,6 +60612,22 @@
    "url": "https://www.memorial-object.jp/04396/"
   },
   {
+   "name": "『子』",
+   "lat": 35.9917987,
+   "lng": 139.4873315,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10202/"
+  },
+  {
    "name": "『子どもたちのモニュメント』",
    "lat": 35.330084652500375,
    "lng": 139.40663629184104,
@@ -59711,6 +61165,23 @@
    "url": "https://www.memorial-object.jp/03966/"
   },
   {
+   "name": "『子持石』",
+   "lat": 35.6477293,
+   "lng": 138.6977743,
+   "address": "山梨県笛吹市一宮町一ノ宮１６８４",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約620m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10262/"
+  },
+  {
    "name": "『子爵青山忠誠公追慕碑』",
    "lat": 35.0731547,
    "lng": 135.2178946,
@@ -59767,6 +61238,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01531/"
+  },
+  {
+   "name": "『子育て地蔵』",
+   "lat": 35.8193294,
+   "lng": 139.4585115,
+   "address": "埼玉県所沢市所沢新町",
+   "access": "新所沢駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "埼玉県",
+    "所沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10106/"
   },
   {
    "name": "『子育て地蔵』",
@@ -61135,6 +62623,25 @@
    "url": "https://www.memorial-object.jp/03635/"
   },
   {
+   "name": "『安産地蔵尊』",
+   "lat": 35.9359673,
+   "lng": 139.1767204,
+   "address": "埼玉県飯能市大字南川",
+   "access": "正丸駅から南西へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "埼玉県",
+    "西武西武秩父線",
+    "西武鉄道",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10071/"
+  },
+  {
    "name": "『安産子宝犬』",
    "lat": 34.2864766,
    "lng": 134.0276875,
@@ -61753,6 +63260,26 @@
    "url": "https://www.memorial-object.jp/06704/"
   },
   {
+   "name": "『定額山浄智院善光寺由来』",
+   "lat": 35.6657135,
+   "lng": 138.5927251,
+   "address": "山梨県甲府市善光寺３丁目３６",
+   "access": "善光寺駅から北東へ約720m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東海",
+    "山梨県",
+    "歴史",
+    "甲府市",
+    "碑文",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10231/"
+  },
+  {
    "name": "『宝くじ桜植栽地』",
    "lat": 35.2997168,
    "lng": 134.8224163,
@@ -62321,6 +63848,23 @@
    "url": "https://www.memorial-object.jp/09540/"
   },
   {
+   "name": "『宮崎光太郎翁』",
+   "lat": 35.6592473,
+   "lng": 138.7234244,
+   "address": "山梨県甲州市勝沼町下岩崎",
+   "access": "勝沼ぶどう郷駅から直線で約2.3km（最寄りのバス停：阿部医院 約130m）",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "山梨県",
+    "歴史",
+    "甲州市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10374/"
+  },
+  {
    "name": "『宮水発祥の碑』",
    "lat": 34.7321892,
    "lng": 135.3402379,
@@ -62343,6 +63887,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07033/"
+  },
+  {
+   "name": "『宮沢上小路の道祖神』",
+   "lat": 35.59139,
+   "lng": 138.47589,
+   "address": "山梨県南アルプス市古市場１５",
+   "access": "市川大門駅から直線で約3.8km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南アルプス市",
+    "山梨県",
+    "明治時代",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10242/"
   },
   {
    "name": "『宮町招魂殿』",
@@ -62545,6 +64107,22 @@
    "url": "https://www.memorial-object.jp/01747/"
   },
   {
+   "name": "『寄贈 明治大学校友会上尾支部 藤2本』",
+   "lat": 35.9928136,
+   "lng": 139.5912249,
+   "address": "埼玉県上尾市大字南",
+   "access": "北上尾駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上尾市",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10147/"
+  },
+  {
    "name": "『寄贈 藤の木』",
    "lat": 35.997831,
    "lng": 139.6567561,
@@ -62559,6 +64137,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10016/"
+  },
+  {
+   "name": "『寅』",
+   "lat": 35.9918287,
+   "lng": 139.4874821,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10203/"
   },
   {
    "name": "『寅子石』",
@@ -62955,6 +64549,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02048/"
+  },
+  {
+   "name": "『富士石』",
+   "lat": 35.6480041,
+   "lng": 138.6970315,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約590m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10263/"
   },
   {
    "name": "『富士見中学校跡地』",
@@ -64154,6 +65765,25 @@
    "url": "https://www.memorial-object.jp/03467/"
   },
   {
+   "name": "『小塚 長篠役陣歿将士之墓』",
+   "lat": 35.7362181,
+   "lng": 138.4249227,
+   "address": "山梨県韮崎市中田町中條",
+   "access": "新府駅から西へ約760m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "山梨県",
+    "碑文",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10319/"
+  },
+  {
    "name": "『小天狗』",
    "lat": 35.6257297,
    "lng": 139.2503208,
@@ -64443,6 +66073,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01895/"
+  },
+  {
+   "name": "『小林中翁』",
+   "lat": 35.6498077,
+   "lng": 138.6374536,
+   "address": "山梨県笛吹市石和町市部７２８",
+   "access": "石和温泉駅から約0.9km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "山梨県",
+    "歴史",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10264/"
   },
   {
    "name": "『小林家震災死者慰霊祭之碑』",
@@ -66235,6 +67882,46 @@
    "url": "https://www.memorial-object.jp/04970/"
   },
   {
+   "name": "『山梨大学医学部慰霊碑』",
+   "lat": 35.6095853,
+   "lng": 138.5350029,
+   "address": "山梨県中央市下河東",
+   "access": "小井川駅から北東へ約780m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR東海",
+    "中央市",
+    "山梨県",
+    "碑文",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10325/"
+  },
+  {
+   "name": "『山梨県道路元標』",
+   "lat": 35.6614576,
+   "lng": 138.568425,
+   "address": "山梨県甲府市中央１丁目",
+   "access": "甲府駅から南へ約630m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "JR東海",
+    "中央線",
+    "山梨県",
+    "甲府市",
+    "碑文",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10293/"
+  },
+  {
    "name": "『山海慧菩薩』",
    "lat": 34.9373737,
    "lng": 134.8290587,
@@ -66396,6 +68083,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07281/"
+  },
+  {
+   "name": "『山紙神社改築記念碑』",
+   "lat": 35.8425997,
+   "lng": 139.2338496,
+   "address": "埼玉県飯能市大字上直竹上分",
+   "access": "軍畑駅から直線で約4.5km（最寄りのバス停：間野黒指 約70m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "記念碑",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10120/"
   },
   {
    "name": "『山縣飛行士殉空之地碑』",
@@ -67630,6 +69335,26 @@
    "url": "https://www.memorial-object.jp/04153/"
   },
   {
+   "name": "『川島久伊豆神社』",
+   "lat": 35.9829842,
+   "lng": 139.6601404,
+   "address": "埼玉県蓮田市東３丁目",
+   "access": "蓮田駅から東へ約660m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "上野東京ライン",
+    "埼玉県",
+    "宇都宮線",
+    "碑文",
+    "蓮田市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10087/"
+  },
+  {
    "name": "『川崎の漁業百年の碑』",
    "lat": 35.5025746,
    "lng": 139.7597026,
@@ -68279,6 +70004,22 @@
    "url": "https://www.memorial-object.jp/01986/"
   },
   {
+   "name": "『巨大な白い手』",
+   "lat": 35.9070716,
+   "lng": 139.1877291,
+   "address": "埼玉県飯能市大字南",
+   "access": "西吾野駅から直線で約2.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10121/"
+  },
+  {
    "name": "『巨大ゴルフボール』",
    "lat": 35.7391066,
    "lng": 139.7522819,
@@ -68315,6 +70056,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07909/"
+  },
+  {
+   "name": "『巳』",
+   "lat": 35.991561,
+   "lng": 139.4874513,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10204/"
   },
   {
    "name": "『巳待塔』",
@@ -68740,6 +70497,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09037/"
+  },
+  {
+   "name": "『市政施行40周年記念事業』",
+   "lat": 35.9925095,
+   "lng": 139.5926544,
+   "address": "埼玉県上尾市大字南",
+   "access": "北上尾駅から直線で約1.6km（最寄りのバス停：西門前 約370m）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上尾市",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10148/"
   },
   {
    "name": "『市村座跡』",
@@ -69524,6 +71297,22 @@
    "url": "https://www.memorial-object.jp/08277/"
   },
   {
+   "name": "『常夜燈』",
+   "lat": 35.6130643,
+   "lng": 138.9536891,
+   "address": "山梨県大月市駒橋２丁目１",
+   "access": "大月駅から約1.0km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "大月市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10255/"
+  },
+  {
    "name": "『常徳院橋』",
    "lat": 35.6537106,
    "lng": 139.6426745,
@@ -69628,6 +71417,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02741/"
+  },
+  {
+   "name": "『常盤ヶ丘宝篋印塔』",
+   "lat": 35.8669642,
+   "lng": 139.298814,
+   "address": "埼玉県飯能市大字飯能",
+   "access": "高麗駅から直線で約1.7km（最寄りのバス停：山脈公園 約620m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10122/"
   },
   {
    "name": "『常盤木や冬されまさる城の跡』",
@@ -70607,6 +72412,22 @@
   },
   {
    "name": "『平和塔』",
+   "lat": 35.9912461,
+   "lng": 139.8021135,
+   "address": "埼玉県春日部市金崎",
+   "access": "南桜井駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10143/"
+  },
+  {
+   "name": "『平和塔』",
    "lat": 34.7747312,
    "lng": 135.3294044,
    "address": "兵庫県西宮市甲山町",
@@ -70672,6 +72493,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08471/"
+  },
+  {
+   "name": "『平和観音』",
+   "lat": 35.6980465,
+   "lng": 138.5755056,
+   "address": "山梨県甲府市塚原町",
+   "access": "甲府駅から直線で約3.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "甲府市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10327/"
+  },
+  {
+   "name": "『平和観音』",
+   "lat": 35.7096487,
+   "lng": 138.4492222,
+   "address": "山梨県韮崎市富士見ケ丘１丁目",
+   "access": "韮崎駅から南西へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "山梨県",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10320/"
   },
   {
    "name": "『平和観音』",
@@ -70784,6 +72639,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03756/"
+  },
+  {
+   "name": "『平和通り』",
+   "lat": 35.6486801,
+   "lng": 138.5682762,
+   "address": "山梨県甲府市伊勢１丁目１１",
+   "access": "南甲府駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲府市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10250/"
   },
   {
    "name": "『平和都市宣言』",
@@ -70960,6 +72831,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06341/"
+  },
+  {
+   "name": "『平成の森公園碑』",
+   "lat": 35.9925168,
+   "lng": 139.4870444,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10205/"
   },
   {
    "name": "『平成三十年(二〇一八)七月七日 浸水三三〇CM』",
@@ -72176,6 +74064,154 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08338/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 35.7893151,
+   "lng": 138.3721201,
+   "address": "山梨県北杜市武川町三吹",
+   "access": "日野春駅から直線で約2.0km（最寄りのバス停：下三吹入口 約410m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "庚申塔",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10346/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 36.0316699,
+   "lng": 139.3128581,
+   "address": "埼玉県比企郡嵐山町大字鎌形",
+   "access": "武蔵嵐山駅から直線で約1.9km（最寄りのバス停：休養地入口 約60m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "嵐山町",
+    "庚申塔",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10194/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 35.99358,
+   "lng": 139.662846,
+   "address": "埼玉県蓮田市大字黒浜",
+   "access": "蓮田駅から直線で約1.6km（最寄りのバス停：蓮田市役所前 約120m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "庚申塔",
+    "碑文",
+    "蓮田市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10173/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 35.9625379,
+   "lng": 139.6425368,
+   "address": "埼玉県上尾市大字瓦葺",
+   "access": "東大宮駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "上尾市",
+    "埼玉県",
+    "庚申塔",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10149/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 35.8010198,
+   "lng": 139.3936155,
+   "address": "埼玉県所沢市林１丁目",
+   "access": "狭山ヶ丘駅から直線で約2.3km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "庚申塔",
+    "所沢市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10108/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 35.7897802,
+   "lng": 139.3972843,
+   "address": "埼玉県所沢市三ケ島５丁目",
+   "access": "狭山ヶ丘駅から直線で約2.9km（最寄りのバス停：堀之内 約40m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "庚申塔",
+    "所沢市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10107/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 35.8093122,
+   "lng": 139.3216664,
+   "address": "埼玉県入間市大字木蓮寺",
+   "access": "金子駅から西へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "入間市",
+    "八高線",
+    "埼玉県",
+    "庚申塔",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10082/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 35.9781681,
+   "lng": 139.8002244,
+   "address": "埼玉県春日部市米島",
+   "access": "南桜井駅から西へ約740m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "庚申塔",
+    "春日部市",
+    "東武アーバンパークライン",
+    "東武鉄道",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10075/"
   },
   {
    "name": "『庚申塔』",
@@ -76593,6 +78629,22 @@
   },
   {
    "name": "『弁才天』",
+   "lat": 35.9719224,
+   "lng": 139.0479031,
+   "address": "埼玉県秩父市久那",
+   "access": "浦山口駅から約1.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10096/"
+  },
+  {
+   "name": "『弁才天』",
    "lat": 35.7537789,
    "lng": 139.9770045,
    "address": "千葉県鎌ケ谷市中沢",
@@ -76726,6 +78778,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04402/"
+  },
+  {
+   "name": "『弁財天再建之碑』",
+   "lat": 36.1147791,
+   "lng": 139.7228806,
+   "address": "埼玉県久喜市小右衛門",
+   "access": "南栗橋駅から約0.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10171/"
   },
   {
    "name": "『弁財天石造』",
@@ -77598,6 +79667,23 @@
   },
   {
    "name": "『彰忠碑』",
+   "lat": 35.8052767,
+   "lng": 139.5220141,
+   "address": "埼玉県所沢市大字坂之下",
+   "access": "東所沢駅から約1.4km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10109/"
+  },
+  {
+   "name": "『彰忠碑』",
    "lat": 35.45042,
    "lng": 139.6256174,
    "address": "神奈川県横浜市西区宮崎町",
@@ -78452,6 +80538,23 @@
   },
   {
    "name": "『御地蔵様群』",
+   "lat": 35.8440955,
+   "lng": 139.2303817,
+   "address": "埼玉県飯能市大字上直竹上分",
+   "access": "軍畑駅から直線で約4.5km（最寄りのバス停：間野黒指 約280m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10123/"
+  },
+  {
+   "name": "『御地蔵様群』",
    "lat": 35.6698352,
    "lng": 139.2606609,
    "address": "東京都八王子市下恩方町",
@@ -78744,6 +80847,24 @@
   },
   {
    "name": "『御大典記念碑』",
+   "lat": 35.8459394,
+   "lng": 139.258906,
+   "address": "埼玉県飯能市大字上直竹下分",
+   "access": "武蔵横手駅から直線で約4.8km（最寄りのバス停：南高麗 約70m）",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "記念碑",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10124/"
+  },
+  {
+   "name": "『御大典記念碑』",
    "lat": 33.3705684,
    "lng": 132.6852617,
    "address": "愛媛県西予市城川町田穂",
@@ -78795,6 +80916,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02836/"
+  },
+  {
+   "name": "『御太刀塚』",
+   "lat": 35.6144487,
+   "lng": 138.9426763,
+   "address": "山梨県大月市御太刀２丁目",
+   "access": "大月駅から北へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "大月市",
+    "富士急行線",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10312/"
   },
   {
    "name": "『御守札納所』",
@@ -79952,6 +82092,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01464/"
+  },
+  {
+   "name": "『御隠居曲輪南スポット公園』",
+   "lat": 35.6872166,
+   "lng": 138.5786697,
+   "address": "山梨県甲府市古府中町３５５８",
+   "access": "甲府駅から直線で約2.4km（最寄りのバス停：武田神社 約240m）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "山梨県",
+    "甲府市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10251/"
   },
   {
    "name": "『御願塚』",
@@ -81533,6 +83690,41 @@
    "url": "https://www.memorial-object.jp/09535/"
   },
   {
+   "name": "『志木小学校開校100周年記念碑』",
+   "lat": 35.8307185,
+   "lng": 139.5768603,
+   "address": "埼玉県志木市本町１丁目",
+   "access": "志木駅から約1.0km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "埼玉県",
+    "志木市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10157/"
+  },
+  {
+   "name": "『志木町の道路元標』",
+   "lat": 35.8328021,
+   "lng": 139.5792308,
+   "address": "埼玉県志木市本町２丁目",
+   "access": "志木駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "志木市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10158/"
+  },
+  {
    "name": "『志村けんの銅像』",
    "lat": 35.7611718,
    "lng": 139.4661318,
@@ -81908,6 +84100,76 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08173/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 35.7298874,
+   "lng": 138.7134607,
+   "address": "山梨県甲州市塩山小屋敷",
+   "access": "塩山駅から直線で約3.3km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10375/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 35.3949146,
+   "lng": 138.7335196,
+   "address": "山梨県富士吉田市上吉田",
+   "access": "富士山駅から直線で約11.3km（最寄りのバス停：富士五合目バス停 約140m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "富士吉田市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10334/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 35.6854647,
+   "lng": 138.5779314,
+   "address": "山梨県甲府市古府中町２６１０",
+   "access": "甲府駅から直線で約2.2km（最寄りのバス停：武田神社 約120m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲府市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10252/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 35.9214324,
+   "lng": 139.2079953,
+   "address": "埼玉県飯能市大字吾野",
+   "access": "西吾野駅から南東へ約750m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "西武西武秩父線",
+    "西武鉄道",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10072/"
   },
   {
    "name": "『忠魂碑』",
@@ -83020,6 +85282,23 @@
    "url": "https://www.memorial-object.jp/06632/"
   },
   {
+   "name": "『恵林寺』",
+   "lat": 35.726995,
+   "lng": 138.713978,
+   "address": "山梨県甲州市塩山小屋敷",
+   "access": "塩山駅から直線で約3.0km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10376/"
+  },
+  {
    "name": "『恵比寿』",
    "lat": 35.7193518,
    "lng": 140.2269687,
@@ -83877,6 +86156,41 @@
    "url": "https://www.memorial-object.jp/03852/"
   },
   {
+   "name": "『慰霊並災害復興之碑』",
+   "lat": 35.653986,
+   "lng": 138.989298,
+   "address": "山梨県大月市七保町浅川",
+   "access": "猿橋駅から直線で約5.0km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1980年代前半",
+    "大月市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10313/"
+  },
+  {
+   "name": "『慰霊之碑』",
+   "lat": 36.0208608,
+   "lng": 138.8115139,
+   "address": "埼玉県秩父市中津川",
+   "access": "三峰口駅から直線で約16.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10097/"
+  },
+  {
    "name": "『慰霊塔』",
    "lat": 35.5555536,
    "lng": 138.4898121,
@@ -84052,6 +86366,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06013/"
+  },
+  {
+   "name": "『慰霊碑』",
+   "lat": 35.9912,
+   "lng": 139.8020824,
+   "address": "埼玉県春日部市金崎",
+   "access": "南桜井駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10144/"
   },
   {
    "name": "『慰霊碑』",
@@ -84610,6 +86941,22 @@
    "url": "https://www.memorial-object.jp/08031/"
   },
   {
+   "name": "『戌』",
+   "lat": 35.9917413,
+   "lng": 139.4872292,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10206/"
+  },
+  {
    "name": "『戌亥碑』",
    "lat": 36.7147911,
    "lng": 140.7037923,
@@ -85151,6 +87498,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04299/"
+  },
+  {
+   "name": "『戦没者慰霊碑』",
+   "lat": 35.9911991,
+   "lng": 139.802112,
+   "address": "埼玉県春日部市金崎",
+   "access": "南桜井駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10145/"
   },
   {
    "name": "『戦没者慰霊碑』",
@@ -88753,6 +91117,24 @@
    "url": "https://www.memorial-object.jp/02275/"
   },
   {
+   "name": "『新河岸川改修記念碑』",
+   "lat": 35.8366977,
+   "lng": 139.5819037,
+   "address": "埼玉県志木市中宗岡１丁目",
+   "access": "志木駅から直線で約1.7km（最寄りのバス停：いろは橋 約60m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "志木市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10159/"
+  },
+  {
    "name": "『新河岸川起点の石碑』",
    "lat": 35.91421,
    "lng": 139.4728146,
@@ -89161,6 +91543,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09408/"
+  },
+  {
+   "name": "『新道開鑿記念碑』",
+   "lat": 35.8436859,
+   "lng": 139.2394713,
+   "address": "埼玉県飯能市大字上直竹下分",
+   "access": "二俣尾駅から直線で約4.9km（最寄りのバス停：間野 約360m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "記念碑",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10125/"
   },
   {
    "name": "『新選組永倉新八墓』",
@@ -89647,6 +92047,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08341/"
+  },
+  {
+   "name": "『日切地蔵尊(引取地蔵尊)』",
+   "lat": 35.6794811,
+   "lng": 138.5789134,
+   "address": "山梨県甲府市古府中町",
+   "access": "甲府駅から直線で約1.6km（最寄りのバス停：武田神社 約730m）",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "地蔵",
+    "山梨県",
+    "甲府市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10328/"
   },
   {
    "name": "『日切地蔵尊』",
@@ -91388,6 +93805,40 @@
   },
   {
    "name": "『日露戦役記念碑』",
+   "lat": 35.8415971,
+   "lng": 139.5119423,
+   "address": "埼玉県入間郡三芳町大字北永井",
+   "access": "ふじみ野駅から直線で約2.4km（最寄りのバス停：宮前 約50m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "三芳町",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10184/"
+  },
+  {
+   "name": "『日露戦役記念碑』",
+   "lat": 35.8250888,
+   "lng": 139.4609576,
+   "address": "埼玉県所沢市大字神米金",
+   "access": "新所沢駅から直線で約2.1km（最寄りのバス停：富岡 約170m）",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10110/"
+  },
+  {
+   "name": "『日露戦役記念碑』",
    "lat": 36.0886138,
    "lng": 139.5595796,
    "address": "埼玉県加須市上種足１１５８",
@@ -92298,6 +94749,28 @@
    "url": "https://www.memorial-object.jp/06833/"
   },
   {
+   "name": "『旧山梨交通電車線甲府駅前の跡記念碑』",
+   "lat": 35.6666123,
+   "lng": 138.5693145,
+   "address": "山梨県甲府市丸の内１丁目３",
+   "access": "甲府駅から南へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "JR東海",
+    "中央線",
+    "山梨県",
+    "甲府市",
+    "碑文",
+    "記念碑",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10232/"
+  },
+  {
    "name": "『旧工楽邸』",
    "lat": 34.7453615,
    "lng": 134.8030561,
@@ -92747,6 +95220,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05886/"
+  },
+  {
+   "name": "『旧甲州街道一里塚跡』",
+   "lat": 35.8081286,
+   "lng": 138.3403949,
+   "address": "山梨県北杜市白州町台ヶ原",
+   "access": "長坂駅から直線で約3.2km（最寄りのバス停：旧清水商店前 約90m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "北杜市",
+    "山梨県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10347/"
   },
   {
    "name": "『旧町名 内西町』",
@@ -93634,6 +96125,40 @@
    "url": "https://www.memorial-object.jp/04069/"
   },
   {
+   "name": "『明治卅七八年 戦役紀念碑』",
+   "lat": 35.6471317,
+   "lng": 138.6973594,
+   "address": "山梨県笛吹市一宮町一ノ宮１６３６",
+   "access": "山梨市駅から直線で約4.4km（最寄りのバス停：一宮 約550m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10265/"
+  },
+  {
+   "name": "『明治卅七八年戦役紀念碑』",
+   "lat": 35.7899002,
+   "lng": 139.3987083,
+   "address": "埼玉県所沢市三ケ島５丁目",
+   "access": "狭山ヶ丘駅から直線で約2.8km（最寄りのバス停：堀之内 約100m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10111/"
+  },
+  {
    "name": "『明治四十三年大洪水記念碑』",
    "lat": 36.10971,
    "lng": 139.627336,
@@ -93742,6 +96267,23 @@
    "url": "https://www.memorial-object.jp/03447/"
   },
   {
+   "name": "『明治天皇』",
+   "lat": 35.8429712,
+   "lng": 138.3019482,
+   "address": "山梨県北杜市白州町下教来石",
+   "access": "小淵沢駅から直線で約2.6km（最寄りのバス停：下教来石上 約120m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10348/"
+  },
+  {
    "name": "『明治天皇と荏原神社 内侍史所御奉安所史跡』",
    "lat": 35.6169328,
    "lng": 139.7437095,
@@ -93759,6 +96301,43 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02059/"
+  },
+  {
+   "name": "『明治天皇休憩所』",
+   "lat": 35.6054677,
+   "lng": 138.9280844,
+   "address": "山梨県大月市大月町花咲",
+   "access": "上大月駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大月市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10339/"
+  },
+  {
+   "name": "『明治天皇休憩所跡』",
+   "lat": 35.6089471,
+   "lng": 139.0005134,
+   "address": "山梨県大月市富浜町鳥沢１８６０",
+   "access": "鳥沢駅から西へ約250m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "大月市",
+    "山梨県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10238/"
   },
   {
    "name": "『明治天皇休憩所跡』",
@@ -93779,6 +96358,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09044/"
+  },
+  {
+   "name": "『明治天皇小休所跡』",
+   "lat": 35.6345341,
+   "lng": 139.0634058,
+   "address": "山梨県上野原市野田尻",
+   "access": "四方津駅から直線で約2.4km（最寄りのバス停：中央道野田尻 約170m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "上野原市",
+    "山梨県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10366/"
   },
   {
    "name": "『明治天皇小佛峠御小休所阯及御野立所』",
@@ -93836,6 +96433,59 @@
    "url": "https://www.memorial-object.jp/09569/"
   },
   {
+   "name": "『明治天皇御小休所』",
+   "lat": 35.8398625,
+   "lng": 138.3029909,
+   "address": "山梨県北杜市白州町下教来石",
+   "access": "小淵沢駅から直線で約2.9km（最寄りのバス停：下教来石上 約470m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10349/"
+  },
+  {
+   "name": "『明治天皇御屋立所』",
+   "lat": 35.8404103,
+   "lng": 139.377872,
+   "address": "埼玉県入間市高倉３丁目",
+   "access": "入間市駅から約1.1km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "入間市",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10153/"
+  },
+  {
+   "name": "『明治天皇御登臨之阯』",
+   "lat": 35.6654222,
+   "lng": 138.5713764,
+   "address": "山梨県甲府市丸の内１丁目",
+   "access": "甲府駅から南東へ約260m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "JR東海",
+    "中央線",
+    "山梨県",
+    "甲府市",
+    "碑文",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10294/"
+  },
+  {
    "name": "『明治天皇御臨幸記念』",
    "lat": 35.7018078,
    "lng": 139.7678921,
@@ -93856,6 +96506,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01302/"
+  },
+  {
+   "name": "『明治天皇御製』",
+   "lat": 35.658314,
+   "lng": 138.7236866,
+   "address": "山梨県甲州市勝沼町下岩崎１０７１",
+   "access": "勝沼ぶどう郷駅から直線で約2.4km（最寄りのバス停：阿部医院 約110m）",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10282/"
   },
   {
    "name": "『明治天皇御製』",
@@ -94043,6 +96710,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09027/"
+  },
+  {
+   "name": "『明治天皇菅原行在所』",
+   "lat": 35.8078828,
+   "lng": 138.342817,
+   "address": "山梨県北杜市白州町台ヶ原",
+   "access": "長坂駅から直線で約3.1km（最寄りのバス停：台ケ原ポンプ小屋前 約50m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10350/"
   },
   {
    "name": "『明治天皇行在所之蹟』",
@@ -94777,6 +97460,26 @@
    "url": "https://www.memorial-object.jp/09867/"
   },
   {
+   "name": "『昭和34年災害被災60周年祈念碑』",
+   "lat": 35.708428,
+   "lng": 138.446625,
+   "address": "山梨県韮崎市水神１丁目３−１",
+   "access": "韮崎駅から南西へ約440m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "2010年代後半",
+    "JR東日本",
+    "中央線",
+    "山梨県",
+    "碑文",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10229/"
+  },
+  {
    "name": "『昭和55年3月卒業記念』",
    "lat": 34.7181442,
    "lng": 134.8653258,
@@ -94793,6 +97496,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06857/"
+  },
+  {
+   "name": "『昭和の高欄と親柱』",
+   "lat": 35.774914,
+   "lng": 139.4146718,
+   "address": "埼玉県所沢市大字勝楽寺",
+   "access": "西武球場前駅から北西へ約630m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "西武山口線",
+    "西武狭山線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10064/"
   },
   {
    "name": "『昭和七年三月　開山堂寄附碑』",
@@ -96783,6 +99505,22 @@
    "url": "https://www.memorial-object.jp/01911/"
   },
   {
+   "name": "『未』",
+   "lat": 35.9916114,
+   "lng": 139.4872698,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10207/"
+  },
+  {
    "name": "『未来』",
    "lat": 34.2555127,
    "lng": 134.7203797,
@@ -97358,6 +100096,26 @@
    "url": "https://www.memorial-object.jp/02004/"
   },
   {
+   "name": "『本邦帝王切開術発祥之地記念碑』",
+   "lat": 35.9465962,
+   "lng": 139.1803077,
+   "address": "埼玉県飯能市大字坂元",
+   "access": "正丸駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "記念碑",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10126/"
+  },
+  {
    "name": "『本部棟落成記念の和歌』",
    "lat": 35.6912206,
    "lng": 139.3235414,
@@ -97392,6 +100150,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08145/"
+  },
+  {
+   "name": "『本陣跡』",
+   "lat": 35.6054895,
+   "lng": 138.9281434,
+   "address": "山梨県大月市大月町花咲",
+   "access": "上大月駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大月市",
+    "山梨県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10340/"
   },
   {
    "name": "『本陣跡の碑』",
@@ -97618,6 +100394,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01912/"
+  },
+  {
+   "name": "『杉野保顕彰碑』",
+   "lat": 35.6020301,
+   "lng": 138.5417349,
+   "address": "山梨県中央市下河東６１５",
+   "access": "小井川駅から約1.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "中央市",
+    "山梨県",
+    "碑文",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10286/"
   },
   {
    "name": "『村中地蔵尊』",
@@ -100802,6 +103596,22 @@
    "url": "https://www.memorial-object.jp/07371/"
   },
   {
+   "name": "『東宮殿下行啓記念槇』",
+   "lat": 35.6477861,
+   "lng": 138.697639,
+   "address": "山梨県笛吹市一宮町一ノ宮１６８４",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約610m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10266/"
+  },
+  {
    "name": "『東宮遥拝』",
    "lat": 34.3122915,
    "lng": 134.7711672,
@@ -102120,6 +104930,24 @@
    "url": "https://www.memorial-object.jp/05202/"
   },
   {
+   "name": "『林道開設記念碑』",
+   "lat": 36.0990545,
+   "lng": 139.1744736,
+   "address": "埼玉県大里郡寄居町大字秋山",
+   "access": "折原駅から直線で約1.9km（最寄りのバス停：秋山 約100m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "寄居町",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10225/"
+  },
+  {
    "name": "『林道開通記念碑』",
    "lat": 35.6509746,
    "lng": 134.5038695,
@@ -102378,6 +105206,22 @@
    "url": "https://www.memorial-object.jp/06919/"
   },
   {
+   "name": "『柳荘山縣大弐先生誕生乃地』",
+   "lat": 35.6552449,
+   "lng": 138.5183016,
+   "address": "山梨県甲斐市篠原３５",
+   "access": "竜王駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲斐市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10257/"
+  },
+  {
    "name": "『柴栗山睨満の碑』",
    "lat": 35.6653048,
    "lng": 134.7601184,
@@ -102561,6 +105405,23 @@
    "url": "https://www.memorial-object.jp/02287/"
   },
   {
+   "name": "『栗原政寛翁之像』",
+   "lat": 36.1297039,
+   "lng": 139.1655286,
+   "address": "埼玉県大里郡寄居町大字末野",
+   "access": "波久礼駅から北東へ約740m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "埼玉県",
+    "寄居町",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10092/"
+  },
+  {
    "name": "『栗山久次郎』",
    "lat": 35.6104587,
    "lng": 139.66912,
@@ -102596,6 +105457,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04494/"
+  },
+  {
+   "name": "『栗橋関所址』",
+   "lat": 36.141284,
+   "lng": 139.7028662,
+   "address": "埼玉県久喜市栗橋北２丁目",
+   "access": "栗橋駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "2010年代後半",
+    "久喜市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10085/"
   },
   {
    "name": "『栗田種夫君頌徳碑』",
@@ -102822,6 +105701,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08783/"
+  },
+  {
+   "name": "『根津嘉一郎翁銅像』",
+   "lat": 35.6876023,
+   "lng": 138.6779416,
+   "address": "山梨県山梨市万力１８４４",
+   "access": "山梨市駅から北西へ約540m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "山梨市",
+    "山梨県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10237/"
   },
   {
    "name": "『根津神社』",
@@ -104261,6 +107159,22 @@
    "url": "https://www.memorial-object.jp/09195/"
   },
   {
+   "name": "『業平塚』",
+   "lat": 35.7913097,
+   "lng": 139.5572988,
+   "address": "埼玉県新座市野火止３丁目",
+   "access": "新座駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "新座市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10161/"
+  },
+  {
    "name": "『極楽地蔵』",
    "lat": 35.446324,
    "lng": 134.9704367,
@@ -104339,6 +107253,22 @@
    "url": "https://www.memorial-object.jp/02153/"
   },
   {
+   "name": "『槍かけの松』",
+   "lat": 35.6611411,
+   "lng": 138.7321851,
+   "address": "山梨県甲州市勝沼町勝沼",
+   "access": "勝沼ぶどう郷駅から直線で約1.6km（最寄りのバス停：上町交差点西（すぐ近く））",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10377/"
+  },
+  {
    "name": "『槍掛けの松』",
    "lat": 35.7540259,
    "lng": 139.808019,
@@ -104360,6 +107290,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02676/"
+  },
+  {
+   "name": "『槻川源流の碑』",
+   "lat": 35.997981,
+   "lng": 139.1796992,
+   "address": "埼玉県秩父郡東秩父村大字白石",
+   "access": "芦ヶ久保駅から直線で約4.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "東秩父村",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10222/"
   },
   {
    "name": "『樋口一葉』",
@@ -105312,6 +108259,24 @@
   },
   {
    "name": "『歌碑』",
+   "lat": 35.9840971,
+   "lng": 139.4374775,
+   "address": "埼玉県坂戸市大字赤尾",
+   "access": "北坂戸駅から直線で約3.9km（最寄りのバス停：天神橋下 約510m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "坂戸市",
+    "埼玉県",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10175/"
+  },
+  {
+   "name": "『歌碑』",
    "lat": 34.8082485,
    "lng": 135.3410101,
    "address": "兵庫県宝塚市湯本町９",
@@ -105971,6 +108936,23 @@
    "url": "https://www.memorial-object.jp/07871/"
   },
   {
+   "name": "『此の御社に･･･』",
+   "lat": 35.6479362,
+   "lng": 138.6973504,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約600m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10267/"
+  },
+  {
    "name": "『武家屋敷公園』",
    "lat": 34.7478792,
    "lng": 134.3894504,
@@ -105986,6 +108968,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05961/"
+  },
+  {
+   "name": "『武尊』",
+   "lat": 35.9252096,
+   "lng": 138.9318265,
+   "address": "埼玉県秩父市三峰",
+   "access": "三峰口駅から直線で約5.7km（最寄りのバス停：三峯神社 約460m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10098/"
   },
   {
    "name": "『武川先生頌徳碑』",
@@ -106058,6 +109056,131 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06776/"
+  },
+  {
+   "name": "『武田不動尊』",
+   "lat": 35.7295039,
+   "lng": 138.7135579,
+   "address": "山梨県甲州市塩山小屋敷",
+   "access": "塩山駅から直線で約3.3km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10378/"
+  },
+  {
+   "name": "『武田信玄公像』",
+   "lat": 35.6668346,
+   "lng": 138.5679942,
+   "address": "山梨県甲府市丸の内１丁目",
+   "access": "甲府駅から西へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "JR東海",
+    "中央線",
+    "山梨県",
+    "甲府市",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10253/"
+  },
+  {
+   "name": "『武田信玄公廟所』",
+   "lat": 35.7266782,
+   "lng": 138.7140253,
+   "address": "山梨県甲州市塩山三日市場",
+   "access": "塩山駅から直線で約3.0km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10379/"
+  },
+  {
+   "name": "『武田信玄公訓言』",
+   "lat": 35.7296825,
+   "lng": 138.7140642,
+   "address": "山梨県甲州市塩山小屋敷",
+   "access": "塩山駅から直線で約3.2km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10380/"
+  },
+  {
+   "name": "『武田信玄公誕生之地』",
+   "lat": 35.7030875,
+   "lng": 138.5980821,
+   "address": "山梨県甲府市上積翠寺町",
+   "access": "甲府駅から直線で約4.8km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "甲府市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10329/"
+  },
+  {
+   "name": "『武田信虎公之像』",
+   "lat": 35.6677837,
+   "lng": 138.5698096,
+   "address": "山梨県甲府市北口２丁目１",
+   "access": "甲府駅から北東へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "JR東海",
+    "中央線",
+    "山梨県",
+    "甲府市",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10233/"
+  },
+  {
+   "name": "『武田神社』",
+   "lat": 35.6857055,
+   "lng": 138.5770141,
+   "address": "山梨県甲府市古府中町２６１０",
+   "access": "甲府駅から直線で約2.2km（最寄りのバス停：武田神社 約40m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "甲府市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10254/"
   },
   {
    "name": "『武相国境之木』",
@@ -106678,6 +109801,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00704/"
+  },
+  {
+   "name": "『母 慕地蔵』",
+   "lat": 35.981089,
+   "lng": 139.112912,
+   "address": "埼玉県秩父郡横瀬町大字横瀬",
+   "access": "横瀬駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "埼玉県",
+    "横瀬町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10217/"
   },
   {
    "name": "『母なる丹波』",
@@ -107418,6 +110558,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03644/"
+  },
+  {
+   "name": "『水天の碑』",
+   "lat": 35.883853,
+   "lng": 139.3074331,
+   "address": "埼玉県日高市大字台",
+   "access": "高麗駅から北東へ約360m",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "埼玉県",
+    "日高市",
+    "碑文",
+    "西武池袋線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10088/"
   },
   {
    "name": "『水子供養』",
@@ -108191,6 +111350,24 @@
    "url": "https://www.memorial-object.jp/06282/"
   },
   {
+   "name": "『水災紀念碑』",
+   "lat": 35.798854,
+   "lng": 138.36004,
+   "address": "山梨県北杜市武川町三吹",
+   "access": "長坂駅から直線で約3.2km（最寄りのバス停：上三吹 約170m）",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "明治時代",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10321/"
+  },
+  {
    "name": "『水災記念碑』",
    "lat": 36.025061,
    "lng": 139.990491,
@@ -108636,6 +111813,43 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02294/"
+  },
+  {
+   "name": "『水難之碑』",
+   "lat": 35.789428,
+   "lng": 138.371961,
+   "address": "山梨県北杜市武川町三吹",
+   "access": "日野春駅から直線で約2.1km（最寄りのバス停：下三吹入口 約420m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1960年代前半",
+    "北杜市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10322/"
+  },
+  {
+   "name": "『水難供養塔』",
+   "lat": 35.7216046,
+   "lng": 138.4315887,
+   "address": "山梨県韮崎市一ツ谷２０３６",
+   "access": "新府駅から直線で約1.7km（最寄りのバス停：祖母石住宅（すぐ近く））",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1960年代前半",
+    "供養塔",
+    "山梨県",
+    "碑文",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10239/"
   },
   {
    "name": "『水難供養塔』",
@@ -109965,6 +113179,44 @@
    "url": "https://www.memorial-object.jp/08202/"
   },
   {
+   "name": "『治水護郷』",
+   "lat": 35.735422,
+   "lng": 138.417539,
+   "address": "山梨県韮崎市上祖母石１１１１−３",
+   "access": "新府駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1960年代前半",
+    "山梨県",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10240/"
+  },
+  {
+   "name": "『沼井公園完成記念碑』",
+   "lat": 36.087722,
+   "lng": 139.6863274,
+   "address": "埼玉県久喜市桜田３丁目",
+   "access": "東鷲宮駅から東へ約670m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "上野東京ライン",
+    "久喜市",
+    "埼玉県",
+    "宇都宮線",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10086/"
+  },
+  {
    "name": "『沼栄橋新道開設記念碑』",
    "lat": 35.7171274,
    "lng": 139.6534119,
@@ -110303,6 +113555,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03942/"
+  },
+  {
+   "name": "『法然上人像』",
+   "lat": 35.6657184,
+   "lng": 138.5933165,
+   "address": "山梨県甲府市善光寺３丁目３６",
+   "access": "善光寺駅から北東へ約740m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東海",
+    "山梨県",
+    "甲府市",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10234/"
   },
   {
    "name": "『法燈無盡』",
@@ -111786,6 +115056,24 @@
   },
   {
    "name": "『浅間大神』",
+   "lat": 35.9825039,
+   "lng": 139.742727,
+   "address": "埼玉県春日部市粕壁",
+   "access": "八木崎駅から北へ約470m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市",
+    "東武アーバンパークライン",
+    "東武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10076/"
+  },
+  {
+   "name": "『浅間大神』",
    "lat": 35.768311,
    "lng": 140.0095443,
    "address": "千葉県鎌ケ谷市東初富２丁目",
@@ -111852,6 +115140,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03394/"
+  },
+  {
+   "name": "『浅間太神』",
+   "lat": 35.9881865,
+   "lng": 139.6100843,
+   "address": "埼玉県上尾市大字平塚",
+   "access": "志久駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上尾市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10150/"
   },
   {
    "name": "『浅間神社』",
@@ -113898,6 +117203,23 @@
    "url": "https://www.memorial-object.jp/02847/"
   },
   {
+   "name": "『深田久弥終焉の地』",
+   "lat": 35.7935623,
+   "lng": 138.5157514,
+   "address": "山梨県甲斐市上芦沢",
+   "access": "新府駅から直線で約9.7km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "甲斐市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10362/"
+  },
+  {
    "name": "『深町子宝地蔵尊』",
    "lat": 35.7997535,
    "lng": 139.7404289,
@@ -114492,6 +117814,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03195/"
+  },
+  {
+   "name": "『清瀧開基寄進』",
+   "lat": 35.8671864,
+   "lng": 139.2983218,
+   "address": "埼玉県飯能市大字飯能",
+   "access": "高麗駅から直線で約1.7km（最寄りのバス停：山脈公園 約600m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10127/"
   },
   {
    "name": "『清瀬保二居宅跡』",
@@ -116518,6 +119857,23 @@
    "url": "https://www.memorial-object.jp/06717/"
   },
   {
+   "name": "『炬火「女神の火」採火の地』",
+   "lat": 35.6471442,
+   "lng": 138.6973681,
+   "address": "山梨県笛吹市一宮町一ノ宮",
+   "access": "山梨市駅から直線で約4.4km（最寄りのバス停：一宮 約550m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10363/"
+  },
+  {
    "name": "『為後世記之』",
    "lat": 36.0068021,
    "lng": 139.6617383,
@@ -116695,6 +120051,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10043/"
+  },
+  {
+   "name": "『無名の大石塔』",
+   "lat": 35.8020823,
+   "lng": 138.3546133,
+   "address": "山梨県北杜市白州町台ヶ原",
+   "access": "長坂駅から直線で約3.0km（最寄りのバス停：上三吹 約780m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10351/"
   },
   {
    "name": "『無名戦士の像』",
@@ -117847,6 +121220,23 @@
    "url": "https://www.memorial-object.jp/09314/"
   },
   {
+   "name": "『犬目宿』",
+   "lat": 35.6263272,
+   "lng": 139.0342254,
+   "address": "山梨県上野原市犬目",
+   "access": "梁川駅から直線で約2.3km（最寄りのバス停：安達野 約440m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "上野原市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10367/"
+  },
+  {
    "name": "『狂歌合長者園撰』",
    "lat": 35.6647356,
    "lng": 139.7487046,
@@ -118039,6 +121429,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05624/"
+  },
+  {
+   "name": "『狛犬』",
+   "lat": 35.9784721,
+   "lng": 139.7997327,
+   "address": "埼玉県春日部市米島",
+   "access": "南桜井駅から西へ約770m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市",
+    "東武アーバンパークライン",
+    "東武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10077/"
   },
   {
    "name": "『狛犬』",
@@ -118355,6 +121763,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03288/"
+  },
+  {
+   "name": "『狭山新道改築碑』",
+   "lat": 35.7849078,
+   "lng": 139.3847369,
+   "address": "埼玉県入間市宮寺",
+   "access": "西武球場前駅から直線で約3.5km（最寄りのバス停：糀谷 約790m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "入間市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10154/"
   },
   {
    "name": "『狭山谷の天狗』",
@@ -118777,6 +122202,23 @@
   },
   {
    "name": "『猿田彦大神』",
+   "lat": 36.0005171,
+   "lng": 139.4145606,
+   "address": "埼玉県東松山市大字正代",
+   "access": "高坂駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "東松山市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10141/"
+  },
+  {
+   "name": "『猿田彦大神』",
    "lat": 35.8333617,
    "lng": 139.58161,
    "address": "埼玉県志木市本町２丁目８",
@@ -119015,6 +122457,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03728/"
+  },
+  {
+   "name": "『猿田彦神社参道』",
+   "lat": 35.9828412,
+   "lng": 139.1067777,
+   "address": "埼玉県秩父郡横瀬町大字横瀬",
+   "access": "横瀬駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "横瀬町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10218/"
   },
   {
    "name": "『猿町帝釋天安置』",
@@ -119387,6 +122845,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02307/"
+  },
+  {
+   "name": "『玉穂村十周年記念碑』",
+   "lat": 35.602382,
+   "lng": 138.5448578,
+   "address": "山梨県中央市成島２２３７",
+   "access": "小井川駅から約1.5km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "中央市",
+    "山梨県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10287/"
   },
   {
    "name": "『玉紀念碑』",
@@ -119897,6 +123373,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02590/"
+  },
+  {
+   "name": "『環境整備記念之碑』",
+   "lat": 35.9782152,
+   "lng": 139.8002421,
+   "address": "埼玉県春日部市米島",
+   "access": "南桜井駅から西へ約740m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市",
+    "東武アーバンパークライン",
+    "東武鉄道",
+    "環境",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10078/"
   },
   {
    "name": "『環界・ⅣΦ３００㎝８７』",
@@ -120654,6 +124151,22 @@
    "url": "https://www.memorial-object.jp/07605/"
   },
   {
+   "name": "『田部重治レリーフ』",
+   "lat": 35.8606982,
+   "lng": 138.943413,
+   "address": "埼玉県秩父市大滝",
+   "access": "三峰口駅から直線で約11.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10099/"
+  },
+  {
    "name": "『由来略記』",
    "lat": 34.6497738,
    "lng": 135.0011503,
@@ -120711,6 +124224,76 @@
    "url": "https://www.memorial-object.jp/05684/"
   },
   {
+   "name": "『甲州善行寺』",
+   "lat": 35.6645556,
+   "lng": 138.5923848,
+   "address": "山梨県甲府市善光寺３丁目３１",
+   "access": "善光寺駅から北東へ約590m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東海",
+    "山梨県",
+    "甲府市",
+    "碑文",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10235/"
+  },
+  {
+   "name": "『甲州街道 古道入口』",
+   "lat": 35.8012622,
+   "lng": 138.3558941,
+   "address": "山梨県北杜市白州町台ヶ原",
+   "access": "長坂駅から直線で約3.1km（最寄りのバス停：上三吹 約630m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10352/"
+  },
+  {
+   "name": "『甲州街道 台ケ原宿 古道』",
+   "lat": 35.8049538,
+   "lng": 138.3507543,
+   "address": "山梨県北杜市白州町台ヶ原",
+   "access": "長坂駅から直線で約2.9km（最寄りのバス停：台ケ原ポンプ小屋前 約740m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10354/"
+  },
+  {
+   "name": "『甲州街道 台ケ原宿』",
+   "lat": 35.8078143,
+   "lng": 138.3433601,
+   "address": "山梨県北杜市白州町台ヶ原",
+   "access": "長坂駅から直線で約3.0km（最寄りのバス停：台ケ原ポンプ小屋前（すぐ近く））",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10353/"
+  },
+  {
    "name": "『甲州街道』",
    "lat": 35.6698915,
    "lng": 139.4766942,
@@ -120743,6 +124326,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00590/"
+  },
+  {
+   "name": "『甲斐八景』",
+   "lat": 35.7295045,
+   "lng": 138.7139985,
+   "address": "山梨県甲州市塩山小屋敷",
+   "access": "塩山駅から直線で約3.2km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10381/"
+  },
+  {
+   "name": "『甲斐國第一宮 淺間神社』",
+   "lat": 35.6445363,
+   "lng": 138.6971254,
+   "address": "山梨県笛吹市一宮町一ノ宮",
+   "access": "山梨市駅から直線で約4.7km（最寄りのバス停：一宮 約430m）",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10364/"
   },
   {
    "name": "『甲斐源氏旧跡碑』",
@@ -120806,6 +124423,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01320/"
+  },
+  {
+   "name": "『申』",
+   "lat": 35.9916101,
+   "lng": 139.4871572,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10208/"
   },
   {
    "name": "『男子厄除大師』",
@@ -121216,6 +124849,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00956/"
+  },
+  {
+   "name": "『畠山重忠公像』",
+   "lat": 36.0362731,
+   "lng": 139.3223781,
+   "address": "埼玉県比企郡嵐山町大字菅谷",
+   "access": "武蔵嵐山駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "嵐山町",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10195/"
   },
   {
    "name": "『畠山重忠公遺烈碑』",
@@ -121798,6 +125448,23 @@
    "url": "https://www.memorial-object.jp/09902/"
   },
   {
+   "name": "『白岡町総合運動公園 完成記念』",
+   "lat": 36.0148699,
+   "lng": 139.67998,
+   "address": "埼玉県白岡市千駄野",
+   "access": "白岡駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "白岡市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10180/"
+  },
+  {
    "name": "『白滝不動尊の大震災記念碑』",
    "lat": 35.4192671,
    "lng": 139.6406123,
@@ -121850,6 +125517,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00758/"
+  },
+  {
+   "name": "『白石の神送り』",
+   "lat": 36.0164529,
+   "lng": 139.1752489,
+   "address": "埼玉県秩父郡東秩父村大字白石",
+   "access": "芦ヶ久保駅から直線で約5.6km（最寄りのバス停：白石車庫 約140m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "東秩父村"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10223/"
   },
   {
    "name": "『白秋碑』",
@@ -121917,6 +125600,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06721/"
+  },
+  {
+   "name": "『白須松原跡』",
+   "lat": 35.8307183,
+   "lng": 138.3081481,
+   "address": "山梨県北杜市白州町鳥原",
+   "access": "小淵沢駅から直線で約3.8km（最寄りのバス停：松原上 約50m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10356/"
+  },
+  {
+   "name": "『白須松原跡』",
+   "lat": 35.8185494,
+   "lng": 138.3255006,
+   "address": "山梨県北杜市白州町白須",
+   "access": "長坂駅から直線で約3.8km（最寄りのバス停：前沢ちびっこ広場前 約60m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10355/"
   },
   {
    "name": "『白頭やま竜神』",
@@ -123333,6 +127051,26 @@
   },
   {
    "name": "『百度石』",
+   "lat": 35.7026293,
+   "lng": 139.8206807,
+   "address": "東京都江東区亀戸３丁目６",
+   "access": "亀戸駅から北西へ約800m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央総武線",
+    "東京都",
+    "東京都江東区",
+    "東武鉄道",
+    "東武鉄道亀戸線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/02015/"
+  },
+  {
+   "name": "『百度石』",
    "lat": 35.7145781,
    "lng": 139.7973248,
    "address": "東京都台東区浅草２丁目３",
@@ -124306,6 +128044,22 @@
    "url": "https://www.memorial-object.jp/00481/"
   },
   {
+   "name": "『相生の松』",
+   "lat": 36.0925446,
+   "lng": 139.1034906,
+   "address": "埼玉県秩父郡長瀞町大字長瀞",
+   "access": "長瀞駅から約0.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "長瀞町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10220/"
+  },
+  {
    "name": "『相生松』",
    "lat": 34.7436633,
    "lng": 134.8037907,
@@ -124358,6 +128112,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07780/"
+  },
+  {
+   "name": "『県営かんがい排水事業南小畔地区竣工記念碑』",
+   "lat": 35.8647124,
+   "lng": 139.3517603,
+   "address": "埼玉県飯能市大字芦苅場",
+   "access": "東飯能駅から直線で約2.6km（最寄りのバス停：西武ぶしニュータウン 約750m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "記念碑",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10128/"
   },
   {
    "name": "『県営ため池等設備事業改修記念』",
@@ -124564,6 +128336,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04453/"
+  },
+  {
+   "name": "『真貞社』",
+   "lat": 35.6476003,
+   "lng": 138.6970255,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約560m）",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10268/"
   },
   {
    "name": "『真鍋の道標』",
@@ -125000,6 +128789,23 @@
    "url": "https://www.memorial-object.jp/06894/"
   },
   {
+   "name": "『石井下宿馬頭観音群』",
+   "lat": 35.9735068,
+   "lng": 139.4178254,
+   "address": "埼玉県坂戸市大字石井",
+   "access": "北坂戸駅から直線で約1.9km（最寄りのバス停：石井郵便局 約200m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "坂戸市",
+    "埼玉県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10176/"
+  },
+  {
    "name": "『石井戸橋』",
    "lat": 35.6331624,
    "lng": 139.6058545,
@@ -125246,6 +129052,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09800/"
+  },
+  {
+   "name": "『石原慎太郎句碑「五風十雨の味わい」』",
+   "lat": 35.7751383,
+   "lng": 139.4149353,
+   "address": "埼玉県所沢市大字勝楽寺",
+   "access": "西武球場前駅から北西へ約640m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "句碑",
+    "埼玉県",
+    "所沢市",
+    "歌碑",
+    "西武山口線",
+    "西武狭山線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10065/"
   },
   {
    "name": "『石原町三丁目戦災死者追悼之碑』",
@@ -125708,6 +129535,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07520/"
+  },
+  {
+   "name": "『石橋供養塔』",
+   "lat": 35.8365716,
+   "lng": 139.5819714,
+   "address": "埼玉県志木市中宗岡１丁目",
+   "access": "志木駅から直線で約1.7km（最寄りのバス停：いろは橋 約50m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "供養塔",
+    "埼玉県",
+    "志木市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10160/"
+  },
+  {
+   "name": "『石橋供養塔』",
+   "lat": 35.8695562,
+   "lng": 139.3074689,
+   "address": "埼玉県飯能市大字飯能",
+   "access": "高麗駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "供養塔",
+    "埼玉県",
+    "碑文",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10129/"
   },
   {
    "name": "『石橋供養塔』",
@@ -126861,6 +130724,22 @@
   },
   {
    "name": "『磨崖仏』",
+   "lat": 36.0411231,
+   "lng": 138.9538599,
+   "address": "埼玉県秩父郡小鹿野町飯田",
+   "access": "三峰口駅から直線で約9.3km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "小鹿野町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10221/"
+  },
+  {
+   "name": "『磨崖仏』",
    "lat": 35.3068105,
    "lng": 139.6157023,
    "address": "神奈川県横須賀市湘南鷹取３丁目",
@@ -127345,6 +131224,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04412/"
+  },
+  {
+   "name": "『祓門』",
+   "lat": 35.6480155,
+   "lng": 138.6973688,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約610m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10269/"
   },
   {
    "name": "『祖師谷・砧はウルトラマンが育ったまち』",
@@ -128221,6 +132117,23 @@
    "url": "https://www.memorial-object.jp/02894/"
   },
   {
+   "name": "『神明宮』",
+   "lat": 35.863101,
+   "lng": 139.3117872,
+   "address": "埼玉県飯能市大字飯能",
+   "access": "飯能駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10130/"
+  },
+  {
    "name": "『神明橋』",
    "lat": 35.6175926,
    "lng": 139.6599952,
@@ -128253,6 +132166,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08721/"
+  },
+  {
+   "name": "『神明社』",
+   "lat": 35.6476398,
+   "lng": 138.6970355,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約560m）",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10270/"
   },
   {
    "name": "『神明神社大榊』",
@@ -129559,6 +133489,39 @@
    "url": "https://www.memorial-object.jp/02167/"
   },
   {
+   "name": "『秋葉大権現常夜燈籠』",
+   "lat": 35.8077642,
+   "lng": 138.3437537,
+   "address": "山梨県北杜市白州町台ヶ原",
+   "access": "長坂駅から直線で約3.0km（最寄りのバス停：台ケ原ポンプ小屋前 約30m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10357/"
+  },
+  {
+   "name": "『秋葉山 常夜燈』",
+   "lat": 35.7522727,
+   "lng": 138.3992922,
+   "address": "山梨県韮崎市円野町下円井",
+   "access": "穴山駅から約1.4km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "山梨県",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10343/"
+  },
+  {
    "name": "『秋谷の立石』",
    "lat": 35.2404057,
    "lng": 139.5981704,
@@ -129617,6 +133580,23 @@
    "url": "https://www.memorial-object.jp/06602/"
   },
   {
+   "name": "『秩嶺蒼く槻川注く先賢之風山高木長』",
+   "lat": 36.0354291,
+   "lng": 139.3221076,
+   "address": "埼玉県比企郡嵐山町大字菅谷",
+   "access": "武蔵嵐山駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "嵐山町",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10196/"
+  },
+  {
    "name": "『秩父坂東順拝供養塔』",
    "lat": 35.6590129,
    "lng": 135.0688629,
@@ -129633,6 +133613,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07965/"
+  },
+  {
+   "name": "『秩父宮妃殿下御手植樹』",
+   "lat": 35.6587771,
+   "lng": 138.7234124,
+   "address": "山梨県甲州市勝沼町下岩崎１０７１",
+   "access": "勝沼ぶどう郷駅から直線で約2.3km（最寄りのバス停：阿部医院 約100m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10283/"
+  },
+  {
+   "name": "『秩父湖の碑』",
+   "lat": 35.9409839,
+   "lng": 138.9105672,
+   "address": "埼玉県秩父市大滝",
+   "access": "三峰口駅から直線で約6.5km（最寄りのバス停：秩父湖 約380m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10100/"
   },
   {
    "name": "『秩父道しるべ』",
@@ -130027,6 +134041,22 @@
   },
   {
    "name": "『稲荷大神』",
+   "lat": 35.6480338,
+   "lng": 138.6974128,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約620m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10271/"
+  },
+  {
+   "name": "『稲荷大神』",
    "lat": 35.9473813,
    "lng": 139.6342153,
    "address": "埼玉県さいたま市見沼区東大宮２丁目３４",
@@ -130194,6 +134224,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03041/"
+  },
+  {
+   "name": "『稲荷神社再建記念之碑』",
+   "lat": 35.9784956,
+   "lng": 139.7997423,
+   "address": "埼玉県春日部市米島",
+   "access": "南桜井駅から西へ約770m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市",
+    "東武アーバンパークライン",
+    "東武鉄道",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10079/"
   },
   {
    "name": "『稲荷神社改修寄附者芳名碑』",
@@ -130810,6 +134860,25 @@
   },
   {
    "name": "『竣功記念碑』",
+   "lat": 35.9705529,
+   "lng": 139.6239723,
+   "address": "埼玉県上尾市原市中１丁目",
+   "access": "沼南駅から南東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "上尾市",
+    "埼玉新都市交通伊奈線",
+    "埼玉県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10081/"
+  },
+  {
+   "name": "『竣功記念碑』",
    "lat": 35.571748,
    "lng": 140.4455204,
    "address": "千葉県山武市本須賀",
@@ -131006,6 +135075,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09525/"
+  },
+  {
+   "name": "『竣工記念碑』",
+   "lat": 36.0328369,
+   "lng": 139.6253492,
+   "address": "埼玉県白岡市柴山",
+   "access": "内宿駅から直線で約3.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "白岡市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10181/"
   },
   {
    "name": "『竣工記念碑』",
@@ -134341,6 +138428,22 @@
    "url": "https://www.memorial-object.jp/07088/"
   },
   {
+   "name": "『第二天覧山』",
+   "lat": 35.8658057,
+   "lng": 139.3282978,
+   "address": "埼玉県飯能市大字中居",
+   "access": "東飯能駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10131/"
+  },
+  {
    "name": "『第二番 紀三井山金剛宝寺』",
    "lat": 34.8857835,
    "lng": 134.6619049,
@@ -136121,6 +140224,23 @@
    "url": "https://www.memorial-object.jp/03999/"
   },
   {
+   "name": "『笹子トンネル天井板崩落事故慰霊碑』",
+   "lat": 35.6060245,
+   "lng": 138.8149611,
+   "address": "山梨県大月市笹子町黒野田",
+   "access": "笹子駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大月市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10341/"
+  },
+  {
    "name": "『筆塚』",
    "lat": 36.0174164,
    "lng": 139.6567132,
@@ -136881,6 +141001,22 @@
    "url": "https://www.memorial-object.jp/02322/"
   },
   {
+   "name": "『粘土節』",
+   "lat": 35.6008913,
+   "lng": 138.5125535,
+   "address": "山梨県中央市臼井阿原",
+   "access": "東花輪駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "中央市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10386/"
+  },
+  {
    "name": "『粟島　島四国88か所第38番』",
    "lat": 34.2801488,
    "lng": 133.6476453,
@@ -137551,6 +141687,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06988/"
+  },
+  {
+   "name": "『細田林道開鑿記念碑』",
+   "lat": 35.843501,
+   "lng": 139.2262814,
+   "address": "埼玉県飯能市大字上直竹上分",
+   "access": "軍畑駅から直線で約4.3km（最寄りのバス停：間野黒指 約630m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "記念碑",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10132/"
   },
   {
    "name": "『絆』",
@@ -138521,6 +142675,22 @@
    "url": "https://www.memorial-object.jp/07816/"
   },
   {
+   "name": "『美和観世音』",
+   "lat": 35.9073719,
+   "lng": 139.1891103,
+   "address": "埼玉県飯能市大字南",
+   "access": "西吾野駅から直線で約2.4km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10133/"
+  },
+  {
    "name": "『美寿々橋』",
    "lat": 35.6756388,
    "lng": 139.6764187,
@@ -138866,6 +143036,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02172/"
+  },
+  {
+   "name": "『羽黒山 月山三山都幾川講 湯殿山記念碑』",
+   "lat": 36.0107362,
+   "lng": 139.2298861,
+   "address": "埼玉県比企郡ときがわ町大字西平",
+   "access": "明覚駅から直線で約5.4km（最寄りのバス停：慈光寺 約130m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "ときがわ町",
+    "埼玉県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10215/"
   },
   {
    "name": "『習志野地名発祥の地』",
@@ -139622,6 +143810,22 @@
    "url": "https://www.memorial-object.jp/03044/"
   },
   {
+   "name": "『聖観音菩薩坐像』",
+   "lat": 35.6095506,
+   "lng": 138.5495767,
+   "address": "山梨県中央市中楯１２５６",
+   "access": "常永駅から直線で約1.7km（最寄りのバス停：中楯 3 約80m）／開業予定のリニア中央新幹線 山梨県駅（仮称）から約1.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "中央市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10288/"
+  },
+  {
    "name": "『聚福之水』",
    "lat": 35.7130003,
    "lng": 139.466961,
@@ -140153,6 +144357,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02021/"
+  },
+  {
+   "name": "『航空公園発祥の地』",
+   "lat": 35.7984265,
+   "lng": 139.4719883,
+   "address": "埼玉県所沢市並木１丁目",
+   "access": "航空公園駅から東へ約570m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "歴史",
+    "発祥の地",
+    "西武新宿線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10066/"
   },
   {
    "name": "『航路標識管理所 倉庫基礎』",
@@ -140727,6 +144951,24 @@
   },
   {
    "name": "『芭蕉翁』",
+   "lat": 35.7298044,
+   "lng": 138.7134795,
+   "address": "山梨県甲州市塩山小屋敷",
+   "access": "塩山駅から直線で約3.3km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山梨県",
+    "歴史",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10382/"
+  },
+  {
+   "name": "『芭蕉翁』",
    "lat": 35.7121321,
    "lng": 139.7715618,
    "address": "東京都台東区上野公園２",
@@ -140759,6 +145001,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08554/"
+  },
+  {
+   "name": "『芭蕉翁月影塚』",
+   "lat": 35.6655907,
+   "lng": 138.5925642,
+   "address": "山梨県甲府市善光寺３丁目３６",
+   "access": "善光寺駅から北東へ約700m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東海",
+    "山梨県",
+    "歴史",
+    "甲府市",
+    "碑文",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10236/"
   },
   {
    "name": "『花ことば』",
@@ -142097,6 +146359,23 @@
    "url": "https://www.memorial-object.jp/06234/"
   },
   {
+   "name": "『荒川水源の碑』",
+   "lat": 35.9074152,
+   "lng": 138.7305933,
+   "address": "埼玉県秩父市大滝",
+   "access": "三峰口駅から直線で約23.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10101/"
+  },
+  {
    "name": "『荒湯 湯村温泉』",
    "lat": 35.5548985,
    "lng": 134.4881058,
@@ -142957,6 +147236,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01828/"
+  },
+  {
+   "name": "『葡陵萄源卿』",
+   "lat": 35.6591617,
+   "lng": 138.7234218,
+   "address": "山梨県甲州市勝沼町下岩崎１０６８",
+   "access": "勝沼ぶどう郷駅から直線で約2.3km（最寄りのバス停：阿部医院 約130m）",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10284/"
   },
   {
    "name": "『葦原國分社』",
@@ -144128,6 +148424,22 @@
    "url": "https://www.memorial-object.jp/03047/"
   },
   {
+   "name": "『虚空蔵菩薩坐像』",
+   "lat": 35.7912997,
+   "lng": 138.724662,
+   "address": "山梨県山梨市三富徳和",
+   "access": "塩山駅から直線で約9.6km（最寄りのバス停：乾徳山登山口(Kentokusan Ent.) 約70m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10336/"
+  },
+  {
    "name": "『虛空蔵童子』",
    "lat": 35.6289304,
    "lng": 139.2519128,
@@ -144652,6 +148964,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10030/"
+  },
+  {
+   "name": "『行幸祈念樹』",
+   "lat": 35.6588346,
+   "lng": 138.723285,
+   "address": "山梨県甲州市勝沼町下岩崎１０７１",
+   "access": "勝沼ぶどう郷駅から直線で約2.3km（最寄りのバス停：阿部医院 約90m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10285/"
   },
   {
    "name": "『行幸記念』",
@@ -146924,6 +151253,22 @@
    "url": "https://www.memorial-object.jp/03733/"
   },
   {
+   "name": "『観世音塔』",
+   "lat": 35.8548728,
+   "lng": 139.1959623,
+   "address": "埼玉県飯能市大字下名栗",
+   "access": "軍畑駅から直線で約5.3km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10134/"
+  },
+  {
    "name": "『観世音菩薩』",
    "lat": 34.9374182,
    "lng": 134.8290881,
@@ -147013,6 +151358,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08155/"
+  },
+  {
+   "name": "『観音』",
+   "lat": 35.7732204,
+   "lng": 139.4156898,
+   "address": "埼玉県所沢市大字上山口",
+   "access": "西武球場前駅から北西へ約430m",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "西武山口線",
+    "西武狭山線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10067/"
   },
   {
    "name": "『観音』",
@@ -147257,6 +151621,24 @@
   },
   {
    "name": "『解散記念碑』",
+   "lat": 36.032919,
+   "lng": 139.6254252,
+   "address": "埼玉県白岡市柴山",
+   "access": "内宿駅から直線で約3.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "白岡市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10182/"
+  },
+  {
+   "name": "『解散記念碑』",
    "lat": 35.3366684,
    "lng": 139.8765931,
    "address": "千葉県君津市大和田３丁目９",
@@ -147330,6 +151712,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05411/"
+  },
+  {
+   "name": "『記念塔』",
+   "lat": 36.076902,
+   "lng": 139.3655647,
+   "address": "埼玉県比企郡滑川町大字山田",
+   "access": "森林公園駅から直線で約3.6km（最寄りのバス停：野草コース入口 約260m）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "滑川町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10191/"
   },
   {
    "name": "『記念塔』",
@@ -150306,6 +154704,24 @@
    "url": "https://www.memorial-object.jp/08269/"
   },
   {
+   "name": "『諏訪関跡』",
+   "lat": 35.6163611,
+   "lng": 139.1323799,
+   "address": "山梨県上野原市上野原",
+   "access": "上野原駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "上野原市",
+    "山梨県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10368/"
+  },
+  {
    "name": "『論理域』",
    "lat": 35.7213962,
    "lng": 139.6749722,
@@ -150411,6 +154827,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01656/"
+  },
+  {
+   "name": "『謝恩碑』",
+   "lat": 35.6651578,
+   "lng": 138.570555,
+   "address": "山梨県甲府市丸の内１丁目５",
+   "access": "甲府駅から南東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "JR東海",
+    "中央線",
+    "山梨県",
+    "甲府市",
+    "碑文",
+    "身延線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10228/"
   },
   {
    "name": "『警視庁警察学校跡碑』",
@@ -150521,6 +154958,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06781/"
+  },
+  {
+   "name": "『護國社』",
+   "lat": 35.6479711,
+   "lng": 138.6973567,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約610m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10272/"
   },
   {
    "name": "『護國神社』",
@@ -150985,6 +155439,23 @@
    "url": "https://www.memorial-object.jp/02176/"
   },
   {
+   "name": "『貝塚第二土地改良竣工碑』",
+   "lat": 36.016163,
+   "lng": 139.6467407,
+   "address": "埼玉県蓮田市大字貝塚",
+   "access": "白岡駅から直線で約1.8km（最寄りのバス停：貝塚 約530m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "蓮田市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10174/"
+  },
+  {
    "name": "『貞和の板碑』",
    "lat": 35.7638328,
    "lng": 139.459158,
@@ -151355,6 +155826,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06909/"
+  },
+  {
+   "name": "『赤坂供養塔』",
+   "lat": 35.6721166,
+   "lng": 138.5118092,
+   "address": "山梨県甲斐市竜王新町２３４１",
+   "access": "竜王駅から北西へ約790m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "供養塔",
+    "山梨県",
+    "甲斐市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10244/"
   },
   {
    "name": "『赤坂池』",
@@ -152842,6 +157333,22 @@
    "url": "https://www.memorial-object.jp/07587/"
   },
   {
+   "name": "『辰』",
+   "lat": 35.9916646,
+   "lng": 139.4874593,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10209/"
+  },
+  {
    "name": "『辰巳の門』",
    "lat": 35.4286224,
    "lng": 139.610993,
@@ -152893,6 +157400,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07678/"
+  },
+  {
+   "name": "『農地改革記念碑』",
+   "lat": 35.602035,
+   "lng": 138.5417003,
+   "address": "山梨県中央市下河東６１５",
+   "access": "小井川駅から約1.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "中央市",
+    "山梨県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10289/"
   },
   {
    "name": "『辺房谷橋』",
@@ -153124,6 +157649,22 @@
    "url": "https://www.memorial-object.jp/09135/"
   },
   {
+   "name": "『近藤勇』",
+   "lat": 35.6549185,
+   "lng": 138.7456056,
+   "address": "山梨県甲州市勝沼町勝沼",
+   "access": "勝沼ぶどう郷駅から直線で約1.9km（最寄りのバス停：柏尾坂公園前（すぐ近く））",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "甲州市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10383/"
+  },
+  {
    "name": "『近藤勇像』",
    "lat": 35.7454686,
    "lng": 139.7207617,
@@ -153215,6 +157756,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01337/"
+  },
+  {
+   "name": "『追悼の碑』",
+   "lat": 35.5996515,
+   "lng": 138.8852601,
+   "address": "山梨県大月市初狩町下初狩",
+   "access": "初狩駅から北へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "大月市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10314/"
   },
   {
    "name": "『退筆塚』",
@@ -153456,6 +158016,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02473/"
+  },
+  {
+   "name": "『造林記念碑』",
+   "lat": 35.838045,
+   "lng": 138.619613,
+   "address": "山梨県甲府市黒平町",
+   "access": "東山梨駅から直線で約17.6km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "甲府市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10330/"
   },
   {
    "name": "『連なり』",
@@ -154036,6 +158614,58 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00920/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 35.8070236,
+   "lng": 138.3469918,
+   "address": "山梨県北杜市白州町台ヶ原",
+   "access": "長坂駅から直線で約2.9km（最寄りのバス停：台ケ原ポンプ小屋前 約340m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "碑文",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10358/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 35.6043021,
+   "lng": 138.5421039,
+   "address": "山梨県中央市下河東３１３",
+   "access": "小井川駅から約1.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "中央市",
+    "山梨県",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10290/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 35.648033,
+   "lng": 138.6974189,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約620m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "笛吹市",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10273/"
   },
   {
    "name": "『道祖神』",
@@ -154906,6 +159536,23 @@
   },
   {
    "name": "『遥拝所』",
+   "lat": 36.1068146,
+   "lng": 139.1927312,
+   "address": "埼玉県大里郡寄居町大字立原",
+   "access": "折原駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "寄居町",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10226/"
+  },
+  {
+   "name": "『遥拝所』",
    "lat": 34.4438024,
    "lng": 134.804644,
    "address": "兵庫県淡路市草香",
@@ -155196,6 +159843,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02334/"
+  },
+  {
+   "name": "『郷倉の跡』",
+   "lat": 35.5820208,
+   "lng": 138.5466531,
+   "address": "山梨県中央市浅利３０５５",
+   "access": "東花輪駅から直線で約2.3km（最寄りのバス停：浅利 3 約40m）",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "中央市",
+    "山梨県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10291/"
   },
   {
    "name": "『郷土芸能 嶋根歌舞伎発祥公演之地』",
@@ -155531,6 +160195,22 @@
    "url": "https://www.memorial-object.jp/09873/"
   },
   {
+   "name": "『酉』",
+   "lat": 35.991695,
+   "lng": 139.4871918,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10210/"
+  },
+  {
    "name": "『酒の井の碑』",
    "lat": 35.7272495,
    "lng": 140.2665241,
@@ -155846,6 +160526,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09486/"
+  },
+  {
+   "name": "『重修奥之院記』",
+   "lat": 35.7686373,
+   "lng": 139.4150851,
+   "address": "埼玉県所沢市大字上山口",
+   "access": "西武球場前駅から南西へ約410m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "西武山口線",
+    "西武狭山線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10068/"
   },
   {
    "name": "『重兵衛茶屋』",
@@ -156232,6 +160931,22 @@
    "url": "https://www.memorial-object.jp/03660/"
   },
   {
+   "name": "『野火止塚』",
+   "lat": 35.7908889,
+   "lng": 139.558299,
+   "address": "埼玉県新座市野火止３丁目",
+   "access": "新座駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "新座市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10162/"
+  },
+  {
    "name": "『野球塚』",
    "lat": 34.7208099,
    "lng": 135.36031,
@@ -156270,6 +160985,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01414/"
+  },
+  {
+   "name": "『野田尻宿』",
+   "lat": 35.6344284,
+   "lng": 139.0632851,
+   "address": "山梨県上野原市野田尻",
+   "access": "四方津駅から直線で約2.4km（最寄りのバス停：中央道野田尻 約170m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "上野原市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10369/"
+  },
+  {
+   "name": "『野田山王塚石造物群』",
+   "lat": 35.8437692,
+   "lng": 139.3618673,
+   "address": "埼玉県入間市大字野田",
+   "access": "仏子駅から北へ約690m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "入間市",
+    "埼玉県",
+    "西武池袋線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10083/"
   },
   {
    "name": "『野菊のこみち碑』",
@@ -156397,6 +161147,23 @@
    "url": "https://www.memorial-object.jp/08670/"
   },
   {
+   "name": "『金五百圓也』",
+   "lat": 36.045309,
+   "lng": 139.575574,
+   "address": "埼玉県久喜市菖蒲町上栢間",
+   "access": "北本駅から直線で約4.0km（最寄りのバス停：農協直売センター 約680m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "久喜市",
+    "埼玉県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10172/"
+  },
+  {
    "name": "『金井原古戦場』",
    "lat": 35.6946358,
    "lng": 139.5054529,
@@ -156413,6 +161180,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00493/"
+  },
+  {
+   "name": "『金刀比羅大神』",
+   "lat": 35.6480346,
+   "lng": 138.6974067,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約620m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10274/"
   },
   {
    "name": "『金刀比羅神社 新築記念碑』",
@@ -157129,6 +161912,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00793/"
+  },
+  {
+   "name": "『鉢形城本丸址』",
+   "lat": 36.1097747,
+   "lng": 139.1956884,
+   "address": "埼玉県大里郡寄居町大字鉢形",
+   "access": "寄居駅から約0.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "寄居町",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10227/"
   },
   {
    "name": "『銀座出世地蔵尊』",
@@ -158326,6 +163126,24 @@
    "url": "https://www.memorial-object.jp/06623/"
   },
   {
+   "name": "『長峰砦跡』",
+   "lat": 35.6324348,
+   "lng": 139.0760779,
+   "address": "山梨県上野原市大椚",
+   "access": "四方津駅から直線で約2.0km（最寄りのバス停：中央道野田尻 約770m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "上野原市",
+    "山梨県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10370/"
+  },
+  {
    "name": "『長島之碑』",
    "lat": 35.6682127,
    "lng": 139.8807796,
@@ -159157,6 +163975,23 @@
    "url": "https://www.memorial-object.jp/00435/"
   },
   {
+   "name": "『関所跡』",
+   "lat": 35.8550804,
+   "lng": 138.2910208,
+   "address": "山梨県北杜市白州町上教来石",
+   "access": "小淵沢駅から直線で約2.4km（最寄りのバス停：山口スクールバス亭 約250m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10359/"
+  },
+  {
    "name": "『関東の富士見百景』",
    "lat": 35.1960538,
    "lng": 139.6118029,
@@ -159187,6 +164022,91 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09393/"
+  },
+  {
+   "name": "『関東ふれあいの道』",
+   "lat": 36.0022875,
+   "lng": 139.1797823,
+   "address": "埼玉県秩父郡東秩父村大字白石",
+   "access": "芦ヶ久保駅から直線で約4.8km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "東秩父村",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10224/"
+  },
+  {
+   "name": "『関東ふれあいの道』",
+   "lat": 36.036393,
+   "lng": 139.14782,
+   "address": "埼玉県秩父郡皆野町大字三沢",
+   "access": "和銅黒谷駅から直線で約4.3km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "皆野町",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10219/"
+  },
+  {
+   "name": "『関東ふれあいの道』",
+   "lat": 36.0228351,
+   "lng": 139.1534212,
+   "address": "埼玉県秩父市定峰",
+   "access": "芦ヶ久保駅から直線で約5.3km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10104/"
+  },
+  {
+   "name": "『関東ふれあいの道』",
+   "lat": 36.0164494,
+   "lng": 139.1594802,
+   "address": "埼玉県秩父市定峰",
+   "access": "芦ヶ久保駅から直線で約4.8km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10103/"
+  },
+  {
+   "name": "『関東ふれあいの道』",
+   "lat": 36.0101206,
+   "lng": 139.1643446,
+   "address": "埼玉県秩父市定峰",
+   "access": "芦ヶ久保駅から直線で約4.4km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "秩父市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10102/"
   },
   {
    "name": "『関東大震災の時、韓国朝鮮人虐殺追悼碑』",
@@ -160441,6 +165361,22 @@
    "url": "https://www.memorial-object.jp/04863/"
   },
   {
+   "name": "『阿弥陀堂の板石塔婆』",
+   "lat": 36.0065512,
+   "lng": 139.3697252,
+   "address": "埼玉県東松山市大字岩殿",
+   "access": "高坂駅から直線で約2.5km（最寄りのバス停：こども動物自然公園 約680m）",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "埼玉県",
+    "東松山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10142/"
+  },
+  {
    "name": "『阿弥陀如来』",
    "lat": 34.9373751,
    "lng": 134.829292,
@@ -160534,6 +165470,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02478/"
+  },
+  {
+   "name": "『阿形』",
+   "lat": 35.907103,
+   "lng": 139.1893579,
+   "address": "埼玉県飯能市大字南",
+   "access": "西吾野駅から直線で約2.4km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10135/"
   },
   {
    "name": "『阿形』",
@@ -160846,6 +165798,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07209/"
+  },
+  {
+   "name": "『陰陽石』",
+   "lat": 35.6472499,
+   "lng": 138.697812,
+   "address": "山梨県笛吹市一宮町一ノ宮１６８４",
+   "access": "山梨市駅から直線で約4.4km（最寄りのバス停：一宮 約590m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "碑文",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10275/"
   },
   {
    "name": "『陰陽道先師留魂碑』",
@@ -161250,6 +166219,24 @@
    "url": "https://www.memorial-object.jp/02533/"
   },
   {
+   "name": "『離陸 1911』",
+   "lat": 35.800676,
+   "lng": 139.472442,
+   "address": "埼玉県所沢市並木１丁目",
+   "access": "航空公園駅から北東へ約660m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "西武新宿線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10069/"
+  },
+  {
    "name": "『難波田氏館跡』",
    "lat": 35.8583552,
    "lng": 139.5676891,
@@ -161284,6 +166271,38 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08891/"
+  },
+  {
+   "name": "『雨乞い塚』",
+   "lat": 35.925505,
+   "lng": 139.2480623,
+   "address": "埼玉県入間郡越生町大字黒山",
+   "access": "吾野駅から直線で約2.7km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "越生町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10190/"
+  },
+  {
+   "name": "『雨降大神』",
+   "lat": 35.6480321,
+   "lng": 138.697425,
+   "address": "山梨県笛吹市一宮町一ノ宮１６６３",
+   "access": "山梨市駅から直線で約4.3km（最寄りのバス停：一宮 約620m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨県",
+    "笛吹市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10276/"
   },
   {
    "name": "『雪おんな縁の地』",
@@ -161871,6 +166890,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07990/"
+  },
+  {
+   "name": "『霊場満願記念』",
+   "lat": 36.0109182,
+   "lng": 139.230109,
+   "address": "埼玉県比企郡ときがわ町大字西平",
+   "access": "明覚駅から直線で約5.3km（最寄りのバス停：慈光寺 約110m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "ときがわ町",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10216/"
   },
   {
    "name": "『霊随上人六字名号塔』",
@@ -163767,6 +168802,26 @@
    "url": "https://www.memorial-object.jp/01506/"
   },
   {
+   "name": "『韮崎宿本陣の跡』",
+   "lat": 35.7069949,
+   "lng": 138.450737,
+   "address": "山梨県韮崎市本町１丁目５",
+   "access": "韮崎駅から南へ約380m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "山梨県",
+    "歴史",
+    "碑文",
+    "韮崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10241/"
+  },
+  {
    "name": "『音地地四国10番』",
    "lat": 33.3263194,
    "lng": 132.6543773,
@@ -165345,6 +170400,23 @@
   },
   {
    "name": "『頌徳碑』",
+   "lat": 36.0328859,
+   "lng": 139.6253937,
+   "address": "埼玉県白岡市柴山",
+   "access": "内宿駅から直線で約3.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "白岡市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10183/"
+  },
+  {
+   "name": "『頌徳碑』",
    "lat": 36.5361991,
    "lng": 140.1852874,
    "address": "栃木県芳賀郡茂木町大字小井戸",
@@ -165911,6 +170983,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04460/"
+  },
+  {
+   "name": "『願い石』",
+   "lat": 35.9783213,
+   "lng": 139.7997521,
+   "address": "埼玉県春日部市米島",
+   "access": "南桜井駅から西へ約780m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "埼玉県",
+    "春日部市",
+    "東武アーバンパークライン",
+    "東武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10080/"
   },
   {
    "name": "『願かけ不動明王』",
@@ -166520,6 +171610,22 @@
    "url": "https://www.memorial-object.jp/01343/"
   },
   {
+   "name": "『飯能浄苑』",
+   "lat": 35.8973956,
+   "lng": 139.2537498,
+   "address": "埼玉県飯能市大字井上",
+   "access": "東吾野駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10136/"
+  },
+  {
    "name": "『飯野村南部用水改良事業竣工記念碑』",
    "lat": 35.310915,
    "lng": 139.8800229,
@@ -166711,6 +171817,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07718/"
+  },
+  {
+   "name": "『首地蔵』",
+   "lat": 35.7201627,
+   "lng": 138.6573554,
+   "address": "山梨県山梨市水口",
+   "access": "山梨市駅から直線で約4.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "山梨市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10337/"
   },
   {
    "name": "『首地蔵』",
@@ -167200,6 +172323,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03948/"
+  },
+  {
+   "name": "『馬頭尊』",
+   "lat": 35.936718,
+   "lng": 139.1702153,
+   "address": "埼玉県飯能市大字南川",
+   "access": "正丸駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10137/"
+  },
+  {
+   "name": "『馬頭観世音』",
+   "lat": 35.7854486,
+   "lng": 139.3872301,
+   "address": "埼玉県所沢市糀谷",
+   "access": "西武球場前駅から直線で約3.3km（最寄りのバス停：糀谷 約650m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10112/"
   },
   {
    "name": "『馬頭観世音』",
@@ -168407,6 +173563,75 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00719/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 35.7279383,
+   "lng": 138.6531274,
+   "address": "山梨県山梨市水口",
+   "access": "山梨市駅から直線で約5.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山梨市",
+    "山梨県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10338/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 35.9601255,
+   "lng": 139.4907679,
+   "address": "埼玉県比企郡川島町大字釘無",
+   "access": "本川越駅から直線で約5.2km（最寄りのバス停：釘無土手上 約230m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町",
+    "碑文",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10211/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 35.9016179,
+   "lng": 139.2879561,
+   "address": "埼玉県日高市大字横手",
+   "access": "武蔵横手駅から直線で約1.9km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "日高市",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10178/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 35.7758272,
+   "lng": 139.4328193,
+   "address": "埼玉県所沢市大字山口",
+   "access": "下山口駅から約0.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10113/"
   },
   {
    "name": "『馬頭観音』",
@@ -170347,6 +175572,24 @@
    "url": "https://www.memorial-object.jp/01508/"
   },
   {
+   "name": "『高速道路二千キロ開通記念碑』",
+   "lat": 35.844746,
+   "lng": 138.3640938,
+   "address": "山梨県北杜市長坂町白井沢",
+   "access": "長坂駅から直線で約1.9km（最寄りのバス停：中央道八ヶ岳 約40m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北杜市",
+    "山梨県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10360/"
+  },
+  {
    "name": "『高野山万燈会の願文の碑』",
    "lat": 35.5342312,
    "lng": 139.7300265,
@@ -170417,6 +175660,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08463/"
+  },
+  {
+   "name": "『高麗川源流保全の碑』",
+   "lat": 35.9649085,
+   "lng": 139.1823454,
+   "address": "埼玉県飯能市大字北川",
+   "access": "正丸駅から直線で約3.0km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "埼玉県",
+    "碑文",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10138/"
   },
   {
    "name": "『髙濵村道路元標』",
@@ -170680,6 +175940,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02648/"
+  },
+  {
+   "name": "『魔神像』",
+   "lat": 35.7974614,
+   "lng": 139.5083852,
+   "address": "埼玉県所沢市東所沢和田３丁目",
+   "access": "東所沢駅から北西へ約580m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "JR東日本",
+    "埼玉県",
+    "所沢市",
+    "武蔵野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10070/"
   },
   {
    "name": "『魚』",
@@ -172334,6 +177612,22 @@
    "url": "https://www.memorial-object.jp/01509/"
   },
   {
+   "name": "『魚籃観音』",
+   "lat": 35.973163,
+   "lng": 139.4424657,
+   "address": "埼玉県坂戸市大字小沼",
+   "access": "若葉駅から直線で約4.0km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "坂戸市",
+    "埼玉県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10177/"
+  },
+  {
    "name": "『魚藍観音』",
    "lat": 35.7535791,
    "lng": 139.8054101,
@@ -172857,6 +178151,25 @@
    "url": "https://www.memorial-object.jp/04990/"
   },
   {
+   "name": "『鳥獣慰霊碑』",
+   "lat": 35.6020178,
+   "lng": 138.5416777,
+   "address": "山梨県中央市下河東６１５",
+   "access": "小井川駅から約1.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "中央市",
+    "動物",
+    "山梨県",
+    "碑文",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10292/"
+  },
+  {
    "name": "『鳥獣犬供養の碑』",
    "lat": 36.1118787,
    "lng": 139.9784447,
@@ -173224,6 +178537,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06859/"
+  },
+  {
+   "name": "『鶴川宿』",
+   "lat": 35.6332932,
+   "lng": 139.1036873,
+   "address": "山梨県上野原市鶴川",
+   "access": "上野原駅から直線で約1.9km（最寄りのバス停：大向 約180m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "上野原市",
+    "山梨県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10371/"
   },
   {
    "name": "『鶴澤勝造碑』",
@@ -173642,6 +178972,45 @@
    "url": "https://www.memorial-object.jp/06484/"
   },
   {
+   "name": "『黒埜宿の道標（甲州街道）』",
+   "lat": 35.6055051,
+   "lng": 138.818624,
+   "address": "山梨県大月市笹子町黒野田",
+   "access": "笹子駅から西へ約630m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "大月市",
+    "山梨県",
+    "碑文",
+    "道標"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10315/"
+  },
+  {
+   "name": "『黒埜宿笠懸地蔵（甲州街道）』",
+   "lat": 35.6045531,
+   "lng": 138.8205507,
+   "address": "山梨県大月市笹子町黒野田",
+   "access": "笹子駅から西へ約440m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "地蔵",
+    "大月市",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10316/"
+  },
+  {
    "name": "『黒沼笠原沼用水路竣功記念碑』",
    "lat": 36.0318319,
    "lng": 139.6574936,
@@ -173912,6 +179281,22 @@
    "url": "https://www.memorial-object.jp/09128/"
   },
   {
+   "name": "『龍』",
+   "lat": 35.8509557,
+   "lng": 139.2953345,
+   "address": "埼玉県飯能市茜台２丁目",
+   "access": "飯能駅から直線で約2.1km（最寄りのバス停：ユーエイキャスター前 (大河原工業団地東) 約340m）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10139/"
+  },
+  {
    "name": "『龍天井』",
    "lat": 36.7307669,
    "lng": 139.492106,
@@ -173926,6 +179311,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08536/"
+  },
+  {
+   "name": "『龍崖山コース』",
+   "lat": 35.8559935,
+   "lng": 139.2954998,
+   "address": "埼玉県飯能市大字大河原",
+   "access": "飯能駅から直線で約2.2km（最寄りのバス停：大沢川 約450m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "埼玉県",
+    "飯能市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10140/"
   },
   {
    "name": "『龍崖山公園』",
@@ -176733,6 +182134,46 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09829/"
+  },
+  {
+   "name": "内堀功『希望』",
+   "lat": 36.32724,
+   "lng": 138.4219379,
+   "address": "長野県小諸市相生町１丁目２",
+   "access": "小諸駅から北東へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "内堀功",
+    "小海線",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10387/"
+  },
+  {
+   "name": "内堀功『黒耀』",
+   "lat": 36.3208202,
+   "lng": 138.4185287,
+   "address": "長野県小諸市乙１１８８",
+   "access": "小諸駅から南西へ約740m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "内堀功",
+    "小海線",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10388/"
   },
   {
    "name": "内山榮信『遠い記憶　波動』",
