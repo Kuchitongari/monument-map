@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-01",
- "count": 10325,
+ "generated": "2026-12-02",
+ "count": 10555,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -78,6 +78,24 @@
   },
   {
    "name": "Alexander Liberman『イリアッド・ジャパン』",
+   "lat": 36.2303619,
+   "lng": 138.1371759,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Alexander Liberman",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10450/"
+  },
+  {
+   "name": "Alexander Liberman『イリアッド・ジャパン』",
    "lat": 35.6870715,
    "lng": 139.7660727,
    "address": "東京都千代田区大手町１丁目",
@@ -104,6 +122,78 @@
    "url": "https://www.memorial-object.jp/01262/"
   },
   {
+   "name": "Alexander Liberman『イヴ』",
+   "lat": 36.2309224,
+   "lng": 138.138144,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "Alexander Liberman",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10451/"
+  },
+  {
+   "name": "Alios Jercic『希望の叫び』",
+   "lat": 36.2306149,
+   "lng": 138.1356827,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "Alios Jercic",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10533/"
+  },
+  {
+   "name": "Andres Nagel『煉瓦工場のブロンドⅡ』",
+   "lat": 36.2317572,
+   "lng": 138.1372322,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Andres Nagel",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10586/"
+  },
+  {
+   "name": "Andrew Mayson『ボンディ・サーファー』",
+   "lat": 36.2283843,
+   "lng": 138.1427535,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Andrew Mayson",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10474/"
+  },
+  {
    "name": "Auguste Rodin『La meditation』",
    "lat": 35.443137,
    "lng": 139.6359358,
@@ -123,6 +213,150 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03534/"
+  },
+  {
+   "name": "Bernd Altenstein『書斎机の人』",
+   "lat": 36.2311158,
+   "lng": 138.136127,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Bernd Altenstein",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10556/"
+  },
+  {
+   "name": "Bernhard Luinbuhl『スズメヲウツノニタイホウヲモチダス』",
+   "lat": 36.2322092,
+   "lng": 138.1364061,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1960年代後半",
+    "Bernhard Luinbuhl",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10460/"
+  },
+  {
+   "name": "Bill Barrett『休息』",
+   "lat": 36.2274859,
+   "lng": 138.143919,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Bill Barrett",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10498/"
+  },
+  {
+   "name": "Billy Lee『寺院』",
+   "lat": 36.2308618,
+   "lng": 138.1373107,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Billy Lee",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10528/"
+  },
+  {
+   "name": "Billy Lee『無題』",
+   "lat": 36.2324633,
+   "lng": 138.1369455,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Billy Lee",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10584/"
+  },
+  {
+   "name": "Boaz Vaadia『モリヤ』",
+   "lat": 36.2325909,
+   "lng": 138.1378065,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Boaz Vaadia",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10481/"
+  },
+  {
+   "name": "Bruce Macadam『瀕死の王’88』",
+   "lat": 36.2321697,
+   "lng": 138.1375034,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Bruce Macadam",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10579/"
+  },
+  {
+   "name": "Christiane T. Martense『夜の軌道』",
+   "lat": 36.2308355,
+   "lng": 138.1371518,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Christiane T. Martense",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10515/"
   },
   {
    "name": "Claes Oldenburg & Coosje van Bruggen『Saw, Sawing』",
@@ -175,6 +409,24 @@
    "url": "https://www.memorial-object.jp/03531/"
   },
   {
+   "name": "Colin Laughlin Wilkshire『山の影』",
+   "lat": 36.2307429,
+   "lng": 138.1373718,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Colin Laughlin Wilkshire",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10529/"
+  },
+  {
    "name": "Daniel Buren『From One Place to Another From One Material to Another Passages In and Out』",
    "lat": 35.6925842,
    "lng": 139.6926905,
@@ -192,6 +444,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01511/"
+  },
+  {
+   "name": "David E Black『ウインドポイント』",
+   "lat": 36.2286826,
+   "lng": 138.142397,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "David E Black",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10453/"
   },
   {
    "name": "David Williams – Ellis『Flora』",
@@ -248,6 +518,42 @@
    "url": "https://www.memorial-object.jp/03560/"
   },
   {
+   "name": "Dimitri Hadzi『テーベⅢ』",
+   "lat": 36.2271586,
+   "lng": 138.1434287,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "Dimitri Hadzi",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10465/"
+  },
+  {
+   "name": "Eduardo Paolozzi『作品』",
+   "lat": 36.2312276,
+   "lng": 138.1355348,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1960年代後半",
+    "Eduardo Paolozzi",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10499/"
+  },
+  {
    "name": "Eiko Shintani『追憶』",
    "lat": 34.6827422,
    "lng": 135.173789,
@@ -267,6 +573,42 @@
    "url": "https://www.memorial-object.jp/06313/"
   },
   {
+   "name": "Ernest Trova『アブストラクト・ヴァリエイション＃4』",
+   "lat": 36.2301399,
+   "lng": 138.1380777,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代後半",
+    "Ernest Trova",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10446/"
+  },
+  {
+   "name": "Ernesto Azcarate『女の習作』",
+   "lat": 36.2311339,
+   "lng": 138.1363734,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Ernesto Azcarate",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10521/"
+  },
+  {
    "name": "Esther Albardane『家族』",
    "lat": 35.456535,
    "lng": 139.635126,
@@ -283,6 +625,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03636/"
+  },
+  {
+   "name": "Evgeniy Viktorovich Vuchetich『剣を鋤にやきなおそう』",
+   "lat": 36.2294847,
+   "lng": 138.1398361,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1950年代後半",
+    "Evgeniy Viktorovich Vuchetich",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10503/"
+  },
+  {
+   "name": "FOTIS『210cm』",
+   "lat": 36.2304374,
+   "lng": 138.1380737,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "FOTIS",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10412/"
+  },
+  {
+   "name": "FOTIS『両性をそなえたトルソ』",
+   "lat": 36.2317085,
+   "lng": 138.1363823,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "FOTIS",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10492/"
   },
   {
    "name": "Fabrice Hybert『ベシーヌの人』",
@@ -344,6 +740,96 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01064/"
+  },
+  {
+   "name": "Francine Secretan『儀式空間』",
+   "lat": 36.2278658,
+   "lng": 138.1424726,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代後半",
+    "Francine Secretan",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10501/"
+  },
+  {
+   "name": "Frantzen『疾走する文化』",
+   "lat": 36.2320276,
+   "lng": 138.1362312,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Frantzen",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10599/"
+  },
+  {
+   "name": "Gabriel Sterk『溺れる』",
+   "lat": 36.2318346,
+   "lng": 138.1370943,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Gabriel Sterk",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10577/"
+  },
+  {
+   "name": "Garry Faif『構成主義者ー絶対主義者の構成』",
+   "lat": 36.2304942,
+   "lng": 138.1361859,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Garry Faif",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10565/"
+  },
+  {
+   "name": "Georgi Chapkanov『生態学的存在ーセザール頌』",
+   "lat": 36.2306144,
+   "lng": 138.1364148,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Georgi Chapkanov",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10595/"
   },
   {
    "name": "Gilberto Zorio『Le Stelle di Tokyo』",
@@ -498,6 +984,42 @@
    "url": "https://www.memorial-object.jp/01119/"
   },
   {
+   "name": "Goya Julio Eduardo『シンフォニア』",
+   "lat": 36.2283575,
+   "lng": 138.1427861,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Goya Julio Eduardo",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10457/"
+  },
+  {
+   "name": "Gwendolyn Gomez『スカイスケープ』",
+   "lat": 36.2307734,
+   "lng": 138.1384212,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Gwendolyn Gomez",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10459/"
+  },
+  {
    "name": "HAYAMI Shiro『オーバルの塔』",
    "lat": 35.6625042,
    "lng": 139.7091765,
@@ -542,6 +1064,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01661/"
+  },
+  {
+   "name": "Henri-Georges Adam『瀕死の海鳥』",
+   "lat": 36.2297881,
+   "lng": 138.1395287,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1950年代前半",
+    "Henri-Georges Adam",
+    "上田市",
+    "動物",
+    "長野県",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10578/"
   },
   {
    "name": "Henry Moore『Three part object』",
@@ -612,6 +1154,24 @@
    "url": "https://www.memorial-object.jp/01083/"
   },
   {
+   "name": "Igael Tumarkin『仕事は自由をもたらすか？－ミイラとしてのアーティストの肖像ー』",
+   "lat": 36.2326561,
+   "lng": 138.1380199,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Igael Tumarkin",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10497/"
+  },
+  {
    "name": "Jaume Plensa『Roots』",
    "lat": 35.6671049,
    "lng": 139.7488765,
@@ -651,6 +1211,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01159/"
+  },
+  {
+   "name": "Jesus Mayagoitia『垂直な空間』",
+   "lat": 36.2291843,
+   "lng": 138.1415648,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Jesus Mayagoitia",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10512/"
+  },
+  {
+   "name": "Jochen Fischer『ニッポン』",
+   "lat": 36.2321268,
+   "lng": 138.1361963,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Jochen Fischer",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10468/"
   },
   {
    "name": "Jose de Guimaraes『Happiness Tree』",
@@ -713,6 +1309,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03521/"
+  },
+  {
+   "name": "Julio Eduardo Goya『パチャママⅠ（インカの大地母神）』",
+   "lat": 36.229892,
+   "lng": 138.1378282,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Julio Eduardo Goya",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10471/"
   },
   {
    "name": "Kan Yasuda『Key to a dream』",
@@ -791,6 +1405,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03617/"
+  },
+  {
+   "name": "Lika Mutal『石の家』",
+   "lat": 36.2301471,
+   "lng": 138.1376956,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Lika Mutal",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10606/"
+  },
+  {
+   "name": "Liuba『コズミック・アニマル』",
+   "lat": 36.2303479,
+   "lng": 138.1381216,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Liuba",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10456/"
   },
   {
    "name": "Louise Bourgeois『ママン』",
@@ -891,6 +1541,42 @@
    "url": "https://www.memorial-object.jp/01131/"
   },
   {
+   "name": "Margot Zanstra『幻の宮殿』",
+   "lat": 36.2326863,
+   "lng": 138.1376447,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Margot Zanstra",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10535/"
+  },
+  {
+   "name": "Mario Agostinelli『ドン・キホーテ』",
+   "lat": 36.2300574,
+   "lng": 138.1391982,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Mario Agostinelli",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10467/"
+  },
+  {
    "name": "Marta Pan『PEACE II』",
    "lat": 35.446955,
    "lng": 139.6365329,
@@ -910,6 +1596,78 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03535/"
+  },
+  {
+   "name": "Martine Vaugel『スティールの時代』",
+   "lat": 36.2297642,
+   "lng": 138.1393845,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Martine Vaugel",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10461/"
+  },
+  {
+   "name": "Martine Vaugel『神の化身』",
+   "lat": 36.2320071,
+   "lng": 138.1360459,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Martine Vaugel",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10609/"
+  },
+  {
+   "name": "Melvin Edwards『アサフォ・クラ・ノ』",
+   "lat": 36.2310617,
+   "lng": 138.13684,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Melvin Edwards",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10445/"
+  },
+  {
+   "name": "Michael Warren『王座』",
+   "lat": 36.2310859,
+   "lng": 138.1356513,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Michael Warren",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10591/"
   },
   {
    "name": "N Skreko Martin『STAR GATE』",
@@ -949,6 +1707,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03545/"
+  },
+  {
+   "name": "Nicola Hicks『わななき』",
+   "lat": 36.2306941,
+   "lng": 138.1386926,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Nicola Hicks",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10442/"
+  },
+  {
+   "name": "Nunzio (Nunzio Di Stefano)『影』",
+   "lat": 36.2275324,
+   "lng": 138.1428559,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代後半",
+    "Nunzio",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10538/"
+  },
+  {
+   "name": "Ochoa『われらの海』",
+   "lat": 36.2310501,
+   "lng": 138.1365947,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Ochoa",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10443/"
   },
   {
    "name": "Ossip Zadkin『La belle servante』",
@@ -1010,6 +1822,24 @@
    "url": "https://www.memorial-object.jp/03552/"
   },
   {
+   "name": "Peter Andrianakis『恋人たち』",
+   "lat": 36.2316024,
+   "lng": 138.1372268,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "Peter Andrianakis",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10541/"
+  },
+  {
    "name": "Raimo Utriainen『遊動』",
    "lat": 35.7199302,
    "lng": 139.736672,
@@ -1028,6 +1858,78 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01178/"
+  },
+  {
+   "name": "Rainer Kriester『白い大きな頭像Ⅰ/84/85』",
+   "lat": 36.2302089,
+   "lng": 138.139593,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "Rainer Kriester",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10600/"
+  },
+  {
+   "name": "Rast R.Hlavina『メロディー』",
+   "lat": 36.2294077,
+   "lng": 138.1401537,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Rast R.Hlavina",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10478/"
+  },
+  {
+   "name": "Rast R.Hlavina『欲望（87/88）多角的彫刻』",
+   "lat": 36.229693,
+   "lng": 138.1394481,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Rast R.Hlavina",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10568/"
+  },
+  {
+   "name": "Rick Booth『モト・ムーア – ヘンリーへのオマージュ』",
+   "lat": 36.2305113,
+   "lng": 138.1366232,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Rick Booth",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10480/"
   },
   {
    "name": "Robert indiana『LOVE』",
@@ -1116,6 +2018,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09631/"
+  },
+  {
+   "name": "SAR『考案された空間』",
+   "lat": 36.2322232,
+   "lng": 138.1367927,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "SAR",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10620/"
   },
   {
    "name": "SHIRO HAYAMI『みんなげんきに』",
@@ -1207,6 +2127,24 @@
    "url": "https://www.memorial-object.jp/01423/"
   },
   {
+   "name": "Sidney Simon『△〇□（正六面体）』",
+   "lat": 36.2317341,
+   "lng": 138.1374776,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Sidney Simon",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10434/"
+  },
+  {
    "name": "Sol LeWitt『Wall Drawing #772』",
    "lat": 35.6931169,
    "lng": 139.6932268,
@@ -1224,6 +2162,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01120/"
+  },
+  {
+   "name": "Stephen Cox『彫刻』",
+   "lat": 36.2295246,
+   "lng": 138.141031,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Stephen Cox",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10537/"
+  },
+  {
+   "name": "Sterett-Gittings Kelsey『ヴァネッサ-ヘレナ-カタリーナ-ランデッガー』",
+   "lat": 36.2299247,
+   "lng": 138.1395627,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Sterett-Gittings Kelsey",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10485/"
+  },
+  {
+   "name": "Susana Solano『空洞の丘#8』",
+   "lat": 36.2303496,
+   "lng": 138.1383321,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "Susana Solano",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10612/"
   },
   {
    "name": "Symrin Gill『Forest』",
@@ -1358,6 +2350,24 @@
    "url": "https://www.memorial-object.jp/06482/"
   },
   {
+   "name": "Thaddaeus Szpl『ウィンド・フィンガリング』",
+   "lat": 36.232217,
+   "lng": 138.1374991,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Thaddaeus Szpl",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10452/"
+  },
+  {
    "name": "Thomas Balsley Associates『GROVE』",
    "lat": 35.6188051,
    "lng": 139.7299561,
@@ -1382,6 +2392,78 @@
    "url": "https://www.memorial-object.jp/01201/"
   },
   {
+   "name": "Tiburcio Ortiz『夜の戦士ジャガー』",
+   "lat": 36.2306683,
+   "lng": 138.1383873,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Tiburcio Ortiz",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10514/"
+  },
+  {
+   "name": "Timo Solin『守護者』",
+   "lat": 36.2326298,
+   "lng": 138.1372053,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Timo Solin",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10523/"
+  },
+  {
+   "name": "Tom C Orr『ボート』",
+   "lat": 36.22795,
+   "lng": 138.1425938,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代後半",
+    "Tom C Orr",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10475/"
+  },
+  {
+   "name": "Toni Benetton『修道女たち』",
+   "lat": 36.229909,
+   "lng": 138.1389877,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "Toni Benetton",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10500/"
+  },
+  {
    "name": "U.G.サトー『くっくっくっ、くつ』",
    "lat": 36.3504842,
    "lng": 140.3060536,
@@ -1404,6 +2486,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/05/00087_1.png",
    "url": "https://www.memorial-object.jp/00087/"
+  },
+  {
+   "name": "William Pye『日の出』",
+   "lat": 36.228991,
+   "lng": 138.1416793,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "William Pye",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10547/"
   },
   {
    "name": "YU SUDA『鈴木誠也デザインマンホール』",
@@ -7925,6 +9025,26 @@
    "url": "https://www.memorial-object.jp/05719/"
   },
   {
+   "name": "『けやき並木』",
+   "lat": 36.4033527,
+   "lng": 138.2470544,
+   "address": "長野県上田市大手２丁目８",
+   "access": "上田駅から北へ約740m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10437/"
+  },
+  {
    "name": "『こうや地蔵』",
    "lat": 35.762013,
    "lng": 139.316564,
@@ -10079,6 +11199,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00696/"
+  },
+  {
+   "name": "『ふえ』",
+   "lat": 36.2311888,
+   "lng": 137.9657065,
+   "address": "長野県松本市中央１丁目３",
+   "access": "松本駅から北東へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10396/"
   },
   {
    "name": "『ふぐ供養碑』",
@@ -13102,6 +14242,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07012/"
+  },
+  {
+   "name": "『ガマ侍』",
+   "lat": 36.2344386,
+   "lng": 137.9695548,
+   "address": "長野県松本市大手３丁目３",
+   "access": "松本駅から北東へ約620m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10397/"
   },
   {
    "name": "『ガラスのうさぎ像』",
@@ -20566,6 +21726,25 @@
    "url": "https://www.memorial-object.jp/04579/"
   },
   {
+   "name": "『三好伊三入道像』",
+   "lat": 36.3984054,
+   "lng": 138.2505785,
+   "address": "長野県上田市中央１丁目１",
+   "access": "上田駅から北東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10487/"
+  },
+  {
    "name": "『三好先生の銅像』",
    "lat": 35.715138,
    "lng": 139.759473,
@@ -20582,6 +21761,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03093/"
+  },
+  {
+   "name": "『三好清海入道像』",
+   "lat": 36.4006113,
+   "lng": 138.2532453,
+   "address": "長野県上田市中央２丁目９",
+   "access": "上田駅から北東へ約550m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10488/"
   },
   {
    "name": "『三好達治文学顕彰碑』",
@@ -22283,6 +23481,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07165/"
+  },
+  {
+   "name": "『上田城址』",
+   "lat": 36.4032453,
+   "lng": 138.2469981,
+   "address": "長野県上田市大手２丁目８",
+   "access": "上田駅から北へ約730m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10490/"
+  },
+  {
+   "name": "『上田城跡公園』",
+   "lat": 36.4038734,
+   "lng": 138.2445183,
+   "address": "長野県上田市二の丸２",
+   "access": "上田駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10491/"
   },
   {
    "name": "『上田橋跡』",
@@ -26164,6 +27398,25 @@
    "url": "https://www.memorial-object.jp/08078/"
   },
   {
+   "name": "『二の丸通り』",
+   "lat": 36.4032925,
+   "lng": 138.2470128,
+   "address": "長野県上田市大手２丁目８",
+   "access": "上田駅から北へ約730m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10493/"
+  },
+  {
    "name": "『二の櫓』",
    "lat": 34.8395367,
    "lng": 134.6935435,
@@ -29859,6 +31112,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02704/"
+  },
+  {
+   "name": "『伊勢神宮遥拝所』",
+   "lat": 36.2347339,
+   "lng": 137.970005,
+   "address": "長野県松本市大手３丁目３",
+   "access": "松本駅から北東へ約670m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10398/"
   },
   {
    "name": "『伊勢神宮遥拝殿』",
@@ -42911,6 +44185,27 @@
    "url": "https://www.memorial-object.jp/01363/"
   },
   {
+   "name": "『史蹟 上田城阯』",
+   "lat": 36.4031762,
+   "lng": 138.2469672,
+   "address": "長野県上田市大手２丁目８",
+   "access": "上田駅から北へ約720m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10509/"
+  },
+  {
    "name": "『史蹟 中曽根城跡』",
    "lat": 35.7662241,
    "lng": 139.7855216,
@@ -46677,6 +47972,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06389/"
+  },
+  {
+   "name": "『四柱神社之碑』",
+   "lat": 36.2348497,
+   "lng": 137.9702555,
+   "address": "長野県松本市大手３丁目３",
+   "access": "松本駅から北東へ約690m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10399/"
   },
   {
    "name": "『四條橋』",
@@ -66489,6 +67805,27 @@
    "url": "https://www.memorial-object.jp/07034/"
   },
   {
+   "name": "『小諸市隣保館跡地』",
+   "lat": 36.3274585,
+   "lng": 138.4267595,
+   "address": "長野県小諸市荒町１丁目７",
+   "access": "小諸駅から東へ約450m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10389/"
+  },
+  {
    "name": "『小谷田子寅の碑』",
    "lat": 35.669877,
    "lng": 139.260694,
@@ -69981,6 +71318,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00847/"
+  },
+  {
+   "name": "『左大町街道』",
+   "lat": 36.233756,
+   "lng": 137.9693312,
+   "address": "長野県松本市中央２丁目３",
+   "access": "松本駅から北東へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10400/"
   },
   {
    "name": "『巨人力士身長』",
@@ -85026,6 +86384,25 @@
    "url": "https://www.memorial-object.jp/00718/"
   },
   {
+   "name": "『念稱寺跡』",
+   "lat": 36.1952214,
+   "lng": 137.9640517,
+   "address": "長野県松本市平田東２丁目１１",
+   "access": "平田駅から北へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "松本市",
+    "歴史",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10401/"
+  },
+  {
    "name": "『念願地蔵』",
    "lat": 35.478352,
    "lng": 134.6060331,
@@ -95997,6 +97374,24 @@
    "url": "https://www.memorial-object.jp/00941/"
   },
   {
+   "name": "『明日へ立ち上がる』",
+   "lat": 36.191345,
+   "lng": 137.9630455,
+   "address": "長野県松本市平田東２丁目２０",
+   "access": "平田駅から南東へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "松本市",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10402/"
+  },
+  {
    "name": "『明治 大正 昭和 平成の 四世に亘る 佐倉醫のこころ 茲に遺す』",
    "lat": 35.7229144,
    "lng": 140.2178501,
@@ -96763,6 +98158,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04506/"
+  },
+  {
+   "name": "『明治天皇行在所舊址』",
+   "lat": 36.2346371,
+   "lng": 137.9699034,
+   "address": "長野県松本市大手３丁目３",
+   "access": "松本駅から北東へ約650m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10403/"
   },
   {
    "name": "『明治天皇行幸所 水戸徳川邸舊阯』",
@@ -99010,6 +100425,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06774/"
+  },
+  {
+   "name": "『望月六郎像』",
+   "lat": 36.4010846,
+   "lng": 138.2524239,
+   "address": "長野県上田市中央２丁目４",
+   "access": "上田駅から北東へ約560m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10557/"
   },
   {
    "name": "『望欣台の碑』",
@@ -104403,6 +105837,29 @@
    "url": "https://www.memorial-object.jp/08577/"
   },
   {
+   "name": "『松本商工会議所発祥の地』",
+   "lat": 36.2338057,
+   "lng": 137.9706798,
+   "address": "長野県松本市中央２丁目１０",
+   "access": "松本駅から北東へ約650m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10404/"
+  },
+  {
    "name": "『松本屋屋敷跡』",
    "lat": 35.6251056,
    "lng": 134.8057189,
@@ -104423,6 +105880,27 @@
    "url": "https://www.memorial-object.jp/07604/"
   },
   {
+   "name": "『松本市道路元標』",
+   "lat": 36.2343753,
+   "lng": 137.969424,
+   "address": "長野県松本市大手３丁目１",
+   "access": "松本駅から北東へ約600m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10405/"
+  },
+  {
    "name": "『松本清』",
    "lat": 35.8299631,
    "lng": 139.9317129,
@@ -104439,6 +105917,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08857/"
+  },
+  {
+   "name": "『松本神社』",
+   "lat": 36.2397052,
+   "lng": 137.9690508,
+   "address": "長野県松本市丸の内１０",
+   "access": "北松本駅から東へ約790m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大糸線",
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10406/"
   },
   {
    "name": "『松本翠影 句碑』",
@@ -105720,6 +107216,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10237/"
+  },
+  {
+   "name": "『根津甚八像』",
+   "lat": 36.4005665,
+   "lng": 138.2520859,
+   "address": "長野県上田市中央２丁目２",
+   "access": "上田駅から北東へ約490m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10562/"
   },
   {
    "name": "『根津神社』",
@@ -112546,6 +114061,27 @@
    "url": "https://www.memorial-object.jp/08117/"
   },
   {
+   "name": "『江戸時代の旧町名 縄手』",
+   "lat": 36.2345003,
+   "lng": 137.9705304,
+   "address": "長野県松本市大手３丁目３",
+   "access": "松本駅から北東へ約690m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10407/"
+  },
+  {
    "name": "『江戸水道の石桝と木槌』",
    "lat": 35.6812629,
    "lng": 139.7360427,
@@ -116631,6 +118167,25 @@
    "url": "https://www.memorial-object.jp/09481/"
   },
   {
+   "name": "『海野六郎像』",
+   "lat": 36.3980524,
+   "lng": 138.2544543,
+   "address": "長野県上田市中央２丁目１４",
+   "access": "上田駅から東へ約460m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10574/"
+  },
+  {
    "name": "『海防艦顕彰の碑』",
    "lat": 35.69507,
    "lng": 139.7431118,
@@ -120675,6 +122230,27 @@
    "url": "https://www.memorial-object.jp/05206/"
   },
   {
+   "name": "『牛つなぎ石』",
+   "lat": 36.2330934,
+   "lng": 137.9692275,
+   "address": "長野県松本市中央２丁目３",
+   "access": "松本駅から北東へ約500m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10408/"
+  },
+  {
    "name": "『牛のオブジェ』",
    "lat": 35.247874,
    "lng": 139.9407375,
@@ -122494,6 +124070,25 @@
   },
   {
    "name": "『猿飛佐助像』",
+   "lat": 36.403094,
+   "lng": 138.2534042,
+   "address": "長野県上田市中央３丁目３",
+   "access": "上田駅から北東へ約800m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10589/"
+  },
+  {
+   "name": "『猿飛佐助像』",
    "lat": 34.0643967,
    "lng": 132.9946213,
    "address": "愛媛県今治市北宝来町１丁目１",
@@ -124165,6 +125760,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10099/"
+  },
+  {
+   "name": "『由利鎌之助像』",
+   "lat": 36.3993613,
+   "lng": 138.2549136,
+   "address": "長野県上田市中央２丁目１２",
+   "access": "上田駅から北東へ約570m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10597/"
   },
   {
    "name": "『由来略記』",
@@ -127051,26 +128665,6 @@
   },
   {
    "name": "『百度石』",
-   "lat": 35.7026293,
-   "lng": 139.8206807,
-   "address": "東京都江東区亀戸３丁目６",
-   "access": "亀戸駅から北西へ約800m",
-   "categories": [
-    "寺社境内"
-   ],
-   "tags": [
-    "JR東日本",
-    "中央総武線",
-    "東京都",
-    "東京都江東区",
-    "東武鉄道",
-    "東武鉄道亀戸線"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/02015/"
-  },
-  {
-   "name": "『百度石』",
    "lat": 35.7145781,
    "lng": 139.7973248,
    "address": "東京都台東区浅草２丁目３",
@@ -128304,6 +129898,43 @@
    "url": "https://www.memorial-object.jp/02461/"
   },
   {
+   "name": "『真田幸村公 隠しの湯』",
+   "lat": 36.3498136,
+   "lng": 138.154833,
+   "address": "長野県上田市別所温泉１６２８",
+   "access": "別所温泉駅から南西へ約710m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "上田市",
+    "上田電鉄別所線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10602/"
+  },
+  {
+   "name": "『真田幸村公騎馬像』",
+   "lat": 36.3971368,
+   "lng": 138.2498808,
+   "address": "長野県上田市天神１丁目１",
+   "access": "上田駅から北東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10603/"
+  },
+  {
    "name": "『真言宗 屋嶋寺』",
    "lat": 34.3567564,
    "lng": 134.1012087,
@@ -128641,6 +130272,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03301/"
+  },
+  {
+   "name": "『知恵をまわす鉱』",
+   "lat": 36.3995421,
+   "lng": 138.2549559,
+   "address": "長野県上田市中央２丁目１２",
+   "access": "上田駅から北東へ約580m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10604/"
   },
   {
    "name": "『石の刻道』",
@@ -134357,6 +136007,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02407/"
+  },
+  {
+   "name": "『穴山小助像』",
+   "lat": 36.3979137,
+   "lng": 138.2504732,
+   "address": "長野県上田市中央１丁目４",
+   "access": "上田駅から北東へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10611/"
   },
   {
    "name": "『空から噴き落ちる、地上に憑依する炎』",
@@ -140619,6 +142288,25 @@
    "url": "https://www.memorial-object.jp/08223/"
   },
   {
+   "name": "『筧十蔵像』",
+   "lat": 36.3984151,
+   "lng": 138.2476626,
+   "address": "長野県上田市天神１丁目３",
+   "access": "上田駅から北へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10616/"
+  },
+  {
    "name": "『算学塚』",
    "lat": 35.7227456,
    "lng": 139.8162858,
@@ -145023,6 +146711,29 @@
    "url": "https://www.memorial-object.jp/10236/"
   },
   {
+   "name": "『花いっぱい運動発祥の地』",
+   "lat": 36.2344035,
+   "lng": 137.9694736,
+   "address": "長野県松本市大手３丁目３",
+   "access": "松本駅から北東へ約610m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10409/"
+  },
+  {
    "name": "『花ことば』",
    "lat": 35.736396899999995,
    "lng": 140.26987789999998,
@@ -148196,6 +149907,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03402/"
+  },
+  {
+   "name": "『藤村旧栖の地』",
+   "lat": 36.3284395,
+   "lng": 138.4247062,
+   "address": "長野県小諸市大手２丁目３",
+   "access": "小諸駅から北東へ約310m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10391/"
   },
   {
    "name": "『藤沢勘兵衛翁』",
@@ -163746,6 +165476,25 @@
    "url": "https://www.memorial-object.jp/00395/"
   },
   {
+   "name": "『開道記念碑』",
+   "lat": 36.2310905,
+   "lng": 137.9436158,
+   "address": "長野県松本市大字島立１３９７",
+   "access": "大庭駅から北へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "松本電鉄上高地線",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10410/"
+  },
+  {
    "name": "『間人皇后 聖徳太子 母子像』",
    "lat": 35.7424954,
    "lng": 135.1053888,
@@ -166056,6 +167805,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09528/"
+  },
+  {
+   "name": "『隅之木碑』",
+   "lat": 35.666274,
+   "lng": 137.93831,
+   "address": "長野県上伊那郡飯島町本郷９２２",
+   "access": "伊那本郷駅から東へ約530m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1920年代",
+    "碑文",
+    "長野県",
+    "飯島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10395/"
   },
   {
    "name": "『隅田公園水戸邸跡由来記』",
@@ -180169,6 +181936,24 @@
    "url": "https://www.memorial-object.jp/09646/"
   },
   {
+   "name": "サトル・タカダ『Distillations』",
+   "lat": 36.2305209,
+   "lng": 138.1379028,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "サトル・タカダ",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10417/"
+  },
+  {
    "name": "サンデー・ジャック・アクパン『オブジェ（見知らぬ人）』",
    "lat": 35.7013219,
    "lng": 139.413435,
@@ -180384,6 +182169,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08626/"
+  },
+  {
+   "name": "ヒサオ・カメヤマ『気流』",
+   "lat": 36.2309168,
+   "lng": 138.1369349,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "ヒサオ・カメヤマ",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10570/"
   },
   {
    "name": "ヒサオ・カメヤマ『真浦獅子』",
@@ -180667,6 +182470,24 @@
    "url": "https://www.memorial-object.jp/00230/"
   },
   {
+   "name": "三宅 信太郎『ドンキー』",
+   "lat": 36.2314129,
+   "lng": 138.1365896,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "2010年代後半",
+    "三宅信太郎",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10466/"
+  },
+  {
    "name": "三宅之功『くにうみの刻』",
    "lat": 34.3450196,
    "lng": 134.8947809,
@@ -180772,6 +182593,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00364/"
+  },
+  {
+   "name": "三沢 憲司『ランドスケープ・オールオーバーウァーク・ウツクシガハラ』",
+   "lat": 36.2306795,
+   "lng": 138.1362469,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "三沢憲司",
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10482/"
   },
   {
    "name": "三沢厚彦『Animal-2004』",
@@ -180910,6 +182749,24 @@
    "url": "https://www.memorial-object.jp/00359/"
   },
   {
+   "name": "中垣 克久『山上のソロ』",
+   "lat": 36.2298785,
+   "lng": 138.1401136,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "中垣克久",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10530/"
+  },
+  {
    "name": "中山圭一『aqua』",
    "lat": 36.7210283,
    "lng": 139.6867896,
@@ -180925,6 +182782,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08279/"
+  },
+  {
+   "name": "中岡 慎太郎『セレナード』",
+   "lat": 36.2322598,
+   "lng": 138.1378974,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "中岡慎太郎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10463/"
+  },
+  {
+   "name": "中岡 慎太郎『ロマンチシスト』",
+   "lat": 36.2300816,
+   "lng": 138.1380968,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "中岡慎太郎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10484/"
+  },
+  {
+   "name": "中岡 慎太郎『点・線・面』",
+   "lat": 36.2325151,
+   "lng": 138.136665,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "中岡慎太郎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10580/"
   },
   {
    "name": "中岡慎太郎『MY FAMILY』",
@@ -181008,6 +182919,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01079/"
+  },
+  {
+   "name": "中島 一雄『緑の座標』",
+   "lat": 36.2277196,
+   "lng": 138.1426224,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1960年代後半",
+    "上田市",
+    "中島一雄",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10617/"
   },
   {
    "name": "中島『ファミリー』",
@@ -181156,6 +183085,42 @@
    "url": "https://www.memorial-object.jp/03518/"
   },
   {
+   "name": "中村 義孝『夢絵巻』",
+   "lat": 36.2271435,
+   "lng": 138.1435706,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "中村義孝",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10516/"
+  },
+  {
+   "name": "中農 美枝子『Tanha』",
+   "lat": 36.2299597,
+   "lng": 138.1403476,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "中農美枝子",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10429/"
+  },
+  {
    "name": "丸山映『肖像』",
    "lat": 35.6449719,
    "lng": 139.3543504,
@@ -181262,6 +183227,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00259_1.jpg",
    "url": "https://www.memorial-object.jp/00259/"
+  },
+  {
+   "name": "二口 金一『北の詩』",
+   "lat": 36.2323981,
+   "lng": 138.1373335,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "二口金一",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10506/"
   },
   {
    "name": "二口　金一『旅立ち』",
@@ -181388,6 +183371,78 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01109/"
+  },
+  {
+   "name": "井上 なぎさ『孤空の旋律』",
+   "lat": 36.2323922,
+   "lng": 138.1375531,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "井上なぎさ",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10522/"
+  },
+  {
+   "name": "井上 武吉『マイ・スカイ・ホール（天をのぞく箱）』",
+   "lat": 36.2274548,
+   "lng": 138.143422,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "井上武吉",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10476/"
+  },
+  {
+   "name": "井上 武吉『ーX² 69』",
+   "lat": 36.23103,
+   "lng": 138.1374812,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1960年代後半",
+    "上田市",
+    "井上武吉",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10486/"
+  },
+  {
+   "name": "井上 武吉『溢れる No.8』",
+   "lat": 36.2305613,
+   "lng": 138.1365076,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代後半",
+    "上田市",
+    "井上武吉",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10576/"
   },
   {
    "name": "井上　玲子『わたしと私』",
@@ -181614,6 +183669,24 @@
    "url": "https://www.memorial-object.jp/04940/"
   },
   {
+   "name": "仲亀 幸弘『形の分子』",
+   "lat": 36.2323283,
+   "lng": 138.1371279,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "仲亀幸弘",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10536/"
+  },
+  {
    "name": "伊丹之親『伊丹之親 句碑』",
    "lat": 34.7808353,
    "lng": 135.4210238,
@@ -181776,6 +183849,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03537/"
+  },
+  {
+   "name": "佐々木 憲章『第十三支の標「寄生木」』",
+   "lat": 36.232572,
+   "lng": 138.1375187,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "佐々木憲章",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10615/"
+  },
+  {
+   "name": "佐脇 健一『フライングマン』",
+   "lat": 36.228626,
+   "lng": 138.1421731,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "佐脇健一",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10472/"
+  },
+  {
+   "name": "佐藤 幸子『五月の風』",
+   "lat": 36.2277492,
+   "lng": 138.1435333,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代後半",
+    "上田市",
+    "佐藤幸子",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10495/"
   },
   {
    "name": "佐藤健次郎『愛』",
@@ -182156,6 +184283,57 @@
    "url": "https://www.memorial-object.jp/10387/"
   },
   {
+   "name": "内堀功『晴れる』",
+   "lat": 36.3298482,
+   "lng": 138.4335835,
+   "address": "長野県小諸市紺屋町３丁目２",
+   "access": "小諸駅から約1.1km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "内堀功",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10390/"
+  },
+  {
+   "name": "内堀功『陽炎』",
+   "lat": 36.3451861,
+   "lng": 138.4109563,
+   "address": "長野県小諸市大字西原７５",
+   "access": "小諸駅から約2.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "内堀功",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10392/"
+  },
+  {
+   "name": "内堀功『静思』",
+   "lat": 36.3296823,
+   "lng": 138.4440419,
+   "address": "長野県小諸市東雲４丁目１",
+   "access": "東小諸駅から約1.8km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "内堀功",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10393/"
+  },
+  {
    "name": "内堀功『黒耀』",
    "lat": 36.3208202,
    "lng": 138.4185287,
@@ -182191,6 +184369,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09837/"
+  },
+  {
+   "name": "内田 春之『Intersection』",
+   "lat": 36.2309119,
+   "lng": 138.1379704,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "内田春之",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10422/"
   },
   {
    "name": "内田吉五郎、内田留次郎、内田春雄、内田長治、内田忠夫『二十六夜塔記念碑』",
@@ -182360,6 +184556,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07249/"
+  },
+  {
+   "name": "加椎 敬將『Long Point 93』",
+   "lat": 36.2304706,
+   "lng": 138.1374424,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "加椎敬將",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10423/"
+  },
+  {
+   "name": "加治 晋『ハウス・スカルプチャー』",
+   "lat": 36.232145,
+   "lng": 138.1365335,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "加治晋",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10469/"
   },
   {
    "name": "加藤加奈衛『Kissing Fish』",
@@ -182727,6 +184959,42 @@
    "url": "https://www.memorial-object.jp/00031_gokan/"
   },
   {
+   "name": "半田 富久『波の華』",
+   "lat": 36.2310594,
+   "lng": 138.1367113,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "半田富久",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10573/"
+  },
+  {
+   "name": "半田 富久『石に巻く』",
+   "lat": 36.2309041,
+   "lng": 138.1366752,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "半田富久",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10605/"
+  },
+  {
    "name": "原 真一『耳を見るウサギ』",
    "lat": 36.7210736,
    "lng": 139.6868055,
@@ -182927,6 +185195,96 @@
    "url": "https://www.memorial-object.jp/03544/"
   },
   {
+   "name": "吉田 みつ子『Dicembre』",
+   "lat": 36.2304005,
+   "lng": 138.1389242,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "吉田みつ子",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10416/"
+  },
+  {
+   "name": "吉田 隆『アルパー山の音』",
+   "lat": 36.2300067,
+   "lng": 138.1391415,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "吉田隆",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10448/"
+  },
+  {
+   "name": "吉田 隆『プシケを運ぶ弓』",
+   "lat": 36.2286838,
+   "lng": 138.1415959,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "吉田隆",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10473/"
+  },
+  {
+   "name": "吉田 隆『戦士』",
+   "lat": 36.2314722,
+   "lng": 138.1367561,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "吉田隆",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10545/"
+  },
+  {
+   "name": "吉田 隆『時空領域ー星の音』",
+   "lat": 36.2311043,
+   "lng": 138.1371352,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "吉田隆",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10552/"
+  },
+  {
    "name": "吉田隆『未来に行く者達へ』",
    "lat": 34.6913139,
    "lng": 135.1918101,
@@ -183022,6 +185380,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03648/"
+  },
+  {
+   "name": "向井 良吉『ガヴォット』",
+   "lat": 36.2315402,
+   "lng": 138.1353411,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "向井良吉",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10455/"
   },
   {
    "name": "向井勝實『絆』",
@@ -183131,6 +185507,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06320/"
+  },
+  {
+   "name": "喜名 盛勝『田舎の朝』",
+   "lat": 36.2305563,
+   "lng": 138.1389401,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "喜名盛勝",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10596/"
   },
   {
    "name": "喜多敏勝『武田信玄公之像』",
@@ -183311,6 +185705,24 @@
    "url": "https://www.memorial-object.jp/00356/"
   },
   {
+   "name": "土田 隆生『二人ぼっち』",
+   "lat": 36.2307727,
+   "lng": 138.1357039,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "土田隆生",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10494/"
+  },
+  {
    "name": "土田義昌『進化景色(都市の森)』",
    "lat": 35.6949551,
    "lng": 139.4469751,
@@ -183328,6 +185740,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00511/"
+  },
+  {
+   "name": "土肥 真人『Untitled』",
+   "lat": 36.2298234,
+   "lng": 138.1392602,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "土肥真人",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10431/"
+  },
+  {
+   "name": "坂井 達省『山河（夏）』",
+   "lat": 36.2307455,
+   "lng": 138.1366644,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "坂井達省",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10532/"
   },
   {
    "name": "坂口紀代美『KOREKARA』",
@@ -183372,6 +185820,24 @@
    "url": "https://www.memorial-object.jp/01138/"
   },
   {
+   "name": "坂東 優『無形の語り』",
+   "lat": 36.2312394,
+   "lng": 138.1361152,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "坂東優",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10581/"
+  },
+  {
    "name": "城田孝一郎『魁の舞』",
    "lat": 35.46667,
    "lng": 139.619595,
@@ -183402,6 +185868,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03532/"
+  },
+  {
+   "name": "基 俊太郎『神殿』",
+   "lat": 36.2303125,
+   "lng": 138.1376876,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "基俊太郎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10610/"
+  },
+  {
+   "name": "堀 義幸『次元のアーチ』",
+   "lat": 36.2305287,
+   "lng": 138.1362607,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "堀義幸",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10567/"
   },
   {
    "name": "堀内正和『動きだす球』",
@@ -183561,6 +186063,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06315/"
+  },
+  {
+   "name": "大城 智『嘘の雨』",
+   "lat": 36.2303869,
+   "lng": 138.1368161,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "大城智",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10510/"
   },
   {
    "name": "大岩オスカール 坂 茂『男木島パビリオン』",
@@ -183761,6 +186281,24 @@
    "url": "https://www.memorial-object.jp/00232/"
   },
   {
+   "name": "太田 益美『無題』",
+   "lat": 36.2286079,
+   "lng": 138.1418477,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "太田益美",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10583/"
+  },
+  {
    "name": "奈良美智『World is Yours』",
    "lat": 35.4082446,
    "lng": 139.5961421,
@@ -183914,6 +186452,60 @@
    "url": "https://www.memorial-object.jp/03538/"
   },
   {
+   "name": "安藤 宗明『家を創る人々』",
+   "lat": 36.2318487,
+   "lng": 138.1358998,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "安藤宗明",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10524/"
+  },
+  {
+   "name": "安藤 泉『勢塊』",
+   "lat": 36.230522,
+   "lng": 138.1394645,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "安藤泉",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10505/"
+  },
+  {
+   "name": "安藤 泉『天動説』",
+   "lat": 36.230573,
+   "lng": 138.1393681,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "安藤泉",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10519/"
+  },
+  {
    "name": "安藤泉『オベリスク・ジラフ』",
    "lat": 35.6795681,
    "lng": 139.7716193,
@@ -184022,6 +186614,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00202_1.jpg",
    "url": "https://www.memorial-object.jp/00202/"
+  },
+  {
+   "name": "安部 定『夢遥』",
+   "lat": 36.2308345,
+   "lng": 138.1380169,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "安部定",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10517/"
   },
   {
    "name": "宮島達男『Luna』",
@@ -184198,6 +186808,24 @@
    "url": "https://www.memorial-object.jp/01256/"
   },
   {
+   "name": "富松 幹夫『無目的ナ知覚作業ーIE・No.14－』",
+   "lat": 36.2276679,
+   "lng": 138.1436851,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "富松幹夫",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10582/"
+  },
+  {
    "name": "富永直樹『新田義貞公之像』",
    "lat": 35.6680912,
    "lng": 139.4695634,
@@ -184232,6 +186860,42 @@
    "url": "https://www.memorial-object.jp/00297/"
   },
   {
+   "name": "富田 真平『ある会話より 作品Ⅻ』",
+   "lat": 36.2314232,
+   "lng": 138.1364491,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "富田真平",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10436/"
+  },
+  {
+   "name": "寺内 曜子『0:01 a.m.』",
+   "lat": 36.2311857,
+   "lng": 138.1377478,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代後半",
+    "上田市",
+    "寺内曜子",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10411/"
+  },
+  {
    "name": "寺前好人『未来への出航』",
    "lat": 34.9718756,
    "lng": 134.9692988,
@@ -184252,6 +186916,24 @@
    "url": "https://www.memorial-object.jp/07000/"
   },
   {
+   "name": "小串 英次郎『三角と三角と三角形と自然』",
+   "lat": 36.2294621,
+   "lng": 138.1405659,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "小串英次郎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10489/"
+  },
+  {
    "name": "小倉右一郎『蜜』",
    "lat": 35.7195396,
    "lng": 139.7740783,
@@ -184269,6 +186951,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01831/"
+  },
+  {
+   "name": "小坂 圭二『人間1980年』",
+   "lat": 36.2309254,
+   "lng": 138.1362216,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "小坂圭二",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10496/"
   },
   {
    "name": "小堤良一『響』",
@@ -184432,6 +187132,24 @@
    "url": "https://www.memorial-object.jp/03834/"
   },
   {
+   "name": "小田 信夫『ロバと将軍』",
+   "lat": 36.2305094,
+   "lng": 138.1388916,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "小田信夫",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10483/"
+  },
+  {
    "name": "小田襄『円柱領域』",
    "lat": 35.6731564,
    "lng": 139.4794393,
@@ -184582,6 +187300,24 @@
    "url": "https://www.memorial-object.jp/01092/"
   },
   {
+   "name": "山中 幹久『Encounter’85』",
+   "lat": 36.228788,
+   "lng": 138.1422118,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "山中幹久",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10418/"
+  },
+  {
    "name": "山口克昭『おしくらまんじゅう』",
    "lat": 34.6871005,
    "lng": 135.1922741,
@@ -184616,6 +187352,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04444/"
+  },
+  {
+   "name": "山崎 猛『女の方舟・曙』",
+   "lat": 36.2274595,
+   "lng": 138.1429278,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "山崎猛",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10520/"
+  },
+  {
+   "name": "山崎　猛『沐浴』",
+   "lat": 36.2285013,
+   "lng": 138.1419172,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "山崎猛",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10572/"
+  },
+  {
+   "name": "山本 衛士『山景（中間領域,二つの箱,逆ピラミッド接触）』",
+   "lat": 36.2303004,
+   "lng": 138.1379084,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "山本衛士",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10531/"
   },
   {
    "name": "山本一弥『Ground Pillar』",
@@ -184849,6 +187639,24 @@
    "url": "https://www.memorial-object.jp/02480/"
   },
   {
+   "name": "山田 正好『帽子をかぶって』",
+   "lat": 36.2312355,
+   "lng": 138.1366711,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "山田正好",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10534/"
+  },
+  {
    "name": "岡崎　乾二郎『谺の原ッぱ』",
    "lat": 35.4080238,
    "lng": 139.5963406,
@@ -184868,6 +187676,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03555/"
+  },
+  {
+   "name": "岡本 勝利『単体から』",
+   "lat": 36.2320019,
+   "lng": 138.1365539,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "岡本勝利",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10507/"
+  },
+  {
+   "name": "岡本 敦生『Flying Object(隠された形）』",
+   "lat": 36.2306066,
+   "lng": 138.1374183,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "岡本敦生",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10419/"
   },
   {
    "name": "岡本勝利『稜線』",
@@ -185181,6 +188025,24 @@
    "url": "https://www.memorial-object.jp/01104/"
   },
   {
+   "name": "川原 竜三郎『気（き）No.1』",
+   "lat": 36.2302442,
+   "lng": 138.1368206,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "川原竜三郎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10571/"
+  },
+  {
    "name": "川島猛とドリームフレンズ『瀬戸で舞う』",
    "lat": 34.4232069,
    "lng": 134.0550934,
@@ -185354,6 +188216,24 @@
    "url": "https://www.memorial-object.jp/01140/"
   },
   {
+   "name": "平井 一嘉『母と子供たち』",
+   "lat": 36.2299556,
+   "lng": 138.1381989,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "平井一嘉",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10569/"
+  },
+  {
    "name": "平塚正義『和 -NAGOMI-』",
    "lat": 35.8968199,
    "lng": 140.06268141856773,
@@ -185497,6 +188377,24 @@
    "url": "https://www.memorial-object.jp/00059_basyo/"
   },
   {
+   "name": "建畠 覚造『Manji2』",
+   "lat": 36.2299045,
+   "lng": 138.1386996,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "建畠覚造",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10425/"
+  },
+  {
    "name": "建畠覚造『光』",
    "lat": 36.13698399827774,
    "lng": 139.69389726959471,
@@ -185576,6 +188474,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2025/12/00021_honjo_comet4.png",
    "url": "https://www.memorial-object.jp/00021_honjo_comet/"
+  },
+  {
+   "name": "後藤 良二『ダイアモンド構造』",
+   "lat": 36.2316655,
+   "lng": 138.1360521,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代後半",
+    "上田市",
+    "後藤良二",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10464/"
   },
   {
    "name": "後藤末吉『樂』",
@@ -185761,6 +188677,24 @@
    "url": "https://www.memorial-object.jp/00063_owl/"
   },
   {
+   "name": "斎藤 誠治『思川』",
+   "lat": 36.2307955,
+   "lng": 138.1367688,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代後半",
+    "上田市",
+    "斎藤誠治",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10540/"
+  },
+  {
    "name": "斎藤史門『重力の無い杜』",
    "lat": 35.6185818,
    "lng": 139.7786744,
@@ -185800,6 +188734,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00248_1.jpg",
    "url": "https://www.memorial-object.jp/00248/"
+  },
+  {
+   "name": "新宮 晋『星のコンパス』",
+   "lat": 36.2300961,
+   "lng": 138.1370655,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "新宮晋",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10549/"
   },
   {
    "name": "新宮晋『平和の鐘』",
@@ -185882,6 +188834,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03661/"
+  },
+  {
+   "name": "新谷 琇紀『≪愛のモニュメント≫』",
+   "lat": 36.2301664,
+   "lng": 138.1384518,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "新谷琇紀",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10433/"
   },
   {
    "name": "新谷　琇紀『MARINA』",
@@ -186426,6 +189396,24 @@
    "url": "https://www.memorial-object.jp/03539/"
   },
   {
+   "name": "木村 賢太郎『ハートの中で握手をしよう』",
+   "lat": 36.2313557,
+   "lng": 138.1354687,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代後半",
+    "上田市",
+    "木村賢太郎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10470/"
+  },
+  {
    "name": "木村博昌『平和』",
    "lat": 35.97396453532514,
    "lng": 139.58930092271208,
@@ -186587,6 +189575,42 @@
    "url": "https://www.memorial-object.jp/00256/"
   },
   {
+   "name": "朴 憲烈『木と天使 No.4』",
+   "lat": 36.231735,
+   "lng": 138.1368639,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "朴憲烈",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10558/"
+  },
+  {
+   "name": "杉山 惣二『暦（こよみ）』",
+   "lat": 36.2317893,
+   "lng": 138.1367286,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "杉山惣二",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10554/"
+  },
+  {
    "name": "杉山功『メイドン・ボエジ（MAIDEN VOYAGE）』",
    "lat": 35.65636632399629,
    "lng": 139.31278145268726,
@@ -186610,6 +189634,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/06/00130_1.png",
    "url": "https://www.memorial-object.jp/00130/"
+  },
+  {
+   "name": "李 殷奎『光と影』",
+   "lat": 36.2299231,
+   "lng": 138.1402259,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "李殷奎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10502/"
   },
   {
    "name": "村上　隆『DOB君、こんにちわ』",
@@ -186676,6 +189718,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04449/"
+  },
+  {
+   "name": "杭谷 一東『Rispetto 57』",
+   "lat": 36.2273518,
+   "lng": 138.1439192,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "杭谷一東",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10427/"
   },
   {
    "name": "東京市長 大久保留次郎『櫻田烈士愛宕山遺蹟碑』",
@@ -186797,6 +189857,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01144/"
+  },
+  {
+   "name": "松尾 光伸『Ovalogy-Cube』",
+   "lat": 36.2297232,
+   "lng": 138.1389426,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代後半",
+    "上田市",
+    "松尾光伸",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10426/"
   },
   {
    "name": "松本秋則『アキノリウム』",
@@ -186944,6 +190022,24 @@
    "url": "https://www.memorial-object.jp/01224/"
   },
   {
+   "name": "柳原 義達『犬の唄』",
+   "lat": 36.2298834,
+   "lng": 138.1404382,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "柳原義達",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10588/"
+  },
+  {
    "name": "柳原　義達『愛「仔馬の像」』",
    "lat": 34.686741,
    "lng": 135.197283,
@@ -187041,6 +190137,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09661/"
+  },
+  {
+   "name": "柴田 美千里『しまうま』",
+   "lat": 36.2307561,
+   "lng": 138.1388831,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "柴田美千里",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10439/"
   },
   {
    "name": "桐朋睦『桐の下に集い朋に歩む』",
@@ -187326,6 +190440,24 @@
    "url": "https://www.memorial-object.jp/06322/"
   },
   {
+   "name": "榎本 康三『曲面における位相空間』",
+   "lat": 36.2310562,
+   "lng": 138.1380098,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "榎本康三",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10555/"
+  },
+  {
    "name": "横山大観『ガラパゴス祈亀』",
    "lat": 36.7208514,
    "lng": 139.6876406,
@@ -187404,6 +190536,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01080/"
+  },
+  {
+   "name": "橋本 和明『翔びたい私の心』",
+   "lat": 36.2289607,
+   "lng": 138.1421429,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "橋本和明",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10619/"
+  },
+  {
+   "name": "橋本 省『石神の坐』",
+   "lat": 36.2311462,
+   "lng": 138.1367086,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1960年代後半",
+    "上田市",
+    "橋本省",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10608/"
   },
   {
    "name": "橋本次郎『仰』",
@@ -187625,6 +190793,24 @@
    "url": "https://www.memorial-object.jp/03563/"
   },
   {
+   "name": "水本 修二『検討又は触診』",
+   "lat": 36.2306193,
+   "lng": 138.1358968,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "水本修二",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10564/"
+  },
+  {
    "name": "永井一史『Mitton像』",
    "lat": 36.3795152,
    "lng": 140.4591411,
@@ -187667,6 +190853,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/05/00084_1.png",
    "url": "https://www.memorial-object.jp/00084/"
+  },
+  {
+   "name": "永廣 隆次『大地』",
+   "lat": 36.2292533,
+   "lng": 138.1405586,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "永廣隆次",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10518/"
   },
   {
    "name": "永廣　隆次『風』",
@@ -187724,6 +190928,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00342/"
+  },
+  {
+   "name": "池ヶ谷 務『浸透する空気』",
+   "lat": 36.2307222,
+   "lng": 138.137964,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "池ヶ谷務",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10575/"
+  },
+  {
+   "name": "池ヶ谷 務『皮膚のひと』",
+   "lat": 36.2287961,
+   "lng": 138.1423767,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "池ヶ谷務",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10601/"
+  },
+  {
+   "name": "池田 満寿夫『犀』",
+   "lat": 36.227767,
+   "lng": 138.1428909,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代後半",
+    "上田市",
+    "池田満寿夫",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10587/"
   },
   {
    "name": "池田修造『金刀比羅神社のこまねこ』",
@@ -187867,6 +191125,42 @@
    "url": "https://www.memorial-object.jp/04373/"
   },
   {
+   "name": "浅野 兼司『暗示する形状C-1』",
+   "lat": 36.2309424,
+   "lng": 138.1357235,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "浅野兼司",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10553/"
+  },
+  {
+   "name": "浦山 一雄『Gパン』",
+   "lat": 36.2297661,
+   "lng": 138.1404744,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "浦山一雄",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10421/"
+  },
+  {
    "name": "浦山一雄『BLACK  uniform』",
    "lat": 35.73352399828566,
    "lng": 139.77446926959354,
@@ -187951,6 +191245,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01068/"
+  },
+  {
+   "name": "清水 多嘉示『のぞみ』",
+   "lat": 36.2295355,
+   "lng": 138.139763,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1960年代後半",
+    "上田市",
+    "清水多嘉示",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10440/"
   },
   {
    "name": "清水 多嘉示『母子像』",
@@ -188061,6 +191373,24 @@
    "url": "https://www.memorial-object.jp/00075_shiosai/"
   },
   {
+   "name": "渡辺 行夫『モグラ道の化石１』",
+   "lat": 36.2296637,
+   "lng": 138.1391751,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "渡辺行夫",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10479/"
+  },
+  {
    "name": "渡辺 豊重『記憶のかたち』",
    "lat": 35.7904202,
    "lng": 139.4688592,
@@ -188135,6 +191465,42 @@
    "url": "https://www.memorial-object.jp/04233/"
   },
   {
+   "name": "湯村 光『四角柱』",
+   "lat": 36.2280746,
+   "lng": 138.1424178,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "湯村光",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10511/"
+  },
+  {
+   "name": "湯村 光『断層』",
+   "lat": 36.2293131,
+   "lng": 138.1401694,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "湯村光",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10546/"
+  },
+  {
    "name": "湯村光『大地より』",
    "lat": 35.6723727,
    "lng": 139.4791556,
@@ -188171,6 +191537,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09645/"
+  },
+  {
+   "name": "滝川 啄史『「原風景」－道』",
+   "lat": 36.2328768,
+   "lng": 138.1374866,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "滝川啄史",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10435/"
   },
   {
    "name": "滝川毘堂『武者群像』",
@@ -188244,6 +191628,42 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/07/00170_1.jpg",
    "url": "https://www.memorial-object.jp/00170/"
+  },
+  {
+   "name": "濱坂 渉『日影石』",
+   "lat": 36.2295319,
+   "lng": 138.1401064,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "濱坂渉",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10548/"
+  },
+  {
+   "name": "瀧 徹『石の空1985』",
+   "lat": 36.2289946,
+   "lng": 138.1413147,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "瀧徹",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10607/"
   },
   {
    "name": "瀧本光國『木製のモニュメント』",
@@ -188454,6 +191874,24 @@
    "url": "https://www.memorial-object.jp/00020_fukaya_shibusawa/"
   },
   {
+   "name": "田中 米吉『無題No.211-1995』",
+   "lat": 36.2276184,
+   "lng": 138.142984,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代後半",
+    "上田市",
+    "田中米吉",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10585/"
+  },
+  {
    "name": "田中昭『平和への祈り』",
    "lat": 35.763487,
    "lng": 139.6296492,
@@ -188561,6 +191999,24 @@
    "url": "https://www.memorial-object.jp/07005/"
   },
   {
+   "name": "田邉 朗『時の方舟』",
+   "lat": 36.2321031,
+   "lng": 138.1379917,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "田邉朗",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10550/"
+  },
+  {
    "name": "甲府城石垣遺構の復元物",
    "lat": 35.66774251558023,
    "lng": 138.56908891493882,
@@ -188627,6 +192083,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04447/"
+  },
+  {
+   "name": "眞板 雅文『樹々の舞』",
+   "lat": 36.2299048,
+   "lng": 138.1399692,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "眞板雅文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10566/"
   },
   {
    "name": "眞板雅文『大樹』",
@@ -188735,6 +192209,61 @@
    "url": "https://www.memorial-object.jp/01146/"
   },
   {
+   "name": "石川 幸二『球体人間（プラトンに捧ぐ）』",
+   "lat": 36.2306812,
+   "lng": 138.1392273,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "石川幸二",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10593/"
+  },
+  {
+   "name": "石黒 鏘二『環境装置ー交叉する直方体』",
+   "lat": 36.2291985,
+   "lng": 138.1417637,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "環境",
+    "石黒鏘二",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10594/"
+  },
+  {
+   "name": "石黒 鏘二『空間装置ー内と外の成立』",
+   "lat": 36.2271583,
+   "lng": 138.1436943,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "石黒鏘二",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10614/"
+  },
+  {
    "name": "神奈川県『笹山団地』",
    "lat": 35.4880016,
    "lng": 139.5662201,
@@ -188838,6 +192367,24 @@
    "url": "https://www.memorial-object.jp/03547/"
   },
   {
+   "name": "秋山 礼巳『G3-72』",
+   "lat": 36.2316671,
+   "lng": 138.1365392,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "秋山礼巳",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10420/"
+  },
+  {
    "name": "秋山孝『阿吽』",
    "lat": 36.3504842,
    "lng": 140.3060536,
@@ -188925,6 +192472,60 @@
    "url": "https://www.memorial-object.jp/06298/"
   },
   {
+   "name": "空 充秋『息吹き』",
+   "lat": 36.228432,
+   "lng": 138.1419072,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "空充秋",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10542/"
+  },
+  {
+   "name": "空 充秋『珠』",
+   "lat": 36.2314787,
+   "lng": 138.1359438,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1960年代後半",
+    "上田市",
+    "空充秋",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10592/"
+  },
+  {
+   "name": "窪田 俊三『ストント』",
+   "lat": 36.229942,
+   "lng": 138.138425,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "窪田俊三",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10462/"
+  },
+  {
    "name": "立木泉『セダクション』",
    "lat": 35.456594,
    "lng": 139.633442,
@@ -188943,6 +192544,23 @@
    "url": "https://www.memorial-object.jp/03524/"
   },
   {
+   "name": "竹内不忘『力士雷電像』",
+   "lat": 36.3555781,
+   "lng": 138.3740344,
+   "address": "長野県東御市滋野４５２４",
+   "access": "滋野駅から約1.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "東御市",
+    "竹内不忘",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10394/"
+  },
+  {
    "name": "竹内智美『笑顔』",
    "lat": 36.7209111,
    "lng": 139.6870167,
@@ -188958,6 +192576,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08284/"
+  },
+  {
+   "name": "竹屋 修『時の残像Ⅲ』",
+   "lat": 36.2327583,
+   "lng": 138.1378886,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "竹屋修",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10551/"
   },
   {
    "name": "竹田光幸『永遠　～愛～　天空に語らう』",
@@ -189069,6 +192705,42 @@
    "url": "https://www.memorial-object.jp/00158/"
   },
   {
+   "name": "細川 宗英『ウシュマルの男（廃墟の男）』",
+   "lat": 36.2301862,
+   "lng": 138.1369362,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "細川宗英",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10454/"
+  },
+  {
+   "name": "細川 宗英『王と王妃』",
+   "lat": 36.2301479,
+   "lng": 138.1369809,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "細川宗英",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10590/"
+  },
+  {
    "name": "細川宗英『王妃』",
    "lat": 35.7775935,
    "lng": 139.5212207,
@@ -189105,6 +192777,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03985/"
+  },
+  {
+   "name": "綿引 道郎『憩う時』",
+   "lat": 36.2311671,
+   "lng": 138.1359462,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "綿引道郎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10543/"
   },
   {
    "name": "綿引道郎『詩人－心魅かれるものそれは』",
@@ -189625,6 +193315,24 @@
    "url": "https://www.memorial-object.jp/00101/"
   },
   {
+   "name": "菊池 一雄『家族』",
+   "lat": 36.2301357,
+   "lng": 138.1387258,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "菊池一雄",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10525/"
+  },
+  {
    "name": "菊池一雄『しあわせの像』",
    "lat": 35.6703239,
    "lng": 139.699596,
@@ -189645,6 +193353,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01210/"
+  },
+  {
+   "name": "菊竹 清文『Cosmos’85』",
+   "lat": 36.2286011,
+   "lng": 138.1420353,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "菊竹清文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10414/"
   },
   {
    "name": "菱山裕子『ペイ』",
@@ -189729,6 +193455,80 @@
    "url": "https://www.memorial-object.jp/00109/"
   },
   {
+   "name": "藤原 吉志子『東のウサギが西のウサギに会いにゆく』",
+   "lat": 36.2303267,
+   "lng": 138.1387966,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1990年代前半",
+    "うさぎ",
+    "上田市",
+    "動物",
+    "藤原吉志子",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10559/"
+  },
+  {
+   "name": "藤原 吉志子『羊の旅ーこの世にはまだ知らない事がいっぱいある』",
+   "lat": 36.2288975,
+   "lng": 138.1418481,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "藤原吉志子",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10618/"
+  },
+  {
+   "name": "藤巻 秀正『家路へ』",
+   "lat": 36.2316896,
+   "lng": 138.1376443,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "藤巻秀正",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10526/"
+  },
+  {
+   "name": "藤巻 秀正『森の詩』",
+   "lat": 36.2309602,
+   "lng": 138.1356186,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "藤巻秀正",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10563/"
+  },
+  {
    "name": "藤田久数『時世』",
    "lat": 35.9077354,
    "lng": 139.4838434,
@@ -189808,6 +193608,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01121/"
+  },
+  {
+   "name": "西巻 一彦『宿借り（夢のマイホーム）』",
+   "lat": 36.2328188,
+   "lng": 138.1376856,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "西巻一彦",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10527/"
   },
   {
    "name": "西巻一彦『宿借り（おかえりなさい）』",
@@ -189976,6 +193794,78 @@
    "url": "https://www.memorial-object.jp/00119/"
   },
   {
+   "name": "辻　志郎『戒』",
+   "lat": 36.2313942,
+   "lng": 138.1361775,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "辻志郎",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10544/"
+  },
+  {
+   "name": "辻畑 隆子『動いた夜』",
+   "lat": 36.2314182,
+   "lng": 138.1355455,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "辻畑隆子",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10504/"
+  },
+  {
+   "name": "辻畑 隆子『多異風』",
+   "lat": 36.22887,
+   "lng": 138.1423144,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "辻畑隆子",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10513/"
+  },
+  {
+   "name": "近持 イオリ『The Earth Vibration』",
+   "lat": 36.2320964,
+   "lng": 138.1373225,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "近持イオリ",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10430/"
+  },
+  {
    "name": "速水史朗『SETO』",
    "lat": 34.3498586,
    "lng": 134.0491667,
@@ -190074,6 +193964,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03573/"
+  },
+  {
+   "name": "重岡　建治『受胎告知』",
+   "lat": 36.230215,
+   "lng": 138.136876,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "重岡建治",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10508/"
   },
   {
    "name": "重村三雄『風景の外側』",
@@ -190228,6 +194136,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03529/"
+  },
+  {
+   "name": "鈴木 武右衛門『男と女ー1986』",
+   "lat": 36.2288804,
+   "lng": 138.1414353,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "鈴木武右衛門",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10598/"
+  },
+  {
+   "name": "鈴木 隆『Steel Work（在り方）』",
+   "lat": 36.2306808,
+   "lng": 138.1368022,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "鈴木隆",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10428/"
   },
   {
    "name": "鈴木尚和『富士見 夢の舟』",
@@ -190496,6 +194440,78 @@
    "url": "https://www.memorial-object.jp/00510/"
   },
   {
+   "name": "関 正司『Wind Dancer』",
+   "lat": 36.2303502,
+   "lng": 138.1390553,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "長野県",
+    "関正司"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10432/"
+  },
+  {
+   "name": "関 正司『アイアン・レディー』",
+   "lat": 36.2318852,
+   "lng": 138.1375707,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "長野県",
+    "関正司"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10444/"
+  },
+  {
+   "name": "関 正司『スウィング・レディ』",
+   "lat": 36.2308143,
+   "lng": 138.1375702,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "長野県",
+    "関正司"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10458/"
+  },
+  {
+   "name": "関根 伸夫『空相』",
+   "lat": 36.2313117,
+   "lng": 138.1367911,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1960年代後半",
+    "上田市",
+    "長野県",
+    "関根伸夫"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10613/"
+  },
+  {
    "name": "関根 道夫『MUSE』",
    "lat": 35.9918234,
    "lng": 139.5924393,
@@ -190729,6 +194745,24 @@
    "url": "https://www.memorial-object.jp/03561/"
   },
   {
+   "name": "靍田 清二『この空を飛べたら』",
+   "lat": 36.2319799,
+   "lng": 138.1371475,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "長野県",
+    "靍田清二"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10438/"
+  },
+  {
    "name": "青木三四郎『にらめっこ』",
    "lat": 35.7022997982863,
    "lng": 139.9850879695934,
@@ -190770,6 +194804,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02863/"
+  },
+  {
+   "name": "韓 鎭燮『待つ』",
+   "lat": 36.2313568,
+   "lng": 138.1353632,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "上田市",
+    "長野県",
+    "韓鎭燮"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10539/"
   },
   {
    "name": "須田悦弘『花　過ぎるものとそうでないものと』",
@@ -190871,6 +194923,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03548/"
+  },
+  {
+   "name": "高橋 清『わ』",
+   "lat": 36.2313156,
+   "lng": 138.1364588,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1970年代前半",
+    "上田市",
+    "長野県",
+    "高橋清"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10441/"
+  },
+  {
+   "name": "高橋 秀幸『Magi(三博士）』",
+   "lat": 36.2287426,
+   "lng": 138.1416474,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "長野県",
+    "高橋秀幸"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10424/"
+  },
+  {
+   "name": "高橋 秀幸『イカロ』",
+   "lat": 36.2316283,
+   "lng": 138.1365567,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "長野県",
+    "高橋秀幸"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10449/"
   },
   {
    "name": "高橋剛『そよ風(緑の風)』",
@@ -191662,6 +195768,96 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/01/00043_tohonomon9.png",
    "url": "https://www.memorial-object.jp/00043_tohonomon/"
+  },
+  {
+   "name": "鷹尾 俊一『メタモルフォーゼ』",
+   "lat": 36.2321305,
+   "lng": 138.1366949,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.6km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "長野県",
+    "鷹尾俊一"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10477/"
+  },
+  {
+   "name": "鹿田 淳史『Assemble – アマリ―ジョ』",
+   "lat": 36.2277815,
+   "lng": 138.1427177,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約14.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "長野県",
+    "鹿田淳史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10413/"
+  },
+  {
+   "name": "鹿田 淳史『東洋の構造』",
+   "lat": 36.230704,
+   "lng": 138.1371512,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代後半",
+    "上田市",
+    "長野県",
+    "鹿田淳史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10560/"
+  },
+  {
+   "name": "黒川 晃彦『アルトサキソフォンを吹くひと』",
+   "lat": 36.2298268,
+   "lng": 138.1381895,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "長野県",
+    "黒川晃彦"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10447/"
+  },
+  {
+   "name": "黒川 晃彦『柱にもたれてアルトを吹けば・・・・・』",
+   "lat": 36.2309849,
+   "lng": 138.1370131,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "長野県",
+    "黒川晃彦"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10561/"
   },
   {
    "name": "黒川晃彦『プリーズ・リクエスト』",
