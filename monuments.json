@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-03",
- "count": 10755,
+ "generated": "2026-12-05",
+ "count": 11019,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -3515,6 +3515,25 @@
    "url": "https://www.memorial-object.jp/04895/"
   },
   {
+   "name": "『C56144』",
+   "lat": 36.3279663,
+   "lng": 138.419785,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から北西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10885/"
+  },
+  {
    "name": "『C57 57』",
    "lat": 35.6299123,
    "lng": 139.614438,
@@ -6258,6 +6277,22 @@
    "url": "https://www.memorial-object.jp/00465/"
   },
   {
+   "name": "『「佐久市 恋し」』",
+   "lat": 36.1966605,
+   "lng": 138.5023896,
+   "address": "長野県佐久市田口",
+   "access": "臼田駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10842/"
+  },
+  {
    "name": "『「呑川物語」1 呑川の源流』",
    "lat": 35.6018222,
    "lng": 139.6809263,
@@ -6716,6 +6751,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06353/"
+  },
+  {
+   "name": "『あがたの森公園』",
+   "lat": 36.23156,
+   "lng": 137.9841882,
+   "address": "長野県松本市県３丁目",
+   "access": "松本駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10953/"
   },
   {
    "name": "『あきちゃんたまちゃん』",
@@ -12023,6 +12075,26 @@
    "url": "https://www.memorial-object.jp/09616/"
   },
   {
+   "name": "『ほんまちえびす』",
+   "lat": 36.2312507,
+   "lng": 137.9692154,
+   "address": "長野県松本市中央２丁目",
+   "access": "松本駅から東へ約430m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10875/"
+  },
+  {
    "name": "『ほ場整備記念』",
    "lat": 35.3840054,
    "lng": 134.7189489,
@@ -12344,6 +12416,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00786/"
+  },
+  {
+   "name": "『みどりのリズム』",
+   "lat": 36.2564904,
+   "lng": 138.4859806,
+   "address": "長野県佐久市猿久保５０",
+   "access": "北中込駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10843/"
   },
   {
    "name": "『みな塚地蔵尊』",
@@ -13169,6 +13257,26 @@
    "url": "https://www.memorial-object.jp/04911/"
   },
   {
+   "name": "『われらの父　木村熊二先生』",
+   "lat": 36.3272301,
+   "lng": 138.4193783,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10886/"
+  },
+  {
    "name": "『ゑびす像』",
    "lat": 35.6472952,
    "lng": 139.7094722,
@@ -13891,6 +13999,23 @@
    "url": "https://www.memorial-object.jp/04241/"
   },
   {
+   "name": "『ウェストン碑』",
+   "lat": 36.2470302,
+   "lng": 137.6266555,
+   "address": "長野県松本市安曇",
+   "access": "新島々駅から約18.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10954/"
+  },
+  {
    "name": "『ウェルカムミュージックモニュメント』",
    "lat": 36.8079768,
    "lng": 139.711698,
@@ -14110,6 +14235,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08372/"
+  },
+  {
+   "name": "『エーゲ海に捧ぐ』",
+   "lat": 36.2552271,
+   "lng": 138.4863088,
+   "address": "長野県佐久市猿久保",
+   "access": "北中込駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11079/"
   },
   {
    "name": "『エーゲ海に捧ぐ』",
@@ -15456,6 +15597,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02199/"
+  },
+  {
+   "name": "『サモトラケのニケ（模刻）』",
+   "lat": 36.2292849,
+   "lng": 138.1408672,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10981/"
   },
   {
    "name": "『サルビア』",
@@ -20811,6 +20968,27 @@
   },
   {
    "name": "『一里塚』",
+   "lat": 35.9747459,
+   "lng": 137.8242816,
+   "address": "長野県塩尻市大字木曽平沢",
+   "access": "木曽平沢駅から南西へ約760m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東海",
+    "一里塚",
+    "中央西線",
+    "塩尻市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10920/"
+  },
+  {
+   "name": "『一里塚』",
    "lat": 35.7507114,
    "lng": 135.1393877,
    "address": "京都府京丹後市丹後町此代",
@@ -20866,6 +21044,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09693/"
+  },
+  {
+   "name": "『一里塚跡』",
+   "lat": 35.9986406,
+   "lng": 137.8519835,
+   "address": "長野県塩尻市大字贄川",
+   "access": "贄川駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "塩尻市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11064/"
   },
   {
    "name": "『一里塚跡』",
@@ -21392,6 +21589,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02424/"
+  },
+  {
+   "name": "『万治の石造大日如来』",
+   "lat": 36.2594792,
+   "lng": 138.3617619,
+   "address": "長野県佐久市協和７１１３",
+   "access": "中佐都駅から約8.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10844/"
   },
   {
    "name": "『万葉の径』",
@@ -22063,6 +22276,22 @@
    "url": "https://www.memorial-object.jp/04579/"
   },
   {
+   "name": "『三夜塔』",
+   "lat": 36.236526,
+   "lng": 138.4383518,
+   "address": "長野県佐久市伴野",
+   "access": "滑津駅から約3.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11080/"
+  },
+  {
    "name": "『三好伊三入道像』",
    "lat": 36.3984054,
    "lng": 138.2505785,
@@ -22339,6 +22568,39 @@
    "url": "https://www.memorial-object.jp/07825/"
   },
   {
+   "name": "『三岡学校跡』",
+   "lat": 36.2908514,
+   "lng": 138.4401056,
+   "address": "長野県小諸市大字耳取",
+   "access": "美里駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "歴史",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11018/"
+  },
+  {
+   "name": "『三岡村道路元標』",
+   "lat": 36.2886328,
+   "lng": 138.4264487,
+   "address": "長野県小諸市大字耳取",
+   "access": "美里駅から約2.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11019/"
+  },
+  {
    "name": "『三峯山』",
    "lat": 35.7308751,
    "lng": 139.7671846,
@@ -22445,6 +22707,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10163/"
+  },
+  {
+   "name": "『三州街道の道標』",
+   "lat": 35.8648188,
+   "lng": 137.9729718,
+   "address": "長野県上伊那郡南箕輪村",
+   "access": "田畑駅から北西へ約630m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南箕輪村",
+    "碑文",
+    "道標",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10949/"
   },
   {
    "name": "『三平井記念碑』",
@@ -22620,6 +22900,22 @@
    "url": "https://www.memorial-object.jp/06908/"
   },
   {
+   "name": "『三本松（小敷原社跡）』",
+   "lat": 36.0246662,
+   "lng": 138.0775025,
+   "address": "長野県諏訪市大字豊田",
+   "access": "上諏訪駅から約4.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10999/"
+  },
+  {
    "name": "『三条村 山之神』",
    "lat": 34.7345154,
    "lng": 135.2965648,
@@ -22731,6 +23027,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06936/"
+  },
+  {
+   "name": "『三浦敏正』",
+   "lat": 36.1122499,
+   "lng": 137.9463847,
+   "address": "長野県塩尻市大字大門",
+   "access": "塩尻駅から南西へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "JR東海",
+    "中央線",
+    "中央西線",
+    "塩尻市",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10921/"
   },
   {
    "name": "『三浦豊壽像』",
@@ -22949,6 +23266,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07916/"
+  },
+  {
+   "name": "『三界満霊』",
+   "lat": 36.1843408,
+   "lng": 137.9722778,
+   "address": "長野県松本市大字寿豊丘",
+   "access": "平田駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10955/"
   },
   {
    "name": "『三界萬霊』",
@@ -23891,6 +24225,42 @@
    "url": "https://www.memorial-object.jp/10491/"
   },
   {
+   "name": "『上田招魂社 大鳥居建立之碑』",
+   "lat": 36.4047071,
+   "lng": 138.2444322,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から約0.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "上田市",
+    "動物",
+    "碑文",
+    "長野県",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10983/"
+  },
+  {
+   "name": "『上田招魂社』",
+   "lat": 36.4046661,
+   "lng": 138.2442994,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から約0.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "上田市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10982/"
+  },
+  {
    "name": "『上田橋跡』",
    "lat": 35.4760725,
    "lng": 139.6023646,
@@ -23939,6 +24309,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06366/"
+  },
+  {
+   "name": "『上田藩文武学校 明倫堂跡』",
+   "lat": 36.4026746,
+   "lng": 138.2471372,
+   "address": "長野県上田市大手１丁目",
+   "access": "上田駅から北へ約660m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10880/"
   },
   {
    "name": "『上田貞二郎先生像』",
@@ -24112,6 +24503,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10279/"
+  },
+  {
+   "name": "『上諏訪町道路元標』",
+   "lat": 36.0441665,
+   "lng": 138.1186408,
+   "address": "長野県諏訪市諏訪２丁目",
+   "access": "上諏訪駅から南東へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10883/"
   },
   {
    "name": "『上野大仏』",
@@ -24675,6 +25085,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03481/"
+  },
+  {
+   "name": "『下諏訪町道路元標』",
+   "lat": 36.0744306,
+   "lng": 138.0865923,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北東へ約310m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10934/"
   },
   {
    "name": "『下里村道路元標』",
@@ -25262,6 +25691,27 @@
    "url": "https://www.memorial-object.jp/00728/"
   },
   {
+   "name": "『不明門跡』",
+   "lat": 36.327345,
+   "lng": 138.4163048,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約490m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10887/"
+  },
+  {
    "name": "『不空見菩薩』",
    "lat": 34.8211173,
    "lng": 135.3673843,
@@ -25795,6 +26245,22 @@
    "url": "https://www.memorial-object.jp/04960/"
   },
   {
+   "name": "『中仙道 自身番』",
+   "lat": 35.9858806,
+   "lng": 137.8385107,
+   "address": "長野県塩尻市大字木曽平沢",
+   "access": "木曽平沢駅から約1.0km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "塩尻市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11065/"
+  },
+  {
    "name": "『中原の石仏』",
    "lat": 35.3865049,
    "lng": 139.617903,
@@ -26109,6 +26575,22 @@
    "url": "https://www.memorial-object.jp/09875/"
   },
   {
+   "name": "『中山道 望月宿』",
+   "lat": 36.2663613,
+   "lng": 138.3728946,
+   "address": "長野県佐久市布施３５４",
+   "access": "中佐都駅から約7.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10845/"
+  },
+  {
    "name": "『中山道 本庄宿』",
    "lat": 36.2432348,
    "lng": 139.1760519,
@@ -26124,6 +26606,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09603/"
+  },
+  {
+   "name": "『中山道塩尻宿碑』",
+   "lat": 36.1015598,
+   "lng": 137.9802526,
+   "address": "長野県塩尻市大字塩尻町８２",
+   "access": "みどり湖駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10827/"
   },
   {
    "name": "『中山道戸田の渡』",
@@ -26143,6 +26642,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02597/"
+  },
+  {
+   "name": "『中山道鈳の手跡』",
+   "lat": 36.1046968,
+   "lng": 137.9725285,
+   "address": "長野県塩尻市大字塩尻町５",
+   "access": "みどり湖駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10828/"
   },
   {
    "name": "『中峰団地基盤整備記念碑』",
@@ -26289,6 +26806,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08502/"
+  },
+  {
+   "name": "『中村一壽翁長壽記念』",
+   "lat": 35.9918889,
+   "lng": 138.1337529,
+   "address": "長野県茅野市宮川",
+   "access": "茅野駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11055/"
   },
   {
    "name": "『中村來内像』",
@@ -27380,6 +27914,23 @@
    "url": "https://www.memorial-object.jp/09322/"
   },
   {
+   "name": "『乗鞍高原』",
+   "lat": 36.1221745,
+   "lng": 137.6270145,
+   "address": "長野県松本市安曇",
+   "access": "新島々駅から約19.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10956/"
+  },
+  {
    "name": "『乙女の像』",
    "lat": 35.9157361,
    "lng": 139.4788007,
@@ -27838,6 +28389,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08286/"
+  },
+  {
+   "name": "『二の丸跡』",
+   "lat": 36.3273596,
+   "lng": 138.4195189,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10888/"
   },
   {
    "name": "『二の丸跡』",
@@ -28370,6 +28942,57 @@
   },
   {
    "name": "『二十三夜塔』",
+   "lat": 36.3380094,
+   "lng": 138.4178339,
+   "address": "長野県小諸市大字諸",
+   "access": "小諸駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "二十三夜塔",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11021/"
+  },
+  {
+   "name": "『二十三夜塔』",
+   "lat": 36.3199157,
+   "lng": 138.4111659,
+   "address": "長野県小諸市大字山浦",
+   "access": "小諸駅から約1.2km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "二十三夜塔",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11020/"
+  },
+  {
+   "name": "『二十三夜塔』",
+   "lat": 36.2693966,
+   "lng": 138.3775248,
+   "address": "長野県佐久市布施２４９",
+   "access": "中佐都駅から約6.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "二十三夜塔",
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10846/"
+  },
+  {
+   "name": "『二十三夜塔』",
    "lat": 36.2897231,
    "lng": 138.4333358,
    "address": "長野県小諸市大字耳取８４１",
@@ -28528,6 +29151,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00560/"
+  },
+  {
+   "name": "『二十三夜尊』",
+   "lat": 36.3165045,
+   "lng": 138.2515086,
+   "address": "長野県上田市東内",
+   "access": "下之郷駅から約6.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "上田市",
+    "二十三夜塔",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10984/"
   },
   {
    "name": "『二十世紀梨誕生の地』",
@@ -28860,6 +29500,22 @@
   },
   {
    "name": "『二宮金次郎像』",
+   "lat": 36.338787,
+   "lng": 138.4198039,
+   "address": "長野県小諸市大字諸",
+   "access": "小諸駅から約1.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11022/"
+  },
+  {
+   "name": "『二宮金次郎像』",
    "lat": 35.1433475,
    "lng": 139.8440679,
    "address": "千葉県安房郡鋸南町保田",
@@ -28980,6 +29636,25 @@
    "url": "https://www.memorial-object.jp/08405/"
   },
   {
+   "name": "『二百地蔵尊』",
+   "lat": 35.9698937,
+   "lng": 137.8152169,
+   "address": "長野県塩尻市大字奈良井",
+   "access": "奈良井駅から北へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東海",
+    "中央西線",
+    "地蔵",
+    "塩尻市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10922/"
+  },
+  {
    "name": "『二神石碑』",
    "lat": 35.7241647,
    "lng": 139.8161215,
@@ -29091,6 +29766,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07298/"
+  },
+  {
+   "name": "『五千石街道碑』",
+   "lat": 36.102325,
+   "lng": 137.9785207,
+   "address": "長野県塩尻市大字塩尻町７０",
+   "access": "みどり湖駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10829/"
   },
   {
    "name": "『五合目』",
@@ -35144,6 +35836,23 @@
    "url": "https://www.memorial-object.jp/03991/"
   },
   {
+   "name": "『八幡宿本陣跡』",
+   "lat": 36.2738646,
+   "lng": 138.3953159,
+   "address": "長野県佐久市蓬田１５６",
+   "access": "中佐都駅から約5.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "佐久市",
+    "歴史",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10847/"
+  },
+  {
    "name": "『八幡橋』",
    "lat": 35.6189587,
    "lng": 139.6549967,
@@ -35158,6 +35867,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03343/"
+  },
+  {
+   "name": "『八幡社』",
+   "lat": 36.0746274,
+   "lng": 138.0901945,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北東へ約560m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10935/"
   },
   {
    "name": "『八幡神社』",
@@ -35624,6 +36352,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03596/"
+  },
+  {
+   "name": "『八重垣姫像』",
+   "lat": 36.048255,
+   "lng": 138.1105099,
+   "address": "長野県諏訪市",
+   "access": "上諏訪駅から西へ約550m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10884/"
   },
   {
    "name": "『八雲ヶ丘』",
@@ -37651,6 +38397,23 @@
    "url": "https://www.memorial-object.jp/09446/"
   },
   {
+   "name": "『凍傷者 カァヤン・カァヤンと 呼びて逝く』",
+   "lat": 36.4049165,
+   "lng": 138.2444698,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から約1.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "上田市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10985/"
+  },
+  {
    "name": "『凱旋記念碑』",
    "lat": 35.7265968,
    "lng": 139.3142038,
@@ -38760,6 +39523,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09125/"
+  },
+  {
+   "name": "『剣持双体道祖神』",
+   "lat": 36.3442302,
+   "lng": 138.3771511,
+   "address": "長野県東御市滋野２１５５",
+   "access": "滋野駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "東御市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10860/"
   },
   {
    "name": "『剣聖塚原卜傳先生像』",
@@ -40647,6 +41427,22 @@
    "url": "https://www.memorial-object.jp/00181/"
   },
   {
+   "name": "『北沢大石棒』",
+   "lat": 36.1642361,
+   "lng": 138.4749171,
+   "address": "長野県南佐久郡佐久穂町大字高野町１４１５",
+   "access": "羽黒下駅から約1.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "佐久穂町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10864/"
+  },
+  {
    "name": "『北河原 興禪寺見取図』",
    "lat": 36.5621134,
    "lng": 139.8957604,
@@ -41134,6 +41930,102 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10794/"
+  },
+  {
+   "name": "『十九夜塔』",
+   "lat": 36.2364958,
+   "lng": 138.4382823,
+   "address": "長野県佐久市伴野",
+   "access": "滑津駅から約3.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11083/"
+  },
+  {
+   "name": "『十九夜塔』",
+   "lat": 36.1847651,
+   "lng": 138.4666974,
+   "address": "長野県佐久市湯原",
+   "access": "青沼駅から約2.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11082/"
+  },
+  {
+   "name": "『十九夜塔』",
+   "lat": 36.2545229,
+   "lng": 138.3517255,
+   "address": "長野県佐久市協和",
+   "access": "中佐都駅から約9.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11081/"
+  },
+  {
+   "name": "『十九夜塔』",
+   "lat": 36.3207566,
+   "lng": 138.3924063,
+   "address": "長野県小諸市大字大久保",
+   "access": "小諸駅から約2.7km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11023/"
+  },
+  {
+   "name": "『十九夜塔』",
+   "lat": 36.2705034,
+   "lng": 138.4883888,
+   "address": "長野県佐久市岩村田４２６５",
+   "access": "岩村田駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10849/"
+  },
+  {
+   "name": "『十九夜塔』",
+   "lat": 36.2707573,
+   "lng": 138.4199786,
+   "address": "長野県佐久市塩名田１３１１",
+   "access": "中佐都駅から約3.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10848/"
   },
   {
    "name": "『十九夜塔』",
@@ -41625,6 +42517,26 @@
    "url": "https://www.memorial-object.jp/06146/"
   },
   {
+   "name": "『千年樹』",
+   "lat": 36.402714,
+   "lng": 138.2434968,
+   "address": "長野県上田市天神２丁目",
+   "access": "上田駅から北西へ約790m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10881/"
+  },
+  {
    "name": "『千年石』",
    "lat": 35.540153,
    "lng": 139.7081742,
@@ -41734,6 +42646,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00760/"
+  },
+  {
+   "name": "『千曲川旅情の歌碑』",
+   "lat": 36.3273187,
+   "lng": 138.4165204,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約470m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歌碑",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10889/"
   },
   {
    "name": "『千束台公園』",
@@ -41868,6 +42801,23 @@
    "url": "https://www.memorial-object.jp/01723/"
   },
   {
+   "name": "『半僧坊大権現』",
+   "lat": 36.094924,
+   "lng": 138.0152661,
+   "address": "長野県塩尻市大字旧塩尻",
+   "access": "みどり湖駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10830/"
+  },
+  {
    "name": "『半分に削り取られた太い輪』",
    "lat": 35.5354457,
    "lng": 139.5892174,
@@ -41993,6 +42943,38 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08811/"
+  },
+  {
+   "name": "『南大井村道路元標』",
+   "lat": 36.3027668,
+   "lng": 138.4734222,
+   "address": "長野県小諸市大字御影新田",
+   "access": "平原駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11024/"
+  },
+  {
+   "name": "『南御牧村道路元標』",
+   "lat": 36.2734613,
+   "lng": 138.3945797,
+   "address": "長野県佐久市蓬田２２７",
+   "access": "中佐都駅から約5.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10850/"
   },
   {
    "name": "『南方殉職刑務官顕彰碑』",
@@ -42442,6 +43424,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03063/"
+  },
+  {
+   "name": "『南無阿弥陀』",
+   "lat": 36.120528,
+   "lng": 137.967999,
+   "address": "長野県塩尻市大字片丘１１０７０",
+   "access": "塩尻駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10831/"
+  },
+  {
+   "name": "『南無阿弥陀佛』",
+   "lat": 36.1842479,
+   "lng": 137.9722445,
+   "address": "長野県松本市大字寿豊丘",
+   "access": "平田駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10957/"
   },
   {
    "name": "『南無阿弥陀佛』",
@@ -43517,6 +44533,74 @@
   },
   {
    "name": "『双体道祖神』",
+   "lat": 36.3395034,
+   "lng": 138.4016948,
+   "address": "長野県小諸市大字西原",
+   "access": "小諸駅から約2.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11026/"
+  },
+  {
+   "name": "『双体道祖神』",
+   "lat": 36.319927,
+   "lng": 138.4112282,
+   "address": "長野県小諸市大字山浦",
+   "access": "小諸駅から約1.2km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "小諸市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11025/"
+  },
+  {
+   "name": "『双体道祖神』",
+   "lat": 36.1639543,
+   "lng": 137.9698693,
+   "address": "長野県松本市大字寿小赤",
+   "access": "村井駅から約1.7km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "松本市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10958/"
+  },
+  {
+   "name": "『双体道祖神』",
+   "lat": 36.1073338,
+   "lng": 137.9687585,
+   "address": "長野県塩尻市大字堀ノ内９９",
+   "access": "みどり湖駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10832/"
+  },
+  {
+   "name": "『双体道祖神』",
    "lat": 36.3398199,
    "lng": 138.3977118,
    "address": "長野県小諸市大字西原８６７",
@@ -43582,6 +44666,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03992/"
+  },
+  {
+   "name": "『双体道祖神（甲州道中）』",
+   "lat": 36.0123028,
+   "lng": 138.1406737,
+   "address": "長野県諏訪市大字四賀",
+   "access": "茅野駅から約2.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "諏訪市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11000/"
   },
   {
    "name": "『双体道祖神（甲州道中）』",
@@ -44628,6 +45729,24 @@
    "url": "https://www.memorial-object.jp/10768/"
   },
   {
+   "name": "『史跡 龍岡城址』",
+   "lat": 36.1995154,
+   "lng": 138.5005631,
+   "address": "長野県佐久市田口",
+   "access": "龍岡城駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "佐久市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10851/"
+  },
+  {
    "name": "『史跡　亀甲山古墳』",
    "lat": 35.5892941,
    "lng": 139.6667477,
@@ -45210,6 +46329,25 @@
    "url": "https://www.memorial-object.jp/10192/"
   },
   {
+   "name": "『史蹟 松本城』",
+   "lat": 36.2392479,
+   "lng": 137.9677878,
+   "address": "長野県松本市丸の内",
+   "access": "北松本駅から東へ約660m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大糸線",
+    "松本市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10876/"
+  },
+  {
    "name": "『史蹟 楠木正成墓碑』",
    "lat": 34.6809862,
    "lng": 135.1766112,
@@ -45561,6 +46699,24 @@
    "url": "https://www.memorial-object.jp/08307/"
   },
   {
+   "name": "『史蹟 龍岡城址』",
+   "lat": 36.1965606,
+   "lng": 138.5022532,
+   "address": "長野県佐久市田口",
+   "access": "臼田駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "佐久市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10852/"
+  },
+  {
    "name": "『史蹟　伊能忠敬翁旧宅』",
    "lat": 35.8883161,
    "lng": 140.4978864,
@@ -45634,6 +46790,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00371/"
+  },
+  {
+   "name": "『史蹟千尋乃池』",
+   "lat": 36.0750171,
+   "lng": 138.0899557,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北東へ約570m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10936/"
   },
   {
    "name": "『史蹟名勝惠林寺庭園』",
@@ -48921,6 +50097,23 @@
    "url": "https://www.memorial-object.jp/02525/"
   },
   {
+   "name": "『回天之碑』",
+   "lat": 36.2168773,
+   "lng": 138.4492971,
+   "address": "長野県佐久市前山１３８２",
+   "access": "中込駅から約3.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "佐久市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10853/"
+  },
+  {
    "name": "『団体営喜田村道路改修工事記念碑』",
    "lat": 34.0429365,
    "lng": 133.0178436,
@@ -49145,6 +50338,23 @@
    "url": "https://www.memorial-object.jp/01277/"
   },
   {
+   "name": "『国定公園 高ボッチ高原』",
+   "lat": 36.1283247,
+   "lng": 138.0333678,
+   "address": "長野県塩尻市大字片丘",
+   "access": "みどり湖駅から約6.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11066/"
+  },
+  {
    "name": "『国宝 姫路城大天守閣棟飾之鯱』",
    "lat": 34.8337248,
    "lng": 134.6924316,
@@ -49162,6 +50372,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05579/"
+  },
+  {
+   "name": "『国宝 松本城天守』",
+   "lat": 36.2373928,
+   "lng": 137.9701106,
+   "address": "長野県松本市丸の内",
+   "access": "北松本駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10959/"
   },
   {
    "name": "『国宝姫路城大天守閣鯱』",
@@ -50126,6 +51353,25 @@
    "url": "https://www.memorial-object.jp/03350/"
   },
   {
+   "name": "『土地家屋調査士制度発祥の地』",
+   "lat": 36.2561418,
+   "lng": 137.9809293,
+   "address": "長野県松本市美須々",
+   "access": "北松本駅から約2.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10960/"
+  },
+  {
    "name": "『土地改良之碑』",
    "lat": 35.8841083,
    "lng": 139.5967492,
@@ -50573,6 +51819,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10025/"
+  },
+  {
+   "name": "『土村第一発電所水車展示場』",
+   "lat": 36.3241881,
+   "lng": 138.4152492,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から南西へ約660m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10890/"
   },
   {
    "name": "『土橋観音菩薩』",
@@ -51063,6 +52328,74 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02384/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 35.9770886,
+   "lng": 138.3708863,
+   "address": "長野県茅野市豊平",
+   "access": "清里駅から約8.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11056/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 36.1842439,
+   "lng": 137.9721928,
+   "address": "長野県松本市寿中１丁目",
+   "access": "平田駅から約1.2km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "地蔵",
+    "松本市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10961/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 35.6517745,
+   "lng": 137.9022267,
+   "address": "長野県上伊那郡飯島町七久保４６６４",
+   "access": "高遠原駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "長野県",
+    "飯島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10871/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 35.9919107,
+   "lng": 138.1362723,
+   "address": "長野県茅野市宮川２６３８",
+   "access": "茅野駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10822/"
   },
   {
    "name": "『地蔵』",
@@ -53438,6 +54771,24 @@
    "url": "https://www.memorial-object.jp/08349/"
   },
   {
+   "name": "『堀内桂次郎先生碑』",
+   "lat": 36.2402073,
+   "lng": 137.9687554,
+   "address": "長野県松本市丸の内",
+   "access": "北松本駅から北東へ約780m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大糸線",
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10877/"
+  },
+  {
    "name": "『堀切十二支神』",
    "lat": 35.746289,
    "lng": 139.8264834,
@@ -53792,6 +55143,23 @@
    "url": "https://www.memorial-object.jp/07879/"
   },
   {
+   "name": "『報恩感謝慰霊之碑』",
+   "lat": 35.991858,
+   "lng": 138.1337488,
+   "address": "長野県茅野市宮川",
+   "access": "茅野駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11057/"
+  },
+  {
    "name": "『塞の大神碑』",
    "lat": 35.7202916,
    "lng": 139.760059,
@@ -53932,6 +55300,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01587/"
+  },
+  {
+   "name": "『塩尻宿本陣跡』",
+   "lat": 36.1036575,
+   "lng": 137.9749905,
+   "address": "長野県塩尻市大字塩尻町１３７",
+   "access": "みどり湖駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10833/"
   },
   {
    "name": "『塩尻市民会館跡』",
@@ -55649,6 +57035,24 @@
    "url": "https://www.memorial-object.jp/04886/"
   },
   {
+   "name": "『大同義塾跡』",
+   "lat": 35.9863395,
+   "lng": 138.1428113,
+   "address": "長野県茅野市宮川",
+   "access": "茅野駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11058/"
+  },
+  {
    "name": "『大和心』",
    "lat": 35.8863816,
    "lng": 140.5283882,
@@ -56149,6 +57553,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07612/"
+  },
+  {
+   "name": "『大小屋の庚申』",
+   "lat": 36.1078896,
+   "lng": 137.9659958,
+   "address": "長野県塩尻市大字堀ノ内",
+   "access": "塩尻駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "庚申塔",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11067/"
   },
   {
    "name": "『大尭山 長遠寺』",
@@ -57509,6 +58931,40 @@
    "url": "https://www.memorial-object.jp/07380/"
   },
   {
+   "name": "『大樋銀山』",
+   "lat": 36.1228857,
+   "lng": 137.6259289,
+   "address": "長野県松本市安曇",
+   "access": "新島々駅から約19.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10962/"
+  },
+  {
+   "name": "『大権現』",
+   "lat": 35.9819577,
+   "lng": 138.3738878,
+   "address": "長野県茅野市豊平",
+   "access": "清里駅から約9.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11059/"
+  },
+  {
    "name": "『大橋』",
    "lat": 35.0718881,
    "lng": 134.777387,
@@ -58268,6 +59724,23 @@
    "url": "https://www.memorial-object.jp/08327/"
   },
   {
+   "name": "『大社諏訪神社』",
+   "lat": 35.9987114,
+   "lng": 138.1192431,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約3.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11001/"
+  },
+  {
    "name": "『大神宮燈明』",
    "lat": 35.2545221,
    "lng": 136.5657959,
@@ -58336,6 +59809,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08805/"
+  },
+  {
+   "name": "『大給恒』",
+   "lat": 36.1966215,
+   "lng": 138.5022438,
+   "address": "長野県佐久市田口",
+   "access": "臼田駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10854/"
   },
   {
    "name": "『大絵馬』",
@@ -58635,6 +60124,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09256/"
+  },
+  {
+   "name": "『大里村役場跡』",
+   "lat": 36.3392454,
+   "lng": 138.4205766,
+   "address": "長野県小諸市大字諸",
+   "access": "小諸駅から約1.4km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "小諸市",
+    "歴史",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11027/"
   },
   {
    "name": "『大野 社日塔』",
@@ -59642,6 +61148,27 @@
    "url": "https://www.memorial-object.jp/02947/"
   },
   {
+   "name": "『天守閣跡』",
+   "lat": 36.3270954,
+   "lng": 138.4174597,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約380m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10891/"
+  },
+  {
    "name": "『天平人の夢』",
    "lat": 35.6988027,
    "lng": 139.4655589,
@@ -60416,6 +61943,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07168/"
+  },
+  {
+   "name": "『天皇皇后両陛下行幸啓記念碑』",
+   "lat": 36.0749737,
+   "lng": 138.0905431,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北東へ約610m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10937/"
   },
   {
    "name": "『天皇皇后両陛下行幸啓記念碑』",
@@ -61284,6 +62831,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08483/"
+  },
+  {
+   "name": "『太陽を知る男』",
+   "lat": 36.254703,
+   "lng": 138.4846161,
+   "address": "長野県佐久市瀬戸",
+   "access": "北中込駅から東へ約720m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "佐久市",
+    "小海線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10924/"
   },
   {
    "name": "『夫婦とは なんと佳いもの 向かい風』",
@@ -62211,6 +63776,22 @@
   },
   {
    "name": "『如意輪観音』",
+   "lat": 36.354144,
+   "lng": 138.4350265,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約3.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11028/"
+  },
+  {
+   "name": "『如意輪観音』",
    "lat": 36.3534833,
    "lng": 138.4283235,
    "address": "長野県小諸市大字菱平２０３５",
@@ -62663,6 +64244,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02550/"
+  },
+  {
+   "name": "『姥ヶ池の神姥』",
+   "lat": 36.0956788,
+   "lng": 137.9676199,
+   "address": "長野県塩尻市大字中西条１０",
+   "access": "みどり湖駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "塩尻市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10834/"
   },
   {
    "name": "『姫塚』",
@@ -64763,6 +66360,23 @@
    "url": "https://www.memorial-object.jp/01595/"
   },
   {
+   "name": "『安国寺門前の古戦場（説明板）』",
+   "lat": 35.9889241,
+   "lng": 138.1406836,
+   "address": "長野県茅野市宮川２７８５",
+   "access": "茅野駅から約1.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10823/"
+  },
+  {
    "name": "『安志藩陣屋跡』",
    "lat": 34.9902916,
    "lng": 134.5942874,
@@ -65488,6 +67102,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07367/"
+  },
+  {
+   "name": "『官幣大社諏訪上社前宮』",
+   "lat": 35.992865,
+   "lng": 138.1347869,
+   "address": "長野県茅野市宮川２００９",
+   "access": "茅野駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10824/"
+  },
+  {
+   "name": "『官幣大社諏訪神社参道』",
+   "lat": 36.0197809,
+   "lng": 138.1314123,
+   "address": "長野県諏訪市大字四賀",
+   "access": "上諏訪駅から約3.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11002/"
   },
   {
    "name": "『宙太郎』",
@@ -68119,6 +69767,67 @@
    "url": "https://www.memorial-object.jp/10690/"
   },
   {
+   "name": "『小山敬三記念碑』",
+   "lat": 36.328038,
+   "lng": 138.4149775,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約610m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10892/"
+  },
+  {
+   "name": "『小山松寿顕彰碑』",
+   "lat": 36.3282926,
+   "lng": 138.4153086,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約590m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10893/"
+  },
+  {
+   "name": "『小山邦太郎像』",
+   "lat": 36.3284662,
+   "lng": 138.4154902,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約580m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10894/"
+  },
+  {
    "name": "『小川坂上道標』",
    "lat": 35.6437757,
    "lng": 139.692361,
@@ -68499,6 +70208,22 @@
    "url": "https://www.memorial-object.jp/02502/"
   },
   {
+   "name": "『小河滋次郎 博士』",
+   "lat": 36.4045371,
+   "lng": 138.2456704,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10986/"
+  },
+  {
    "name": "『小泉八雲先生記念碑』",
    "lat": 35.7195361,
    "lng": 139.7740705,
@@ -68694,6 +70419,39 @@
    "url": "https://www.memorial-object.jp/08235/"
   },
   {
+   "name": "『小町屋の辻灯籠』",
+   "lat": 35.991971,
+   "lng": 138.1360425,
+   "address": "長野県茅野市宮川",
+   "access": "茅野駅から約1.5km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11060/"
+  },
+  {
+   "name": "『小町屋の辻石造群』",
+   "lat": 35.9919528,
+   "lng": 138.1360287,
+   "address": "長野県茅野市宮川",
+   "access": "茅野駅から約1.5km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11061/"
+  },
+  {
    "name": "『小矢部橋』",
    "lat": 35.2552869,
    "lng": 139.6652956,
@@ -68787,6 +70545,26 @@
    "url": "https://www.memorial-object.jp/10803/"
   },
   {
+   "name": "『小諸城址』",
+   "lat": 36.3268634,
+   "lng": 138.4181187,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約320m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10895/"
+  },
+  {
    "name": "『小諸学校跡』",
    "lat": 36.3278035,
    "lng": 138.4253628,
@@ -68826,6 +70604,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10389/"
+  },
+  {
+   "name": "『小諸市高峯財産区、高峯土地改良区記念碑』",
+   "lat": 36.3564165,
+   "lng": 138.4336639,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約3.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11029/"
+  },
+  {
+   "name": "『小諸義塾跡』",
+   "lat": 36.3269777,
+   "lng": 138.4207245,
+   "address": "長野県小諸市相生町１丁目",
+   "access": "小諸駅から西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10896/"
   },
   {
    "name": "『小諸郵便局発祥地』",
@@ -69742,6 +71558,55 @@
    "url": "https://www.memorial-object.jp/04549/"
   },
   {
+   "name": "『展望案内』",
+   "lat": 36.1307781,
+   "lng": 138.0352333,
+   "address": "長野県塩尻市大字片丘",
+   "access": "みどり湖駅から約6.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11068/"
+  },
+  {
+   "name": "『山の神』",
+   "lat": 36.1116084,
+   "lng": 137.977325,
+   "address": "長野県塩尻市大字塩尻町",
+   "access": "みどり湖駅から約2.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "塩尻市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11069/"
+  },
+  {
+   "name": "『山の神』",
+   "lat": 36.3529005,
+   "lng": 138.4463156,
+   "address": "長野県小諸市甲",
+   "access": "小諸駅から約3.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11030/"
+  },
+  {
    "name": "『山の神』",
    "lat": 36.7525842,
    "lng": 139.5869714,
@@ -70205,6 +72070,23 @@
    "url": "https://www.memorial-object.jp/00132/"
   },
   {
+   "name": "『山本鼎記念館』",
+   "lat": 36.4038652,
+   "lng": 138.2462769,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上田市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10987/"
+  },
+  {
    "name": "『山村学園発祥の地』",
    "lat": 35.9188141,
    "lng": 139.4894781,
@@ -70313,6 +72195,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06707/"
+  },
+  {
+   "name": "『山深水寒』",
+   "lat": 36.3671836,
+   "lng": 138.6558764,
+   "address": "長野県北佐久郡軽井沢町大字峠町２",
+   "access": "軽井沢駅から約3.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "軽井沢町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10865/"
   },
   {
    "name": "『山片蟠桃像』",
@@ -70848,6 +72747,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03492/"
+  },
+  {
+   "name": "『岩村田町道路元標』",
+   "lat": 36.2742171,
+   "lng": 138.4785286,
+   "address": "長野県佐久市岩村田",
+   "access": "岩村田駅から東へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "佐久市",
+    "小海線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10925/"
   },
   {
    "name": "『岩槻城址ノ記』",
@@ -73682,6 +75600,22 @@
   },
   {
    "name": "『常夜灯』",
+   "lat": 36.3407317,
+   "lng": 138.5477431,
+   "address": "長野県北佐久郡軽井沢町大字追分１１５５",
+   "access": "信濃追分駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "軽井沢町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10866/"
+  },
+  {
+   "name": "『常夜灯』",
    "lat": 35.6909869,
    "lng": 139.9149315,
    "address": "千葉県市川市本行徳３４",
@@ -73850,6 +75784,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02741/"
+  },
+  {
+   "name": "『常田の剣持道祖神』",
+   "lat": 36.3560765,
+   "lng": 138.3354352,
+   "address": "長野県東御市常田７１１",
+   "access": "滋野駅から約2.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "東御市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10861/"
   },
   {
    "name": "『常盤ヶ丘宝篋印塔』",
@@ -74400,6 +76351,25 @@
    "url": "https://www.memorial-object.jp/08812/"
   },
   {
+   "name": "『平和の光』",
+   "lat": 36.3283706,
+   "lng": 138.415443,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約580m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10897/"
+  },
+  {
    "name": "『平和の塔』",
    "lat": 35.7739412,
    "lng": 139.5107716,
@@ -74944,6 +76914,23 @@
    "url": "https://www.memorial-object.jp/08471/"
   },
   {
+   "name": "『平和祈念碑』",
+   "lat": 36.2172463,
+   "lng": 138.4494258,
+   "address": "長野県佐久市前山１３８２",
+   "access": "中込駅から約3.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "佐久市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10855/"
+  },
+  {
    "name": "『平和観音』",
    "lat": 35.6980465,
    "lng": 138.5755056,
@@ -75104,6 +77091,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10250/"
+  },
+  {
+   "name": "『平和都市宣言』",
+   "lat": 36.2303073,
+   "lng": 137.9829383,
+   "address": "長野県松本市県３丁目",
+   "access": "松本駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10963/"
   },
   {
    "name": "『平和都市宣言』",
@@ -76139,6 +78143,41 @@
   },
   {
    "name": "『庚申』",
+   "lat": 36.0997978,
+   "lng": 137.965543,
+   "address": "長野県塩尻市大字下西条",
+   "access": "みどり湖駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "庚申塔",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11070/"
+  },
+  {
+   "name": "『庚申』",
+   "lat": 35.9977194,
+   "lng": 138.1200649,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約2.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11003/"
+  },
+  {
+   "name": "『庚申』",
    "lat": 35.6509816,
    "lng": 137.9016019,
    "address": "長野県上伊那郡飯島町七久保１",
@@ -76548,6 +78587,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08338/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 36.3214475,
+   "lng": 138.4375752,
+   "address": "長野県小諸市大字加増",
+   "access": "東小諸駅から北東へ約690m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "小海線",
+    "小諸市",
+    "庚申塔",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10898/"
   },
   {
    "name": "『庚申塔』",
@@ -79390,6 +81449,23 @@
   },
   {
    "name": "『庚申塚』",
+   "lat": 36.0306192,
+   "lng": 137.8749029,
+   "address": "長野県塩尻市大字贄川",
+   "access": "贄川駅から約2.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "塩尻市",
+    "庚申塔",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11071/"
+  },
+  {
+   "name": "『庚申塚』",
    "lat": 35.3019765,
    "lng": 139.8714491,
    "address": "千葉県富津市上飯野",
@@ -81112,6 +83188,54 @@
    "url": "https://www.memorial-object.jp/02392/"
   },
   {
+   "name": "『廿二丁丁石』",
+   "lat": 36.430412,
+   "lng": 138.2526635,
+   "address": "長野県上田市上田",
+   "access": "上田駅から約3.8km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10988/"
+  },
+  {
+   "name": "『廿日夜塔』",
+   "lat": 36.3571078,
+   "lng": 138.4446301,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約3.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11031/"
+  },
+  {
+   "name": "『廿日月待供養石塔』",
+   "lat": 36.3379846,
+   "lng": 138.4179074,
+   "address": "長野県小諸市大字諸",
+   "access": "小諸駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11032/"
+  },
+  {
    "name": "『弁才天』",
    "lat": 35.9719224,
    "lng": 139.0479031,
@@ -82681,6 +84805,26 @@
    "url": "https://www.memorial-object.jp/06415/"
   },
   {
+   "name": "『従是西 小諸領』",
+   "lat": 36.3268118,
+   "lng": 138.4181569,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約320m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10899/"
+  },
+  {
    "name": "『従軍記念碑』",
    "lat": 36.0061984,
    "lng": 139.680195,
@@ -82898,6 +85042,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05707/"
+  },
+  {
+   "name": "『御国の爲 異国に散華し 英霊の 蛙日を待つ 祖国の土に』",
+   "lat": 36.4046434,
+   "lng": 138.2444637,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から約0.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "上田市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10989/"
   },
   {
    "name": "『御地蔵様』",
@@ -83605,6 +85766,24 @@
    "url": "https://www.memorial-object.jp/09982/"
   },
   {
+   "name": "『御嶽山座王大権現』",
+   "lat": 36.3214644,
+   "lng": 138.4375553,
+   "address": "長野県小諸市大字加増",
+   "access": "東小諸駅から北東へ約690m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "小海線",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10900/"
+  },
+  {
    "name": "『御嶽山道供養塔』",
    "lat": 35.7672485,
    "lng": 139.1716266,
@@ -83621,6 +85800,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01021/"
+  },
+  {
+   "name": "『御嶽神社』",
+   "lat": 36.0911461,
+   "lng": 138.0282051,
+   "address": "長野県塩尻市大字旧塩尻",
+   "access": "岡谷駅から約4.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11072/"
   },
   {
    "name": "『御嶽神社』",
@@ -83832,6 +86028,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03787/"
+  },
+  {
+   "name": "『御柱』",
+   "lat": 36.0723418,
+   "lng": 138.0847871,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10938/"
   },
   {
    "name": "『御橋再建』",
@@ -86604,6 +88818,25 @@
   },
   {
    "name": "『忠魂碑』",
+   "lat": 36.074319,
+   "lng": 138.0908597,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北東へ約600m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10939/"
+  },
+  {
+   "name": "『忠魂碑』",
    "lat": 36.3219175,
    "lng": 138.4541582,
    "address": "長野県小諸市大字柏木５４３",
@@ -87632,6 +89865,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07628/"
+  },
+  {
+   "name": "『恋人の聖地』",
+   "lat": 36.0273998,
+   "lng": 138.0765069,
+   "address": "長野県岡谷市湊",
+   "access": "上諏訪駅から約4.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "岡谷市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10995/"
   },
   {
    "name": "『恋人の聖地』",
@@ -88748,6 +90998,23 @@
    "url": "https://www.memorial-object.jp/10097/"
   },
   {
+   "name": "『慰霊堂・ 平和の礎・ 忠魂碑』",
+   "lat": 36.3429025,
+   "lng": 138.4134173,
+   "address": "長野県小諸市大字諸",
+   "access": "小諸駅から約1.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11033/"
+  },
+  {
    "name": "『慰霊塔』",
    "lat": 35.5555536,
    "lng": 138.4898121,
@@ -89478,6 +91745,26 @@
    "url": "https://www.memorial-object.jp/07170/"
   },
   {
+   "name": "『懐古園之碑』",
+   "lat": 36.3267399,
+   "lng": 138.418118,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約320m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10901/"
+  },
+  {
    "name": "『懐疑巷』",
    "lat": 35.7217386,
    "lng": 139.6740893,
@@ -89529,6 +91816,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10206/"
+  },
+  {
+   "name": "『戌の満水供養塔』",
+   "lat": 36.3560267,
+   "lng": 138.3339439,
+   "address": "長野県東御市田中７３",
+   "access": "滋野駅から約3.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "供養塔",
+    "東御市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10862/"
   },
   {
    "name": "『戌亥碑』",
@@ -91125,6 +93430,22 @@
    "url": "https://www.memorial-object.jp/03935/"
   },
   {
+   "name": "『折井房之胸像』",
+   "lat": 36.0677917,
+   "lng": 138.0558459,
+   "address": "長野県岡谷市東銀座１丁目",
+   "access": "岡谷駅から約1.6km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "岡谷市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10996/"
+  },
+  {
    "name": "『押部谷村道路元標』",
    "lat": 34.7552495,
    "lng": 135.0360402,
@@ -91694,6 +94015,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04587/"
+  },
+  {
+   "name": "『摂政宮御成婚記念道路碑』",
+   "lat": 36.3459593,
+   "lng": 138.428846,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約2.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11034/"
   },
   {
    "name": "『摂政宮殿下行啓記念碑』",
@@ -92596,6 +94934,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07714/"
+  },
+  {
+   "name": "『敬神崇祖 報恩感謝』",
+   "lat": 35.9988636,
+   "lng": 138.1190497,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約3.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11004/"
+  },
+  {
+   "name": "『敬神崇祖』",
+   "lat": 35.9924157,
+   "lng": 138.1346212,
+   "address": "長野県茅野市宮川２５４５",
+   "access": "茅野駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10825/"
   },
   {
    "name": "『敬神生活の綱領』",
@@ -93501,6 +95873,26 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00177_1.jpg",
    "url": "https://www.memorial-object.jp/00177/"
+  },
+  {
+   "name": "『新幹線佐久平駅開業記念碑』",
+   "lat": 36.2766563,
+   "lng": 138.4637877,
+   "address": "長野県佐久市佐久平駅南",
+   "access": "佐久平駅から南へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "佐久市",
+    "小海線",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10926/"
   },
   {
    "name": "『新徳丸メモリアル』",
@@ -97442,6 +99834,24 @@
    "url": "https://www.memorial-object.jp/04099/"
   },
   {
+   "name": "『旧御射山遺跡』",
+   "lat": 36.1132023,
+   "lng": 138.1725154,
+   "address": "長野県諏訪市大字上諏訪",
+   "access": "上諏訪駅から約8.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11005/"
+  },
+  {
    "name": "『旧御神木奉安殿』",
    "lat": 35.427836,
    "lng": 138.84846,
@@ -98244,6 +100654,28 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08434/"
+  },
+  {
+   "name": "『旧開智学校跡』",
+   "lat": 36.2336933,
+   "lng": 137.967592,
+   "address": "長野県松本市中央２丁目",
+   "access": "松本駅から北東へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "歴史",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10878/"
   },
   {
    "name": "『旧陣屋跡』",
@@ -99059,6 +101491,23 @@
    "url": "https://www.memorial-object.jp/10349/"
   },
   {
+   "name": "『明治天皇御小休所碑』",
+   "lat": 36.0346352,
+   "lng": 137.8805155,
+   "address": "長野県塩尻市大字贄川",
+   "access": "日出塩駅から約2.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11073/"
+  },
+  {
    "name": "『明治天皇御屋立所』",
    "lat": 35.8404103,
    "lng": 139.377872,
@@ -99094,6 +101543,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10294/"
+  },
+  {
+   "name": "『明治天皇御膳水碑』",
+   "lat": 36.0930735,
+   "lng": 138.0267493,
+   "address": "長野県塩尻市大字旧塩尻",
+   "access": "みどり湖駅から約4.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11074/"
   },
   {
    "name": "『明治天皇御臨幸記念』",
@@ -99862,6 +102328,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06015/"
+  },
+  {
+   "name": "『明覚霊神』",
+   "lat": 35.9518901,
+   "lng": 137.7974957,
+   "address": "長野県塩尻市大字奈良井",
+   "access": "奈良井駅から約2.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11075/"
   },
   {
    "name": "『昔の今井小があったところ』",
@@ -100762,6 +103245,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09718/"
+  },
+  {
+   "name": "『時間の箱』",
+   "lat": 36.2552839,
+   "lng": 138.4835078,
+   "address": "長野県佐久市猿久保",
+   "access": "北中込駅から東へ約620m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "佐久市",
+    "小海線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10927/"
   },
   {
    "name": "『時雨桜の碑』",
@@ -102345,6 +104846,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06575/"
+  },
+  {
+   "name": "『本丸跡』",
+   "lat": 36.3266367,
+   "lng": 138.4177559,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約360m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10902/"
   },
   {
    "name": "『本丸跡』",
@@ -106363,6 +108885,59 @@
    "url": "https://www.memorial-object.jp/07316/"
   },
   {
+   "name": "『東宮駐駕之處』",
+   "lat": 36.3274325,
+   "lng": 138.4191915,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10903/"
+  },
+  {
+   "name": "『東山道清水駅跡』",
+   "lat": 36.337674,
+   "lng": 138.4108473,
+   "address": "長野県小諸市大字諸",
+   "access": "小諸駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県",
+    "駅の歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11035/"
+  },
+  {
+   "name": "『東山霊園』",
+   "lat": 36.0875835,
+   "lng": 138.0205927,
+   "address": "長野県塩尻市大字旧塩尻",
+   "access": "みどり湖駅から約3.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11076/"
+  },
+  {
    "name": "『東戸塚開発記念碑』",
    "lat": 35.4301121,
    "lng": 139.5563831,
@@ -106987,6 +109562,25 @@
    "url": "https://www.memorial-object.jp/02006/"
   },
   {
+   "name": "『松尾芭蕉句碑』",
+   "lat": 36.3407683,
+   "lng": 138.5473015,
+   "address": "長野県北佐久郡軽井沢町大字追分１１５５",
+   "access": "信濃追分駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "句碑",
+    "歌碑",
+    "碑文",
+    "軽井沢町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10867/"
+  },
+  {
    "name": "『松尾芭蕉翁像』",
    "lat": 35.8366842,
    "lng": 139.8068702,
@@ -107135,6 +109729,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08577/"
+  },
+  {
+   "name": "『松本医学専門学校開校時の学者並に寄宿舎提供の町』",
+   "lat": 36.2362386,
+   "lng": 137.9750875,
+   "address": "長野県松本市城東１丁目",
+   "access": "松本駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10964/"
   },
   {
    "name": "『松本商工会議所発祥の地』",
@@ -107293,6 +109904,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08020/"
+  },
+  {
+   "name": "『松本高等学校跡』",
+   "lat": 36.2313599,
+   "lng": 137.9839153,
+   "address": "長野県松本市県３丁目",
+   "access": "松本駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "松本市",
+    "歴史",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10965/"
+  },
+  {
+   "name": "『松林寺の六地蔵』",
+   "lat": 36.1237086,
+   "lng": 137.9699111,
+   "address": "長野県塩尻市大字片丘１０４８５",
+   "access": "塩尻駅から約2.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "塩尻市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10835/"
   },
   {
    "name": "『松澤重太郎先生碑』",
@@ -107855,6 +110500,59 @@
    "url": "https://www.memorial-object.jp/01187/"
   },
   {
+   "name": "『柏木の石碑群』",
+   "lat": 35.6644704,
+   "lng": 137.9098209,
+   "address": "長野県上伊那郡飯島町七久保２７５１",
+   "access": "七久保駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "長野県",
+    "飯島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10872/"
+  },
+  {
+   "name": "『柏木の馬頭観音』",
+   "lat": 35.6664858,
+   "lng": 137.9146775,
+   "address": "長野県上伊那郡飯島町七久保２５８９",
+   "access": "七久保駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "長野県",
+    "飯島町",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10873/"
+  },
+  {
+   "name": "『柏木小右衛門生誕之地の碑』",
+   "lat": 36.3130637,
+   "lng": 138.4459771,
+   "address": "長野県小諸市大字柏木",
+   "access": "乙女駅から北東へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10904/"
+  },
+  {
    "name": "『柏村警部殉職之地』",
    "lat": 35.7874493,
    "lng": 140.3959874,
@@ -108107,6 +110805,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05743/"
+  },
+  {
+   "name": "『柿沢の双体道祖神』",
+   "lat": 36.0986115,
+   "lng": 137.9891428,
+   "address": "長野県塩尻市大字柿沢５３４",
+   "access": "みどり湖駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10836/"
+  },
+  {
+   "name": "『柿沢一里塚跡』",
+   "lat": 36.1014861,
+   "lng": 137.9804128,
+   "address": "長野県塩尻市大字塩尻町８２",
+   "access": "みどり湖駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "塩尻市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10837/"
   },
   {
    "name": "『栃山毅翁彰徳碑』",
@@ -109684,6 +112418,24 @@
    "url": "https://www.memorial-object.jp/05889/"
   },
   {
+   "name": "『森羅万象歌碑』",
+   "lat": 36.33682,
+   "lng": 138.5387892,
+   "address": "長野県北佐久郡軽井沢町大字追分５５８",
+   "access": "信濃追分駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歌碑",
+    "碑文",
+    "軽井沢町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10868/"
+  },
+  {
    "name": "『森鴎外総長室跡』",
    "lat": 35.7193332,
    "lng": 139.7756088,
@@ -109905,6 +112657,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09773/"
+  },
+  {
+   "name": "『椰子の実』",
+   "lat": 36.327339,
+   "lng": 138.4178494,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約350m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10905/"
   },
   {
    "name": "『椿山荘の碑』",
@@ -110799,6 +113571,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07427/"
+  },
+  {
+   "name": "『橋場の石像物』",
+   "lat": 35.9906118,
+   "lng": 138.1413075,
+   "address": "長野県茅野市宮川",
+   "access": "茅野駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11062/"
   },
   {
    "name": "『橋場橋』",
@@ -112688,6 +115477,24 @@
    "url": "https://www.memorial-object.jp/10217/"
   },
   {
+   "name": "『母と子』",
+   "lat": 36.2554431,
+   "lng": 138.4850014,
+   "address": "長野県佐久市猿久保",
+   "access": "北中込駅から東へ約750m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "佐久市",
+    "小海線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10928/"
+  },
+  {
    "name": "『母なる丹波』",
    "lat": 35.0559566,
    "lng": 135.1780292,
@@ -114143,6 +116950,27 @@
    "url": "https://www.memorial-object.jp/09966/"
   },
   {
+   "name": "『水櫓跡』",
+   "lat": 36.3272358,
+   "lng": 138.4197273,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10906/"
+  },
+  {
    "name": "『水海道遊泳会発祥之地』",
    "lat": 36.0232352,
    "lng": 139.9863477,
@@ -114371,6 +117199,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09991/"
+  },
+  {
+   "name": "『水神様』",
+   "lat": 36.3581673,
+   "lng": 138.4316482,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約3.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11036/"
   },
   {
    "name": "『水神様』",
@@ -115430,6 +118274,27 @@
    "url": "https://www.memorial-object.jp/08117/"
   },
   {
+   "name": "『江戸時代の旧町名 土手小路』",
+   "lat": 36.2350336,
+   "lng": 137.9690149,
+   "address": "長野県松本市大手２丁目",
+   "access": "松本駅から北東へ約630m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "大糸線",
+    "松本市",
+    "松本電鉄上高地線",
+    "碑文",
+    "篠ノ井線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10879/"
+  },
+  {
    "name": "『江戸時代の旧町名 縄手』",
    "lat": 36.2345003,
    "lng": 137.9705304,
@@ -115449,6 +118314,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10407/"
+  },
+  {
+   "name": "『江戸時代末の旧町名下横田町』",
+   "lat": 36.2362375,
+   "lng": 137.975117,
+   "address": "長野県松本市城東１丁目",
+   "access": "松本駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10966/"
   },
   {
    "name": "『江戸時代末の旧町名中ノ丁』",
@@ -115485,6 +118367,23 @@
    "url": "https://www.memorial-object.jp/10743/"
   },
   {
+   "name": "『江戸時代末の旧町名安原町』",
+   "lat": 36.2439768,
+   "lng": 137.9737477,
+   "address": "長野県松本市北深志２丁目",
+   "access": "北松本駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10967/"
+  },
+  {
    "name": "『江戸時代末の旧町名本立寺小路』",
    "lat": 36.2341571,
    "lng": 137.9736943,
@@ -115517,6 +118416,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10745/"
+  },
+  {
+   "name": "『江戸時代末の旧町名正行寺小路』",
+   "lat": 36.2362808,
+   "lng": 137.9746838,
+   "address": "長野県松本市城東１丁目",
+   "access": "松本駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10968/"
+  },
+  {
+   "name": "『江戸時代末の旧町名餌差町』",
+   "lat": 36.2359103,
+   "lng": 137.977537,
+   "address": "長野県松本市大手５丁目",
+   "access": "松本駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10969/"
   },
   {
    "name": "『江戸水道の石桝と木槌』",
@@ -116642,6 +119575,23 @@
    "url": "https://www.memorial-object.jp/06585/"
   },
   {
+   "name": "『法華寺』",
+   "lat": 35.9975768,
+   "lng": 138.1200501,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約2.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11006/"
+  },
+  {
    "name": "『法華山 一乗寺』",
    "lat": 34.8579727,
    "lng": 134.8190458,
@@ -116851,6 +119801,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01196/"
+  },
+  {
+   "name": "『波除鳥居』",
+   "lat": 35.9990307,
+   "lng": 138.1184896,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約3.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "動物",
+    "諏訪市",
+    "長野県",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11007/"
   },
   {
    "name": "『泥付地蔵尊』",
@@ -118148,6 +121116,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10150/"
+  },
+  {
+   "name": "『浅間山登山標柱（猫原）』",
+   "lat": 36.3336224,
+   "lng": 138.4167343,
+   "address": "長野県小諸市市町４丁目",
+   "access": "小諸駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11037/"
   },
   {
    "name": "『浅間山登山標柱（赤坂南町）』",
@@ -121245,6 +124229,24 @@
    "url": "https://www.memorial-object.jp/01805/"
   },
   {
+   "name": "『温泉モニュメント』",
+   "lat": 36.0723269,
+   "lng": 138.0849601,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10940/"
+  },
+  {
    "name": "『温泉小学校』",
    "lat": 35.5569257,
    "lng": 134.4866963,
@@ -122829,6 +125831,23 @@
   },
   {
    "name": "『灯籠』",
+   "lat": 36.000091,
+   "lng": 138.1197856,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11008/"
+  },
+  {
+   "name": "『灯籠』",
    "lat": 36.0001884,
    "lng": 138.122589,
    "address": "長野県諏訪市大字中洲１５７０",
@@ -124100,6 +127119,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04366/"
+  },
+  {
+   "name": "『牛馬守護神』",
+   "lat": 36.0979184,
+   "lng": 138.0058441,
+   "address": "長野県塩尻市大字柿沢７８６",
+   "access": "みどり湖駅から約2.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10838/"
   },
   {
    "name": "『牡丹』",
@@ -126756,6 +129792,24 @@
    "url": "https://www.memorial-object.jp/07433/"
   },
   {
+   "name": "『甘利顕諄顕彰の筆塚』",
+   "lat": 36.3289086,
+   "lng": 138.4784745,
+   "address": "長野県小諸市大字塩野",
+   "access": "御代田駅から約2.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "筆塚",
+    "長野県",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11038/"
+  },
+  {
    "name": "『甘藍の碑』",
    "lat": 35.7356062,
    "lng": 139.6002293,
@@ -127062,6 +130116,22 @@
    "url": "https://www.memorial-object.jp/03730/"
   },
   {
+   "name": "『田中の石造仁王像』",
+   "lat": 36.3560329,
+   "lng": 138.3338381,
+   "address": "長野県東御市田中１２０",
+   "access": "滋野駅から約3.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "東御市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10863/"
+  },
+  {
    "name": "『田中支隊忠魂碑』",
    "lat": 35.6953649,
    "lng": 139.7473014,
@@ -127116,6 +130186,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06190/"
+  },
+  {
+   "name": "『田切の石造群（三州街道）』",
+   "lat": 35.6950455,
+   "lng": 137.9345421,
+   "address": "長野県上伊那郡飯島町田切",
+   "access": "田切駅から東へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東海",
+    "長野県",
+    "飯島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10947/"
   },
   {
    "name": "『田切駅舎跡記念碑』",
@@ -127173,6 +130260,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09155/"
+  },
+  {
+   "name": "『田口村道路元標』",
+   "lat": 36.19701,
+   "lng": 138.5026015,
+   "address": "長野県佐久市田口",
+   "access": "龍岡城駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "佐久市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10856/"
   },
   {
    "name": "『田崎慎治先生』",
@@ -127252,6 +130356,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04231/"
+  },
+  {
+   "name": "『田畑搬夫組合拾周年記念馬頭観音（三州街道）』",
+   "lat": 35.8642602,
+   "lng": 137.9736312,
+   "address": "長野県上伊那郡南箕輪村",
+   "access": "田畑駅から北西へ約540m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南箕輪村",
+    "長野県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10950/"
   },
   {
    "name": "『田穂大池の地蔵』",
@@ -127470,6 +130591,23 @@
   },
   {
    "name": "『甲子』",
+   "lat": 35.9388754,
+   "lng": 137.9839521,
+   "address": "長野県上伊那郡箕輪町大字中箕輪",
+   "access": "沢駅から北西へ約340m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "箕輪町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10945/"
+  },
+  {
+   "name": "『甲子』",
    "lat": 35.9363005,
    "lng": 137.9816154,
    "address": "長野県上伊那郡箕輪町大字中箕輪",
@@ -127606,6 +130744,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00590/"
+  },
+  {
+   "name": "『甲州道中 中山道合流の地』",
+   "lat": 36.0758777,
+   "lng": 138.0901784,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北東へ約640m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10941/"
   },
   {
    "name": "『甲州道中五十一里塚』",
@@ -127850,6 +131007,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04557/"
+  },
+  {
+   "name": "『男爵 長與又郎先生手植』",
+   "lat": 36.4040357,
+   "lng": 138.2458645,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上田市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10990/"
   },
   {
    "name": "『町制施行記念碑』",
@@ -128295,6 +131469,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07779/"
+  },
+  {
+   "name": "『番所跡』",
+   "lat": 36.3273547,
+   "lng": 138.4192353,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10907/"
   },
   {
    "name": "『當所干鰯屋址』",
@@ -129388,6 +132583,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07338/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.3123449,
+   "lng": 134.7711253,
+   "address": "兵庫県南あわじ市榎列下幡多４１５",
+   "access": "鳴門駅から直線で約21.0km（淡路島にあり、島内に鉄道はありません。ポートピア洲本・灘ターミナルセンター・岩屋港への船などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "兵庫県",
+    "南あわじ市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/07321/"
   },
   {
    "name": "『百度石』",
@@ -131444,6 +134656,40 @@
    "url": "https://www.memorial-object.jp/06267/"
   },
   {
+   "name": "『県営圃場整備事業竣工記念碑　菱平に甦る大地』",
+   "lat": 36.3488011,
+   "lng": 138.4236418,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約2.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11040/"
+  },
+  {
+   "name": "『県営圃場整備事業竣工記念碑　菱平に甦る大地』",
+   "lat": 36.3477839,
+   "lng": 138.4254209,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約2.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11039/"
+  },
+  {
    "name": "『県営圃場整備事業記念碑』",
    "lat": 33.3693218,
    "lng": 132.6896675,
@@ -131512,6 +134758,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06639/"
+  },
+  {
+   "name": "『眞田神社』",
+   "lat": 36.4032067,
+   "lng": 138.2447708,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から北西へ約780m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "上田市",
+    "上田電鉄別所線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10882/"
   },
   {
    "name": "『真友乃碑』",
@@ -132193,6 +135459,38 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03348/"
+  },
+  {
+   "name": "『石仏』",
+   "lat": 36.3491397,
+   "lng": 138.4024843,
+   "address": "長野県小諸市大字西原",
+   "access": "小諸駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11041/"
+  },
+  {
+   "name": "『石仏』",
+   "lat": 36.0155856,
+   "lng": 138.1320477,
+   "address": "長野県諏訪市大字四賀",
+   "access": "茅野駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11009/"
   },
   {
    "name": "『石仏』",
@@ -132943,6 +136241,24 @@
   },
   {
    "name": "『石橋供養塔』",
+   "lat": 36.2889206,
+   "lng": 138.4287187,
+   "address": "長野県小諸市大字耳取",
+   "access": "美里駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "供養塔",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11042/"
+  },
+  {
+   "name": "『石橋供養塔』",
    "lat": 36.2891947,
    "lng": 138.431871,
    "address": "長野県小諸市大字耳取８３４",
@@ -133451,6 +136767,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07293/"
+  },
+  {
+   "name": "『石碑群』",
+   "lat": 35.9389277,
+   "lng": 137.9839699,
+   "address": "長野県上伊那郡箕輪町大字中箕輪",
+   "access": "沢駅から北西へ約340m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "箕輪町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10946/"
   },
   {
    "name": "『石神井城址』",
@@ -134041,6 +137374,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02803/"
+  },
+  {
+   "name": "『碓氷峠　万葉集の歌』",
+   "lat": 36.3676166,
+   "lng": 138.6564416,
+   "address": "長野県北佐久郡軽井沢町大字峠町２",
+   "access": "軽井沢駅から約3.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "軽井沢町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10869/"
   },
   {
    "name": "『碧翔 一色邦彦』",
@@ -134759,6 +138109,23 @@
    "url": "https://www.memorial-object.jp/01815/"
   },
   {
+   "name": "『祝言道祖神』",
+   "lat": 36.2693548,
+   "lng": 138.3779857,
+   "address": "長野県佐久市布施１４０",
+   "access": "中佐都駅から約6.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "佐久市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10857/"
+  },
+  {
    "name": "『神』",
    "lat": 35.6650184,
    "lng": 139.7408679,
@@ -135116,6 +138483,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06997/"
+  },
+  {
+   "name": "『神恩奉謝』",
+   "lat": 35.9984339,
+   "lng": 138.119971,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約2.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11010/"
   },
   {
    "name": "『神戸、シアトル姉妹都市提携記念』",
@@ -135997,6 +139381,22 @@
    "url": "https://www.memorial-object.jp/00072_sakeshima3/"
   },
   {
+   "name": "『神送りの一本松』",
+   "lat": 36.0254011,
+   "lng": 138.0760119,
+   "address": "長野県諏訪市大字豊田",
+   "access": "上諏訪駅から約4.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11011/"
+  },
+  {
    "name": "『神野村道路元標』",
    "lat": 35.626908,
    "lng": 134.924819,
@@ -136863,6 +140263,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05900/"
+  },
+  {
+   "name": "『秋宮恵比寿社』",
+   "lat": 36.0745737,
+   "lng": 138.0901576,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北東へ約550m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10942/"
   },
   {
    "name": "『秋山自雲神霊位』",
@@ -138053,6 +141472,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03115/"
+  },
+  {
+   "name": "『立女』",
+   "lat": 36.2559622,
+   "lng": 138.4862746,
+   "address": "長野県佐久市猿久保５０",
+   "access": "北中込駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "佐久市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10858/"
   },
   {
    "name": "『立岩川洪水碑』",
@@ -143716,6 +147151,24 @@
    "url": "https://www.memorial-object.jp/10341/"
   },
   {
+   "name": "『笹賀開田記念之碑』",
+   "lat": 36.1764903,
+   "lng": 137.944773,
+   "address": "長野県松本市大字笹賀",
+   "access": "村井駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10970/"
+  },
+  {
    "name": "『筆塚』",
    "lat": 36.0174164,
    "lng": 139.6567132,
@@ -143907,6 +147360,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04415/"
+  },
+  {
+   "name": "『筑摩地村道路元標』",
+   "lat": 36.0589275,
+   "lng": 137.9704888,
+   "address": "長野県塩尻市大字北小野",
+   "access": "小野駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11077/"
   },
   {
    "name": "『筑波山』",
@@ -144175,6 +147645,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01328/"
+  },
+  {
+   "name": "『箱清水観世音』",
+   "lat": 36.1841544,
+   "lng": 137.9721688,
+   "address": "長野県松本市寿中１丁目",
+   "access": "平田駅から約1.2km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10971/"
   },
   {
    "name": "『築堤記念碑』",
@@ -144889,6 +148376,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00548/"
+  },
+  {
+   "name": "『紅葉ヶ丘』",
+   "lat": 36.3272412,
+   "lng": 138.4181897,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約320m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10908/"
   },
   {
    "name": "『納屋川岸跡』",
@@ -145904,6 +149411,41 @@
    "url": "https://www.memorial-object.jp/01648/"
   },
   {
+   "name": "『縁結び道祖神』",
+   "lat": 36.1954474,
+   "lng": 138.3351694,
+   "address": "長野県佐久市春日２２５３",
+   "access": "滑津駅から約13.4km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "佐久市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10859/"
+  },
+  {
+   "name": "『縄文のビーナス』",
+   "lat": 35.9944096,
+   "lng": 138.1527128,
+   "address": "長野県茅野市仲町",
+   "access": "茅野駅から東へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10918/"
+  },
+  {
    "name": "『縛られ地蔵尊』",
    "lat": 35.7796031,
    "lng": 139.871242,
@@ -146081,6 +149623,24 @@
    "url": "https://www.memorial-object.jp/07815/"
   },
   {
+   "name": "『繪堂の道標』",
+   "lat": 36.1742179,
+   "lng": 137.9715825,
+   "address": "長野県松本市大字寿小赤",
+   "access": "村井駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "道標",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10972/"
+  },
+  {
    "name": "『纏』",
    "lat": 35.7329083,
    "lng": 139.813577,
@@ -146167,6 +149727,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03654/"
+  },
+  {
+   "name": "『美しの塔』",
+   "lat": 36.2241776,
+   "lng": 138.1243418,
+   "address": "長野県上田市武石上本入",
+   "access": "南松本駅から約14.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10991/"
   },
   {
    "name": "『美ヶ原登山口』",
@@ -147771,6 +151347,28 @@
    "url": "https://www.memorial-object.jp/01928/"
   },
   {
+   "name": "『臼田亜浪句碑』",
+   "lat": 36.3258328,
+   "lng": 138.4172493,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約420m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "句碑",
+    "小海線",
+    "小諸市",
+    "歌碑",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10909/"
+  },
+  {
    "name": "『興禅寺旧表大門』",
    "lat": 35.5554459,
    "lng": 139.6220242,
@@ -149185,6 +152783,27 @@
   },
   {
    "name": "『若山牧水歌碑』",
+   "lat": 36.3274022,
+   "lng": 138.4193764,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歌碑",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10910/"
+  },
+  {
+   "name": "『若山牧水歌碑』",
    "lat": 35.698918299999995,
    "lng": 139.4138166,
    "address": "東京都立川市曙町２丁目４",
@@ -149889,6 +153508,24 @@
    "url": "https://www.memorial-object.jp/05662/"
   },
   {
+   "name": "『荒堰改修工事竣工記念碑』",
+   "lat": 36.3580408,
+   "lng": 138.4291446,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約3.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11043/"
+  },
+  {
    "name": "『荒川放水路完成記念碑』",
    "lat": 35.7856967,
    "lng": 139.729981,
@@ -150501,6 +154138,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09303/"
+  },
+  {
+   "name": "『菱野区下村道祖神』",
+   "lat": 36.3504447,
+   "lng": 138.4317423,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約2.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11044/"
   },
   {
    "name": "『萌』",
@@ -151802,6 +155456,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10391/"
+  },
+  {
+   "name": "『藤村碑』",
+   "lat": 36.3273061,
+   "lng": 138.4165419,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約460m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10911/"
   },
   {
    "name": "『藤沢勘兵衛翁』",
@@ -153129,6 +156803,24 @@
    "url": "https://www.memorial-object.jp/09536/"
   },
   {
+   "name": "『西国四国秩父回礼供養塔』",
+   "lat": 36.3554079,
+   "lng": 138.4238745,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約3.2km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "供養塔",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11045/"
+  },
+  {
    "name": "『西国浜街道』",
    "lat": 34.7082821,
    "lng": 135.242137,
@@ -154425,6 +158117,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02775/"
+  },
+  {
+   "name": "『西長倉村道路元標』",
+   "lat": 36.3416805,
+   "lng": 138.563089,
+   "address": "長野県北佐久郡軽井沢町大字長倉",
+   "access": "信濃追分駅から北東へ約750m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "しなの鉄道線",
+    "碑文",
+    "軽井沢町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10933/"
   },
   {
    "name": "『要石建立由来之碑』",
@@ -158323,6 +162033,24 @@
    "url": "https://www.memorial-object.jp/10783/"
   },
   {
+   "name": "『諏訪大社 上社本宮 四之鳥居』",
+   "lat": 35.9993049,
+   "lng": 138.1215447,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約2.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "動物",
+    "諏訪市",
+    "長野県",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11012/"
+  },
+  {
    "name": "『諏訪大社 上社本宮 大鳥居 東参道（三之鳥居）』",
    "lat": 35.9968367,
    "lng": 138.1224588,
@@ -158339,6 +162067,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10784/"
+  },
+  {
+   "name": "『諏訪大社』",
+   "lat": 36.0749661,
+   "lng": 138.0899718,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北東へ約560m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10943/"
+  },
+  {
+   "name": "『諏訪大社本宮』",
+   "lat": 35.9987963,
+   "lng": 138.1192186,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約3.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11013/"
+  },
+  {
+   "name": "『諏訪大社本宮大鳥居』",
+   "lat": 35.9987738,
+   "lng": 138.1191236,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約3.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "動物",
+    "諏訪市",
+    "長野県",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11014/"
   },
   {
    "name": "『諏訪山橋』",
@@ -158359,6 +162141,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03225/"
+  },
+  {
+   "name": "『諏訪氏安国寺御廟所』",
+   "lat": 35.9891813,
+   "lng": 138.1386435,
+   "address": "長野県茅野市宮川２７６７",
+   "access": "茅野駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10826/"
   },
   {
    "name": "『諏訪神社』",
@@ -159203,6 +163002,27 @@
    "url": "https://www.memorial-object.jp/00504/"
   },
   {
+   "name": "『貞明皇后行啓記念碑』",
+   "lat": 36.3274434,
+   "lng": 138.4192723,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10912/"
+  },
+  {
    "name": "『負債整理記念碑』",
    "lat": 33.3704316,
    "lng": 132.685324,
@@ -159552,6 +163372,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06909/"
+  },
+  {
+   "name": "『赤地蔵』",
+   "lat": 36.3316139,
+   "lng": 138.4599788,
+   "address": "長野県小諸市大字八満",
+   "access": "平原駅から約2.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11046/"
   },
   {
    "name": "『赤坂供養塔』",
@@ -161502,6 +165339,45 @@
    "url": "https://www.memorial-object.jp/03659/"
   },
   {
+   "name": "『追分節の源流　小室節発祥の地』",
+   "lat": 36.3161175,
+   "lng": 138.436953,
+   "address": "長野県小諸市御幸町２丁目",
+   "access": "東小諸駅から東へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "発祥の地",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10913/"
+  },
+  {
+   "name": "『追分節発祥の地碑』",
+   "lat": 36.3410494,
+   "lng": 138.5474967,
+   "address": "長野県北佐久郡軽井沢町大字追分１１５５",
+   "access": "信濃追分駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "軽井沢町",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10870/"
+  },
+  {
    "name": "『追悼 小唄作詞家 小唄作曲家』",
    "lat": 35.702447,
    "lng": 139.768175,
@@ -162110,6 +165986,24 @@
   },
   {
    "name": "『道標』",
+   "lat": 36.1683307,
+   "lng": 137.9721488,
+   "address": "長野県松本市大字寿小赤",
+   "access": "村井駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "道標",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10973/"
+  },
+  {
+   "name": "『道標』",
    "lat": 35.8880887,
    "lng": 140.5019433,
    "address": "千葉県香取市佐原イ１９６８",
@@ -162376,6 +166270,94 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00920/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 36.3397558,
+   "lng": 138.4177794,
+   "address": "長野県小諸市大字諸",
+   "access": "小諸駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11047/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 35.864426,
+   "lng": 137.9732594,
+   "address": "長野県上伊那郡南箕輪村",
+   "access": "田畑駅から北西へ約580m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南箕輪村",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10951/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 36.0990437,
+   "lng": 137.9871122,
+   "address": "長野県塩尻市大字柿沢",
+   "access": "みどり湖駅から北東へ約710m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10923/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 36.1119123,
+   "lng": 137.9608801,
+   "address": "長野県塩尻市大門五番町１４",
+   "access": "塩尻駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10840/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 36.123973,
+   "lng": 137.9696666,
+   "address": "長野県塩尻市大字片丘１０４８５",
+   "access": "塩尻駅から約2.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "道祖神",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10839/"
   },
   {
    "name": "『道祖神』",
@@ -163632,6 +167614,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02180/"
+  },
+  {
+   "name": "『遺徳碑』",
+   "lat": 36.3274903,
+   "lng": 138.4204703,
+   "address": "長野県小諸市古城２丁目",
+   "access": "小諸駅から北西へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10914/"
   },
   {
    "name": "『遺跡竣工記念』",
@@ -165281,6 +169283,22 @@
    "url": "https://www.memorial-object.jp/06729/"
   },
   {
+   "name": "『金剛山』",
+   "lat": 36.3293262,
+   "lng": 138.4790079,
+   "address": "長野県小諸市大字塩野",
+   "access": "御代田駅から約2.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11048/"
+  },
+  {
    "name": "『金剛蔵菩薩』",
    "lat": 34.9373789,
    "lng": 134.8290814,
@@ -165921,6 +169939,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01504/"
+  },
+  {
+   "name": "『鉄道給水源跡』",
+   "lat": 36.2313318,
+   "lng": 137.9793106,
+   "address": "長野県松本市中央４丁目",
+   "access": "松本駅から約1.3km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県",
+    "駅の歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10974/"
   },
   {
    "name": "『鉄道総研引込線跡』",
@@ -166699,6 +170735,23 @@
   },
   {
    "name": "『鎮魂』",
+   "lat": 36.153588,
+   "lng": 137.7499053,
+   "address": "長野県松本市安曇",
+   "access": "新島々駅から約7.6km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10975/"
+  },
+  {
+   "name": "『鎮魂』",
    "lat": 34.4598921,
    "lng": 134.8534766,
    "address": "兵庫県淡路市多賀",
@@ -167420,6 +171473,23 @@
    "url": "https://www.memorial-object.jp/00958/"
   },
   {
+   "name": "『長野県消防防災航空隊殉職者慰霊碑』",
+   "lat": 36.1664039,
+   "lng": 137.9281304,
+   "address": "長野県松本市大字空港東",
+   "access": "村井駅から約2.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10976/"
+  },
+  {
    "name": "『長門丸跡』",
    "lat": 33.2207587,
    "lng": 132.5634948,
@@ -167628,6 +171698,23 @@
    "url": "https://www.memorial-object.jp/08825/"
   },
   {
+   "name": "『開拓之碑』",
+   "lat": 36.3600926,
+   "lng": 138.4440275,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約4.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11049/"
+  },
+  {
    "name": "『開拓記念碑』",
    "lat": 35.6050071,
    "lng": 140.5226168,
@@ -167701,6 +171788,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04236/"
+  },
+  {
+   "name": "『開湯記念』",
+   "lat": 36.1222406,
+   "lng": 137.6267899,
+   "address": "長野県松本市安曇",
+   "access": "新島々駅から約19.0km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10977/"
   },
   {
    "name": "『開設碑』",
@@ -167792,6 +171896,24 @@
   },
   {
    "name": "『開道記念碑』",
+   "lat": 36.2255624,
+   "lng": 137.9761469,
+   "address": "長野県松本市筑摩１丁目",
+   "access": "西松本駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10978/"
+  },
+  {
+   "name": "『開道記念碑』",
    "lat": 36.2310905,
    "lng": 137.9436158,
    "address": "長野県松本市大字島立１３９７",
@@ -167878,6 +172000,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05966/"
+  },
+  {
+   "name": "『関の地蔵尊』",
+   "lat": 35.6969854,
+   "lng": 137.9332621,
+   "address": "長野県上伊那郡飯島町田切",
+   "access": "田切駅から北へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東海",
+    "地蔵",
+    "長野県",
+    "飯島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10948/"
   },
   {
    "name": "『関係Ⅲ-ふたつの宇宙』",
@@ -170336,6 +174476,24 @@
    "url": "https://www.memorial-object.jp/09126/"
   },
   {
+   "name": "『雨のつきやま』",
+   "lat": 36.2551143,
+   "lng": 138.4834856,
+   "address": "長野県佐久市猿久保",
+   "access": "北中込駅から東へ約620m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "佐久市",
+    "小海線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10929/"
+  },
+  {
    "name": "『雨の三叉路(分水界)』",
    "lat": 35.7666798,
    "lng": 140.0029139,
@@ -170613,6 +174771,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01850/"
+  },
+  {
+   "name": "『雷電像』",
+   "lat": 35.9986132,
+   "lng": 138.1192589,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約3.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11015/"
   },
   {
    "name": "『雷電神社跡』",
@@ -171077,6 +175251,38 @@
    "url": "https://www.memorial-object.jp/04351/"
   },
   {
+   "name": "『霧鐘塔』",
+   "lat": 36.0950389,
+   "lng": 138.1633344,
+   "address": "長野県諏訪市大字上諏訪",
+   "access": "上諏訪駅から約6.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11016/"
+  },
+  {
+   "name": "『霧隠才蔵像』",
+   "lat": 36.40492,
+   "lng": 138.2529318,
+   "address": "長野県上田市中央４丁目",
+   "access": "上田駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10992/"
+  },
+  {
    "name": "『露国機械水雷』",
    "lat": 35.2615546,
    "lng": 139.7308629,
@@ -171203,6 +175409,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00414/"
+  },
+  {
+   "name": "『青年眞田幸村(信繁)公之像』",
+   "lat": 36.4032762,
+   "lng": 138.2440621,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から約0.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "上田市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10993/"
   },
   {
    "name": "『青春』",
@@ -174482,6 +178705,23 @@
   },
   {
    "name": "『頌徳碑』",
+   "lat": 35.9918135,
+   "lng": 138.1337428,
+   "address": "長野県茅野市宮川",
+   "access": "茅野駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11063/"
+  },
+  {
+   "name": "『頌徳碑』",
    "lat": 36.0328859,
    "lng": 139.6253937,
    "address": "埼玉県白岡市柴山",
@@ -175279,6 +179519,22 @@
    "url": "https://www.memorial-object.jp/04569/"
   },
   {
+   "name": "『風光る』",
+   "lat": 36.2568707,
+   "lng": 137.9830697,
+   "address": "長野県松本市大字水汲",
+   "access": "北松本駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松本市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10979/"
+  },
+  {
    "name": "『風土記の道』",
    "lat": 34.7650645,
    "lng": 134.857473,
@@ -175399,6 +179655,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08242/"
+  },
+  {
+   "name": "『風－奏でる』",
+   "lat": 36.2558516,
+   "lng": 138.4835964,
+   "address": "長野県佐久市猿久保",
+   "access": "北中込駅から東へ約630m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "佐久市",
+    "小海線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10930/"
   },
   {
    "name": "『飛天』",
@@ -175569,6 +179843,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06271/"
+  },
+  {
+   "name": "『飛躍』",
+   "lat": 35.9936891,
+   "lng": 138.1530553,
+   "address": "長野県茅野市ちの",
+   "access": "茅野駅から南東へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央線",
+    "茅野市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10919/"
   },
   {
    "name": "『飛鳥山の歴史』",
@@ -176325,6 +180617,24 @@
    "url": "https://www.memorial-object.jp/03707/"
   },
   {
+   "name": "『馬上天女』",
+   "lat": 36.2557422,
+   "lng": 138.4854624,
+   "address": "長野県佐久市猿久保",
+   "access": "北中込駅から東へ約800m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "佐久市",
+    "小海線",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10931/"
+  },
+  {
    "name": "『馬力神』",
    "lat": 36.5536418,
    "lng": 139.9337192,
@@ -176373,6 +180683,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08302/"
+  },
+  {
+   "name": "『馬場跡』",
+   "lat": 36.3264313,
+   "lng": 138.4172781,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約400m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "歴史",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10915/"
   },
   {
    "name": "『馬橋旧跡の石碑』",
@@ -176443,6 +180774,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09254/"
+  },
+  {
+   "name": "『馬頭人霊』",
+   "lat": 36.1840921,
+   "lng": 137.9721891,
+   "address": "長野県松本市寿中１丁目",
+   "access": "平田駅から約1.2km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "松本市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10980/"
   },
   {
    "name": "『馬頭坂』",
@@ -177702,6 +182050,128 @@
   },
   {
    "name": "『馬頭観音』",
+   "lat": 36.0930345,
+   "lng": 138.0270698,
+   "address": "長野県塩尻市大字旧塩尻",
+   "access": "みどり湖駅から約4.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "塩尻市",
+    "長野県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11078/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 36.3454402,
+   "lng": 138.4341788,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約2.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11051/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 36.353005,
+   "lng": 138.4325083,
+   "address": "長野県小諸市大字菱平",
+   "access": "小諸駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11050/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 36.089741,
+   "lng": 138.0319335,
+   "address": "長野県岡谷市",
+   "access": "岡谷駅から約3.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "岡谷市",
+    "碑文",
+    "長野県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10997/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 35.6520643,
+   "lng": 137.9025134,
+   "address": "長野県上伊那郡飯島町七久保８２",
+   "access": "高遠原駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "長野県",
+    "飯島町",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10874/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 36.0982678,
+   "lng": 137.9942524,
+   "address": "長野県塩尻市大字塩尻町１３３４",
+   "access": "みどり湖駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "塩尻市",
+    "碑文",
+    "長野県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10841/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 36.3537884,
+   "lng": 138.4304704,
+   "address": "長野県小諸市大字菱平１７９６",
+   "access": "小諸駅から約3.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "長野県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10821/"
+  },
+  {
+   "name": "『馬頭観音』",
    "lat": 36.3498531,
    "lng": 138.4087559,
    "address": "長野県小諸市大字滝原７７４",
@@ -178820,6 +183290,23 @@
    "url": "https://www.memorial-object.jp/02730/"
   },
   {
+   "name": "『馬頭観音群』",
+   "lat": 35.8664871,
+   "lng": 137.973181,
+   "address": "長野県上伊那郡南箕輪村",
+   "access": "田畑駅から北西へ約770m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南箕輪村",
+    "長野県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10952/"
+  },
+  {
    "name": "『馬頭観音菩薩』",
    "lat": 35.4975318,
    "lng": 139.5571821,
@@ -178953,6 +183440,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01668/"
+  },
+  {
+   "name": "『駒形社跡』",
+   "lat": 36.3239293,
+   "lng": 138.4708211,
+   "address": "長野県小諸市大字八満",
+   "access": "平原駅から約2.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小諸市",
+    "歴史",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11052/"
   },
   {
    "name": "『駒沢橋』",
@@ -179175,6 +183679,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02481/"
+  },
+  {
+   "name": "『高ボッチ山頂』",
+   "lat": 36.1321233,
+   "lng": 138.0403461,
+   "address": "長野県岡谷市",
+   "access": "みどり湖駅から約6.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "岡谷市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10998/"
   },
   {
    "name": "『高倉橋』",
@@ -179830,6 +184350,24 @@
    "url": "https://www.memorial-object.jp/10360/"
   },
   {
+   "name": "『高速道路開通記念碑』",
+   "lat": 36.3406135,
+   "lng": 138.4371896,
+   "address": "長野県小諸市乙",
+   "access": "小諸駅から約2.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小諸市",
+    "碑文",
+    "記念碑",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11053/"
+  },
+  {
    "name": "『高野山万燈会の願文の碑』",
    "lat": 35.5342312,
    "lng": 139.7300265,
@@ -179883,6 +184421,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09593/"
+  },
+  {
+   "name": "『高野町陣屋跡』",
+   "lat": 36.1616446,
+   "lng": 138.4811589,
+   "address": "長野県南佐久郡佐久穂町大字高野町",
+   "access": "海瀬駅から北西へ約790m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR東日本",
+    "佐久穂町",
+    "小海線",
+    "歴史",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10932/"
   },
   {
    "name": "『高雄龍虎塔』",
@@ -180120,6 +184677,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07179/"
+  },
+  {
+   "name": "『魁塚碑』",
+   "lat": 36.0742236,
+   "lng": 138.0828506,
+   "address": "長野県諏訪郡下諏訪町",
+   "access": "下諏訪駅から北西へ約300m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東日本",
+    "下諏訪町",
+    "中央線",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10944/"
   },
   {
    "name": "『魂』",
@@ -182705,6 +187281,26 @@
    "url": "https://www.memorial-object.jp/08705/"
   },
   {
+   "name": "『鶯石』",
+   "lat": 36.3271859,
+   "lng": 138.4189501,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約250m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10916/"
+  },
+  {
    "name": "『鶴ヶ丘橋』",
    "lat": 35.6546405,
    "lng": 139.6629176,
@@ -182927,6 +187523,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05693/"
+  },
+  {
+   "name": "『鷲峯山法華禪寺』",
+   "lat": 35.9977986,
+   "lng": 138.1201447,
+   "address": "長野県諏訪市大字中洲",
+   "access": "茅野駅から約2.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "諏訪市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11017/"
   },
   {
    "name": "『鷽』",
@@ -183212,6 +187825,23 @@
    "url": "https://www.memorial-object.jp/06484/"
   },
   {
+   "name": "『黒地蔵』",
+   "lat": 36.3316992,
+   "lng": 138.4576607,
+   "address": "長野県小諸市大字八満",
+   "access": "平原駅から約2.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "小諸市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11054/"
+  },
+  {
    "name": "『黒埜宿の道標（甲州街道）』",
    "lat": 35.6055051,
    "lng": 138.818624,
@@ -183381,6 +188011,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01861/"
+  },
+  {
+   "name": "『黒門橋』",
+   "lat": 36.3270462,
+   "lng": 138.4184234,
+   "address": "長野県小諸市丁",
+   "access": "小諸駅から西へ約290m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "しなの鉄道線",
+    "小海線",
+    "小諸市",
+    "碑文",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10917/"
   },
   {
    "name": "『黙仙寮跡』",
@@ -183818,6 +188468,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05521/"
+  },
+  {
+   "name": "『羽田武嗣郎先生之像』",
+   "lat": 36.4047109,
+   "lng": 138.243873,
+   "address": "長野県上田市二の丸",
+   "access": "上田駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "上田市",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10994/"
   },
   {
    "name": "『（「しほの山」の歌と千鳥）』",
