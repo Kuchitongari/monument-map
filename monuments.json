@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-06",
- "count": 11209,
+ "count": 11360,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -3453,6 +3453,22 @@
    "url": "https://www.memorial-object.jp/04601/"
   },
   {
+   "name": "『74式戦車』",
+   "lat": 40.5524686,
+   "lng": 141.4516501,
+   "address": "青森県八戸市大字市川町３４",
+   "access": "陸奥市川駅から約1.6km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11276/"
+  },
+  {
    "name": "『8-カテドラル』",
    "lat": 36.0023522,
    "lng": 139.3938405,
@@ -4324,6 +4340,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07251/"
+  },
+  {
+   "name": "『GReeeeNモニュメント』",
+   "lat": 37.3981602,
+   "lng": 140.3876913,
+   "address": "福島県郡山市駅前２丁目４",
+   "access": "郡山駅から西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11382/"
   },
   {
    "name": "『Giant Panda ジャイアントパンダ』",
@@ -5280,6 +5316,22 @@
    "url": "https://www.memorial-object.jp/00445/"
   },
   {
+   "name": "『OH-6』",
+   "lat": 40.5519662,
+   "lng": 141.4516407,
+   "address": "青森県八戸市大字市川町３４",
+   "access": "陸奥市川駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11277/"
+  },
+  {
    "name": "『OUS』",
    "lat": 34.070257,
    "lng": 132.978515,
@@ -5784,6 +5836,22 @@
    "url": "https://www.memorial-object.jp/02853/"
   },
   {
+   "name": "『TH-55J』",
+   "lat": 40.5519041,
+   "lng": 141.4516407,
+   "address": "青森県八戸市大字市川町３４",
+   "access": "陸奥市川駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11278/"
+  },
+  {
    "name": "『TMC』",
    "lat": 35.6365567,
    "lng": 139.6098874,
@@ -6006,6 +6074,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11213/"
+  },
+  {
+   "name": "『UH-1H』",
+   "lat": 40.551847,
+   "lng": 141.4516072,
+   "address": "青森県八戸市大字市川町３４",
+   "access": "陸奥市川駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11279/"
   },
   {
    "name": "『Ultraman gate』",
@@ -7119,6 +7203,28 @@
    "url": "https://www.memorial-object.jp/02074/"
   },
   {
+   "name": "『「高校三年生」歌碑』",
+   "lat": 37.3955556,
+   "lng": 140.3894229,
+   "address": "福島県郡山市谷島町",
+   "access": "郡山駅から南へ約330m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "歌碑",
+    "水郡線",
+    "碑文",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11395/"
+  },
+  {
    "name": "『「鶴見橋」界わいの情景』",
    "lat": 35.5149918,
    "lng": 139.6819333,
@@ -7761,6 +7867,22 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/03/00071_sakeshima2-5.png",
    "url": "https://www.memorial-object.jp/00071_sakeshima2/"
+  },
+  {
+   "name": "『えんぶり』",
+   "lat": 40.5023213,
+   "lng": 141.510703,
+   "address": "青森県八戸市南類家３丁目３",
+   "access": "小中野駅から約1.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11280/"
   },
   {
    "name": "『おいらは大将』",
@@ -9853,6 +9975,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08740/"
+  },
+  {
+   "name": "『ここに憩う人々のために』",
+   "lat": 40.8196047,
+   "lng": 140.7550533,
+   "address": "青森県青森市勝田２丁目",
+   "access": "筒井駅から約2.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11322/"
   },
   {
    "name": "『こころざしの馬』",
@@ -12926,6 +13064,22 @@
    "url": "https://www.memorial-object.jp/09532/"
   },
   {
+   "name": "『みちのくや 尼子の橋や 以和のうえ』",
+   "lat": 37.0526748,
+   "lng": 140.8818349,
+   "address": "福島県いわき市平",
+   "access": "いわき駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "いわき市",
+    "福島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11399/"
+  },
+  {
    "name": "『みどり』",
    "lat": 35.6802252,
    "lng": 139.4034683,
@@ -13682,6 +13836,22 @@
    "url": "https://www.memorial-object.jp/11226/"
   },
   {
+   "name": "『りんご道』",
+   "lat": 40.58954,
+   "lng": 140.442321,
+   "address": "青森県弘前市大字清水富田",
+   "access": "弘高下駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11340/"
+  },
+  {
    "name": "『りんりんちゃん』",
    "lat": 35.7463812,
    "lng": 139.7196659,
@@ -13762,6 +13932,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09934/"
+  },
+  {
+   "name": "『わだばゴッホになる』",
+   "lat": 40.820125,
+   "lng": 140.7555548,
+   "address": "青森県青森市勝田２丁目",
+   "access": "筒井駅から約2.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11323/"
   },
   {
    "name": "『わらじ石』",
@@ -15235,6 +15421,22 @@
    "url": "https://www.memorial-object.jp/00756/"
   },
   {
+   "name": "『カリヨンの塔』",
+   "lat": 40.8245434,
+   "lng": 140.7454233,
+   "address": "青森県青森市本町１丁目",
+   "access": "青森駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11324/"
+  },
+  {
    "name": "『カリヨンの華』",
    "lat": 35.9418777,
    "lng": 139.5897306,
@@ -15682,6 +15884,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08378/"
+  },
+  {
+   "name": "『グラフィックアーツ秋南』",
+   "lat": 37.051983,
+   "lng": 140.91374,
+   "address": "福島県いわき市平北白土１",
+   "access": "いわき駅から約2.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "いわき市",
+    "福島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11392/"
   },
   {
    "name": "『グラント将軍植樹碑』",
@@ -18006,6 +18224,22 @@
    "url": "https://www.memorial-object.jp/07211/"
   },
   {
+   "name": "『ナマズつかまえた』",
+   "lat": 40.5029077,
+   "lng": 141.5111428,
+   "address": "青森県八戸市南類家３丁目１０",
+   "access": "小中野駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11281/"
+  },
+  {
    "name": "『ニホンツキノワグマ』",
    "lat": 35.4475765,
    "lng": 139.6228269,
@@ -18039,6 +18273,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08389/"
+  },
+  {
+   "name": "『ノモンハン戦没勇士 慰霊碑』",
+   "lat": 40.6201302,
+   "lng": 140.3423475,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11341/"
   },
   {
    "name": "『ノースロップの森』",
@@ -20245,6 +20496,22 @@
    "url": "https://www.memorial-object.jp/10708/"
   },
   {
+   "name": "『メドツの像』",
+   "lat": 40.5034864,
+   "lng": 141.5117457,
+   "address": "青森県八戸市南類家３丁目１１",
+   "access": "小中野駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11282/"
+  },
+  {
    "name": "『メモリアルパークタワー』",
    "lat": 35.8065077,
    "lng": 140.3248339,
@@ -20729,6 +20996,22 @@
    "url": "https://www.memorial-object.jp/04077/"
   },
   {
+   "name": "『リスとわたし』",
+   "lat": 40.5034629,
+   "lng": 141.511629,
+   "address": "青森県八戸市南類家３丁目１１",
+   "access": "小中野駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11283/"
+  },
+  {
    "name": "『リチャード・ヘンリー・ブラントン像』",
    "lat": 35.4447229,
    "lng": 139.6409555,
@@ -20882,6 +21165,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04578/"
+  },
+  {
+   "name": "『ロータリー創立100周年記念』",
+   "lat": 40.8195624,
+   "lng": 140.7552001,
+   "address": "青森県青森市勝田２丁目",
+   "access": "筒井駅から約1.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11325/"
   },
   {
    "name": "『ローム斜面崩壊実験事故慰霊碑』",
@@ -21726,6 +22025,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09693/"
+  },
+  {
+   "name": "『一里塚之跡』",
+   "lat": 40.5559923,
+   "lng": 140.4986497,
+   "address": "青森県弘前市大字松木平",
+   "access": "松木平駅から南へ約520m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "弘前市",
+    "弘南鉄道大鰐線",
+    "歴史",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11304/"
   },
   {
    "name": "『一里塚跡』",
@@ -27715,6 +28033,22 @@
    "url": "https://www.memorial-object.jp/06136/"
   },
   {
+   "name": "『中村松太郎氏寿像』",
+   "lat": 40.5797587,
+   "lng": 141.4698451,
+   "address": "青森県八戸市大字市川町",
+   "access": "陸奥市川駅から約3.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11367/"
+  },
+  {
    "name": "『中村橋』",
    "lat": 35.6193783,
    "lng": 139.6541734,
@@ -28254,6 +28588,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03272/"
+  },
+  {
+   "name": "『中館阯』",
+   "lat": 40.5070905,
+   "lng": 141.4617795,
+   "address": "青森県八戸市大字根城",
+   "access": "長苗代駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11368/"
   },
   {
    "name": "『串田孫一旧居跡』",
@@ -29512,6 +29863,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01877/"
+  },
+  {
+   "name": "『二人三脚』",
+   "lat": 40.5034272,
+   "lng": 141.5116987,
+   "address": "青森県八戸市南類家３丁目１１",
+   "access": "小中野駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11284/"
   },
   {
    "name": "『二人塚』",
@@ -35681,6 +36048,23 @@
    "url": "https://www.memorial-object.jp/03274/"
   },
   {
+   "name": "『先生と少女』",
+   "lat": 40.5033294,
+   "lng": 141.5115244,
+   "address": "青森県八戸市南類家３丁目１１",
+   "access": "小中野駅から約1.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "少女",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11285/"
+  },
+  {
    "name": "『先賢彰徳碑』",
    "lat": 35.6415006,
    "lng": 139.2660028,
@@ -35865,6 +36249,24 @@
    "url": "https://www.memorial-object.jp/06698/"
   },
   {
+   "name": "『光明真言供養塔』",
+   "lat": 36.9990584,
+   "lng": 140.8046497,
+   "address": "福島県いわき市常磐藤原町",
+   "access": "湯本駅から約4.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "いわき市",
+    "供養塔",
+    "碑文",
+    "福島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11400/"
+  },
+  {
    "name": "『光明真言道標』",
    "lat": 35.794764,
    "lng": 140.002983,
@@ -35900,6 +36302,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05875/"
+  },
+  {
+   "name": "『光輝』",
+   "lat": 40.5012799,
+   "lng": 141.5097575,
+   "address": "青森県八戸市南類家３丁目",
+   "access": "小中野駅から約1.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11369/"
   },
   {
    "name": "『光輝』",
@@ -36884,6 +37302,38 @@
    "url": "https://www.memorial-object.jp/07646/"
   },
   {
+   "name": "『八幡馬』",
+   "lat": 40.5123911,
+   "lng": 141.4894411,
+   "address": "青森県八戸市内丸１丁目",
+   "access": "本八戸駅から南へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11307/"
+  },
+  {
+   "name": "『八幡馬』",
+   "lat": 40.5021434,
+   "lng": 141.5106071,
+   "address": "青森県八戸市南類家３丁目３",
+   "access": "小中野駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11286/"
+  },
+  {
    "name": "『八広子育地蔵尊』",
    "lat": 35.7222802,
    "lng": 139.822977,
@@ -36918,6 +37368,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11238/"
+  },
+  {
+   "name": "『八戸市民憲章碑』",
+   "lat": 40.5118762,
+   "lng": 141.4899212,
+   "address": "青森県八戸市内丸１丁目",
+   "access": "本八戸駅から南へ約490m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "八戸市",
+    "市民憲章",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11308/"
   },
   {
    "name": "『八木村道路元標』",
@@ -37492,6 +37960,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06141/"
+  },
+  {
+   "name": "『公正』",
+   "lat": 40.5014907,
+   "lng": 141.5099888,
+   "address": "青森県八戸市南類家３丁目",
+   "access": "小中野駅から約1.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11370/"
   },
   {
    "name": "『公衆道徳心ナクシテハ 真の文明ハ築カレナイ』",
@@ -38263,6 +38747,22 @@
    "url": "https://www.memorial-object.jp/02375/"
   },
   {
+   "name": "『六椹観音』",
+   "lat": 38.2393935,
+   "lng": 140.3283231,
+   "address": "山形県山形市鉄砲町１丁目２",
+   "access": "山形駅から約1.0km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "山形市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11419/"
+  },
+  {
    "name": "『六瀬村道路元標』",
    "lat": 34.9375247,
    "lng": 135.339518,
@@ -38997,6 +39497,28 @@
    "url": "https://www.memorial-object.jp/01165/"
   },
   {
+   "name": "『内藤翁碑』",
+   "lat": 38.2532137,
+   "lng": 140.3330664,
+   "address": "山形県山形市桜町４",
+   "access": "山形駅から北東へ約700m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11407/"
+  },
+  {
    "name": "『内藤鳴雪の句碑』",
    "lat": 35.4898713,
    "lng": 139.5369274,
@@ -39032,6 +39554,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09722/"
+  },
+  {
+   "name": "『内館』",
+   "lat": 40.7168798,
+   "lng": 140.6042317,
+   "address": "青森県青森市浪岡大字浪岡",
+   "access": "浪岡駅から約2.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11327/"
+  },
+  {
+   "name": "『内館』",
+   "lat": 40.7169037,
+   "lng": 140.6034873,
+   "address": "青森県青森市浪岡大字浪岡",
+   "access": "浪岡駅から約2.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11326/"
   },
   {
    "name": "『円山川改修之碑』",
@@ -39657,6 +40213,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01969/"
+  },
+  {
+   "name": "『出雲神社』",
+   "lat": 40.6201035,
+   "lng": 140.3422528,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11342/"
   },
   {
    "name": "『刀匠 山浦生誕之郷』",
@@ -40642,6 +41215,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04431/"
+  },
+  {
+   "name": "『創造の胎動』",
+   "lat": 37.44591,
+   "lng": 140.292853,
+   "address": "福島県郡山市待池台１丁目",
+   "access": "安子ヶ島駅から約3.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11405/"
   },
   {
    "name": "『劉備』",
@@ -42611,6 +43200,40 @@
   },
   {
    "name": "『北館』",
+   "lat": 40.7183527,
+   "lng": 140.6034867,
+   "address": "青森県青森市浪岡大字浪岡",
+   "access": "浪岡駅から約2.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11329/"
+  },
+  {
+   "name": "『北館』",
+   "lat": 40.718017,
+   "lng": 140.6031608,
+   "address": "青森県青森市浪岡大字浪岡",
+   "access": "浪岡駅から約2.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11328/"
+  },
+  {
+   "name": "『北館』",
    "lat": 40.7186755,
    "lng": 140.6042362,
    "address": "青森県青森市浪岡大字浪岡６１",
@@ -44214,6 +44837,57 @@
   },
   {
    "name": "『南無地蔵菩薩』",
+   "lat": 40.5698444,
+   "lng": 140.4446812,
+   "address": "青森県弘前市大字小沢",
+   "access": "聖愛中高前駅から約2.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "弘前市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11345/"
+  },
+  {
+   "name": "『南無地蔵菩薩』",
+   "lat": 40.570918,
+   "lng": 140.4454622,
+   "address": "青森県弘前市大字小沢",
+   "access": "聖愛中高前駅から約2.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "弘前市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11344/"
+  },
+  {
+   "name": "『南無地蔵菩薩』",
+   "lat": 40.5594401,
+   "lng": 140.437677,
+   "address": "青森県弘前市大字小沢",
+   "access": "聖愛中高前駅から約3.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "弘前市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11343/"
+  },
+  {
+   "name": "『南無地蔵菩薩』",
    "lat": 40.5517788,
    "lng": 140.4312696,
    "address": "青森県弘前市大字坂元５５",
@@ -44446,6 +45120,22 @@
    "url": "https://www.memorial-object.jp/06953/"
   },
   {
+   "name": "『南無観世音菩薩』",
+   "lat": 36.9990809,
+   "lng": 140.8047643,
+   "address": "福島県いわき市常磐藤原町",
+   "access": "湯本駅から約4.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "いわき市",
+    "福島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11401/"
+  },
+  {
    "name": "『南無身がわり地蔵尊』",
    "lat": 35.702563,
    "lng": 139.7361181,
@@ -44480,6 +45170,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10831/"
+  },
+  {
+   "name": "『南無阿弥陀仏 三界萬霊』",
+   "lat": 36.9990755,
+   "lng": 140.8047509,
+   "address": "福島県いわき市常磐藤原町",
+   "access": "湯本駅から約4.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "いわき市",
+    "福島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11402/"
   },
   {
    "name": "『南無阿弥陀佛』",
@@ -44675,6 +45381,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08315/"
+  },
+  {
+   "name": "『南部師行公』",
+   "lat": 40.5080429,
+   "lng": 141.4644831,
+   "address": "青森県八戸市大字根城３５",
+   "access": "長苗代駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11287/"
   },
   {
    "name": "『南部直房公銅像』",
@@ -45166,6 +45888,29 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02436/"
+  },
+  {
+   "name": "『原孝吉翁記念碑』",
+   "lat": 37.402689,
+   "lng": 140.386221,
+   "address": "福島県郡山市大町２丁目１５",
+   "access": "郡山駅から北西へ約520m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "歴史",
+    "水郡線",
+    "碑文",
+    "磐越西線",
+    "福島県",
+    "記念碑",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11383/"
   },
   {
    "name": "『原宿橋』",
@@ -46503,6 +47248,24 @@
    "url": "https://www.memorial-object.jp/06325/"
   },
   {
+   "name": "『史跡 弘前城跡』",
+   "lat": 40.6036923,
+   "lng": 140.4643477,
+   "address": "青森県弘前市大字下白銀町",
+   "access": "中央弘前駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "歴史",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11346/"
+  },
+  {
    "name": "『史跡 新府城跡』",
    "lat": 35.7360156,
    "lng": 138.4267406,
@@ -47173,6 +47936,23 @@
    "url": "https://www.memorial-object.jp/09013/"
   },
   {
+   "name": "『史跡根城跡』",
+   "lat": 40.5070327,
+   "lng": 141.4614164,
+   "address": "青森県八戸市大字根城",
+   "access": "長苗代駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "歴史",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11371/"
+  },
+  {
    "name": "『史跡津軽氏城跡 堀越城跡』",
    "lat": 40.5736276,
    "lng": 140.5215485,
@@ -47430,6 +48210,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06151/"
+  },
+  {
+   "name": "『史蹟 山形城址』",
+   "lat": 38.2582797,
+   "lng": 140.3280875,
+   "address": "山形県山形市城北町１丁目２０",
+   "access": "北山形駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山形市",
+    "山形県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11420/"
   },
   {
    "name": "『史蹟 忍城の鐘』",
@@ -50371,6 +51169,26 @@
    "url": "https://www.memorial-object.jp/09686/"
   },
   {
+   "name": "『商の神 市神』",
+   "lat": 38.2464482,
+   "lng": 140.3342153,
+   "address": "山形県山形市十日町１丁目２",
+   "access": "山形駅から東へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11408/"
+  },
+  {
    "name": "『商売繁盛の守り神』",
    "lat": 35.5655628,
    "lng": 139.7124222,
@@ -50503,6 +51321,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01454/"
+  },
+  {
+   "name": "『喜悦』",
+   "lat": 40.5012427,
+   "lng": 141.509781,
+   "address": "青森県八戸市南類家３丁目",
+   "access": "小中野駅から約1.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11372/"
   },
   {
    "name": "『嗚呼忠臣楠子之墓』",
@@ -52365,6 +53199,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07532/"
+  },
+  {
+   "name": "『國幣 岩木山神社』",
+   "lat": 40.619501,
+   "lng": 140.3435248,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約10.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11347/"
   },
   {
    "name": "『國幣中社 伊和神社』",
@@ -55759,6 +56610,26 @@
    "url": "https://www.memorial-object.jp/09236/"
   },
   {
+   "name": "『城代家老 水野三郎右衛門元宣像』",
+   "lat": 38.2532208,
+   "lng": 140.3330418,
+   "address": "山形県山形市桜町４",
+   "access": "山形駅から北東へ約700m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11409/"
+  },
+  {
    "name": "『城北村道路元標』",
    "lat": 35.0818282,
    "lng": 135.2232617,
@@ -56457,6 +57328,22 @@
    "url": "https://www.memorial-object.jp/09620/"
   },
   {
+   "name": "『塩入観音』",
+   "lat": 40.5074561,
+   "lng": 141.5264965,
+   "address": "青森県八戸市大字新井田４９",
+   "access": "陸奥湊駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11288/"
+  },
+  {
    "name": "『塩利様』",
    "lat": 33.1885563,
    "lng": 132.6767684,
@@ -56999,6 +57886,42 @@
    "url": "https://www.memorial-object.jp/05932/"
   },
   {
+   "name": "『変革』",
+   "lat": 40.5013941,
+   "lng": 141.509906,
+   "address": "青森県八戸市南類家３丁目",
+   "access": "小中野駅から約1.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11373/"
+  },
+  {
+   "name": "『夏の川像』",
+   "lat": 37.3983331,
+   "lng": 140.3876713,
+   "address": "福島県郡山市駅前２丁目４",
+   "access": "郡山駅から西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11384/"
+  },
+  {
    "name": "『夏の思い出』",
    "lat": 36.055148,
    "lng": 139.6460849,
@@ -57031,6 +57954,38 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02943/"
+  },
+  {
+   "name": "『夏の詩』",
+   "lat": 40.5025594,
+   "lng": 141.5109182,
+   "address": "青森県八戸市南類家３丁目１０",
+   "access": "小中野駅から約1.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11289/"
+  },
+  {
+   "name": "『夏堀源三郎像』",
+   "lat": 40.527828,
+   "lng": 141.5219548,
+   "address": "青森県八戸市大字湊町",
+   "access": "陸奥湊駅から北西へ約690m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11309/"
   },
   {
    "name": "『夏島貝塚跡』",
@@ -57120,6 +58075,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00841/"
+  },
+  {
+   "name": "『夕陽』",
+   "lat": 40.5035185,
+   "lng": 141.5116853,
+   "address": "青森県八戸市南類家３丁目１１",
+   "access": "小中野駅から約1.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11290/"
   },
   {
    "name": "『外国人居留地・ジャーデン・マセソン商会跡（区画No83）』",
@@ -58395,6 +59366,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03066/"
+  },
+  {
+   "name": "『大国主神』",
+   "lat": 38.2468312,
+   "lng": 140.3340504,
+   "address": "山形県山形市十日町１丁目１",
+   "access": "山形駅から東へ約570m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11410/"
   },
   {
    "name": "『大国様』",
@@ -60747,6 +61738,28 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03233/"
+  },
+  {
+   "name": "『大町道標』",
+   "lat": 37.4007765,
+   "lng": 140.3859573,
+   "address": "福島県郡山市大町１丁目１３",
+   "access": "郡山駅から北西へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "碑文",
+    "磐越西線",
+    "福島県",
+    "道標",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11385/"
   },
   {
    "name": "『大石主税像』",
@@ -64306,6 +65319,23 @@
    "url": "https://www.memorial-object.jp/08244/"
   },
   {
+   "name": "『奉崇守山三柱大神』",
+   "lat": 40.6205266,
+   "lng": 140.3415913,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11348/"
+  },
+  {
    "name": "『奉祝 天皇陛下御在位六十年』",
    "lat": 34.8323248,
    "lng": 135.2370048,
@@ -66611,6 +67641,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02047/"
+  },
+  {
+   "name": "『子育地蔵尊』",
+   "lat": 38.2467149,
+   "lng": 140.3343183,
+   "address": "山形県山形市十日町１丁目２",
+   "access": "山形駅から東へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "地蔵",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11411/"
   },
   {
    "name": "『子育地蔵尊』",
@@ -70361,6 +71412,25 @@
    "url": "https://www.memorial-object.jp/00805/"
   },
   {
+   "name": "『寒河江城跡』",
+   "lat": 38.3764208,
+   "lng": 140.2789702,
+   "address": "山形県寒河江市丸内１丁目１",
+   "access": "寒河江駅から北東へ約630m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR東日本",
+    "寒河江市",
+    "山形県",
+    "左沢線",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11418/"
+  },
+  {
    "name": "『寒霞渓』",
    "lat": 34.5156451,
    "lng": 134.3003601,
@@ -71071,6 +72141,23 @@
    "url": "https://www.memorial-object.jp/01370/"
   },
   {
+   "name": "『小名浜駅跡』",
+   "lat": 36.9460498,
+   "lng": 140.9019028,
+   "address": "福島県いわき市小名浜",
+   "access": "泉駅から約4.4km",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "いわき市",
+    "福島県",
+    "駅の歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11403/"
+  },
+  {
    "name": "『小唄作詞塚』",
    "lat": 35.7024451,
    "lng": 139.7681692,
@@ -71776,6 +72863,23 @@
    "url": "https://www.memorial-object.jp/06410/"
   },
   {
+   "name": "『小泉村道路元標』",
+   "lat": 37.4208857,
+   "lng": 140.4177792,
+   "address": "福島県郡山市富久山町南小泉６",
+   "access": "舞木駅から約1.6km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11394/"
+  },
+  {
    "name": "『小泉橋』",
    "lat": 35.6378801,
    "lng": 139.6570208,
@@ -72380,6 +73484,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00846/"
+  },
+  {
+   "name": "『少年とボール』",
+   "lat": 40.5033599,
+   "lng": 141.5116431,
+   "address": "青森県八戸市南類家３丁目１１",
+   "access": "小中野駅から約1.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "少年",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11291/"
   },
   {
    "name": "『少年どち若葉染みに来くつわ展　太穂』",
@@ -73539,6 +74660,39 @@
    "url": "https://www.memorial-object.jp/08421/"
   },
   {
+   "name": "『山形十三仏霊場 第一番 不動明王』",
+   "lat": 38.2394369,
+   "lng": 140.3279888,
+   "address": "山形県山形市鉄砲町１丁目２",
+   "access": "山形駅から約1.0km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "山形市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11421/"
+  },
+  {
+   "name": "『山形市道路元標』",
+   "lat": 38.2540378,
+   "lng": 140.3393729,
+   "address": "山形県山形市旅篭町２丁目２",
+   "access": "山形駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山形市",
+    "山形県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11422/"
+  },
+  {
    "name": "『山手イタリア山』",
    "lat": 35.4368116,
    "lng": 139.6435364,
@@ -73872,6 +75026,26 @@
    "url": "https://www.memorial-object.jp/00152/"
   },
   {
+   "name": "『山神』",
+   "lat": 37.4028472,
+   "lng": 140.3862626,
+   "address": "福島県郡山市大町２丁目１４",
+   "access": "郡山駅から北西へ約530m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11386/"
+  },
+  {
    "name": "『山神宮』",
    "lat": 34.8985899,
    "lng": 135.3491193,
@@ -73994,6 +75168,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07466/"
+  },
+  {
+   "name": "『山頂まで四時間十五分』",
+   "lat": 40.6214942,
+   "lng": 140.3405925,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11349/"
   },
   {
    "name": "『山鹿素行像』",
@@ -74291,6 +75482,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03492/"
+  },
+  {
+   "name": "『岩木山百沢登山口』",
+   "lat": 40.6214814,
+   "lng": 140.3405962,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11350/"
+  },
+  {
+   "name": "『岩木山神社奥宮登拝口』",
+   "lat": 40.6214983,
+   "lng": 140.3406972,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11351/"
   },
   {
    "name": "『岩村田町道路元標』",
@@ -83942,6 +85166,25 @@
   },
   {
    "name": "『延命地蔵尊』",
+   "lat": 37.0540969,
+   "lng": 140.891439,
+   "address": "福島県いわき市平４",
+   "access": "いわき駅から南へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "いわき市",
+    "地蔵",
+    "常磐線",
+    "福島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11380/"
+  },
+  {
+   "name": "『延命地蔵尊』",
    "lat": 35.9048761,
    "lng": 139.4919811,
    "address": "埼玉県川越市富士見町３３",
@@ -85163,6 +86406,23 @@
   },
   {
    "name": "『弔魂碑』",
+   "lat": 40.6115427,
+   "lng": 140.4650438,
+   "address": "青森県弘前市大字下白銀町",
+   "access": "中央弘前駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11352/"
+  },
+  {
+   "name": "『弔魂碑』",
    "lat": 35.6277738,
    "lng": 134.5160919,
    "address": "兵庫県美方郡新温泉町久谷",
@@ -85869,6 +87129,24 @@
    "url": "https://www.memorial-object.jp/01461/"
   },
   {
+   "name": "『彌冨破摩雄歌碑』",
+   "lat": 40.8293869,
+   "lng": 140.745668,
+   "address": "青森県青森市安方２丁目",
+   "access": "青森駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歌碑",
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11330/"
+  },
+  {
    "name": "『彌生慰霊堂』",
    "lat": 35.6938132,
    "lng": 139.7493218,
@@ -86244,6 +87522,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07348/"
+  },
+  {
+   "name": "『後藤伍長の像』",
+   "lat": 40.706848,
+   "lng": 140.8731594,
+   "address": "青森県青森市大字駒込",
+   "access": "東青森駅から約13.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11331/"
   },
   {
    "name": "『後藤杉久氏ノ碑』",
@@ -87155,6 +88449,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01462/"
+  },
+  {
+   "name": "『御大典記念公園』",
+   "lat": 40.7175969,
+   "lng": 140.606653,
+   "address": "青森県青森市浪岡大字浪岡",
+   "access": "浪岡駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11332/"
   },
   {
    "name": "『御大典記念碑』",
@@ -90556,6 +91867,40 @@
   },
   {
    "name": "『忠魂碑』",
+   "lat": 40.6229813,
+   "lng": 140.3556986,
+   "address": "青森県弘前市大字高岡",
+   "access": "弘高下駅から約10.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11353/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 40.5276089,
+   "lng": 141.5219481,
+   "address": "青森県八戸市大字湊町",
+   "access": "陸奥湊駅から北西へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11310/"
+  },
+  {
+   "name": "『忠魂碑』",
    "lat": 36.074319,
    "lng": 138.0908597,
    "address": "長野県諏訪郡下諏訪町",
@@ -92116,6 +93461,26 @@
    "url": "https://www.memorial-object.jp/09416/"
   },
   {
+   "name": "『悠久の碑』",
+   "lat": 40.5089567,
+   "lng": 141.4322529,
+   "address": "青森県八戸市大字尻内町",
+   "access": "八戸駅から東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "八戸市",
+    "東北新幹線",
+    "碑文",
+    "青い森鉄道線",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11311/"
+  },
+  {
    "name": "『悠仁親王殿下御誕生記念植樹』",
    "lat": 34.4591155,
    "lng": 134.852559,
@@ -93364,6 +94729,22 @@
    "url": "https://www.memorial-object.jp/08334/"
   },
   {
+   "name": "『慰霊観音』",
+   "lat": 40.52767,
+   "lng": 141.5219401,
+   "address": "青森県八戸市大字湊町",
+   "access": "陸奥湊駅から北西へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11312/"
+  },
+  {
    "name": "『慰霊顕彰碑』",
    "lat": 34.7201646,
    "lng": 135.3795647,
@@ -93904,6 +95285,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00744/"
+  },
+  {
+   "name": "『或るロマン』",
+   "lat": 37.395505,
+   "lng": 140.3897689,
+   "address": "福島県郡山市谷島町",
+   "access": "郡山駅から南へ約340m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11396/"
   },
   {
    "name": "『戦力共栄』",
@@ -95291,6 +96692,22 @@
    "url": "https://www.memorial-object.jp/00495/"
   },
   {
+   "name": "『拓治耕福』",
+   "lat": 40.5019649,
+   "lng": 141.5103959,
+   "address": "青森県八戸市南類家３丁目３",
+   "access": "小中野駅から約1.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11292/"
+  },
+  {
    "name": "『招き猫』",
    "lat": 35.7179215,
    "lng": 139.8032215,
@@ -95422,6 +96839,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03208/"
+  },
+  {
+   "name": "『招魂碑』",
+   "lat": 40.5144925,
+   "lng": 141.4872772,
+   "address": "青森県八戸市内丸１丁目",
+   "access": "本八戸駅から南西へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "八戸市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11313/"
   },
   {
    "name": "『招魂碑』",
@@ -96973,6 +98407,23 @@
    "url": "https://www.memorial-object.jp/03680/"
   },
   {
+   "name": "『文和五年阿弥陀板碑』",
+   "lat": 38.2586282,
+   "lng": 140.3408259,
+   "address": "山形県山形市六日町９",
+   "access": "北山形駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "山形市",
+    "山形県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11423/"
+  },
+  {
    "name": "『文坂』",
    "lat": 35.6969199,
    "lng": 139.7616512,
@@ -97115,6 +98566,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03153/"
+  },
+  {
+   "name": "『文武』",
+   "lat": 40.5011397,
+   "lng": 141.5096861,
+   "address": "青森県八戸市南類家３丁目",
+   "access": "小中野駅から約2.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11374/"
   },
   {
    "name": "『文殊菩薩』",
@@ -101104,6 +102571,26 @@
    "url": "https://www.memorial-object.jp/07818/"
   },
   {
+   "name": "『旧 香澄町字南追手前』",
+   "lat": 38.2525892,
+   "lng": 140.3269456,
+   "address": "山形県山形市城南町２丁目５",
+   "access": "山形駅から北へ約460m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11412/"
+  },
+  {
    "name": "『旧グラバー邸』",
    "lat": 36.807595,
    "lng": 139.7118548,
@@ -104382,6 +105869,22 @@
    "url": "https://www.memorial-object.jp/00211/"
   },
   {
+   "name": "『春の風』",
+   "lat": 40.5084594,
+   "lng": 141.4888396,
+   "address": "青森県八戸市大字十三日町１６",
+   "access": "本八戸駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11293/"
+  },
+  {
    "name": "『春をよぶ像』",
    "lat": 35.9160253,
    "lng": 139.4788593,
@@ -105795,6 +107298,26 @@
    "url": "https://www.memorial-object.jp/06714/"
   },
   {
+   "name": "『月夜見命』",
+   "lat": 37.4028275,
+   "lng": 140.3862599,
+   "address": "福島県郡山市大町２丁目１４",
+   "access": "郡山駅から北西へ約530m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11387/"
+  },
+  {
    "name": "『月山』",
    "lat": 33.365027,
    "lng": 132.716159,
@@ -106746,6 +108269,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07539/"
+  },
+  {
+   "name": "『未来の栄光像』",
+   "lat": 40.590745,
+   "lng": 140.5039778,
+   "address": "青森県弘前市大字豊田２丁目",
+   "access": "運動公園前駅から北へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "弘前市",
+    "弘南鉄道弘南線",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11305/"
   },
   {
    "name": "『未来へのタマゴ』",
@@ -111309,6 +112849,23 @@
    "url": "https://www.memorial-object.jp/09989/"
   },
   {
+   "name": "『東館』",
+   "lat": 40.7182317,
+   "lng": 140.606712,
+   "address": "青森県青森市浪岡大字浪岡",
+   "access": "浪岡駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11333/"
+  },
+  {
    "name": "『杵屋六三郎之碑』",
    "lat": 35.7194664,
    "lng": 139.7664061,
@@ -113184,6 +114741,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06000/"
+  },
+  {
+   "name": "『根岸土地改良竣工記念碑』",
+   "lat": 40.5172244,
+   "lng": 141.426096,
+   "address": "青森県八戸市大字尻内町１２",
+   "access": "八戸駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "碑文",
+    "記念碑",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11294/"
   },
   {
    "name": "『根岸地蔵』",
@@ -115081,6 +116656,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08497/"
+  },
+  {
+   "name": "『権作栄吉大明神碑』",
+   "lat": 38.2601442,
+   "lng": 140.338834,
+   "address": "山形県山形市相生町７",
+   "access": "北山形駅から約0.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山形市",
+    "山形県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11424/"
   },
   {
    "name": "『権太夫大神』",
@@ -117100,6 +118692,46 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08147/"
+  },
+  {
+   "name": "『歩きだす街』",
+   "lat": 37.3986968,
+   "lng": 140.3830873,
+   "address": "福島県郡山市清水台１丁目",
+   "access": "郡山駅から西へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11397/"
+  },
+  {
+   "name": "『歩き出す街』",
+   "lat": 37.3987177,
+   "lng": 140.3831088,
+   "address": "福島県郡山市清水台１丁目",
+   "access": "郡山駅から西へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11398/"
   },
   {
    "name": "『歩く鉄』",
@@ -119884,6 +121516,24 @@
    "url": "https://www.memorial-object.jp/02637/"
   },
   {
+   "name": "『永い燃のにュメンド』",
+   "lat": 40.830744,
+   "lng": 140.7405947,
+   "address": "青森県青森市安方１丁目",
+   "access": "青森駅から東へ約550m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "奥羽本線",
+    "青い森鉄道線",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11300/"
+  },
+  {
    "name": "『永久の故郷』",
    "lat": 35.6140463,
    "lng": 139.5014143,
@@ -121860,6 +123510,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08446/"
+  },
+  {
+   "name": "『法霊山 龗神社』",
+   "lat": 40.5144096,
+   "lng": 141.4904517,
+   "address": "青森県八戸市内丸２丁目",
+   "access": "本八戸駅から南東へ約250m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "八戸市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11314/"
   },
   {
    "name": "『波乗り不動明王』",
@@ -123853,6 +125520,22 @@
    "url": "https://www.memorial-object.jp/06334/"
   },
   {
+   "name": "『海の樹』",
+   "lat": 40.5088112,
+   "lng": 141.4890005,
+   "address": "青森県八戸市大字十三日町１",
+   "access": "本八戸駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11295/"
+  },
+  {
    "name": "『海の炎』",
    "lat": 34.9942926,
    "lng": 139.8573665,
@@ -125065,6 +126748,23 @@
    "url": "https://www.memorial-object.jp/03693/"
   },
   {
+   "name": "『消防殉職者鎮魂之碑』",
+   "lat": 40.5147715,
+   "lng": 141.4903063,
+   "address": "青森県八戸市内丸２丁目",
+   "access": "本八戸駅から南東へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "八戸市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11315/"
+  },
+  {
    "name": "『消防紀念碑』",
    "lat": 35.5339102,
    "lng": 139.7292762,
@@ -125118,6 +126818,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02967/"
+  },
+  {
+   "name": "『消防記念碑』",
+   "lat": 40.6080801,
+   "lng": 140.4658028,
+   "address": "青森県弘前市大字下白銀町",
+   "access": "中央弘前駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "記念碑",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11354/"
   },
   {
    "name": "『消防車 いすゞエルフ』",
@@ -126720,6 +128438,28 @@
    "url": "https://www.memorial-object.jp/03110/"
   },
   {
+   "name": "『湯殿山 三庚申供養塔 南無阿弥陀佛』",
+   "lat": 38.2467351,
+   "lng": 140.3343114,
+   "address": "山形県山形市十日町１丁目２",
+   "access": "山形駅から東へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "供養塔",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線",
+    "庚申塔"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11413/"
+  },
+  {
    "name": "『湯神』",
    "lat": 36.0002895,
    "lng": 138.1160726,
@@ -126971,6 +128711,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08268/"
+  },
+  {
+   "name": "『源義家像』",
+   "lat": 36.8685714,
+   "lng": 140.7809077,
+   "address": "福島県いわき市勿来町",
+   "access": "勿来駅から約1.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "いわき市",
+    "福島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11404/"
   },
   {
    "name": "『源頼朝上陸地』",
@@ -127522,6 +129278,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06440/"
+  },
+  {
+   "name": "『澤村政夫宮司嘉像』",
+   "lat": 38.2449589,
+   "lng": 140.3393878,
+   "address": "山形県山形市諏訪町１丁目１",
+   "access": "山形駅から約1.1km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "山形市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11425/"
   },
   {
    "name": "『澤邉本陣跡』",
@@ -128104,6 +129876,26 @@
    "url": "https://www.memorial-object.jp/03076/"
   },
   {
+   "name": "『火防神』",
+   "lat": 38.2465499,
+   "lng": 140.3342549,
+   "address": "山形県山形市十日町１丁目２",
+   "access": "山形駅から東へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11414/"
+  },
+  {
    "name": "『灯ろう』",
    "lat": 35.2560862,
    "lng": 139.7452836,
@@ -128118,6 +129910,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04338/"
+  },
+  {
+   "name": "『灯篭』",
+   "lat": 40.6210071,
+   "lng": 140.34172,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11355/"
   },
   {
    "name": "『灯籠』",
@@ -128885,6 +130693,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09590/"
+  },
+  {
+   "name": "『熊野宮』",
+   "lat": 40.5724398,
+   "lng": 140.5212776,
+   "address": "青森県弘前市大字堀越",
+   "access": "新里駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11356/"
   },
   {
    "name": "『熊野権現社』",
@@ -130016,6 +131841,22 @@
   },
   {
    "name": "『狛犬』",
+   "lat": 40.5144585,
+   "lng": 141.4903866,
+   "address": "青森県八戸市内丸２丁目",
+   "access": "本八戸駅から南東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11316/"
+  },
+  {
+   "name": "『狛犬』",
    "lat": 35.9784721,
    "lng": 139.7997327,
    "address": "埼玉県春日部市米島",
@@ -130747,6 +132588,23 @@
    "url": "https://www.memorial-object.jp/07006/"
   },
   {
+   "name": "『猿楽館』",
+   "lat": 40.7178693,
+   "lng": 140.6065531,
+   "address": "青森県青森市浪岡大字浪岡",
+   "access": "浪岡駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11334/"
+  },
+  {
    "name": "『猿江材木蔵跡』",
    "lat": 35.688775,
    "lng": 139.8170483,
@@ -131189,6 +133047,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01318/"
+  },
+  {
+   "name": "『獅子舞』",
+   "lat": 40.5099726,
+   "lng": 141.4914393,
+   "address": "青森県八戸市大字三日町",
+   "access": "本八戸駅から南へ約730m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11317/"
   },
   {
    "name": "『獣魂碑』",
@@ -134862,6 +136736,24 @@
    "url": "https://www.memorial-object.jp/09276/"
   },
   {
+   "name": "『百年記念碑』",
+   "lat": 40.6200966,
+   "lng": 140.3423931,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "記念碑",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11357/"
+  },
+  {
    "name": "『百度○』",
    "lat": 34.7438107,
    "lng": 134.8031731,
@@ -136193,6 +138085,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04452/"
+  },
+  {
+   "name": "『百沢土石流災害伝承碑』",
+   "lat": 40.6196889,
+   "lng": 140.3448755,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約10.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1970年代後半",
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11306/"
   },
   {
    "name": "『百番観世音』",
@@ -139451,6 +141361,26 @@
    "url": "https://www.memorial-object.jp/00406/"
   },
   {
+   "name": "『石造浮彫阿弥陀三尊塔婆』",
+   "lat": 37.4026533,
+   "lng": 140.3864289,
+   "address": "福島県郡山市大町２丁目１５",
+   "access": "郡山駅から北西へ約510m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11388/"
+  },
+  {
    "name": "『石造燈籠 初代坂東彦三郎・津川哥門他奉納 一対 刻銘』",
    "lat": 35.6782609,
    "lng": 139.8021955,
@@ -140142,6 +142072,28 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03651/"
+  },
+  {
+   "name": "『社名改称百年祭記念碑』",
+   "lat": 37.4026408,
+   "lng": 140.3865124,
+   "address": "福島県郡山市大町２丁目１５",
+   "access": "郡山駅から北西へ約500m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "碑文",
+    "磐越西線",
+    "福島県",
+    "記念碑",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11389/"
   },
   {
    "name": "『社壁改築記念碑』",
@@ -141593,6 +143545,22 @@
    "url": "https://www.memorial-object.jp/00593/"
   },
   {
+   "name": "『神楽』",
+   "lat": 40.5093022,
+   "lng": 141.4902236,
+   "address": "青森県八戸市大字三日町",
+   "access": "本八戸駅から南へ約780m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11318/"
+  },
+  {
    "name": "『神楽岩堰堤』",
    "lat": 34.738414,
    "lng": 135.2589546,
@@ -141792,6 +143760,22 @@
    "url": "https://www.memorial-object.jp/01326/"
   },
   {
+   "name": "『神田重雄像』",
+   "lat": 40.5277281,
+   "lng": 141.5221211,
+   "address": "青森県八戸市大字湊町",
+   "access": "陸奥湊駅から北西へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11319/"
+  },
+  {
    "name": "『神田青果市場発祥之地』",
    "lat": 35.6955806,
    "lng": 139.7685572,
@@ -141986,6 +143970,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05899/"
+  },
+  {
+   "name": "『神霊合祀之奥津城』",
+   "lat": 40.6200279,
+   "lng": 140.3424481,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11358/"
+  },
+  {
+   "name": "『神馬』",
+   "lat": 40.6230861,
+   "lng": 140.3554197,
+   "address": "青森県弘前市大字高岡",
+   "access": "弘高下駅から約10.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11359/"
   },
   {
    "name": "『神馬』",
@@ -143239,6 +145256,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00413/"
+  },
+  {
+   "name": "『種差海岸』",
+   "lat": 40.5100312,
+   "lng": 141.4912965,
+   "address": "青森県八戸市大字三日町",
+   "access": "本八戸駅から南へ約720m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11320/"
   },
   {
    "name": "『種梨遺功碑』",
@@ -151462,6 +153495,22 @@
    "url": "https://www.memorial-object.jp/07356/"
   },
   {
+   "name": "『経緯度無』",
+   "lat": 40.8236993,
+   "lng": 140.7422598,
+   "address": "青森県青森市長島１丁目",
+   "access": "青森駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11335/"
+  },
+  {
    "name": "『経緯度碑』",
    "lat": 35.8766661,
    "lng": 139.6480092,
@@ -151847,6 +153896,23 @@
    "url": "https://www.memorial-object.jp/07984/"
   },
   {
+   "name": "『網野町政施行五十周年記念』",
+   "lat": 35.6911659,
+   "lng": 135.0201387,
+   "address": "京都府京丹後市網野町浅茂川",
+   "access": "網野駅から直線で約2.7km（最寄りのバス停：八丁浜シーサイドパーク 約130m）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "京丹後市",
+    "京都府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/07984/"
+  },
+  {
    "name": "『網野町道路元標』",
    "lat": 35.6777903,
    "lng": 135.028249,
@@ -152050,6 +154116,22 @@
    "url": "https://www.memorial-object.jp/10918/"
   },
   {
+   "name": "『縄文の美』",
+   "lat": 40.5024197,
+   "lng": 141.5107479,
+   "address": "青森県八戸市南類家３丁目",
+   "access": "小中野駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11375/"
+  },
+  {
    "name": "『縛られ地蔵尊』",
    "lat": 35.7796031,
    "lng": 139.871242,
@@ -152225,6 +154307,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07815/"
+  },
+  {
+   "name": "『繁栄』",
+   "lat": 40.5012784,
+   "lng": 141.5098105,
+   "address": "青森県八戸市南類家３丁目",
+   "access": "小中野駅から約1.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11376/"
   },
   {
    "name": "『繪堂の道標』",
@@ -154629,6 +156727,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03200/"
+  },
+  {
+   "name": "『芭蕉句碑』",
+   "lat": 38.2405471,
+   "lng": 140.3288384,
+   "address": "山形県山形市八日町２丁目３",
+   "access": "山形駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "句碑",
+    "山形市",
+    "山形県",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11426/"
   },
   {
    "name": "『芭蕉句碑』",
@@ -157718,6 +159835,25 @@
    "url": "https://www.memorial-object.jp/07791/"
   },
   {
+   "name": "『蔵王の朱い大鳥居』",
+   "lat": 38.1804583,
+   "lng": 140.3194062,
+   "address": "山形県山形市蔵王上野１０４４",
+   "access": "茂吉記念館前駅から約2.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1960年代後半",
+    "動物",
+    "山形市",
+    "山形県",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11415/"
+  },
+  {
    "name": "『蔵魄塔・関東大震災殃死者慰霊塔』",
    "lat": 35.678252,
    "lng": 139.801527,
@@ -157829,6 +159965,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09801/"
+  },
+  {
+   "name": "『薪海竹太郎銅像』",
+   "lat": 38.2466692,
+   "lng": 140.334304,
+   "address": "山形県山形市十日町１丁目２",
+   "access": "山形駅から東へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11416/"
   },
   {
    "name": "『薬上菩薩』",
@@ -158550,6 +160706,22 @@
    "url": "https://www.memorial-object.jp/00534/"
   },
   {
+   "name": "『蛇口伴蔵像』",
+   "lat": 40.379817,
+   "lng": 141.4720439,
+   "address": "青森県八戸市南郷大字島守",
+   "access": "北高岩駅から約12.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11377/"
+  },
+  {
    "name": "『蛇崩下橋』",
    "lat": 35.641374,
    "lng": 139.6873755,
@@ -158875,6 +161047,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09999/"
+  },
+  {
+   "name": "『行岳公園』",
+   "lat": 40.7176056,
+   "lng": 140.6066409,
+   "address": "青森県青森市浪岡大字浪岡",
+   "access": "浪岡駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11336/"
   },
   {
    "name": "『行幸啓お成りの碑』",
@@ -160522,6 +162711,22 @@
    "url": "https://www.memorial-object.jp/09296/"
   },
   {
+   "name": "『西有穆山』",
+   "lat": 40.5019598,
+   "lng": 141.5390472,
+   "address": "青森県八戸市大字新井田１２",
+   "access": "白銀駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11296/"
+  },
+  {
    "name": "『西望記念碑』",
    "lat": 36.126866,
    "lng": 139.157869,
@@ -160911,6 +163116,23 @@
    "url": "https://www.memorial-object.jp/11133/"
   },
   {
+   "name": "『西館』",
+   "lat": 40.7172193,
+   "lng": 140.6031125,
+   "address": "青森県青森市浪岡大字浪岡",
+   "access": "浪岡駅から約2.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11337/"
+  },
+  {
    "name": "『要石建立由来之碑』",
    "lat": 35.9242959,
    "lng": 140.1326281,
@@ -161241,6 +163463,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02978/"
+  },
+  {
+   "name": "『親子のふれあい』",
+   "lat": 40.5026767,
+   "lng": 141.5110108,
+   "address": "青森県八戸市南類家３丁目１０",
+   "access": "小中野駅から約1.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "八戸市",
+    "親子",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11297/"
   },
   {
    "name": "『親水モニュメント』",
@@ -165363,6 +167602,23 @@
    "url": "https://www.memorial-object.jp/06124/"
   },
   {
+   "name": "『護摩堂阯』",
+   "lat": 40.508074,
+   "lng": 141.4620987,
+   "address": "青森県八戸市大字根城",
+   "access": "長苗代駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八戸市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11378/"
+  },
+  {
    "name": "『護良親王首洗井戸』",
    "lat": 35.4139704,
    "lng": 139.5436385,
@@ -166090,6 +168346,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07547/"
+  },
+  {
+   "name": "『賜宴』",
+   "lat": 40.610819,
+   "lng": 140.4661,
+   "address": "青森県弘前市大字下白銀町",
+   "access": "中央弘前駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11360/"
   },
   {
    "name": "『賢者地蔵』",
@@ -170676,6 +172949,64 @@
    "url": "https://www.memorial-object.jp/09440/"
   },
   {
+   "name": "『郡山市道路元標』",
+   "lat": 37.3976412,
+   "lng": 140.3844293,
+   "address": "福島県郡山市中町１１",
+   "access": "郡山駅から西へ約400m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "碑文",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11390/"
+  },
+  {
+   "name": "『郡山布引高原風力発電所』",
+   "lat": 37.3371426,
+   "lng": 140.0588809,
+   "address": "福島県郡山市湖南町赤津",
+   "access": "上戸駅から約19.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11406/"
+  },
+  {
+   "name": "『郡山町の碑』",
+   "lat": 37.3958885,
+   "lng": 140.3850229,
+   "address": "福島県郡山市中町１９",
+   "access": "郡山駅から南西へ約440m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "東北本線",
+    "水郡線",
+    "碑文",
+    "磐越西線",
+    "福島県",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11391/"
+  },
+  {
    "name": "『部落有林野統一記念碑』",
    "lat": 35.1226662,
    "lng": 140.1540345,
@@ -172756,6 +175087,24 @@
    "url": "https://www.memorial-object.jp/00434/"
   },
   {
+   "name": "『鈴木 辰三郎の像』",
+   "lat": 37.0588496,
+   "lng": 140.8915817,
+   "address": "福島県いわき市平１５",
+   "access": "いわき駅から北西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "いわき市",
+    "常磐線",
+    "福島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11381/"
+  },
+  {
    "name": "『鈴木隆翁之壽像』",
    "lat": 35.2631646,
    "lng": 139.8632069,
@@ -174592,6 +176941,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07471/"
+  },
+  {
+   "name": "『開墾記念碑』",
+   "lat": 40.6231204,
+   "lng": 140.3564937,
+   "address": "青森県弘前市大字高岡",
+   "access": "弘高下駅から約10.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "記念碑",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11361/"
   },
   {
    "name": "『開山如意尼公頌德碑』",
@@ -177583,6 +179950,22 @@
    "url": "https://www.memorial-object.jp/01943/"
   },
   {
+   "name": "『雪中行軍遭難の地』",
+   "lat": 40.7058942,
+   "lng": 140.870895,
+   "address": "青森県青森市大字駒込",
+   "access": "東青森駅から約13.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11338/"
+  },
+  {
    "name": "『雪見灯籠石橋』",
    "lat": 35.7021122,
    "lng": 139.8205713,
@@ -177981,6 +180364,25 @@
    "url": "https://www.memorial-object.jp/08934/"
   },
   {
+   "name": "『震嘯災記念碑』",
+   "lat": 40.527721,
+   "lng": 141.5218958,
+   "address": "青森県八戸市大字湊町",
+   "access": "陸奥湊駅から北西へ約690m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1930年代",
+    "八戸市",
+    "碑文",
+    "記念碑",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11298/"
+  },
+  {
    "name": "『震災供養』",
    "lat": 35.2818582,
    "lng": 139.6513956,
@@ -178220,6 +180622,27 @@
    "url": "https://www.memorial-object.jp/02989/"
   },
   {
+   "name": "『霞城三の丸跡』",
+   "lat": 38.2468544,
+   "lng": 140.3339237,
+   "address": "山形県山形市十日町１丁目１",
+   "access": "山形駅から東へ約560m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11417/"
+  },
+  {
    "name": "『霧いかに深くとも嵐強くとも』",
    "lat": 35.2562268,
    "lng": 139.7453079,
@@ -178375,6 +180798,44 @@
    "url": "https://www.memorial-object.jp/04959/"
   },
   {
+   "name": "『青函連絡船戦災の碑』",
+   "lat": 40.8309071,
+   "lng": 140.7356598,
+   "address": "青森県青森市柳川１丁目",
+   "access": "青森駅から北東へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "奥羽本線",
+    "碑文",
+    "青い森鉄道線",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11302/"
+  },
+  {
+   "name": "『青函連絡船戦災の碑』",
+   "lat": 40.8310997,
+   "lng": 140.7360361,
+   "address": "青森県青森市柳川１丁目",
+   "access": "青森駅から北東へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "奥羽本線",
+    "碑文",
+    "青い森鉄道線",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11301/"
+  },
+  {
    "name": "『青州文庫跡』",
    "lat": 35.5628894,
    "lng": 138.5006956,
@@ -178508,6 +180969,44 @@
    "url": "https://www.memorial-object.jp/09394/"
   },
   {
+   "name": "『青森桟橋記念碑』",
+   "lat": 40.8309974,
+   "lng": 140.735675,
+   "address": "青森県青森市柳川１丁目",
+   "access": "青森駅から北東へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "奥羽本線",
+    "碑文",
+    "記念碑",
+    "青い森鉄道線",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11303/"
+  },
+  {
+   "name": "『青森県女子師範学校 附属小学校之跡』",
+   "lat": 40.8241621,
+   "lng": 140.7577385,
+   "address": "青森県青森市堤町１丁目",
+   "access": "青森駅から約2.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "青森市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11339/"
+  },
+  {
    "name": "『青森県歴史街道の図』",
    "lat": 40.8297421,
    "lng": 140.7445347,
@@ -178522,6 +181021,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11259/"
+  },
+  {
+   "name": "『青森縣護國神社』",
+   "lat": 40.6109731,
+   "lng": 140.4653623,
+   "address": "青森県弘前市大字下白銀町",
+   "access": "中央弘前駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11363/"
+  },
+  {
+   "name": "『青森縣護國神社』",
+   "lat": 40.6106569,
+   "lng": 140.4662119,
+   "address": "青森県弘前市大字下白銀町",
+   "access": "中央弘前駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11362/"
   },
   {
    "name": "『青淵澁澤榮一』",
@@ -181722,6 +184255,23 @@
   },
   {
    "name": "『頌徳碑』",
+   "lat": 40.6200953,
+   "lng": 140.3421079,
+   "address": "青森県弘前市大字百沢",
+   "access": "弘高下駅から約11.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11364/"
+  },
+  {
+   "name": "『頌徳碑』",
    "lat": 36.1965084,
    "lng": 138.5011977,
    "address": "長野県佐久市田口",
@@ -182482,6 +185032,22 @@
    "url": "https://www.memorial-object.jp/02757/"
   },
   {
+   "name": "『風とウミネコ』",
+   "lat": 40.5017406,
+   "lng": 141.510135,
+   "address": "青森県八戸市南類家３丁目３",
+   "access": "小中野駅から約1.9km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11299/"
+  },
+  {
    "name": "『風と花』",
    "lat": 34.8408659,
    "lng": 134.6961396,
@@ -182758,6 +185324,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00618/"
+  },
+  {
+   "name": "『飛翔』",
+   "lat": 40.5099683,
+   "lng": 141.4304813,
+   "address": "青森県八戸市大字尻内町",
+   "access": "八戸駅から北西へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "八戸市",
+    "東北新幹線",
+    "青い森鉄道線",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11321/"
   },
   {
    "name": "『飛翔』",
@@ -190594,6 +193179,40 @@
    "url": "https://www.memorial-object.jp/11017/"
   },
   {
+   "name": "『鷹揚園』",
+   "lat": 40.6037666,
+   "lng": 140.4641479,
+   "address": "青森県弘前市大字下白銀町",
+   "access": "中央弘前駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11366/"
+  },
+  {
+   "name": "『鷹揚園』",
+   "lat": 40.6091491,
+   "lng": 140.4681498,
+   "address": "青森県弘前市大字下白銀町",
+   "access": "中央弘前駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弘前市",
+    "碑文",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11365/"
+  },
+  {
    "name": "『鷽』",
    "lat": 35.7027986,
    "lng": 139.8206464,
@@ -195304,6 +197923,25 @@
    "url": "https://www.memorial-object.jp/00319/"
   },
   {
+   "name": "北郷悟『潮風』",
+   "lat": 37.0553085,
+   "lng": 140.89255,
+   "address": "福島県いわき市平１",
+   "access": "いわき駅から南へ約320m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "いわき市",
+    "北郷悟",
+    "常磐線",
+    "福島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11379/"
+  },
+  {
    "name": "千本木 康亘『水と緑とロマンの里』",
    "lat": 36.678946998267605,
    "lng": 138.99914226959646,
@@ -199197,6 +201835,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2025/10/omiya_hisyo1.png",
    "url": "https://www.memorial-object.jp/hisyo-fureai-heiwa_00008/"
+  },
+  {
+   "name": "建設大臣 天野光晴『圃場整備竣工記念碑』",
+   "lat": 37.4688598,
+   "lng": 140.3243123,
+   "address": "福島県郡山市熱海町安子島",
+   "access": "安子ヶ島駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "建設大臣天野光晴",
+    "碑文",
+    "福島県",
+    "記念碑",
+    "郡山市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11393/"
   },
   {
    "name": "彗星をイメージしたモニュメント",
@@ -205524,24 +208181,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10676/"
-  },
-  {
-   "name": "鈴木 久雄『風化儀式』",
-   "lat": 36.2304627,
-   "lng": 138.1361112,
-   "address": "長野県上田市武石上本入",
-   "access": "別所温泉駅から約13.8km",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "1980年代前半",
-    "上田市",
-    "鈴木久雄",
-    "長野県"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/10674/"
   },
   {
    "name": "鈴木 久雄『風化儀式』",
