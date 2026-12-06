@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-06",
- "count": 11207,
+ "count": 11209,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -3373,6 +3373,38 @@
    "url": "https://www.memorial-object.jp/11273/"
   },
   {
+   "name": "『60式装甲車』",
+   "lat": 40.5523677,
+   "lng": 141.4516354,
+   "address": "青森県八戸市大字市川町３４",
+   "access": "陸奥市川駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11274/"
+  },
+  {
+   "name": "『61式戦車』",
+   "lat": 40.5525685,
+   "lng": 141.4516649,
+   "address": "青森県八戸市大字市川町３４",
+   "access": "陸奥市川駅から約1.6km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "八戸市",
+    "青森県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11275/"
+  },
+  {
    "name": "『69』",
    "lat": 34.2310881,
    "lng": 133.6460007,
@@ -6324,24 +6356,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00973/"
-  },
-  {
-   "name": "『ono city』",
-   "lat": 34.8239646,
-   "lng": 134.9502763,
-   "address": "兵庫県小野市池尻町５６０",
-   "access": "樫山駅から北へ約380m",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "兵庫県",
-    "小野市",
-    "神戸電鉄",
-    "神戸電鉄粟生線"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/06507/"
   },
   {
    "name": "『ono city』",
@@ -205510,6 +205524,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10676/"
+  },
+  {
+   "name": "鈴木 久雄『風化儀式』",
+   "lat": 36.2304627,
+   "lng": 138.1361112,
+   "address": "長野県上田市武石上本入",
+   "access": "別所温泉駅から約13.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "上田市",
+    "鈴木久雄",
+    "長野県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10674/"
   },
   {
    "name": "鈴木 久雄『風化儀式』",
