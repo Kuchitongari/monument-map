@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-06",
- "count": 11360,
+ "generated": "2026-12-07",
+ "count": 11414,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -8063,6 +8063,22 @@
    "url": "https://www.memorial-object.jp/02818/"
   },
   {
+   "name": "『おもかる石』",
+   "lat": 38.2572264,
+   "lng": 140.3401706,
+   "address": "山形県山形市旅篭町３丁目",
+   "access": "北山形駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山形市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11432/"
+  },
+  {
    "name": "『おやす地蔵尊』",
    "lat": 35.7129332,
    "lng": 139.7947029,
@@ -11578,6 +11594,22 @@
    "url": "https://www.memorial-object.jp/03134/"
   },
   {
+   "name": "『なで石』",
+   "lat": 38.2404522,
+   "lng": 140.3291945,
+   "address": "山形県山形市八日町２丁目",
+   "access": "山形駅から約0.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山形市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11433/"
+  },
+  {
    "name": "『なんでもできる未来』",
    "lat": 35.7008739,
    "lng": 139.8175548,
@@ -11825,6 +11857,23 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00288_1.jpg",
    "url": "https://www.memorial-object.jp/00288/"
+  },
+  {
+   "name": "『はにわ』",
+   "lat": 36.3950449,
+   "lng": 139.0708934,
+   "address": "群馬県前橋市千代田町３丁目１０",
+   "access": "中央前橋駅から北西へ約560m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "上毛電気鉄道上毛線",
+    "前橋市",
+    "群馬県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11480/"
   },
   {
    "name": "『はねだ にほんばし』",
@@ -22893,6 +22942,22 @@
    "url": "https://www.memorial-object.jp/01160/"
   },
   {
+   "name": "『三世代の群像』",
+   "lat": 38.2165004,
+   "lng": 140.3168855,
+   "address": "山形県山形市飯田西２丁目",
+   "access": "蔵王駅から約1.6km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "山形市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11434/"
+  },
+  {
    "name": "『三世桃隣の句碑』",
    "lat": 35.5335403,
    "lng": 139.7300954,
@@ -24895,6 +24960,22 @@
   },
   {
    "name": "『三重塔』",
+   "lat": 38.4101311,
+   "lng": 140.2495746,
+   "address": "山形県寒河江市大字慈恩寺",
+   "access": "羽前高松駅から約1.4km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "寒河江市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11441/"
+  },
+  {
+   "name": "『三重塔』",
    "lat": 34.649372,
    "lng": 135.1121837,
    "address": "兵庫県神戸市須磨区須磨寺町４丁目",
@@ -25159,6 +25240,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02209/"
+  },
+  {
+   "name": "『上杉謙信公銅像』",
+   "lat": 37.4726727,
+   "lng": 138.9935905,
+   "address": "新潟県長岡市谷内２丁目８",
+   "access": "押切駅から約10.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "新潟県",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11452/"
   },
   {
    "name": "『上東条村道路元標』",
@@ -27304,6 +27401,24 @@
    "url": "https://www.memorial-object.jp/05595/"
   },
   {
+   "name": "『中丁作場道改修記念』",
+   "lat": 38.3173469,
+   "lng": 140.3425182,
+   "address": "山形県山形市大字漆山",
+   "access": "漆山駅から北西へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "山形市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11427/"
+  },
+  {
    "name": "『中之門跡』",
    "lat": 35.685407,
    "lng": 139.7576393,
@@ -29101,6 +29216,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09322/"
+  },
+  {
+   "name": "『久須美秀三郎』",
+   "lat": 37.5744345,
+   "lng": 138.7714615,
+   "address": "新潟県長岡市小島谷",
+   "access": "小島谷駅から南東へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "新潟県",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11458/"
   },
   {
    "name": "『乗鞍高原』",
@@ -43949,6 +44080,28 @@
    "url": "https://www.memorial-object.jp/03883/"
   },
   {
+   "name": "『十日市跡』",
+   "lat": 38.247199,
+   "lng": 140.3358297,
+   "address": "山形県山形市十日町２丁目",
+   "access": "山形駅から東へ約710m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11428/"
+  },
+  {
    "name": "『十番　二臂千手観世音』",
    "lat": 35.5044233,
    "lng": 134.6730622,
@@ -49546,6 +49699,23 @@
    "url": "https://www.memorial-object.jp/02998/"
   },
   {
+   "name": "『名神大社 越後一宮 彌彦神社』",
+   "lat": 37.7048689,
+   "lng": 138.8277395,
+   "address": "新潟県西蒲原郡弥彦村大字弥彦",
+   "access": "弥彦駅から北西へ約720m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "弥彦村",
+    "新潟県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11464/"
+  },
+  {
    "name": "『名誉市民の碑』",
    "lat": 34.3382117,
    "lng": 134.9067687,
@@ -53267,6 +53437,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07751/"
+  },
+  {
+   "name": "『國幣中社彌彦神社』",
+   "lat": 37.7058902,
+   "lng": 138.8279763,
+   "address": "新潟県西蒲原郡弥彦村大字弥彦",
+   "access": "弥彦駅から約0.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "弥彦村",
+    "新潟県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11472/"
   },
   {
    "name": "『國幣中社田邨神社』",
@@ -62053,6 +62240,23 @@
    "url": "https://www.memorial-object.jp/07856/"
   },
   {
+   "name": "『大神宮碑』",
+   "lat": 38.2602774,
+   "lng": 140.3388655,
+   "address": "山形県山形市相生町",
+   "access": "北山形駅から約0.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山形市",
+    "山形県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11435/"
+  },
+  {
    "name": "『大福地蔵』",
    "lat": 34.7971624,
    "lng": 135.3838217,
@@ -69017,6 +69221,22 @@
    "url": "https://www.memorial-object.jp/00685/"
   },
   {
+   "name": "『安田村道路元標』",
+   "lat": 37.7757034,
+   "lng": 139.2309353,
+   "address": "新潟県阿賀野市保田１８７６",
+   "access": "馬下駅から約5.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "新潟県",
+    "阿賀野市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11456/"
+  },
+  {
    "name": "『安積澹泊像』",
    "lat": 36.3748504,
    "lng": 140.4798986,
@@ -71843,6 +72063,22 @@
    "url": "https://www.memorial-object.jp/06994/"
   },
   {
+   "name": "『寺泊町道路元標』",
+   "lat": 37.6426372,
+   "lng": 138.7676373,
+   "address": "新潟県長岡市寺泊大町",
+   "access": "寺泊駅から約4.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "新潟県",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11467/"
+  },
+  {
    "name": "『寿福橋』",
    "lat": 35.6422454,
    "lng": 139.6889433,
@@ -74485,6 +74721,24 @@
    "url": "https://www.memorial-object.jp/02049/"
   },
   {
+   "name": "『山北用水記念碑』",
+   "lat": 37.4340446,
+   "lng": 138.8514139,
+   "address": "新潟県長岡市住吉１丁目９",
+   "access": "長岡駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "新潟県",
+    "碑文",
+    "記念碑",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11453/"
+  },
+  {
    "name": "『山口村道路元標』",
    "lat": 34.8305011,
    "lng": 135.2403279,
@@ -74725,6 +74979,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08127/"
+  },
+  {
+   "name": "『山本元帥胸像』",
+   "lat": 37.45139,
+   "lng": 138.8510656,
+   "address": "新潟県長岡市坂之上町３丁目３",
+   "access": "長岡駅から北西へ約480m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1950年代後半",
+    "JR東日本",
+    "新潟県",
+    "日本海ひすいライン",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11444/"
   },
   {
    "name": "『山本周五郎 文学碑』",
@@ -80048,6 +80321,24 @@
    "url": "https://www.memorial-object.jp/01896/"
   },
   {
+   "name": "『平成16年7月新潟・福島豪雨伝承碑』",
+   "lat": 37.5453589,
+   "lng": 138.8817004,
+   "address": "新潟県長岡市中之島１９６",
+   "access": "見附駅から約2.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "2010年代前半",
+    "新潟県",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11447/"
+  },
+  {
    "name": "『平成30年7月豪雨災害　復興祈念碑』",
    "lat": 33.377769,
    "lng": 132.646571,
@@ -81422,6 +81713,46 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08338/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 38.2602811,
+   "lng": 140.3388487,
+   "address": "山形県山形市相生町",
+   "access": "北山形駅から約0.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山形市",
+    "山形県",
+    "庚申塔",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11436/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 38.2608107,
+   "lng": 140.3356786,
+   "address": "山形県山形市錦町",
+   "access": "北山形駅から南東へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線",
+    "庚申塔",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11429/"
   },
   {
    "name": "『庚申塔』",
@@ -84281,6 +84612,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01052/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 38.259244,
+   "lng": 140.3422173,
+   "address": "山形県山形市六日町",
+   "access": "北山形駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山形市",
+    "山形県",
+    "庚申塔"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11437/"
   },
   {
    "name": "『庚申塚』",
@@ -87147,6 +87495,24 @@
    "url": "https://www.memorial-object.jp/11330/"
   },
   {
+   "name": "『彌彦神社初穂講 創立五十年記念碑』",
+   "lat": 37.7059568,
+   "lng": 138.8281594,
+   "address": "新潟県西蒲原郡弥彦村大字弥彦",
+   "access": "弥彦駅から約0.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "弥彦村",
+    "新潟県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11473/"
+  },
+  {
    "name": "『彌生慰霊堂』",
    "lat": 35.6938132,
    "lng": 139.7493218,
@@ -88394,6 +88760,22 @@
    "url": "https://www.memorial-object.jp/09717/"
   },
   {
+   "name": "『御大典記念 願い牛』",
+   "lat": 38.2571027,
+   "lng": 140.3400743,
+   "address": "山形県山形市旅篭町３丁目",
+   "access": "北山形駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山形市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11438/"
+  },
+  {
    "name": "『御大典記念』",
    "lat": 35.2927475,
    "lng": 139.6353589,
@@ -89259,6 +89641,23 @@
    "url": "https://www.memorial-object.jp/09503/"
   },
   {
+   "name": "『御神廟所参詣道』",
+   "lat": 37.7053172,
+   "lng": 138.8274777,
+   "address": "新潟県西蒲原郡弥彦村大字弥彦",
+   "access": "弥彦駅から北西へ約780m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "弥彦村",
+    "新潟県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11465/"
+  },
+  {
    "name": "『御神忌1100年記念 櫻植樹之碑』",
    "lat": 35.4027896,
    "lng": 139.5709368,
@@ -89998,6 +90397,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04872/"
+  },
+  {
+   "name": "『復興祈念碑』",
+   "lat": 37.3243892,
+   "lng": 138.8838498,
+   "address": "新潟県長岡市山古志竹沢",
+   "access": "越後川口駅から約6.0km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "新潟県",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11468/"
   },
   {
    "name": "『復興記念』",
@@ -91622,6 +92038,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05679/"
+  },
+  {
+   "name": "『忠烈靖献之碑』",
+   "lat": 37.4466567,
+   "lng": 138.8458009,
+   "address": "新潟県長岡市表町１丁目６",
+   "access": "長岡駅から西へ約750m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "新潟県",
+    "日本海ひすいライン",
+    "明治時代",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11445/"
   },
   {
    "name": "『忠霊塔』",
@@ -94972,6 +95408,24 @@
    "url": "https://www.memorial-object.jp/08031/"
   },
   {
+   "name": "『戊辰史跡 長岡藩本陣』",
+   "lat": 37.4141613,
+   "lng": 138.8443619,
+   "address": "新潟県長岡市摂田屋１丁目１３",
+   "access": "宮内駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "新潟県",
+    "歴史",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11454/"
+  },
+  {
    "name": "『戌』",
    "lat": 35.9917413,
    "lng": 139.4872292,
@@ -95021,6 +95475,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08098/"
+  },
+  {
+   "name": "『戎宮大神之像』",
+   "lat": 34.7981123,
+   "lng": 134.9988782,
+   "address": "兵庫県三木市大塚２丁目１",
+   "access": "恵比須駅から北東へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "三木市",
+    "兵庫県",
+    "神戸電鉄",
+    "神戸電鉄粟生線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/06514/"
   },
   {
    "name": "『戎宮大神之像』",
@@ -99426,6 +99898,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08430/"
+  },
+  {
+   "name": "『新潟県中越大震災震央標柱』",
+   "lat": 37.290883,
+   "lng": 138.867177,
+   "address": "新潟県長岡市川口武道窪",
+   "access": "越後川口駅から約2.0km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "2000年代後半",
+    "新潟県",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11459/"
   },
   {
    "name": "『新田塚』",
@@ -105306,6 +105795,24 @@
    "url": "https://www.memorial-object.jp/10403/"
   },
   {
+   "name": "『明治天皇行在所跡』",
+   "lat": 37.7046938,
+   "lng": 138.8274798,
+   "address": "新潟県西蒲原郡弥彦村大字弥彦",
+   "access": "弥彦駅から北西へ約720m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弥彦村",
+    "新潟県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11466/"
+  },
+  {
    "name": "『明治天皇行幸所 水戸徳川邸舊阯』",
    "lat": 35.7117799,
    "lng": 139.8037844,
@@ -105409,6 +105916,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08618/"
+  },
+  {
+   "name": "『明治天皇駐蹕之所』",
+   "lat": 37.7047437,
+   "lng": 138.8271866,
+   "address": "新潟県西蒲原郡弥彦村大字弥彦２９１４",
+   "access": "弥彦駅から北西へ約740m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "弥彦村",
+    "新潟県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11451/"
   },
   {
    "name": "『明治天皇駐駅の碑』",
@@ -107130,6 +107654,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06182/"
+  },
+  {
+   "name": "『最上義光之像』",
+   "lat": 38.255211,
+   "lng": 140.3299932,
+   "address": "山形県山形市霞城町",
+   "access": "山形駅から北へ約770m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙山線",
+    "奥羽線",
+    "山形市",
+    "山形県",
+    "左沢線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11430/"
   },
   {
    "name": "『最中堂秋耳句碑』",
@@ -113855,6 +114400,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02606/"
+  },
+  {
+   "name": "『板碑』",
+   "lat": 38.2602742,
+   "lng": 140.3388802,
+   "address": "山形県山形市相生町",
+   "access": "北山形駅から約0.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "山形市",
+    "山形県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11439/"
   },
   {
    "name": "『板碑』",
@@ -129782,6 +130344,22 @@
    "url": "https://www.memorial-object.jp/09742/"
   },
   {
+   "name": "『火の玉石』",
+   "lat": 37.7059547,
+   "lng": 138.8281826,
+   "address": "新潟県西蒲原郡弥彦村大字弥彦",
+   "access": "弥彦駅から約0.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "弥彦村",
+    "新潟県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11474/"
+  },
+  {
    "name": "『火の神様』",
    "lat": 33.2872177,
    "lng": 132.6313893,
@@ -129855,6 +130433,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07375/"
+  },
+  {
+   "name": "『火焔土器拡大レプリカ』",
+   "lat": 37.4469699,
+   "lng": 138.8526546,
+   "address": "新潟県長岡市大手通１丁目３",
+   "access": "長岡駅から南西へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "新潟県",
+    "日本海ひすいライン",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11448/"
   },
   {
    "name": "『火防地蔵』",
@@ -136812,6 +137408,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06119/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 37.7058352,
+   "lng": 138.8279508,
+   "address": "新潟県西蒲原郡弥彦村大字弥彦",
+   "access": "弥彦駅から約0.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "弥彦村",
+    "新潟県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11475/"
   },
   {
    "name": "『百度石』",
@@ -146972,6 +147585,24 @@
    "url": "https://www.memorial-object.jp/02971/"
   },
   {
+   "name": "『竹澤校閉校記念碑』",
+   "lat": 37.3242893,
+   "lng": 138.8839263,
+   "address": "新潟県長岡市山古志竹沢",
+   "access": "越後川口駅から約6.0km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "新潟県",
+    "碑文",
+    "記念碑",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11469/"
+  },
+  {
    "name": "『竹野保育園』",
    "lat": 35.6589161,
    "lng": 134.7643108,
@@ -151788,6 +152419,22 @@
    "url": "https://www.memorial-object.jp/10341/"
   },
   {
+   "name": "『笹岡村道路元標』",
+   "lat": 37.8394367,
+   "lng": 139.2680919,
+   "address": "新潟県阿賀野市山崎３１９",
+   "access": "神山駅から約3.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "新潟県",
+    "阿賀野市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11457/"
+  },
+  {
    "name": "『笹賀開田記念之碑』",
    "lat": 36.1764903,
    "lng": 137.944773,
@@ -153425,6 +154072,22 @@
    "url": "https://www.memorial-object.jp/01177/"
   },
   {
+   "name": "『絆の鐘』",
+   "lat": 38.3642324,
+   "lng": 140.2661439,
+   "address": "山形県寒河江市大字寒河江",
+   "access": "寒河江駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "寒河江市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11442/"
+  },
+  {
    "name": "『経堂橋』",
    "lat": 35.649454,
    "lng": 139.6313167,
@@ -153877,23 +154540,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07903/"
-  },
-  {
-   "name": "『網野町政施行五十周年記念』",
-   "lat": 35.6911659,
-   "lng": 135.0201387,
-   "address": "京都府京丹後市網野町浅茂川",
-   "access": "網野駅から直線で約2.7km（最寄りのバス停：八丁浜シーサイドパーク 約130m）",
-   "categories": [
-    "公園"
-   ],
-   "tags": [
-    "京丹後市",
-    "京都府",
-    "碑文"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/07984/"
   },
   {
    "name": "『網野町政施行五十周年記念』",
@@ -154878,6 +155524,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10215/"
+  },
+  {
+   "name": "『羽黒山復興祈念碑』",
+   "lat": 37.3277311,
+   "lng": 138.8983632,
+   "address": "新潟県長岡市山古志東竹沢",
+   "access": "越後川口駅から約6.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "新潟県",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11470/"
   },
   {
    "name": "『習志野地名発祥の地』",
@@ -156411,6 +157074,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07206/"
+  },
+  {
+   "name": "『良寛歌碑』",
+   "lat": 37.5807836,
+   "lng": 138.7712274,
+   "address": "新潟県長岡市島崎",
+   "access": "小島谷駅から北へ約690m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "新潟県",
+    "歌碑",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11460/"
+  },
+  {
+   "name": "『良寛禅師遷化碑』",
+   "lat": 37.5808346,
+   "lng": 138.7708694,
+   "address": "新潟県長岡市島崎",
+   "access": "小島谷駅から北へ約700m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "新潟県",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11461/"
   },
   {
    "name": "『良弁塚』",
@@ -159852,6 +160550,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11415/"
+  },
+  {
+   "name": "『蔵王スキー滑走像』",
+   "lat": 38.1706703,
+   "lng": 140.4001672,
+   "address": "山形県山形市蔵王温泉",
+   "access": "茂吉記念館前駅から約8.9km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "山形市",
+    "山形県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11440/"
   },
   {
    "name": "『蔵魄塔・関東大震災殃死者慰霊塔』",
@@ -168954,6 +169668,22 @@
    "url": "https://www.memorial-object.jp/07677/"
   },
   {
+   "name": "『越後　門出和紙』",
+   "lat": 37.1842912,
+   "lng": 138.6116835,
+   "address": "新潟県柏崎市高柳町門出",
+   "access": "ほくほく大島駅から約10.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "新潟県",
+    "柏崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11471/"
+  },
+  {
    "name": "『越木岩神社』",
    "lat": 34.7576647,
    "lng": 135.322714,
@@ -170205,6 +170935,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07147/"
+  },
+  {
+   "name": "『辻地蔵』",
+   "lat": 37.4172148,
+   "lng": 138.8424479,
+   "address": "新潟県長岡市摂田屋３丁目",
+   "access": "宮内駅から南へ約580m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "地蔵",
+    "新潟県",
+    "日本海ひすいライン",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11462/"
   },
   {
    "name": "『辻川山 短歌の森』",
@@ -176502,6 +177251,82 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06623/"
+  },
+  {
+   "name": "『長岡土木事務所栃尾分所跡』",
+   "lat": 37.4824945,
+   "lng": 138.9945038,
+   "address": "新潟県長岡市金町２丁目５",
+   "access": "見附駅から約10.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "新潟県",
+    "歴史",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11455/"
+  },
+  {
+   "name": "『長岡城本丸跡』",
+   "lat": 37.4474013,
+   "lng": 138.8530945,
+   "address": "新潟県長岡市大手通１丁目",
+   "access": "長岡駅から南西へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "新潟県",
+    "日本海ひすいライン",
+    "歴史",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11463/"
+  },
+  {
+   "name": "『長岡市戦災殉難者慰霊塔』",
+   "lat": 37.4468536,
+   "lng": 138.845235,
+   "address": "新潟県長岡市表町１丁目６",
+   "access": "長岡駅から西へ約800m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "1950年代後半",
+    "JR東日本",
+    "新潟県",
+    "日本海ひすいライン",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11446/"
+  },
+  {
+   "name": "『長岡空襲爆撃中心点の碑』",
+   "lat": 37.4506539,
+   "lng": 138.8493218,
+   "address": "新潟県長岡市坂之上町３丁目１",
+   "access": "長岡駅から北西へ約530m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "新潟県",
+    "日本海ひすいライン",
+    "碑文",
+    "長岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11449/"
   },
   {
    "name": "『長峰砦跡』",
@@ -189739,6 +190564,40 @@
    "url": "https://www.memorial-object.jp/04163/"
   },
   {
+   "name": "『高瀬山古墳』",
+   "lat": 38.3630126,
+   "lng": 140.2679785,
+   "address": "山形県寒河江市大字島",
+   "access": "寒河江駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "寒河江市",
+    "山形県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11431/"
+  },
+  {
+   "name": "『高瀬山経塚跡』",
+   "lat": 38.3611198,
+   "lng": 140.2698132,
+   "address": "山形県寒河江市大字島",
+   "access": "南寒河江駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "寒河江市",
+    "山形県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11443/"
+  },
+  {
    "name": "『高燈篭』",
    "lat": 35.6947971,
    "lng": 139.7488279,
@@ -192247,6 +193106,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01421/"
+  },
+  {
+   "name": "『鯨波村道路元標』",
+   "lat": 37.3546522,
+   "lng": 138.5131171,
+   "address": "新潟県柏崎市鯨波３丁目３",
+   "access": "鯨波駅から西へ約450m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "新潟県",
+    "日本海ひすいライン",
+    "柏崎市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11450/"
   },
   {
    "name": "『鯱』",
@@ -196470,6 +197348,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/07/00145_1.png",
    "url": "https://www.memorial-object.jp/00145/"
+  },
+  {
+   "name": "井川惺亮『マエバシモニュメント』",
+   "lat": 36.3916912,
+   "lng": 139.067678,
+   "address": "群馬県前橋市本町１丁目１",
+   "access": "中央前橋駅から西へ約650m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "上毛電気鉄道上毛線",
+    "井川惺亮",
+    "前橋市",
+    "群馬県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11477/"
   },
   {
    "name": "今井満里『中山道浦和宿』",
@@ -200951,6 +201847,24 @@
    "url": "https://www.memorial-object.jp/02480/"
   },
   {
+   "name": "山極満博『ちいさなおとしもの』",
+   "lat": 36.3906685,
+   "lng": 139.0712312,
+   "address": "群馬県前橋市千代田町５丁目１",
+   "access": "中央前橋駅から西へ約330m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "上毛電気鉄道上毛線",
+    "前橋市",
+    "山極満博",
+    "群馬県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11476/"
+  },
+  {
    "name": "山田 正好『帽子をかぶって』",
    "lat": 36.2312355,
    "lng": 138.1366711,
@@ -201100,6 +202014,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08312/"
+  },
+  {
+   "name": "岡本太郎『太陽の鐘』",
+   "lat": 36.3929231,
+   "lng": 139.0728513,
+   "address": "群馬県前橋市千代田町５丁目",
+   "access": "中央前橋駅から北西へ約270m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "上毛電気鉄道上毛線",
+    "前橋市",
+    "岡本太郎",
+    "群馬県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11479/"
   },
   {
    "name": "岡本太郎『未来を視る』",
@@ -210055,6 +210987,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00317/"
+  },
+  {
+   "name": "齊藤史門『躍動』",
+   "lat": 36.3918143,
+   "lng": 139.0682768,
+   "address": "群馬県前橋市千代田町２丁目６",
+   "access": "中央前橋駅から西へ約600m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "上毛電気鉄道上毛線",
+    "前橋市",
+    "群馬県",
+    "齊藤史門"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11478/"
   },
   {
    "name": "齋藤 馨『丘の上  愛・希望』",
