@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-10",
- "count": 12119,
+ "count": 12160,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -4379,6 +4379,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11382/"
+  },
+  {
+   "name": "『Gaia 大地』",
+   "lat": 35.3799879,
+   "lng": 136.2690734,
+   "address": "滋賀県長浜市元浜町４",
+   "access": "長浜駅から北東へ約390m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12214/"
   },
   {
    "name": "『Giant Panda ジャイアントパンダ』",
@@ -8973,6 +8992,25 @@
    "url": "https://www.memorial-object.jp/11539/"
   },
   {
+   "name": "『お花キツネ』",
+   "lat": 35.3813655,
+   "lng": 136.2700122,
+   "address": "滋賀県長浜市大宮町１０",
+   "access": "長浜駅から北東へ約540m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12215/"
+  },
+  {
    "name": "『お茶の水』",
    "lat": 35.6059113,
    "lng": 140.1256605,
@@ -12433,6 +12471,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00696/"
+  },
+  {
+   "name": "『びわこ大仏』",
+   "lat": 35.3677473,
+   "lng": 136.273824,
+   "address": "滋賀県長浜市下坂浜町８１",
+   "access": "長浜駅から約1.4km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "滋賀県",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12216/"
   },
   {
    "name": "『ふえ』",
@@ -26390,6 +26444,26 @@
    "url": "https://www.memorial-object.jp/09207/"
   },
   {
+   "name": "『上船町』",
+   "lat": 35.3784171,
+   "lng": 136.2675392,
+   "address": "滋賀県長浜市朝日町５",
+   "access": "長浜駅から東へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12217/"
+  },
+  {
    "name": "『上行寺』",
    "lat": 35.6603603,
    "lng": 138.7336376,
@@ -26969,6 +27043,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09598/"
+  },
+  {
+   "name": "『下船町』",
+   "lat": 35.3771095,
+   "lng": 136.2680318,
+   "address": "滋賀県長浜市朝日町１０",
+   "access": "長浜駅から南東へ約300m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12218/"
   },
   {
    "name": "『下菅の渡し』",
@@ -42041,6 +42135,26 @@
    "url": "https://www.memorial-object.jp/01969/"
   },
   {
+   "name": "『出逢い』",
+   "lat": 35.3790414,
+   "lng": 136.2654149,
+   "address": "滋賀県長浜市北船町２",
+   "access": "長浜駅から北へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12219/"
+  },
+  {
    "name": "『出雲神社』",
    "lat": 40.6201035,
    "lng": 140.3422528,
@@ -43453,6 +43567,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11590/"
+  },
+  {
+   "name": "『加賀の千代女の碑』",
+   "lat": 35.3832934,
+   "lng": 136.2693701,
+   "address": "滋賀県長浜市元浜町３２",
+   "access": "長浜駅から北東へ約660m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12220/"
   },
   {
    "name": "『加賀前田家下屋敷跡』",
@@ -48995,6 +49129,26 @@
    "url": "https://www.memorial-object.jp/04023/"
   },
   {
+   "name": "『古沢地蔵』",
+   "lat": 35.2762416,
+   "lng": 136.2638837,
+   "address": "滋賀県彦根市古沢町６４２",
+   "access": "彦根駅から北へ約450m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "彦根市",
+    "滋賀県",
+    "琵琶湖線",
+    "近江鉄道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12206/"
+  },
+  {
    "name": "『古理兵衛九重塔』",
    "lat": 34.3279111,
    "lng": 134.0433325,
@@ -51507,6 +51661,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03839/"
+  },
+  {
+   "name": "『吉川三左衛門屋敷跡（旧本陣）』",
+   "lat": 35.3781944,
+   "lng": 136.2675903,
+   "address": "滋賀県長浜市朝日町５",
+   "access": "長浜駅から東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12221/"
   },
   {
    "name": "『吉田松陰 水戸留学の地』",
@@ -72481,6 +72654,26 @@
    "url": "https://www.memorial-object.jp/11723/"
   },
   {
+   "name": "『安藤家屋敷』",
+   "lat": 35.3798368,
+   "lng": 136.2671592,
+   "address": "滋賀県長浜市元浜町８",
+   "access": "長浜駅から北東へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12222/"
+  },
+  {
    "name": "『安藤橋の跡』",
    "lat": 35.407778,
    "lng": 139.6213557,
@@ -73674,6 +73867,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10242/"
+  },
+  {
+   "name": "『宮町』",
+   "lat": 35.3815506,
+   "lng": 136.2713907,
+   "address": "滋賀県長浜市大宮町８",
+   "access": "長浜駅から北東へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12223/"
   },
   {
    "name": "『宮町招魂殿』",
@@ -76876,6 +77089,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06981/"
+  },
+  {
+   "name": "『小野小町』",
+   "lat": 39.0675876,
+   "lng": 140.4604179,
+   "address": "秋田県湯沢市小野",
+   "access": "横堀駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "湯沢市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12198/"
   },
   {
    "name": "『小野小町塚』",
@@ -83136,6 +83365,26 @@
   },
   {
    "name": "『平和の礎』",
+   "lat": 35.2747309,
+   "lng": 136.2574733,
+   "address": "滋賀県彦根市尾末町１",
+   "access": "彦根駅から北西へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "彦根市",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "近江鉄道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12207/"
+  },
+  {
+   "name": "『平和の礎』",
    "lat": 34.7151465,
    "lng": 134.8688374,
    "address": "兵庫県加古郡播磨町東本荘１丁目",
@@ -89113,6 +89362,23 @@
   },
   {
    "name": "『庚申塚』",
+   "lat": 39.1528414,
+   "lng": 140.5629003,
+   "address": "秋田県湯沢市川連町",
+   "access": "湯沢駅から約6.6km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "庚申塔",
+    "湯沢市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12199/"
+  },
+  {
+   "name": "『庚申塚』",
    "lat": 39.7988402,
    "lng": 140.0778512,
    "address": "秋田県秋田市下新城笠岡",
@@ -93259,6 +93525,25 @@
    "url": "https://www.memorial-object.jp/04280/"
   },
   {
+   "name": "『彦根縁起』",
+   "lat": 35.2722547,
+   "lng": 136.2626653,
+   "address": "滋賀県彦根市大東町２",
+   "access": "彦根駅から西へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "彦根市",
+    "滋賀県",
+    "琵琶湖線",
+    "近江鉄道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12208/"
+  },
+  {
    "name": "『彫刻噴水・シーソー』",
    "lat": 35.5455304,
    "lng": 139.4549709,
@@ -93650,6 +93935,23 @@
    "url": "https://www.memorial-object.jp/09323/"
   },
   {
+   "name": "『後藤逸女頌徳碑』",
+   "lat": 39.1533569,
+   "lng": 140.5684111,
+   "address": "秋田県湯沢市川連町",
+   "access": "湯沢駅から約7.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "湯沢市",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12200/"
+  },
+  {
    "name": "『後醍醐天皇勅願所 多田源氏祈願所 神秀山万願寺』",
    "lat": 34.8372058,
    "lng": 135.393757,
@@ -93834,6 +94136,26 @@
    "url": "https://www.memorial-object.jp/07892/"
   },
   {
+   "name": "『従是東長濱領』",
+   "lat": 35.3803653,
+   "lng": 136.2657036,
+   "address": "滋賀県長浜市南呉服町１０",
+   "access": "長浜駅から北へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12224/"
+  },
+  {
    "name": "『従是楠公石碑道』",
    "lat": 34.6809909,
    "lng": 135.176155,
@@ -93963,6 +94285,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05854/"
+  },
+  {
+   "name": "『從是東長濱領』",
+   "lat": 35.3768079,
+   "lng": 136.2669136,
+   "address": "滋賀県長浜市北船町６",
+   "access": "長浜駅から南東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12225/"
   },
   {
    "name": "『從是河原兄弟塚』",
@@ -94606,6 +94948,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11332/"
+  },
+  {
+   "name": "『御大典記念碑』",
+   "lat": 40.2927931,
+   "lng": 140.5949456,
+   "address": "秋田県大館市上代野",
+   "access": "大館駅から約3.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12186/"
   },
   {
    "name": "『御大典記念碑』",
@@ -98212,6 +98572,77 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08173/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 35.3597592,
+   "lng": 136.2863975,
+   "address": "滋賀県長浜市田村町２６４",
+   "access": "田村駅から北東へ約560m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12226/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 40.2984971,
+   "lng": 140.4622132,
+   "address": "秋田県大館市岩瀬",
+   "access": "早口駅から約3.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12189/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 40.2049003,
+   "lng": 140.5936577,
+   "address": "秋田県大館市比内町新館",
+   "access": "扇田駅から約3.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12188/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 40.2922494,
+   "lng": 140.5936156,
+   "address": "秋田県大館市上代野",
+   "access": "大館駅から約3.2km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12187/"
   },
   {
    "name": "『忠魂碑』",
@@ -108814,6 +109245,24 @@
    "url": "https://www.memorial-object.jp/04011/"
   },
   {
+   "name": "『日蓮宗 妙源寺』",
+   "lat": 35.2642041,
+   "lng": 136.256451,
+   "address": "滋賀県彦根市河原３丁目４",
+   "access": "ひこね芹川駅から北西へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "彦根市",
+    "滋賀県",
+    "碑文",
+    "近江鉄道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12209/"
+  },
+  {
    "name": "『日蓮宗霊場 能勢妙見山』",
    "lat": 34.9273175,
    "lng": 135.4681166,
@@ -110580,6 +111029,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09606/"
+  },
+  {
+   "name": "『旧湯沢商業高校グランド』",
+   "lat": 39.187675,
+   "lng": 140.492146,
+   "address": "秋田県湯沢市成沢",
+   "access": "下湯沢駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "湯沢市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12201/"
   },
   {
    "name": "『旧濱田三昧墓地跡』",
@@ -122121,24 +122586,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05541/"
-  },
-  {
-   "name": "『校歌』",
-   "lat": 35.7015377,
-   "lng": 139.769783,
-   "address": "東京都千代田区外神田３丁目５",
-   "access": "末広町駅から南西へ約230m",
-   "categories": [
-    "駅前"
-   ],
-   "tags": [
-    "東京メトロ",
-    "東京メトロ銀座線",
-    "東京都",
-    "東京都千代田区"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/01309/"
   },
   {
    "name": "『校歌』",
@@ -135210,6 +135657,22 @@
    "url": "https://www.memorial-object.jp/09082/"
   },
   {
+   "name": "『深草少将』",
+   "lat": 39.0676491,
+   "lng": 140.4604763,
+   "address": "秋田県湯沢市小野",
+   "access": "横堀駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "湯沢市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12202/"
+  },
+  {
    "name": "『淳和天皇勅願所』",
    "lat": 34.7726771,
    "lng": 135.3300425,
@@ -135787,6 +136250,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03195/"
+  },
+  {
+   "name": "『清瀧白龍地蔵』",
+   "lat": 35.2643226,
+   "lng": 136.2547454,
+   "address": "滋賀県彦根市河原２丁目６",
+   "access": "ひこね芹川駅から西へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "彦根市",
+    "滋賀県",
+    "近江鉄道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12210/"
   },
   {
    "name": "『清瀧開基寄進』",
@@ -136845,6 +137326,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04466/"
+  },
+  {
+   "name": "『滋賀縣護國神社』",
+   "lat": 35.2746961,
+   "lng": 136.2574363,
+   "address": "滋賀県彦根市尾末町１",
+   "access": "彦根駅から北西へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "彦根市",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "近江鉄道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12211/"
   },
   {
    "name": "『滝　瓢水の句碑』",
@@ -143936,6 +144437,22 @@
    "url": "https://www.memorial-object.jp/10208/"
   },
   {
+   "name": "『申』",
+   "lat": 35.9916101,
+   "lng": 139.4871572,
+   "address": "埼玉県比企郡川島町大字下八ツ林",
+   "access": "北本駅から直線で約6.1km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "埼玉県",
+    "川島町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/10208/"
+  },
+  {
    "name": "『男子厄除大師』",
    "lat": 35.7426588,
    "lng": 140.0175356,
@@ -150610,6 +151127,22 @@
   },
   {
    "name": "『石碑群』",
+   "lat": 39.0694534,
+   "lng": 140.4595713,
+   "address": "秋田県湯沢市小野",
+   "access": "横堀駅から約0.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "湯沢市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12203/"
+  },
+  {
+   "name": "『石碑群』",
    "lat": 39.5429224,
    "lng": 140.2071303,
    "address": "秋田県秋田市雄和女米木",
@@ -154883,6 +155416,24 @@
    "url": "https://www.memorial-object.jp/08786/"
   },
   {
+   "name": "『移転記念碑』",
+   "lat": 40.3082788,
+   "lng": 140.5498505,
+   "address": "秋田県大館市松峰",
+   "access": "大館駅から約2.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12190/"
+  },
+  {
    "name": "『程ヶ谷宿江戸方見附跡』",
    "lat": 35.4564357,
    "lng": 139.6047541,
@@ -156376,6 +156927,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09525/"
+  },
+  {
+   "name": "『竣工記念碑』",
+   "lat": 40.3119843,
+   "lng": 140.5467091,
+   "address": "秋田県大館市花岡町",
+   "access": "大館駅から約2.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12191/"
   },
   {
    "name": "『竣工記念碑』",
@@ -167431,6 +168000,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01825/"
+  },
+  {
+   "name": "『芭蕉翁の碑』",
+   "lat": 39.0583621,
+   "lng": 140.3744308,
+   "address": "秋田県湯沢市院内銀山町",
+   "access": "院内駅から約3.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "湯沢市",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12204/"
   },
   {
    "name": "『芭蕉翁塚 (杜鵑の墓)』",
@@ -181379,6 +181966,26 @@
    "url": "https://www.memorial-object.jp/04306/"
   },
   {
+   "name": "『辛苦是経営』",
+   "lat": 35.272589,
+   "lng": 136.2644341,
+   "address": "滋賀県彦根市古沢町４０",
+   "access": "彦根駅から北東へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "彦根市",
+    "滋賀県",
+    "琵琶湖線",
+    "碑文",
+    "近江鉄道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12212/"
+  },
+  {
    "name": "『辨財天』",
    "lat": 33.3101967,
    "lng": 132.5818406,
@@ -182802,6 +183409,57 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00920/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 40.2920323,
+   "lng": 140.4524379,
+   "address": "秋田県大館市岩瀬",
+   "access": "早口駅から約2.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12194/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 40.3095327,
+   "lng": 140.4533972,
+   "address": "秋田県大館市岩瀬",
+   "access": "早口駅から約4.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12193/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 40.3575505,
+   "lng": 140.5743548,
+   "address": "秋田県大館市粕田",
+   "access": "白沢駅から約2.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12192/"
   },
   {
    "name": "『道祖神』",
@@ -186162,6 +186820,23 @@
    "url": "https://www.memorial-object.jp/07705/"
   },
   {
+   "name": "『金山製錬所跡』",
+   "lat": 40.1377785,
+   "lng": 140.7013903,
+   "address": "秋田県大館市比内町大葛",
+   "access": "十二所駅から約9.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "歴史",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12195/"
+  },
+  {
    "name": "『金川志ん馬之碑』",
    "lat": 35.4240504,
    "lng": 139.5973895,
@@ -188356,6 +189031,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07795/"
+  },
+  {
+   "name": "『長坂一里塚』",
+   "lat": 40.2667781,
+   "lng": 140.4238498,
+   "address": "秋田県大館市長坂",
+   "access": "早口駅から約2.2km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "一里塚",
+    "大館市",
+    "歴史",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12196/"
   },
   {
    "name": "『長塚節 歌碑 萌ゆる狭沼』",
@@ -191741,6 +192434,24 @@
    "url": "https://www.memorial-object.jp/01233/"
   },
   {
+   "name": "『階段改修記念碑』",
+   "lat": 40.3147008,
+   "lng": 140.531558,
+   "address": "秋田県大館市松峰",
+   "access": "大館駅から約3.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12197/"
+  },
+  {
    "name": "『随伸』",
    "lat": 35.7075579,
    "lng": 139.5801146,
@@ -194885,6 +195596,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11575/"
+  },
+  {
+   "name": "『青龍山 大雲寺』",
+   "lat": 35.2641565,
+   "lng": 136.2564302,
+   "address": "滋賀県彦根市河原１丁目１",
+   "access": "ひこね芹川駅から北西へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "彦根市",
+    "滋賀県",
+    "碑文",
+    "近江鉄道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12213/"
   },
   {
    "name": "『静御前之像』",
@@ -219579,6 +220308,23 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/06/00120_1.png",
    "url": "https://www.memorial-object.jp/00120/"
+  },
+  {
+   "name": "籔内佐斗司『六童子「愛情」』",
+   "lat": 35.2695271,
+   "lng": 136.2513346,
+   "address": "滋賀県彦根市本町１丁目１２",
+   "access": "彦根駅から約1.1km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "彦根市",
+    "滋賀県",
+    "籔内佐斗司"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12205/"
   },
   {
    "name": "米林 雄一『発展の塔』",
