@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-09",
- "count": 11857,
+ "generated": "2026-12-10",
+ "count": 12119,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -5970,6 +5970,25 @@
    "url": "https://www.memorial-object.jp/01238/"
   },
   {
+   "name": "『Taro Shoji』",
+   "lat": 39.7195206,
+   "lng": 140.1225645,
+   "address": "秋田県秋田市千秋明徳町",
+   "access": "秋田駅から北西へ約670m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11928/"
+  },
+  {
    "name": "『Time Exposed Mirtoan Sea, Sounion』",
    "lat": 34.4436149,
    "lng": 133.9915377,
@@ -7614,7 +7633,7 @@
     "東京都",
     "東京都千代田区"
    ],
-   "image": "",
+   "image": "https://www.memorial-object.jp/wp-content/uploads/2026/12/01255_1-1024x768.jpg",
    "url": "https://www.memorial-object.jp/01255/"
   },
   {
@@ -8047,6 +8066,54 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07527/"
+  },
+  {
+   "name": "『おにょ様』",
+   "lat": 40.3072681,
+   "lng": 140.4851996,
+   "address": "秋田県大館市山田",
+   "access": "下川沿駅から約3.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12170/"
+  },
+  {
+   "name": "『おにょ様』",
+   "lat": 40.3078633,
+   "lng": 140.4815963,
+   "address": "秋田県大館市山田",
+   "access": "下川沿駅から約3.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12169/"
+  },
+  {
+   "name": "『おにょ様』",
+   "lat": 40.3039289,
+   "lng": 140.4800267,
+   "address": "秋田県大館市山田",
+   "access": "下川沿駅から約3.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12168/"
   },
   {
    "name": "『おのころ島神社』",
@@ -10415,6 +10482,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11204/"
+  },
+  {
+   "name": "『さざれ石』",
+   "lat": 39.5564437,
+   "lng": 140.2052853,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約10.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11952/"
   },
   {
    "name": "『さざれ石』",
@@ -15121,6 +15204,22 @@
    "url": "https://www.memorial-object.jp/03239/"
   },
   {
+   "name": "『エオス像』",
+   "lat": 39.6864824,
+   "lng": 140.0902751,
+   "address": "秋田県秋田市新屋大川町",
+   "access": "新屋駅から約1.1km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11953/"
+  },
+  {
    "name": "『エクナトン』",
    "lat": 35.7214507,
    "lng": 139.6736629,
@@ -16397,6 +16496,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08379/"
+  },
+  {
+   "name": "『コロリ地蔵尊』",
+   "lat": 39.0516336,
+   "lng": 140.4125108,
+   "address": "秋田県湯沢市上院内",
+   "access": "院内駅から北西へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "地蔵",
+    "奥羽線",
+    "湯沢市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11950/"
   },
   {
    "name": "『コンプレッサー』",
@@ -18532,6 +18650,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11341/"
+  },
+  {
+   "name": "『ノースアジア大学』",
+   "lat": 39.7177428,
+   "lng": 140.1571577,
+   "address": "秋田県秋田市下北手桜",
+   "access": "秋田駅から約2.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11954/"
   },
   {
    "name": "『ノースロップの森』",
@@ -21872,6 +22007,23 @@
    "url": "https://www.memorial-object.jp/01006/"
   },
   {
+   "name": "『一本杉地蔵』",
+   "lat": 39.528495,
+   "lng": 140.2335452,
+   "address": "秋田県秋田市雄和新波",
+   "access": "峰吉川駅から約8.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11955/"
+  },
+  {
    "name": "『一本松地蔵』",
    "lat": 34.7408235,
    "lng": 135.3369307,
@@ -22676,6 +22828,23 @@
   },
   {
    "name": "『七庚申』",
+   "lat": 39.6962355,
+   "lng": 140.1638842,
+   "address": "秋田県秋田市下北手梨平",
+   "access": "秋田駅から約3.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11956/"
+  },
+  {
+   "name": "『七庚申』",
    "lat": 39.6918362,
    "lng": 140.1436448,
    "address": "秋田県秋田市上北手荒巻２９",
@@ -22826,6 +22995,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11654/"
+  },
+  {
+   "name": "『七庚申塔』",
+   "lat": 39.759529,
+   "lng": 140.1984962,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約7.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11957/"
   },
   {
    "name": "『七庚申塔』",
@@ -23722,6 +23909,39 @@
    "url": "https://www.memorial-object.jp/01353/"
   },
   {
+   "name": "『三吉神社』",
+   "lat": 39.762052,
+   "lng": 140.2008265,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約7.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11958/"
+  },
+  {
+   "name": "『三吉神社一級社列格記念』",
+   "lat": 39.7620468,
+   "lng": 140.2007356,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約7.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11959/"
+  },
+  {
    "name": "『三四真地蔵尊』",
    "lat": 35.7257091,
    "lng": 139.7653063,
@@ -24082,6 +24302,22 @@
    "url": "https://www.memorial-object.jp/07825/"
   },
   {
+   "name": "『三山』",
+   "lat": 39.7412332,
+   "lng": 140.0852552,
+   "address": "秋田県秋田市寺内高野",
+   "access": "土崎駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11960/"
+  },
+  {
    "name": "『三岡学校跡』",
    "lat": 36.2908514,
    "lng": 138.4401056,
@@ -24153,6 +24389,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09206/"
+  },
+  {
+   "name": "『三峰神社 御製』",
+   "lat": 40.3144529,
+   "lng": 140.5310818,
+   "address": "秋田県大館市松峰",
+   "access": "大館駅から約3.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12171/"
   },
   {
    "name": "『三峰講信仰の石塔』",
@@ -27257,6 +27509,24 @@
    "url": "https://www.memorial-object.jp/02213/"
   },
   {
+   "name": "『不動池施工記念碑』",
+   "lat": 40.3122222,
+   "lng": 140.539829,
+   "address": "秋田県大館市松峰",
+   "access": "大館駅から約3.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12172/"
+  },
+  {
    "name": "『不喰梨』",
    "lat": 34.3533941,
    "lng": 134.1037424,
@@ -28060,6 +28330,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03017/"
+  },
+  {
+   "name": "『中国殉難烈士慰霊之碑』",
+   "lat": 40.3428239,
+   "lng": 140.5528156,
+   "address": "秋田県大館市花岡町",
+   "access": "白沢駅から約3.3km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12173/"
   },
   {
    "name": "『中国獅子』",
@@ -29494,6 +29781,46 @@
    "url": "https://www.memorial-object.jp/01709/"
   },
   {
+   "name": "『久保田城跡』",
+   "lat": 39.7187681,
+   "lng": 140.121952,
+   "address": "秋田県秋田市千秋明徳町",
+   "access": "秋田駅から西へ約690m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "歴史",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11929/"
+  },
+  {
+   "name": "『久保田城跡石碑』",
+   "lat": 39.7202708,
+   "lng": 140.1228828,
+   "address": "秋田県秋田市千秋公園",
+   "access": "秋田駅から北西へ約690m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11930/"
+  },
+  {
    "name": "『久保田藩黌明徳館址』",
    "lat": 39.7172723,
    "lng": 140.1222377,
@@ -30176,6 +30503,22 @@
    "url": "https://www.memorial-object.jp/05023/"
   },
   {
+   "name": "『二つ五輪』",
+   "lat": 39.7372104,
+   "lng": 140.0770665,
+   "address": "秋田県秋田市寺内後城",
+   "access": "土崎駅から約2.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11961/"
+  },
+  {
    "name": "『二の丸』",
    "lat": 36.4036935,
    "lng": 138.9526715,
@@ -30652,6 +30995,39 @@
    "url": "https://www.memorial-object.jp/06789/"
   },
   {
+   "name": "『二十七番観音像』",
+   "lat": 39.7424069,
+   "lng": 140.3267522,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約9.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11962/"
+  },
+  {
+   "name": "『二十三夜』",
+   "lat": 39.6781922,
+   "lng": 140.1394137,
+   "address": "秋田県秋田市仁井田目長田２丁目",
+   "access": "四ツ小屋駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "二十三夜塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11963/"
+  },
+  {
    "name": "『二十三夜』",
    "lat": 39.7265167,
    "lng": 140.1588085,
@@ -30877,6 +31253,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08537/"
+  },
+  {
+   "name": "『二十三夜塔』",
+   "lat": 39.7303558,
+   "lng": 140.2635048,
+   "address": "秋田県秋田市太平山谷",
+   "access": "大張野駅から約7.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "二十三夜塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11964/"
   },
   {
    "name": "『二十三夜塔』",
@@ -31895,6 +32288,22 @@
    "url": "https://www.memorial-object.jp/11673/"
   },
   {
+   "name": "『五庵山平和塔の試作』",
+   "lat": 39.7029826,
+   "lng": 140.1277881,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11965/"
+  },
+  {
    "name": "『五拾貫余』",
    "lat": 35.6574564,
    "lng": 139.7532224,
@@ -32405,6 +32814,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03712/"
+  },
+  {
+   "name": "『井戸』",
+   "lat": 39.7391164,
+   "lng": 140.0837047,
+   "address": "秋田県秋田市寺内鵜ノ木",
+   "access": "土崎駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11966/"
   },
   {
    "name": "『井戸』",
@@ -35604,6 +36030,24 @@
    "url": "https://www.memorial-object.jp/11587/"
   },
   {
+   "name": "『佐藤吉司翁頌徳碑』",
+   "lat": 39.7962567,
+   "lng": 140.1231206,
+   "address": "秋田県秋田市上新城五十丁",
+   "access": "上飯島駅から約5.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11967/"
+  },
+  {
    "name": "『佐藤春夫詩碑』",
    "lat": 35.70767,
    "lng": 140.8658065,
@@ -36246,6 +36690,71 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06743/"
+  },
+  {
+   "name": "『信仰碑』",
+   "lat": 39.7134192,
+   "lng": 140.1721012,
+   "address": "秋田県秋田市下北手柳館",
+   "access": "秋田駅から約3.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11968/"
+  },
+  {
+   "name": "『信仰碑群』",
+   "lat": 39.7929388,
+   "lng": 140.0982692,
+   "address": "秋田県秋田市下新城岩城",
+   "access": "上飯島駅から約2.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11971/"
+  },
+  {
+   "name": "『信仰碑群』",
+   "lat": 39.7929785,
+   "lng": 140.1135494,
+   "address": "秋田県秋田市上新城中",
+   "access": "上飯島駅から約4.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11970/"
+  },
+  {
+   "name": "『信仰碑群』",
+   "lat": 39.7969753,
+   "lng": 140.127498,
+   "address": "秋田県秋田市上新城五十丁",
+   "access": "上飯島駅から約5.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11969/"
   },
   {
    "name": "『信仰碑群』",
@@ -38118,6 +38627,22 @@
    "url": "https://www.memorial-object.jp/06060/"
   },
   {
+   "name": "『八宗山 正一位木曽吉山 太平山』",
+   "lat": 39.7614107,
+   "lng": 140.2001036,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約7.8km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11972/"
+  },
+  {
    "name": "『八宮神社』",
    "lat": 34.6846641,
    "lng": 135.175454,
@@ -38541,6 +39066,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06085/"
+  },
+  {
+   "name": "『八橋一里塚』",
+   "lat": 39.7228928,
+   "lng": 140.1009243,
+   "address": "秋田県秋田市八橋本町１丁目",
+   "access": "泉外旭川駅から約2.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "歴史",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11973/"
   },
   {
    "name": "『八橋検校顕彰碑』",
@@ -39225,6 +39768,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07624/"
+  },
+  {
+   "name": "『六地蔵』",
+   "lat": 40.1832098,
+   "lng": 140.5866583,
+   "address": "秋田県大館市比内町中野",
+   "access": "扇田駅から約5.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "大館市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12174/"
+  },
+  {
+   "name": "『六地蔵』",
+   "lat": 39.7100022,
+   "lng": 140.104523,
+   "address": "秋田県秋田市川元むつみ町",
+   "access": "羽後牛島駅から約1.9km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "地蔵",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11974/"
   },
   {
    "name": "『六地蔵』",
@@ -40146,6 +40723,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02113/"
+  },
+  {
+   "name": "『共楽館跡』",
+   "lat": 40.322016,
+   "lng": 140.5493133,
+   "address": "秋田県大館市花岡町",
+   "access": "大館駅から約3.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大館市",
+    "歴史",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12175/"
   },
   {
    "name": "『兵庫城跡』",
@@ -41198,6 +41792,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08303/"
+  },
+  {
+   "name": "『出世観音』",
+   "lat": 39.5824376,
+   "lng": 140.1777317,
+   "address": "秋田県秋田市雄和相川",
+   "access": "和田駅から約8.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11975/"
   },
   {
    "name": "『出世観音』",
@@ -44726,6 +45336,22 @@
    "url": "https://www.memorial-object.jp/10361/"
   },
   {
+   "name": "『十一番観音』",
+   "lat": 40.3146828,
+   "lng": 140.5317925,
+   "address": "秋田県大館市松峰",
+   "access": "大館駅から約3.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12176/"
+  },
+  {
    "name": "『十一面観世音』",
    "lat": 35.5066501,
    "lng": 134.6736551,
@@ -45596,6 +46222,86 @@
    "url": "https://www.memorial-object.jp/07829/"
   },
   {
+   "name": "『千手観音』",
+   "lat": 39.7791218,
+   "lng": 140.2425597,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約11.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11980/"
+  },
+  {
+   "name": "『千手観音』",
+   "lat": 39.7791949,
+   "lng": 140.2431528,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約11.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11979/"
+  },
+  {
+   "name": "『千手観音』",
+   "lat": 39.7802464,
+   "lng": 140.2453578,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約12.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11978/"
+  },
+  {
+   "name": "『千手観音』",
+   "lat": 39.7798698,
+   "lng": 140.2447518,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約12.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11977/"
+  },
+  {
+   "name": "『千手観音』",
+   "lat": 39.7796098,
+   "lng": 140.244224,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約12.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11976/"
+  },
+  {
    "name": "『千手観音菩薩』",
    "lat": 35.7930695,
    "lng": 139.2549138,
@@ -46455,6 +47161,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06953/"
+  },
+  {
+   "name": "『南無空素沼龍神 南無天満宮天神』",
+   "lat": 39.7412291,
+   "lng": 140.085247,
+   "address": "秋田県秋田市寺内高野",
+   "access": "土崎駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11981/"
   },
   {
    "name": "『南無観世音菩薩』",
@@ -47571,6 +48293,24 @@
    "url": "https://www.memorial-object.jp/02378/"
   },
   {
+   "name": "『参道舗装奉納記念碑』",
+   "lat": 40.2671559,
+   "lng": 140.5533958,
+   "address": "秋田県大館市中神明町",
+   "access": "東大館駅から北西へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11945/"
+  },
+  {
    "name": "『又六石仏群』",
    "lat": 35.7473873,
    "lng": 139.5497127,
@@ -48311,6 +49051,25 @@
   },
   {
    "name": "『句碑』",
+   "lat": 39.7982397,
+   "lng": 140.0753307,
+   "address": "秋田県秋田市下新城笠岡",
+   "access": "追分駅から約2.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "句碑",
+    "歌碑",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11982/"
+  },
+  {
+   "name": "『句碑』",
    "lat": 39.7339395,
    "lng": 140.0839323,
    "address": "秋田県秋田市寺内堂ノ沢２丁目１６",
@@ -48943,6 +49702,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10230/"
+  },
+  {
+   "name": "『史跡 秋田城跡』",
+   "lat": 39.740247,
+   "lng": 140.082599,
+   "address": "秋田県秋田市寺内高野",
+   "access": "土崎駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11983/"
   },
   {
    "name": "『史跡 笠間城八幡台櫓跡』",
@@ -52150,6 +52926,22 @@
    "url": "https://www.memorial-object.jp/01452/"
   },
   {
+   "name": "『和崎ハルさん』",
+   "lat": 39.7024803,
+   "lng": 140.1278868,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11984/"
+  },
+  {
    "name": "『和泉式部の腰掛石』",
    "lat": 34.847549,
    "lng": 134.641849,
@@ -53551,6 +54343,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06389/"
+  },
+  {
+   "name": "『四恩之碑』",
+   "lat": 39.7018606,
+   "lng": 140.1301016,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11985/"
   },
   {
    "name": "『四柱神社之碑』",
@@ -55104,6 +55913,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07753/"
+  },
+  {
+   "name": "『土地改良記念碑』",
+   "lat": 39.8406578,
+   "lng": 140.0621859,
+   "address": "秋田県秋田市金足岩瀬",
+   "access": "出戸浜駅から約3.2km",
+   "categories": [
+    "田園・農地"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11986/"
   },
   {
    "name": "『土地改良記念碑』",
@@ -58649,6 +59476,24 @@
    "url": "https://www.memorial-object.jp/00567/"
   },
   {
+   "name": "『堂屋敷坑記念碑』",
+   "lat": 40.3204465,
+   "lng": 140.5481224,
+   "address": "秋田県大館市花岡町",
+   "access": "大館駅から約3.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12177/"
+  },
+  {
    "name": "『堂崎天主堂』",
    "lat": 36.8076254,
    "lng": 139.7118225,
@@ -59401,6 +60246,22 @@
    "url": "https://www.memorial-object.jp/02244/"
   },
   {
+   "name": "『墓(板碑)』",
+   "lat": 39.728709,
+   "lng": 140.1370807,
+   "address": "秋田県秋田市手形",
+   "access": "秋田駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11987/"
+  },
+  {
    "name": "『墓地』",
    "lat": 35.6890513,
    "lng": 140.0316417,
@@ -59881,6 +60742,23 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00214_1.jpg",
    "url": "https://www.memorial-object.jp/00214/"
+  },
+  {
+   "name": "『外郭東門』",
+   "lat": 39.7400374,
+   "lng": 140.0827951,
+   "address": "秋田県秋田市寺内鵜ノ木",
+   "access": "土崎駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11988/"
   },
   {
    "name": "『夙川公園』",
@@ -61666,6 +62544,24 @@
    "url": "https://www.memorial-object.jp/07346/"
   },
   {
+   "name": "『大山植林記念碑』",
+   "lat": 40.3146671,
+   "lng": 140.5409035,
+   "address": "秋田県大館市松峰",
+   "access": "大館駅から約3.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12178/"
+  },
+  {
    "name": "『大山津見命』",
    "lat": 34.9678922,
    "lng": 139.7581835,
@@ -61804,6 +62700,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04191/"
+  },
+  {
+   "name": "『大嶋禅益翁』",
+   "lat": 39.6775691,
+   "lng": 140.0831634,
+   "address": "秋田県秋田市新屋日吉町",
+   "access": "新屋駅から西へ約380m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "歴史",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11931/"
   },
   {
    "name": "『大己貴命』",
@@ -61985,6 +62900,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10188/"
+  },
+  {
+   "name": "『大平山碑』",
+   "lat": 39.8017406,
+   "lng": 140.1307032,
+   "address": "秋田県秋田市上新城保多野",
+   "access": "上飯島駅から約5.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11990/"
+  },
+  {
+   "name": "『大平山碑』",
+   "lat": 39.7949791,
+   "lng": 140.1197192,
+   "address": "秋田県秋田市上新城五十丁",
+   "access": "上飯島駅から約4.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11989/"
   },
   {
    "name": "『大広村道路元標』",
@@ -63030,6 +63979,23 @@
    "url": "https://www.memorial-object.jp/11059/"
   },
   {
+   "name": "『大権現碑』",
+   "lat": 39.5790451,
+   "lng": 140.2144618,
+   "address": "秋田県秋田市雄和種沢",
+   "access": "和田駅から約8.0km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11991/"
+  },
+  {
    "name": "『大橋』",
    "lat": 35.0718881,
    "lng": 134.777387,
@@ -63173,6 +64139,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01190/"
+  },
+  {
+   "name": "『大正天皇御休憩所碑』",
+   "lat": 39.7414166,
+   "lng": 140.0787243,
+   "address": "秋田県秋田市寺内大畑",
+   "access": "土崎駅から約1.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11992/"
   },
   {
    "name": "『大正天皇行幸之跡』",
@@ -63900,6 +64883,24 @@
    "url": "https://www.memorial-object.jp/11435/"
   },
   {
+   "name": "『大神宮記念碑』",
+   "lat": 39.6130609,
+   "lng": 140.1275945,
+   "address": "秋田県秋田市下浜八田",
+   "access": "下浜駅から約5.4km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11993/"
+  },
+  {
    "name": "『大福地蔵』",
    "lat": 34.7971624,
    "lng": 135.3838217,
@@ -64105,6 +65106,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06703/"
+  },
+  {
+   "name": "『大葛金山跡』",
+   "lat": 40.1371811,
+   "lng": 140.700649,
+   "address": "秋田県大館市比内町大葛",
+   "access": "十二所駅から約9.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大館市",
+    "歴史",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12179/"
   },
   {
    "name": "『大蔵村道路元標』",
@@ -65048,6 +66066,22 @@
    "url": "https://www.memorial-object.jp/00842/"
   },
   {
+   "name": "『天上界参拝所』",
+   "lat": 39.5641313,
+   "lng": 140.2037612,
+   "address": "秋田県秋田市雄和戸賀沢",
+   "access": "和田駅から約9.7km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11994/"
+  },
+  {
    "name": "『天下和順國豊民安』",
    "lat": 34.8231639,
    "lng": 135.3171506,
@@ -65986,6 +67020,23 @@
    "url": "https://www.memorial-object.jp/03450/"
   },
   {
+   "name": "『天照皇大神宮碑』",
+   "lat": 39.6935811,
+   "lng": 140.2753416,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約3.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11995/"
+  },
+  {
    "name": "『天狗』",
    "lat": 40.5097865,
    "lng": 141.4910974,
@@ -66829,6 +67880,38 @@
   },
   {
    "name": "『太平山』",
+   "lat": 39.7356854,
+   "lng": 140.1238606,
+   "address": "秋田県秋田市泉馬場",
+   "access": "泉外旭川駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11997/"
+  },
+  {
+   "name": "『太平山』",
+   "lat": 39.7899047,
+   "lng": 140.0617674,
+   "address": "秋田県秋田市飯島",
+   "access": "上飯島駅から約1.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11996/"
+  },
+  {
+   "name": "『太平山』",
    "lat": 40.2636072,
    "lng": 140.5425394,
    "address": "秋田県大館市根下戸５８５",
@@ -67008,6 +68091,76 @@
    "url": "https://www.memorial-object.jp/11599/"
   },
   {
+   "name": "『太平山三吉神社』",
+   "lat": 39.7260821,
+   "lng": 140.1438862,
+   "address": "秋田県秋田市広面",
+   "access": "秋田駅から約1.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11998/"
+  },
+  {
+   "name": "『太平山三吉神社碑』",
+   "lat": 39.6524576,
+   "lng": 140.2184874,
+   "address": "秋田県秋田市河辺和田",
+   "access": "和田駅から北へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11932/"
+  },
+  {
+   "name": "『太平山碑』",
+   "lat": 40.217829,
+   "lng": 140.6471281,
+   "address": "秋田県大館市軽井沢",
+   "access": "大滝温泉駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12180/"
+  },
+  {
+   "name": "『太平山碑』",
+   "lat": 39.7417105,
+   "lng": 140.0913742,
+   "address": "秋田県秋田市寺内児桜３丁目",
+   "access": "泉外旭川駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11999/"
+  },
+  {
    "name": "『太平山講中』",
    "lat": 39.7260081,
    "lng": 140.1441518,
@@ -67151,6 +68304,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01282/"
+  },
+  {
+   "name": "『太田神碑』",
+   "lat": 39.5283728,
+   "lng": 140.2317378,
+   "address": "秋田県秋田市雄和新波",
+   "access": "峰吉川駅から約8.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12000/"
   },
   {
    "name": "『太田道灌公の像』",
@@ -74972,6 +76142,24 @@
   },
   {
    "name": "『小林定修翁功徳碑』",
+   "lat": 40.2669636,
+   "lng": 140.551603,
+   "address": "秋田県大館市中神明町",
+   "access": "東大館駅から西へ約270m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大館市",
+    "歴史",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11946/"
+  },
+  {
+   "name": "『小林定修翁功徳碑』",
    "lat": 40.2670335,
    "lng": 140.5528872,
    "address": "秋田県大館市中神明町１",
@@ -75688,6 +76876,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06981/"
+  },
+  {
+   "name": "『小野小町塚』",
+   "lat": 39.7412839,
+   "lng": 140.0852769,
+   "address": "秋田県秋田市寺内高野",
+   "access": "土崎駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12001/"
   },
   {
    "name": "『小野市傷痍軍人菩提所』",
@@ -76583,6 +77787,22 @@
    "url": "https://www.memorial-object.jp/11068/"
   },
   {
+   "name": "『山と海の群像』",
+   "lat": 39.665776,
+   "lng": 140.0738523,
+   "address": "秋田県秋田市浜田",
+   "access": "新屋駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12002/"
+  },
+  {
    "name": "『山の神』",
    "lat": 36.1116084,
    "lng": 137.977325,
@@ -77328,6 +78548,24 @@
    "url": "https://www.memorial-object.jp/10865/"
   },
   {
+   "name": "『山瀬村役場跡碑』",
+   "lat": 40.2973615,
+   "lng": 140.4624024,
+   "address": "秋田県大館市岩瀬",
+   "access": "早口駅から約3.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大館市",
+    "歴史",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12181/"
+  },
+  {
    "name": "『山片蟠桃像』",
    "lat": 34.7885907,
    "lng": 134.8054571,
@@ -77565,6 +78803,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08309/"
+  },
+  {
+   "name": "『山門禁軍酒』",
+   "lat": 39.7208069,
+   "lng": 140.1122718,
+   "address": "秋田県秋田市旭北栄町",
+   "access": "秋田駅から約1.5km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12003/"
   },
   {
    "name": "『山陽新幹線建設工事殉職者慰霊碑』",
@@ -78023,6 +79277,24 @@
    "url": "https://www.memorial-object.jp/08595/"
   },
   {
+   "name": "『岩瀬一里塚跡』",
+   "lat": 40.272477,
+   "lng": 140.4585384,
+   "address": "秋田県大館市岩瀬",
+   "access": "早口駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "大館市",
+    "歴史",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12182/"
+  },
+  {
    "name": "『岩瀬開墾記念碑』",
    "lat": 35.7840197,
    "lng": 139.9059673,
@@ -78078,6 +79350,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09315/"
+  },
+  {
+   "name": "『岩見ダム』",
+   "lat": 39.7447867,
+   "lng": 140.3435518,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約10.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12004/"
   },
   {
    "name": "『岳南会戦没者慰霊碑』",
@@ -80812,6 +82101,24 @@
    "url": "https://www.memorial-object.jp/07259/"
   },
   {
+   "name": "『帯伏近隣公園完成記念』",
+   "lat": 39.6822135,
+   "lng": 140.0877836,
+   "address": "秋田県秋田市新屋大川町",
+   "access": "新屋駅から北へ約580m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11933/"
+  },
+  {
    "name": "『帯解地蔵尊』",
    "lat": 35.2332776,
    "lng": 139.60422,
@@ -82883,6 +84190,22 @@
    "url": "https://www.memorial-object.jp/05809/"
   },
   {
+   "name": "『平田篤胤終焉の地』",
+   "lat": 39.7120549,
+   "lng": 140.1185909,
+   "address": "秋田県秋田市南通亀の町",
+   "access": "秋田駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12005/"
+  },
+  {
    "name": "『平癒塚』",
    "lat": 35.5400759,
    "lng": 139.7082146,
@@ -83563,6 +84886,57 @@
   },
   {
    "name": "『庚申』",
+   "lat": 39.6781953,
+   "lng": 140.1394013,
+   "address": "秋田県秋田市仁井田目長田２丁目",
+   "access": "四ツ小屋駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12008/"
+  },
+  {
+   "name": "『庚申』",
+   "lat": 39.7421961,
+   "lng": 140.1305091,
+   "address": "秋田県秋田市新藤田",
+   "access": "泉外旭川駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12007/"
+  },
+  {
+   "name": "『庚申』",
+   "lat": 39.7613819,
+   "lng": 140.2001023,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約7.8km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12006/"
+  },
+  {
+   "name": "『庚申』",
    "lat": 39.7033866,
    "lng": 140.1200207,
    "address": "秋田県秋田市楢山南新町下丁３１",
@@ -83924,6 +85298,24 @@
    "url": "https://www.memorial-object.jp/00411/"
   },
   {
+   "name": "『庚申七祭之碑』",
+   "lat": 39.561001,
+   "lng": 140.2059246,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "和田駅から約10.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12009/"
+  },
+  {
    "name": "『庚申供養』",
    "lat": 35.793996,
    "lng": 139.8930224,
@@ -84211,6 +85603,240 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08338/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 40.2667709,
+   "lng": 140.4238225,
+   "address": "秋田県大館市長坂",
+   "access": "早口駅から約2.2km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "大館市",
+    "庚申塔",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12184/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 40.2005545,
+   "lng": 140.6917889,
+   "address": "秋田県大館市十二所",
+   "access": "十二所駅から約2.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大館市",
+    "庚申塔",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12183/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.8004011,
+   "lng": 140.1293346,
+   "address": "秋田県秋田市上新城保多野",
+   "access": "上飯島駅から約5.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12020/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.7976481,
+   "lng": 140.1275462,
+   "address": "秋田県秋田市上新城保多野",
+   "access": "上飯島駅から約5.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12019/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.7635868,
+   "lng": 140.2024396,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約8.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12018/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.7196742,
+   "lng": 140.1658082,
+   "address": "秋田県秋田市下北手桜",
+   "access": "秋田駅から約3.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12017/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.6223863,
+   "lng": 140.1465206,
+   "address": "秋田県秋田市下浜楢田",
+   "access": "四ツ小屋駅から約4.4km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12016/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.6190161,
+   "lng": 140.1586549,
+   "address": "秋田県秋田市雄和椿川",
+   "access": "四ツ小屋駅から約4.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12015/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.5776744,
+   "lng": 140.187398,
+   "address": "秋田県秋田市雄和相川",
+   "access": "和田駅から約8.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12014/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.5682863,
+   "lng": 140.2035187,
+   "address": "秋田県秋田市雄和戸賀沢",
+   "access": "和田駅から約9.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12013/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.5300987,
+   "lng": 140.2282424,
+   "address": "秋田県秋田市雄和新波",
+   "access": "峰吉川駅から約9.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12012/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.7330203,
+   "lng": 140.1211918,
+   "address": "秋田県秋田市保戸野桜町",
+   "access": "泉外旭川駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12011/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 39.7326273,
+   "lng": 140.286563,
+   "address": "秋田県秋田市太平山谷",
+   "access": "大張野駅から約7.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12010/"
   },
   {
    "name": "『庚申塔』",
@@ -87296,6 +88922,23 @@
    "url": "https://www.memorial-object.jp/00502/"
   },
   {
+   "name": "『庚申塔・庚申祭柱』",
+   "lat": 40.2493691,
+   "lng": 140.5378791,
+   "address": "秋田県大館市二井田",
+   "access": "東大館駅から約2.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "大館市",
+    "庚申塔",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12185/"
+  },
+  {
    "name": "『庚申塔・御地蔵様』",
    "lat": 35.7259151,
    "lng": 139.2381795,
@@ -87385,6 +89028,40 @@
   },
   {
    "name": "『庚申塔群』",
+   "lat": 39.6697761,
+   "lng": 140.1258948,
+   "address": "秋田県秋田市仁井田本町６丁目",
+   "access": "四ツ小屋駅から約1.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12022/"
+  },
+  {
+   "name": "『庚申塔群』",
+   "lat": 39.7099383,
+   "lng": 140.1045203,
+   "address": "秋田県秋田市川元むつみ町",
+   "access": "羽後牛島駅から約1.9km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12021/"
+  },
+  {
+   "name": "『庚申塔群』",
    "lat": 39.7309821,
    "lng": 140.1594457,
    "address": "秋田県秋田市柳田４",
@@ -87433,6 +89110,635 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01052/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7988402,
+   "lng": 140.0778512,
+   "address": "秋田県秋田市下新城笠岡",
+   "access": "追分駅から約2.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12058/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.8016824,
+   "lng": 140.0582218,
+   "address": "秋田県秋田市下新城中野",
+   "access": "追分駅から約0.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12057/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.8220236,
+   "lng": 140.0664334,
+   "address": "秋田県秋田市金足小泉",
+   "access": "追分駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12056/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.798744,
+   "lng": 140.0761124,
+   "address": "秋田県秋田市下新城笠岡",
+   "access": "追分駅から約2.0km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12055/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.8014758,
+   "lng": 140.1304376,
+   "address": "秋田県秋田市上新城保多野",
+   "access": "上飯島駅から約5.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12054/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7338584,
+   "lng": 140.2145564,
+   "address": "秋田県秋田市太平中関",
+   "access": "秋田駅から約7.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12053/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.8485735,
+   "lng": 140.0673111,
+   "address": "秋田県秋田市金足岩瀬",
+   "access": "大久保駅から約2.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12052/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7195086,
+   "lng": 140.164099,
+   "address": "秋田県秋田市下北手桜",
+   "access": "秋田駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12051/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.719732,
+   "lng": 140.1666866,
+   "address": "秋田県秋田市下北手松崎",
+   "access": "秋田駅から約3.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12050/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7187278,
+   "lng": 140.1692661,
+   "address": "秋田県秋田市下北手松崎",
+   "access": "秋田駅から約3.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12049/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7178987,
+   "lng": 140.170498,
+   "address": "秋田県秋田市下北手柳館",
+   "access": "秋田駅から約3.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12048/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7167547,
+   "lng": 140.1747025,
+   "address": "秋田県秋田市下北手柳館",
+   "access": "秋田駅から約3.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12047/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.6143249,
+   "lng": 140.1535765,
+   "address": "秋田県秋田市雄和下黒瀬",
+   "access": "四ツ小屋駅から約5.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12046/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.6099518,
+   "lng": 140.1546152,
+   "address": "秋田県秋田市雄和下黒瀬",
+   "access": "四ツ小屋駅から約5.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12045/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.6084357,
+   "lng": 140.1551304,
+   "address": "秋田県秋田市雄和下黒瀬",
+   "access": "四ツ小屋駅から約6.0km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12044/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5989433,
+   "lng": 140.1659799,
+   "address": "秋田県秋田市雄和石田",
+   "access": "四ツ小屋駅から約7.2km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12043/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.578384,
+   "lng": 140.1870001,
+   "address": "秋田県秋田市雄和相川",
+   "access": "和田駅から約8.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12042/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5833967,
+   "lng": 140.1757993,
+   "address": "秋田県秋田市雄和相川",
+   "access": "和田駅から約8.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12041/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5803811,
+   "lng": 140.1845877,
+   "address": "秋田県秋田市雄和相川",
+   "access": "和田駅から約8.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12040/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5797219,
+   "lng": 140.1852866,
+   "address": "秋田県秋田市雄和相川",
+   "access": "和田駅から約8.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12039/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5792877,
+   "lng": 140.186215,
+   "address": "秋田県秋田市雄和相川",
+   "access": "和田駅から約8.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12038/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5734445,
+   "lng": 140.2075495,
+   "address": "秋田県秋田市雄和種沢",
+   "access": "和田駅から約8.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12037/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5564375,
+   "lng": 140.2053081,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約10.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12036/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.560978,
+   "lng": 140.2059252,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "和田駅から約10.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12035/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5604799,
+   "lng": 140.205895,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約10.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12034/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5536457,
+   "lng": 140.2073725,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約10.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12033/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.5531338,
+   "lng": 140.2075557,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約10.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12032/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.6998434,
+   "lng": 140.1524452,
+   "address": "秋田県秋田市上北手大戸",
+   "access": "秋田駅から約2.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12031/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.6413265,
+   "lng": 140.1765835,
+   "address": "秋田県秋田市河辺豊成",
+   "access": "四ツ小屋駅から約3.5km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12030/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7001092,
+   "lng": 140.2826836,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約4.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12029/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.707447,
+   "lng": 140.2847808,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約5.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12028/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7288113,
+   "lng": 140.2798414,
+   "address": "秋田県秋田市太平山谷",
+   "access": "大張野駅から約7.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12027/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7149741,
+   "lng": 140.2927105,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約5.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12026/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7216815,
+   "lng": 140.302416,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約6.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12025/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7243638,
+   "lng": 140.3076636,
+   "address": "秋田県秋田市河辺岩見",
+   "access": "大張野駅から約7.4km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12024/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.7525799,
+   "lng": 140.1299012,
+   "address": "秋田県秋田市濁川",
+   "access": "泉外旭川駅から約2.2km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12023/"
+  },
+  {
+   "name": "『庚申塚』",
+   "lat": 39.806057,
+   "lng": 140.0658117,
+   "address": "秋田県秋田市下新城長岡",
+   "access": "追分駅から南東へ約800m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11934/"
   },
   {
    "name": "『庚申塚』",
@@ -88188,6 +90494,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11775/"
+  },
+  {
+   "name": "『庚申碑』",
+   "lat": 39.6775279,
+   "lng": 140.0832667,
+   "address": "秋田県秋田市新屋日吉町",
+   "access": "新屋駅から西へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "庚申塔",
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11935/"
   },
   {
    "name": "『庚申社』",
@@ -89514,6 +91840,40 @@
   },
   {
    "name": "『建物』",
+   "lat": 39.7385691,
+   "lng": 140.0843284,
+   "address": "秋田県秋田市寺内鵜ノ木",
+   "access": "泉外旭川駅から約2.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12060/"
+  },
+  {
+   "name": "『建物』",
+   "lat": 39.739192,
+   "lng": 140.0833634,
+   "address": "秋田県秋田市寺内鵜ノ木",
+   "access": "土崎駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12059/"
+  },
+  {
+   "name": "『建物』",
    "lat": 39.7386929,
    "lng": 140.0838335,
    "address": "秋田県秋田市寺内鵜ノ木６",
@@ -90799,7 +93159,7 @@
     "東京都文京区",
     "碑文"
    ],
-   "image": "",
+   "image": "https://www.memorial-object.jp/wp-content/uploads/2026/12/01604_1-1-1024x768.jpg",
    "url": "https://www.memorial-object.jp/01604/"
   },
   {
@@ -92246,6 +94606,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11332/"
+  },
+  {
+   "name": "『御大典記念碑』",
+   "lat": 39.6775361,
+   "lng": 140.0832331,
+   "address": "秋田県秋田市新屋日吉町",
+   "access": "新屋駅から西へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "羽越線",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11936/"
   },
   {
    "name": "『御大典記念碑』",
@@ -95528,6 +97908,22 @@
    "url": "https://www.memorial-object.jp/11644/"
   },
   {
+   "name": "『忠臣烈士』",
+   "lat": 39.735688,
+   "lng": 140.1238478,
+   "address": "秋田県秋田市泉馬場",
+   "access": "泉外旭川駅から約1.0km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12061/"
+  },
+  {
    "name": "『忠霊塔』",
    "lat": 39.5740036,
    "lng": 140.2095663,
@@ -95816,6 +98212,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08173/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 39.740678,
+   "lng": 140.0789174,
+   "address": "秋田県秋田市寺内大畑",
+   "access": "土崎駅から約2.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12062/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 40.2146402,
+   "lng": 140.6755428,
+   "address": "秋田県大館市十二所",
+   "access": "十二所駅から東へ約650m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11947/"
   },
   {
    "name": "『忠魂碑』",
@@ -98006,6 +100436,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05564/"
+  },
+  {
+   "name": "『感恩講発祥之地』",
+   "lat": 39.7115278,
+   "lng": 140.1142883,
+   "address": "秋田県秋田市大町６丁目",
+   "access": "秋田駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "発祥の地",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12063/"
   },
   {
    "name": "『感覺巒』",
@@ -100932,6 +103380,23 @@
    "url": "https://www.memorial-object.jp/11292/"
   },
   {
+   "name": "『拓魂之碑』",
+   "lat": 39.6709519,
+   "lng": 140.2686754,
+   "address": "秋田県秋田市河辺大張野",
+   "access": "大張野駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12064/"
+  },
+  {
    "name": "『招き猫』",
    "lat": 35.7179215,
    "lng": 139.8032215,
@@ -101063,6 +103528,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03208/"
+  },
+  {
+   "name": "『招魂碑』",
+   "lat": 39.728675,
+   "lng": 140.1371115,
+   "address": "秋田県秋田市手形",
+   "access": "秋田駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12065/"
   },
   {
    "name": "『招魂碑』",
@@ -102259,6 +104741,23 @@
    "url": "https://www.memorial-object.jp/05200/"
   },
   {
+   "name": "『故長谷川融先生碑』",
+   "lat": 39.707721,
+   "lng": 140.1378107,
+   "address": "秋田県秋田市横森１丁目",
+   "access": "秋田駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12066/"
+  },
+  {
    "name": "『故陸軍歩兵伍長尾久喜市郎之碑』",
    "lat": 34.7542944,
    "lng": 135.4399305,
@@ -102592,6 +105091,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07876/"
+  },
+  {
+   "name": "『整田記念碑』",
+   "lat": 39.5774661,
+   "lng": 140.2136407,
+   "address": "秋田県秋田市雄和種沢",
+   "access": "和田駅から約8.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12067/"
   },
   {
    "name": "『敵・味方軍人の供養碑』",
@@ -104231,6 +106748,22 @@
    "url": "https://www.memorial-object.jp/11253/"
   },
   {
+   "name": "『方位石』",
+   "lat": 39.7296778,
+   "lng": 140.1518824,
+   "address": "秋田県秋田市柳田",
+   "access": "秋田駅から約2.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12068/"
+  },
+  {
    "name": "『於岩稲荷　水かけ福寿菩薩』",
    "lat": 35.6852571,
    "lng": 139.7212604,
@@ -104786,6 +107319,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01378/"
+  },
+  {
+   "name": "『日吉八幡神社』",
+   "lat": 39.7235267,
+   "lng": 140.0983816,
+   "address": "秋田県秋田市八橋本町１丁目",
+   "access": "泉外旭川駅から約2.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12069/"
   },
   {
    "name": "『日吉八幡神社』",
@@ -107883,24 +110433,6 @@
    "url": "https://www.memorial-object.jp/02147/"
   },
   {
-   "name": "『旧東海道』",
-   "lat": 35.5740058,
-   "lng": 139.7343256,
-   "address": "東京都大田区大森東２丁目１",
-   "access": "大森町駅から北東へ約260m",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "京急本線",
-    "京浜急行",
-    "東京都",
-    "東京都大田区"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/02147/"
-  },
-  {
    "name": "『旧東海道権太坂改修記念碑』",
    "lat": 35.4453777,
    "lng": 139.5773217,
@@ -108861,7 +111393,7 @@
     "東京都",
     "武蔵野市"
    ],
-   "image": "",
+   "image": "https://www.memorial-object.jp/wp-content/uploads/2026/12/00941_1-1024x768.jpg",
    "url": "https://www.memorial-object.jp/00941/"
   },
   {
@@ -108916,6 +111448,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04976/"
+  },
+  {
+   "name": "『明治….年….』",
+   "lat": 39.714695,
+   "lng": 140.1562409,
+   "address": "秋田県秋田市下北手桜",
+   "access": "秋田駅から約2.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12070/"
   },
   {
    "name": "『明治三十七八年戦役紀年碑』",
@@ -109064,6 +111612,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09568/"
+  },
+  {
+   "name": "『明治四十年…』",
+   "lat": 39.7147132,
+   "lng": 140.1561924,
+   "address": "秋田県秋田市下北手桜",
+   "access": "秋田駅から約2.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12071/"
   },
   {
    "name": "『明治大帝行在所跡』",
@@ -109346,6 +111910,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11804/"
+  },
+  {
+   "name": "『明治天皇御休憩所碑』",
+   "lat": 39.741428,
+   "lng": 140.0787653,
+   "address": "秋田県秋田市寺内大畑",
+   "access": "土崎駅から約1.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12072/"
   },
   {
    "name": "『明治天皇御休所跡』",
@@ -109713,6 +112294,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08103/"
+  },
+  {
+   "name": "『明治天皇聖蹟』",
+   "lat": 39.6710061,
+   "lng": 140.268513,
+   "address": "秋田県秋田市河辺大張野",
+   "access": "大張野駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12073/"
   },
   {
    "name": "『明治天皇聖蹟碑』",
@@ -113810,6 +116407,22 @@
    "url": "https://www.memorial-object.jp/02455/"
   },
   {
+   "name": "『杉山本念寺仏像』",
+   "lat": 39.7254686,
+   "lng": 140.1410677,
+   "address": "秋田県秋田市広面",
+   "access": "秋田駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12074/"
+  },
+  {
    "name": "『杉山神社由緒』",
    "lat": 35.4544622,
    "lng": 139.6169739,
@@ -117404,6 +120017,25 @@
    "url": "https://www.memorial-object.jp/08274/"
   },
   {
+   "name": "『東海林太郎の事績』",
+   "lat": 39.7194687,
+   "lng": 140.122532,
+   "address": "秋田県秋田市千秋明徳町",
+   "access": "秋田駅から北西へ約670m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11937/"
+  },
+  {
    "name": "『東海林太郎生誕の地』",
    "lat": 39.7247964,
    "lng": 140.1218862,
@@ -118625,6 +121257,23 @@
   },
   {
    "name": "『板碑』",
+   "lat": 39.7100631,
+   "lng": 140.1045444,
+   "address": "秋田県秋田市川元むつみ町",
+   "access": "羽後牛島駅から約1.9km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12075/"
+  },
+  {
+   "name": "『板碑』",
    "lat": 38.2602742,
    "lng": 140.3388802,
    "address": "山形県山形市相生町",
@@ -118933,6 +121582,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08806/"
+  },
+  {
+   "name": "『柱列』",
+   "lat": 39.7389068,
+   "lng": 140.0842982,
+   "address": "秋田県秋田市寺内鵜ノ木",
+   "access": "土崎駅から約2.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12077/"
+  },
+  {
+   "name": "『柱列』",
+   "lat": 39.738597,
+   "lng": 140.0843558,
+   "address": "秋田県秋田市寺内鵜ノ木",
+   "access": "泉外旭川駅から約2.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12076/"
   },
   {
    "name": "『柱列』",
@@ -119438,6 +122121,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05541/"
+  },
+  {
+   "name": "『校歌』",
+   "lat": 35.7015377,
+   "lng": 139.769783,
+   "address": "東京都千代田区外神田３丁目５",
+   "access": "末広町駅から南西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "東京メトロ",
+    "東京メトロ銀座線",
+    "東京都",
+    "東京都千代田区"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/01309/"
   },
   {
    "name": "『校歌』",
@@ -122453,6 +125154,24 @@
   },
   {
    "name": "『歌碑』",
+   "lat": 39.5823027,
+   "lng": 140.1808367,
+   "address": "秋田県秋田市雄和相川",
+   "access": "和田駅から約8.3km",
+   "categories": [
+    "田園・農地"
+   ],
+   "tags": [
+    "歌碑",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12078/"
+  },
+  {
+   "name": "『歌碑』",
    "lat": 35.9840971,
    "lng": 139.4374775,
    "address": "埼玉県坂戸市大字赤尾",
@@ -124151,6 +126870,46 @@
    "url": "https://www.memorial-object.jp/04679/"
   },
   {
+   "name": "『殉難警察官之碑』",
+   "lat": 39.7211425,
+   "lng": 140.123966,
+   "address": "秋田県秋田市千秋公園",
+   "access": "秋田駅から北西へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11938/"
+  },
+  {
+   "name": "『殉難警察職員顕彰碑』",
+   "lat": 39.7211635,
+   "lng": 140.1239713,
+   "address": "秋田県秋田市千秋公園",
+   "access": "秋田駅から北西へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11939/"
+  },
+  {
    "name": "『残り十六丁石碑』",
    "lat": 34.920543,
    "lng": 135.454968,
@@ -124713,6 +127472,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03855/"
+  },
+  {
+   "name": "『氏子安全 愛宕神社碑』",
+   "lat": 39.7134705,
+   "lng": 140.1728237,
+   "address": "秋田県秋田市下北手柳館",
+   "access": "秋田駅から約3.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12079/"
   },
   {
    "name": "『氏神』",
@@ -127656,6 +130432,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01798/"
+  },
+  {
+   "name": "『河北湖』",
+   "lat": 39.7446914,
+   "lng": 140.3434818,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約10.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12080/"
   },
   {
    "name": "『河口慧海終焉の地』",
@@ -135128,6 +137920,40 @@
   },
   {
    "name": "『灯篭』",
+   "lat": 39.7978129,
+   "lng": 140.0558368,
+   "address": "秋田県秋田市下新城中野",
+   "access": "追分駅から約1.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12081/"
+  },
+  {
+   "name": "『灯篭』",
+   "lat": 39.6773362,
+   "lng": 140.083201,
+   "address": "秋田県秋田市新屋日吉町",
+   "access": "新屋駅から西へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11940/"
+  },
+  {
+   "name": "『灯篭』",
    "lat": 39.6923524,
    "lng": 140.1050985,
    "address": "秋田県秋田市牛島西３丁目１１",
@@ -135240,6 +138066,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11825/"
+  },
+  {
+   "name": "『灯籠』",
+   "lat": 39.7181832,
+   "lng": 140.1221339,
+   "address": "秋田県秋田市千秋明徳町",
+   "access": "秋田駅から西へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11941/"
   },
   {
    "name": "『灯籠』",
@@ -135539,6 +138384,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10363/"
+  },
+  {
+   "name": "『炬火台』",
+   "lat": 39.6237882,
+   "lng": 140.2070755,
+   "address": "秋田県秋田市雄和椿川",
+   "access": "和田駅から約3.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12082/"
   },
   {
    "name": "『為後世記之』",
@@ -136222,6 +139083,22 @@
   },
   {
    "name": "『燈篭』",
+   "lat": 39.7620522,
+   "lng": 140.2007457,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約7.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12083/"
+  },
+  {
+   "name": "『燈篭』",
    "lat": 39.7146797,
    "lng": 140.1548433,
    "address": "秋田県秋田市下北手桜６２",
@@ -136612,6 +139489,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08760/"
+  },
+  {
+   "name": "『牛頭天王碑』",
+   "lat": 39.5682006,
+   "lng": 140.2034361,
+   "address": "秋田県秋田市雄和戸賀沢",
+   "access": "和田駅から約9.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12084/"
   },
   {
    "name": "『牛頭天王神社　新築寄付者』",
@@ -137268,6 +140162,56 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05624/"
+  },
+  {
+   "name": "『狛犬』",
+   "lat": 39.7620321,
+   "lng": 140.2007266,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約7.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12086/"
+  },
+  {
+   "name": "『狛犬』",
+   "lat": 39.7260418,
+   "lng": 140.1438755,
+   "address": "秋田県秋田市広面",
+   "access": "秋田駅から約1.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12085/"
+  },
+  {
+   "name": "『狛犬』",
+   "lat": 39.6773197,
+   "lng": 140.0832962,
+   "address": "秋田県秋田市新屋日吉町",
+   "access": "新屋駅から西へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11942/"
   },
   {
    "name": "『狛犬』",
@@ -138561,6 +141505,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03727/"
+  },
+  {
+   "name": "『猿田彦大神碑』",
+   "lat": 39.798791,
+   "lng": 140.0908241,
+   "address": "秋田県秋田市下新城岩城",
+   "access": "上飯島駅から約2.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12088/"
+  },
+  {
+   "name": "『猿田彦大神碑』",
+   "lat": 39.5978814,
+   "lng": 140.2314755,
+   "address": "秋田県秋田市雄和平尾鳥",
+   "access": "和田駅から約6.0km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12087/"
   },
   {
    "name": "『猿田彦太神』",
@@ -140133,6 +143111,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08199/"
+  },
+  {
+   "name": "『田中磯松翁功徳碑』",
+   "lat": 40.2671596,
+   "lng": 140.5534688,
+   "address": "秋田県大館市中神明町",
+   "access": "東大館駅から北西へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大館市",
+    "歴史",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11948/"
   },
   {
    "name": "『田中隆三氏寄附敷地』",
@@ -142450,6 +145446,24 @@
    "url": "https://www.memorial-object.jp/05078/"
   },
   {
+   "name": "『百周年記念碑』",
+   "lat": 39.7411297,
+   "lng": 140.1413226,
+   "address": "秋田県秋田市手形",
+   "access": "泉外旭川駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12089/"
+  },
+  {
    "name": "『百周年記念館』",
    "lat": 35.663664,
    "lng": 139.6343009,
@@ -142679,6 +145693,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06119/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 39.7621411,
+   "lng": 140.200748,
+   "address": "秋田県秋田市太平八田",
+   "access": "秋田駅から約7.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12090/"
   },
   {
    "name": "『百度石』",
@@ -144130,6 +147160,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05626/"
+  },
+  {
+   "name": "『皆川白蛇 句碑』",
+   "lat": 39.5470862,
+   "lng": 140.1935655,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約11.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "句碑",
+    "歌碑",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12091/"
   },
   {
    "name": "『皆香苑』",
@@ -145754,6 +148803,142 @@
    "url": "https://www.memorial-object.jp/03348/"
   },
   {
+   "name": "『石井露月 句碑』",
+   "lat": 39.5454966,
+   "lng": 140.2079574,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約10.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "句碑",
+    "歌碑",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12092/"
+  },
+  {
+   "name": "『石井露月 歌碑』",
+   "lat": 39.5948408,
+   "lng": 140.1578563,
+   "address": "秋田県秋田市雄和下黒瀬",
+   "access": "四ツ小屋駅から約7.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歌碑",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12093/"
+  },
+  {
+   "name": "『石井露月句碑句碑』",
+   "lat": 39.5472641,
+   "lng": 140.1938069,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約11.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "句碑",
+    "歌碑",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12094/"
+  },
+  {
+   "name": "『石仏』",
+   "lat": 39.584707,
+   "lng": 140.2150651,
+   "address": "秋田県秋田市雄和種沢",
+   "access": "和田駅から約7.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12099/"
+  },
+  {
+   "name": "『石仏』",
+   "lat": 39.550257,
+   "lng": 140.2094583,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約9.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12098/"
+  },
+  {
+   "name": "『石仏』",
+   "lat": 39.7294501,
+   "lng": 140.1306529,
+   "address": "秋田県秋田市手形田中",
+   "access": "秋田駅から約1.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12097/"
+  },
+  {
+   "name": "『石仏』",
+   "lat": 39.678186,
+   "lng": 140.1394006,
+   "address": "秋田県秋田市仁井田目長田２丁目",
+   "access": "四ツ小屋駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12096/"
+  },
+  {
+   "name": "『石仏』",
+   "lat": 39.7195408,
+   "lng": 140.1640961,
+   "address": "秋田県秋田市下北手桜",
+   "access": "秋田駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12095/"
+  },
+  {
    "name": "『石仏』",
    "lat": 39.6918363,
    "lng": 140.1436656,
@@ -145933,6 +149118,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02313/"
+  },
+  {
+   "name": "『石仏群』",
+   "lat": 39.5564602,
+   "lng": 140.2052611,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約10.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12100/"
   },
   {
    "name": "『石仏群』",
@@ -146582,6 +149783,70 @@
   },
   {
    "name": "『石敢當』",
+   "lat": 39.7082733,
+   "lng": 140.1159619,
+   "address": "秋田県秋田市楢山登町",
+   "access": "羽後牛島駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12104/"
+  },
+  {
+   "name": "『石敢當』",
+   "lat": 39.7067261,
+   "lng": 140.1202792,
+   "address": "秋田県秋田市楢山本町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12103/"
+  },
+  {
+   "name": "『石敢當』",
+   "lat": 39.7069561,
+   "lng": 140.1195242,
+   "address": "秋田県秋田市楢山本町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12102/"
+  },
+  {
+   "name": "『石敢當』",
+   "lat": 39.7071171,
+   "lng": 140.1188402,
+   "address": "秋田県秋田市楢山南中町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12101/"
+  },
+  {
+   "name": "『石敢當』",
    "lat": 39.7028985,
    "lng": 140.1234957,
    "address": "秋田県秋田市楢山愛宕下８",
@@ -147172,6 +150437,40 @@
   },
   {
    "name": "『石碑』",
+   "lat": 39.6212348,
+   "lng": 140.1484997,
+   "address": "秋田県秋田市下浜楢田",
+   "access": "四ツ小屋駅から約4.5km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12106/"
+  },
+  {
+   "name": "『石碑』",
+   "lat": 39.7365716,
+   "lng": 140.1241852,
+   "address": "秋田県秋田市泉三嶽根",
+   "access": "泉外旭川駅から約1.0km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12105/"
+  },
+  {
+   "name": "『石碑』",
    "lat": 39.7056019,
    "lng": 140.1419384,
    "address": "秋田県秋田市横森３丁目１",
@@ -147308,6 +150607,54 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07293/"
+  },
+  {
+   "name": "『石碑群』",
+   "lat": 39.5429224,
+   "lng": 140.2071303,
+   "address": "秋田県秋田市雄和女米木",
+   "access": "峰吉川駅から約10.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12109/"
+  },
+  {
+   "name": "『石碑群』",
+   "lat": 39.7011765,
+   "lng": 140.3564126,
+   "address": "秋田県秋田市河辺岩見",
+   "access": "大張野駅から約8.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12108/"
+  },
+  {
+   "name": "『石碑群』",
+   "lat": 39.7034926,
+   "lng": 140.3617522,
+   "address": "秋田県秋田市河辺岩見",
+   "access": "大張野駅から約8.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12107/"
   },
   {
    "name": "『石碑群』",
@@ -151095,6 +154442,39 @@
    "url": "https://www.memorial-object.jp/06601/"
   },
   {
+   "name": "『秋田わか杉国体 御製碑』",
+   "lat": 39.6239832,
+   "lng": 140.2045433,
+   "address": "秋田県秋田市雄和椿川",
+   "access": "和田駅から約3.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12110/"
+  },
+  {
+   "name": "『秋田三十三観音霊場 第十九番札所 十一面千手千眼観世音菩薩』",
+   "lat": 39.7093522,
+   "lng": 140.2988002,
+   "address": "秋田県秋田市河辺岩見",
+   "access": "大張野駅から約5.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12111/"
+  },
+  {
    "name": "『秋田安東氏顕彰碑』",
    "lat": 39.7571801,
    "lng": 140.0716054,
@@ -151144,6 +154524,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11861/"
+  },
+  {
+   "name": "『秋田民謡碑』",
+   "lat": 39.6673942,
+   "lng": 140.0732061,
+   "address": "秋田県秋田市浜田",
+   "access": "新屋駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12112/"
   },
   {
    "name": "『秋田犬の像』",
@@ -152982,6 +156379,114 @@
   },
   {
    "name": "『竣工記念碑』",
+   "lat": 39.6063481,
+   "lng": 140.2466606,
+   "address": "秋田県秋田市雄和平尾鳥",
+   "access": "和田駅から約5.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12118/"
+  },
+  {
+   "name": "『竣工記念碑』",
+   "lat": 39.691959,
+   "lng": 140.2622954,
+   "address": "秋田県秋田市河辺大沢",
+   "access": "大張野駅から約3.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12117/"
+  },
+  {
+   "name": "『竣工記念碑』",
+   "lat": 39.6924731,
+   "lng": 140.2722314,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約3.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12116/"
+  },
+  {
+   "name": "『竣工記念碑』",
+   "lat": 39.6915633,
+   "lng": 140.2781704,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約3.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12115/"
+  },
+  {
+   "name": "『竣工記念碑』",
+   "lat": 39.6932993,
+   "lng": 140.2737824,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約3.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12114/"
+  },
+  {
+   "name": "『竣工記念碑』",
+   "lat": 39.713873,
+   "lng": 140.2972646,
+   "address": "秋田県秋田市河辺三内",
+   "access": "大張野駅から約5.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12113/"
+  },
+  {
+   "name": "『竣工記念碑』",
    "lat": 39.6768801,
    "lng": 140.2592893,
    "address": "秋田県秋田市河辺赤平４５",
@@ -153312,6 +156817,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09654/"
+  },
+  {
+   "name": "『竪穴式住居』",
+   "lat": 39.7388581,
+   "lng": 140.0843736,
+   "address": "秋田県秋田市寺内鵜ノ木",
+   "access": "土崎駅から約2.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12119/"
   },
   {
    "name": "『竹久夢二 詩碑』",
@@ -158733,6 +162255,24 @@
    "url": "https://www.memorial-object.jp/08223/"
   },
   {
+   "name": "『筒井謙治翁之碑』",
+   "lat": 39.7889919,
+   "lng": 140.062545,
+   "address": "秋田県秋田市飯島",
+   "access": "上飯島駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12120/"
+  },
+  {
    "name": "『筧十蔵像』",
    "lat": 36.3984151,
    "lng": 138.2476626,
@@ -159563,6 +163103,23 @@
    "url": "https://www.memorial-object.jp/02464/"
   },
   {
+   "name": "『紀元二千六百年記念運動場』",
+   "lat": 39.73977,
+   "lng": 140.0819781,
+   "address": "秋田県秋田市寺内鵜ノ木",
+   "access": "土崎駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12121/"
+  },
+  {
    "name": "『紀功碑』",
    "lat": 39.7292964,
    "lng": 140.1317998,
@@ -159631,6 +163188,23 @@
    "url": "https://www.memorial-object.jp/06671/"
   },
   {
+   "name": "『紀念之碑』",
+   "lat": 39.6802416,
+   "lng": 140.1332276,
+   "address": "秋田県秋田市仁井田本町３丁目",
+   "access": "羽後牛島駅から約2.2km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12122/"
+  },
+  {
    "name": "『紀念燈』",
    "lat": 34.693372,
    "lng": 135.1706892,
@@ -159645,6 +163219,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05980/"
+  },
+  {
+   "name": "『紀念碑』",
+   "lat": 39.5313,
+   "lng": 140.2283632,
+   "address": "秋田県秋田市雄和新波",
+   "access": "峰吉川駅から約9.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12123/"
   },
   {
    "name": "『紀念碑』",
@@ -160598,6 +164189,23 @@
    "url": "https://www.memorial-object.jp/07711/"
   },
   {
+   "name": "『緑の丘　仁井田堤防』",
+   "lat": 39.6855924,
+   "lng": 140.1029175,
+   "address": "秋田県秋田市仁井田",
+   "access": "新屋駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12124/"
+  },
+  {
    "name": "『緑の風』",
    "lat": 35.8982314,
    "lng": 139.9323972,
@@ -160885,6 +164493,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07244/"
+  },
+  {
+   "name": "『縣社 彌髙神社』",
+   "lat": 39.7225956,
+   "lng": 140.1253127,
+   "address": "秋田県秋田市千秋公園",
+   "access": "秋田駅から北西へ約730m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "羽越線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11943/"
   },
   {
    "name": "『縣社 柿本神社』",
@@ -162458,6 +166086,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11873/"
+  },
+  {
+   "name": "『聲体寺亀趺碑』",
+   "lat": 39.7220327,
+   "lng": 140.1127382,
+   "address": "秋田県秋田市保戸野鉄砲町",
+   "access": "秋田駅から約1.6km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12125/"
   },
   {
    "name": "『肥沼信次博士顕彰碑』",
@@ -164167,6 +167812,23 @@
    "url": "https://www.memorial-object.jp/07488/"
   },
   {
+   "name": "『花岡鉱山慰霊碑』",
+   "lat": 40.3202174,
+   "lng": 140.548463,
+   "address": "秋田県大館市花岡町６７",
+   "access": "大館駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11924/"
+  },
+  {
    "name": "『花田村道路元標』",
    "lat": 34.8375355,
    "lng": 134.7227608,
@@ -165666,6 +169328,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08529/"
+  },
+  {
+   "name": "『菅義偉先生之像』",
+   "lat": 39.1639282,
+   "lng": 140.4876207,
+   "address": "秋田県湯沢市表町２丁目",
+   "access": "湯沢駅から北東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "奥羽線",
+    "湯沢市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11951/"
   },
   {
    "name": "『菅谷小学校跡』",
@@ -170835,6 +174515,23 @@
    "url": "https://www.memorial-object.jp/01654/"
   },
   {
+   "name": "『観光案内板』",
+   "lat": 39.70914,
+   "lng": 140.375733,
+   "address": "秋田県秋田市河辺岩見",
+   "access": "大張野駅から約10.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12126/"
+  },
+  {
    "name": "『観梅碑』",
    "lat": 36.3742209,
    "lng": 140.4518638,
@@ -171093,6 +174790,182 @@
    "url": "https://www.memorial-object.jp/04347/"
   },
   {
+   "name": "『観音札所 三十一番』",
+   "lat": 39.7003539,
+   "lng": 140.1298095,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12127/"
+  },
+  {
+   "name": "『観音札所 三十二番』",
+   "lat": 39.7004276,
+   "lng": 140.1299386,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12128/"
+  },
+  {
+   "name": "『観音札所 三十番』",
+   "lat": 39.700247,
+   "lng": 140.1298484,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12129/"
+  },
+  {
+   "name": "『観音札所 甘七番』",
+   "lat": 39.6998944,
+   "lng": 140.1300747,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12130/"
+  },
+  {
+   "name": "『観音札所 甘三番』",
+   "lat": 39.7001851,
+   "lng": 140.1301678,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12131/"
+  },
+  {
+   "name": "『観音札所 甘九番』",
+   "lat": 39.7000611,
+   "lng": 140.1299206,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12132/"
+  },
+  {
+   "name": "『観音札所 甘二番』",
+   "lat": 39.7003609,
+   "lng": 140.1302991,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12133/"
+  },
+  {
+   "name": "『観音札所 甘五番』",
+   "lat": 39.700044,
+   "lng": 140.1301747,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12134/"
+  },
+  {
+   "name": "『観音札所 甘八番』",
+   "lat": 39.6999789,
+   "lng": 140.1299442,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12135/"
+  },
+  {
+   "name": "『観音札所 甘六番』",
+   "lat": 39.6999019,
+   "lng": 140.1301886,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12136/"
+  },
+  {
+   "name": "『観音札所 甘四番』",
+   "lat": 39.7000942,
+   "lng": 140.1301997,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12137/"
+  },
+  {
    "name": "『観音橋』",
    "lat": 35.6435064,
    "lng": 139.6982425,
@@ -171320,6 +175193,22 @@
    "url": "https://www.memorial-object.jp/08666/"
   },
   {
+   "name": "『記念モニュメント』",
+   "lat": 39.6260858,
+   "lng": 140.1976383,
+   "address": "秋田県秋田市雄和椿川",
+   "access": "和田駅から約3.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12138/"
+  },
+  {
    "name": "『記念之碑』",
    "lat": 34.425169,
    "lng": 134.248343,
@@ -171462,6 +175351,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07817/"
+  },
+  {
+   "name": "『記念碑』",
+   "lat": 40.2669933,
+   "lng": 140.5517358,
+   "address": "秋田県大館市中神明町",
+   "access": "東大館駅から西へ約270m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11949/"
+  },
+  {
+   "name": "『記念碑』",
+   "lat": 40.2902023,
+   "lng": 140.5710277,
+   "address": "秋田県大館市下代野１６",
+   "access": "大館駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大館市",
+    "碑文",
+    "秋田県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11925/"
   },
   {
    "name": "『記念碑』",
@@ -174240,6 +178165,22 @@
    "url": "https://www.memorial-object.jp/00544/"
   },
   {
+   "name": "『調和の群像』",
+   "lat": 39.738321,
+   "lng": 140.1312866,
+   "address": "秋田県秋田市手形",
+   "access": "泉外旭川駅から約1.6km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12139/"
+  },
+  {
    "name": "『談古嶺』",
    "lat": 34.3603508,
    "lng": 134.104462,
@@ -175258,6 +179199,23 @@
    "url": "https://www.memorial-object.jp/09197/"
   },
   {
+   "name": "『象頭山碑』",
+   "lat": 39.725392,
+   "lng": 140.1228051,
+   "address": "秋田県秋田市千秋北の丸",
+   "access": "秋田駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12140/"
+  },
+  {
    "name": "『豪徳寺橋』",
    "lat": 35.6463737,
    "lng": 139.6459582,
@@ -175895,6 +179853,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11545/"
+  },
+  {
+   "name": "『赤堰萬霊供養塔』",
+   "lat": 39.7294521,
+   "lng": 140.1306415,
+   "address": "秋田県秋田市手形田中",
+   "access": "秋田駅から約1.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "供養塔",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12141/"
   },
   {
    "name": "『赤塚乳房大神』",
@@ -181442,6 +185418,25 @@
    "url": "https://www.memorial-object.jp/07178/"
   },
   {
+   "name": "『野上陳令句碑』",
+   "lat": 39.7021562,
+   "lng": 140.1294303,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "句碑",
+    "歌碑",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12142/"
+  },
+  {
    "name": "『野中口門の碑』",
    "lat": 34.806843,
    "lng": 134.638731,
@@ -182285,6 +186280,23 @@
    "url": "https://www.memorial-object.jp/05417/"
   },
   {
+   "name": "『金毘羅大権現碑』",
+   "lat": 39.7076633,
+   "lng": 140.3328038,
+   "address": "秋田県秋田市河辺岩見",
+   "access": "大張野駅から約7.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12143/"
+  },
+  {
    "name": "『金毘羅大神』",
    "lat": 36.1849453,
    "lng": 137.9724641,
@@ -182351,6 +186363,70 @@
    "url": "https://www.memorial-object.jp/08073/"
   },
   {
+   "name": "『金照寺山卅三観音 観音札所』",
+   "lat": 39.7019599,
+   "lng": 140.1296828,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12144/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所一番』",
+   "lat": 39.7015379,
+   "lng": 140.1269462,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12145/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所七番』",
+   "lat": 39.7021766,
+   "lng": 140.1295901,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12146/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所三番』",
+   "lat": 39.7025025,
+   "lng": 140.1272166,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12147/"
+  },
+  {
    "name": "『金照寺山卅三観音 観音札所九番』",
    "lat": 39.7023443,
    "lng": 140.1303775,
@@ -182365,6 +186441,118 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11890/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所二十番』",
+   "lat": 39.7010494,
+   "lng": 140.1314342,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12148/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所二番』",
+   "lat": 39.7024961,
+   "lng": 140.1271903,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12149/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所五番』",
+   "lat": 39.7022311,
+   "lng": 140.1295762,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12150/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所八番』",
+   "lat": 39.7020867,
+   "lng": 140.129628,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12151/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所六番』",
+   "lat": 39.7022033,
+   "lng": 140.1295831,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12152/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所十一番』",
+   "lat": 39.7032664,
+   "lng": 140.1308329,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12153/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所十七番』",
+   "lat": 39.7012834,
+   "lng": 140.1315176,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12154/"
   },
   {
    "name": "『金照寺山卅三観音 観音札所十三番』",
@@ -182383,6 +186571,22 @@
    "url": "https://www.memorial-object.jp/11891/"
   },
   {
+   "name": "『金照寺山卅三観音 観音札所十九番』",
+   "lat": 39.7019892,
+   "lng": 140.1295828,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12155/"
+  },
+  {
    "name": "『金照寺山卅三観音 観音札所十二番』",
    "lat": 39.7023279,
    "lng": 140.1305776,
@@ -182399,6 +186603,70 @@
    "url": "https://www.memorial-object.jp/11892/"
   },
   {
+   "name": "『金照寺山卅三観音 観音札所十五番』",
+   "lat": 39.7015719,
+   "lng": 140.1312551,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12156/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所十八番』",
+   "lat": 39.7011456,
+   "lng": 140.1314995,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12157/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所十六番』",
+   "lat": 39.7015003,
+   "lng": 140.1313329,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12158/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所十四番』",
+   "lat": 39.7019448,
+   "lng": 140.1304608,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12159/"
+  },
+  {
    "name": "『金照寺山卅三観音 観音札所十番』",
    "lat": 39.7027642,
    "lng": 140.1306066,
@@ -182413,6 +186681,54 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11893/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所卅三番』",
+   "lat": 39.7020382,
+   "lng": 140.1291672,
+   "address": "秋田県秋田市楢山城南町",
+   "access": "羽後牛島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12160/"
+  },
+  {
+   "name": "『金照寺山卅三観音 観音札所四番』",
+   "lat": 39.7030071,
+   "lng": 140.127813,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12161/"
+  },
+  {
+   "name": "『金照寺山風致地区』",
+   "lat": 39.702562,
+   "lng": 140.1255166,
+   "address": "秋田県秋田市楢山金照町",
+   "access": "羽後牛島駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12162/"
   },
   {
    "name": "『金町浄水場取水塔』",
@@ -182479,6 +186795,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03983/"
+  },
+  {
+   "name": "『金精様』",
+   "lat": 40.2636028,
+   "lng": 140.542489,
+   "address": "秋田県大館市根下戸５８５",
+   "access": "東大館駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11926/"
   },
   {
    "name": "『金翠翁の句碑』",
@@ -187861,6 +192193,22 @@
   },
   {
    "name": "『雷神』",
+   "lat": 39.7370347,
+   "lng": 140.1237373,
+   "address": "秋田県秋田市泉",
+   "access": "泉外旭川駅から約1.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12163/"
+  },
+  {
+   "name": "『雷神』",
    "lat": 36.7582396,
    "lng": 139.5951142,
    "address": "栃木県日光市山内",
@@ -192175,6 +196523,23 @@
   },
   {
    "name": "『頌徳碑』",
+   "lat": 39.733411,
+   "lng": 140.1501195,
+   "address": "秋田県秋田市柳田",
+   "access": "秋田駅から約2.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12164/"
+  },
+  {
+   "name": "『頌徳碑』",
    "lat": 39.7147203,
    "lng": 140.1744858,
    "address": "秋田県秋田市下北手柳館２１８",
@@ -192760,6 +197125,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07603/"
+  },
+  {
+   "name": "『顕彰碑　辻永佐藤沿翁』",
+   "lat": 39.6772946,
+   "lng": 140.0829381,
+   "address": "秋田県秋田市新屋日吉町",
+   "access": "新屋駅から西へ約400m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "歴史",
+    "秋田市",
+    "秋田県",
+    "羽越線",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11944/"
   },
   {
    "name": "『顕彰碑』",
@@ -194336,6 +198721,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10931/"
+  },
+  {
+   "name": "『馬冷やし場跡』",
+   "lat": 39.7371604,
+   "lng": 140.0779356,
+   "address": "秋田県秋田市寺内大小路",
+   "access": "土崎駅から約2.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12165/"
   },
   {
    "name": "『馬力神』",
@@ -197059,6 +201462,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10002/"
+  },
+  {
+   "name": "『馬頭観音様』",
+   "lat": 40.2636848,
+   "lng": 140.5425469,
+   "address": "秋田県大館市根下戸５８５",
+   "access": "東大館駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大館市",
+    "秋田県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11927/"
+  },
+  {
+   "name": "『馬頭観音碑』",
+   "lat": 39.7286494,
+   "lng": 140.2868165,
+   "address": "秋田県秋田市太平山谷",
+   "access": "大張野駅から約7.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "秋田市",
+    "秋田県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12166/"
   },
   {
    "name": "『馬頭観音碑』",
@@ -202312,6 +206750,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03779/"
+  },
+  {
+   "name": "『齋藤秀男翁表彰碑』",
+   "lat": 39.7957241,
+   "lng": 140.1245263,
+   "address": "秋田県秋田市上新城五十丁",
+   "access": "上飯島駅から約5.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "秋田市",
+    "秋田県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12167/"
   },
   {
    "name": "『齋藤重三郎氏頌徳像』",
