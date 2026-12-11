@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-11",
- "count": 12338,
+ "count": 12369,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -17010,6 +17010,24 @@
    "url": "https://www.memorial-object.jp/02199/"
   },
   {
+   "name": "『サビエル記念碑』",
+   "lat": 34.1864183,
+   "lng": 131.4857577,
+   "address": "山口県山口市金古曽町４",
+   "access": "上山口駅から北へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "山口市",
+    "山口県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12424/"
+  },
+  {
    "name": "『サモトラケのニケ（模刻）』",
    "lat": 36.2292849,
    "lng": 138.1408672,
@@ -23344,6 +23362,25 @@
    "url": "https://www.memorial-object.jp/11663/"
   },
   {
+   "name": "『七柳の碑』",
+   "lat": 34.1635429,
+   "lng": 131.456365,
+   "address": "山口県山口市湯田温泉２丁目５",
+   "access": "湯田温泉駅から北西へ約540m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "山口市",
+    "山口県",
+    "山口線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12425/"
+  },
+  {
    "name": "『七渡弁天社』",
    "lat": 35.6713588,
    "lng": 139.8001304,
@@ -24901,6 +24938,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03219/"
+  },
+  {
+   "name": "『三文字屋跡』",
+   "lat": 34.1825392,
+   "lng": 131.4797448,
+   "address": "山口県山口市下竪小路１０６",
+   "access": "上山口駅から西へ約480m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "山口市",
+    "山口県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12426/"
   },
   {
    "name": "『三方村道路元標』",
@@ -37648,6 +37703,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01524/"
+  },
+  {
+   "name": "『俳人種田山頭火之像』",
+   "lat": 34.0927864,
+   "lng": 131.3971276,
+   "address": "山口県山口市小郡御幸町３",
+   "access": "新山口駅から南東へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "宇部線",
+    "山口市",
+    "山口県",
+    "山口線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12427/"
   },
   {
    "name": "『俵屋月彦句碑』",
@@ -50531,6 +50605,42 @@
    "url": "https://www.memorial-object.jp/07494/"
   },
   {
+   "name": "『史跡 大内氏遺跡 築山』",
+   "lat": 34.1854349,
+   "lng": 131.4781395,
+   "address": "山口県山口市上竪小路６１",
+   "access": "上山口駅から北西へ約700m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山口市",
+    "山口県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12428/"
+  },
+  {
+   "name": "『史跡 大内氏遺跡 館跡』",
+   "lat": 34.1837408,
+   "lng": 131.4800808,
+   "address": "山口県山口市大殿大路１２０",
+   "access": "上山口駅から西へ約470m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "山口市",
+    "山口県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12429/"
+  },
+  {
    "name": "『史跡 小壺古墳』",
    "lat": 34.6301713,
    "lng": 135.0451739,
@@ -52624,6 +52734,23 @@
    "url": "https://www.memorial-object.jp/01727/"
   },
   {
+   "name": "『吉田稔麿止宿之地』",
+   "lat": 34.1825557,
+   "lng": 131.4797465,
+   "address": "山口県山口市下竪小路１０６",
+   "access": "上山口駅から西へ約480m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "山口市",
+    "山口県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12430/"
+  },
+  {
    "name": "『吉田茂像』",
    "lat": 35.6920998,
    "lng": 139.7520714,
@@ -52680,6 +52807,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01890/"
+  },
+  {
+   "name": "『吉見柑橘組合』",
+   "lat": 34.0714648,
+   "lng": 130.9025874,
+   "address": "山口県下関市吉見里町１丁目７",
+   "access": "吉見駅から北西へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "下関市",
+    "山口県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12423/"
   },
   {
    "name": "『名勝 小金井櫻』",
@@ -63021,6 +63164,24 @@
    "url": "https://www.memorial-object.jp/02618/"
   },
   {
+   "name": "『大内義隆卿主從之供養塔』",
+   "lat": 34.1839716,
+   "lng": 131.4800178,
+   "address": "山口県山口市大殿大路１１７",
+   "access": "上山口駅から西へ約480m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "供養塔",
+    "山口市",
+    "山口県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12431/"
+  },
+  {
    "name": "『大凧』",
    "lat": 35.9894887,
    "lng": 139.8023197,
@@ -64889,6 +65050,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06513/"
+  },
+  {
+   "name": "『大村益次郎之像』",
+   "lat": 34.0790121,
+   "lng": 131.4463936,
+   "address": "山口県山口市鋳銭司５７９４",
+   "access": "四辻駅から南西へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "山口市",
+    "山口県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12432/"
   },
   {
    "name": "『大村益次郎銅像』",
@@ -107979,6 +108157,24 @@
    "url": "https://www.memorial-object.jp/07768/"
   },
   {
+   "name": "『新地開作大風水害受難之碑』",
+   "lat": 34.035408,
+   "lng": 131.372489,
+   "address": "山口県山口市佐山２０９６",
+   "access": "周防佐山駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代前半",
+    "山口市",
+    "山口県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12433/"
+  },
+  {
    "name": "『新堀川橋』",
    "lat": 35.6681813,
    "lng": 139.4703788,
@@ -108218,6 +108414,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10926/"
+  },
+  {
+   "name": "『新幹線開通記念』",
+   "lat": 34.0925915,
+   "lng": 131.3973065,
+   "address": "山口県山口市小郡御幸町３",
+   "access": "新山口駅から南東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "宇部線",
+    "山口市",
+    "山口県",
+    "山口線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12434/"
   },
   {
    "name": "『新徳丸メモリアル』",
@@ -147977,6 +148192,24 @@
    "url": "https://www.memorial-object.jp/00758/"
   },
   {
+   "name": "『白狐モニュメントゆう太』",
+   "lat": 34.1597611,
+   "lng": 131.4599249,
+   "address": "山口県山口市今井町４",
+   "access": "湯田温泉駅から西へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "山口市",
+    "山口県",
+    "山口線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12435/"
+  },
+  {
    "name": "『白石の神送り』",
    "lat": 36.0164529,
    "lng": 139.1752489,
@@ -151059,25 +151292,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10602/"
-  },
-  {
-   "name": "『真田幸村公騎馬像』",
-   "lat": 36.3971368,
-   "lng": 138.2498808,
-   "address": "長野県上田市天神１丁目１",
-   "access": "上田駅から北東へ約70m",
-   "categories": [
-    "駅前"
-   ],
-   "tags": [
-    "JR東日本",
-    "しなの鉄道線",
-    "上田市",
-    "上田電鉄別所線",
-    "長野県"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/10603/"
   },
   {
    "name": "『真田幸村公騎馬像』",
@@ -155424,6 +155638,23 @@
    "url": "https://www.memorial-object.jp/06997/"
   },
   {
+   "name": "『神德碑』",
+   "lat": 34.1857278,
+   "lng": 131.4785633,
+   "address": "山口県山口市上竪小路６１",
+   "access": "上山口駅から北西へ約680m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山口市",
+    "山口県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12436/"
+  },
+  {
    "name": "『神恩奉謝』",
    "lat": 35.9984339,
    "lng": 138.119971,
@@ -156623,6 +156854,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06887/"
+  },
+  {
+   "name": "『禅林院』",
+   "lat": 35.161056,
+   "lng": 136.0635924,
+   "address": "滋賀県近江八幡市長命寺町",
+   "access": "近江八幡駅から約5.5km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "滋賀県",
+    "碑文",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12405/"
   },
   {
    "name": "『福住』",
@@ -167419,6 +167667,23 @@
    "url": "https://www.memorial-object.jp/10859/"
   },
   {
+   "name": "『縁結地蔵』",
+   "lat": 35.1453128,
+   "lng": 136.1605343,
+   "address": "滋賀県近江八幡市安土町石寺",
+   "access": "安土駅から約2.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "滋賀県",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12406/"
+  },
+  {
    "name": "『縄文のビーナス』",
    "lat": 35.9944096,
    "lng": 138.1527128,
@@ -167664,6 +167929,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11376/"
+  },
+  {
+   "name": "『織田信長公本廟』",
+   "lat": 35.1557301,
+   "lng": 136.1389594,
+   "address": "滋賀県近江八幡市安土町下豊浦",
+   "access": "安土駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "滋賀県",
+    "碑文",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12407/"
+  },
+  {
+   "name": "『繖山 観音正寺』",
+   "lat": 35.1426798,
+   "lng": 136.1614957,
+   "address": "滋賀県近江八幡市安土町石寺",
+   "access": "安土駅から約2.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "滋賀県",
+    "碑文",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12408/"
   },
   {
    "name": "『繪堂の道標』",
@@ -168927,6 +169226,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06673/"
+  },
+  {
+   "name": "『聖德太子禮拝石』",
+   "lat": 35.1619205,
+   "lng": 136.0637876,
+   "address": "滋賀県近江八幡市長命寺町",
+   "access": "近江八幡駅から約5.6km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "滋賀県",
+    "碑文",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12409/"
   },
   {
    "name": "『聖橋の由来』",
@@ -173424,6 +173740,23 @@
    "url": "https://www.memorial-object.jp/09596/"
   },
   {
+   "name": "『蓮如上人御旧跡』",
+   "lat": 35.2006877,
+   "lng": 136.0549084,
+   "address": "滋賀県近江八幡市沖島町",
+   "access": "安土駅から約9.6km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "歴史",
+    "滋賀県",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12410/"
+  },
+  {
    "name": "『蓮如上人腰掛説法石』",
    "lat": 35.5052249,
    "lng": 136.226373,
@@ -176314,6 +176647,23 @@
    "url": "https://www.memorial-object.jp/00915/"
   },
   {
+   "name": "『西國三十一番札所 長命寺』",
+   "lat": 35.1625451,
+   "lng": 136.0640625,
+   "address": "滋賀県近江八幡市長命寺町",
+   "access": "近江八幡駅から約5.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "滋賀県",
+    "碑文",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12411/"
+  },
+  {
    "name": "『西國三十三観音』",
    "lat": 34.7162388,
    "lng": 135.1783828,
@@ -177960,6 +178310,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00670/"
+  },
+  {
+   "name": "『観音大士』",
+   "lat": 35.1617788,
+   "lng": 136.0636618,
+   "address": "滋賀県近江八幡市長命寺町",
+   "access": "近江八幡駅から約5.6km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "滋賀県",
+    "碑文",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12412/"
   },
   {
    "name": "『観音寺』",
@@ -182011,6 +182378,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09507/"
+  },
+  {
+   "name": "『護國駄都墖』",
+   "lat": 35.1557902,
+   "lng": 136.1391338,
+   "address": "滋賀県近江八幡市安土町下豊浦",
+   "access": "安土駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "滋賀県",
+    "碑文",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12413/"
   },
   {
    "name": "『護摩堂』",
@@ -190393,6 +190777,22 @@
   },
   {
    "name": "『針塚』",
+   "lat": 35.1408862,
+   "lng": 136.0901054,
+   "address": "滋賀県近江八幡市宮内町",
+   "access": "近江八幡駅から約2.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "滋賀県",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12414/"
+  },
+  {
+   "name": "『針塚』",
    "lat": 35.6714397,
    "lng": 139.8001615,
    "address": "東京都江東区富岡１丁目２０",
@@ -191790,6 +192190,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07795/"
+  },
+  {
+   "name": "『長命寺』",
+   "lat": 35.1618037,
+   "lng": 136.0636665,
+   "address": "滋賀県近江八幡市長命寺町",
+   "access": "近江八幡駅から約5.6km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "滋賀県",
+    "碑文",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12415/"
   },
   {
    "name": "『長坂一里塚』",
@@ -204002,6 +204419,23 @@
   },
   {
    "name": "『馬頭観音』",
+   "lat": 35.1445164,
+   "lng": 136.1611095,
+   "address": "滋賀県近江八幡市安土町石寺",
+   "access": "安土駅から約2.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "滋賀県",
+    "近江八幡市",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12416/"
+  },
+  {
+   "name": "『馬頭観音』",
    "lat": 39.7357277,
    "lng": 140.1239105,
    "address": "秋田県秋田市泉東町１",
@@ -208725,6 +209159,22 @@
   },
   {
    "name": "『魚籃観音』",
+   "lat": 35.1454674,
+   "lng": 136.1602109,
+   "address": "滋賀県近江八幡市安土町石寺",
+   "access": "安土駅から約2.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "滋賀県",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12417/"
+  },
+  {
+   "name": "『魚籃観音』",
    "lat": 35.973163,
    "lng": 139.4424657,
    "address": "埼玉県坂戸市大字小沼",
@@ -210438,6 +210888,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03865/"
+  },
+  {
+   "name": "『黒金門址』",
+   "lat": 35.1554965,
+   "lng": 136.1385264,
+   "address": "滋賀県近江八幡市安土町下豊浦",
+   "access": "安土駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "滋賀県",
+    "碑文",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12418/"
   },
   {
    "name": "『黒門小学校校歌』",
@@ -214934,6 +215401,23 @@
    "url": "https://www.memorial-object.jp/03361/"
   },
   {
+   "name": "友沢正彦『愛情』",
+   "lat": 34.1565883,
+   "lng": 131.4350655,
+   "address": "山口県山口市維新公園４丁目５",
+   "access": "大歳駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "友沢正彦",
+    "山口市",
+    "山口県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12422/"
+  },
+  {
    "name": "古藤 正雄『平和の乙女の像』",
    "lat": 40.8201839,
    "lng": 140.7556876,
@@ -218145,6 +218629,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09877/"
+  },
+  {
+   "name": "岸 信介『内田重成翁欽仰碑』",
+   "lat": 33.9613305,
+   "lng": 130.9207644,
+   "address": "山口県下関市上新地町２丁目６",
+   "access": "下関駅から約1.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "下関市",
+    "山口県",
+    "岸信介",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12420/"
   },
   {
    "name": "峯田義郎『星たちの明日』",
@@ -222728,6 +223231,43 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07005/"
+  },
+  {
+   "name": "田辺武『EARTH and SKY』",
+   "lat": 34.0897701,
+   "lng": 131.3997028,
+   "address": "山口県山口市小郡黄金町１７",
+   "access": "新山口駅から南東へ約450m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "宇部線",
+    "山口市",
+    "山口県",
+    "山口線",
+    "田辺武"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12419/"
+  },
+  {
+   "name": "田辺武『RELATION』",
+   "lat": 34.0292092,
+   "lng": 131.4577787,
+   "address": "山口県山口市秋穂東１２５０",
+   "access": "大道駅から約3.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山口市",
+    "山口県",
+    "田辺武"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12421/"
   },
   {
    "name": "田邉 朗『時の方舟』",
