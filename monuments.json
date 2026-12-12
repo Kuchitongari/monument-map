@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-12",
- "count": 12546,
+ "count": 12580,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -228,6 +228,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11160/"
+  },
+  {
+   "name": "Arata Isozaki『大分平成の塔』",
+   "lat": 33.2385808,
+   "lng": 131.6120549,
+   "address": "大分県大分市大手町３丁目１",
+   "access": "大分駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "Arata Isozaki",
+    "大分市",
+    "大分県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12638/"
   },
   {
    "name": "Auguste Rodin『La meditation』",
@@ -1829,6 +1846,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10609/"
+  },
+  {
+   "name": "Masayuki Nagare『恋矢車』",
+   "lat": 33.238112,
+   "lng": 131.612014,
+   "address": "大分県大分市大手町３丁目１",
+   "access": "大分駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "Masayuki Nagare",
+    "大分市",
+    "大分県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12639/"
   },
   {
    "name": "Melvin Edwards『アサフォ・クラ・ノ』",
@@ -5630,6 +5664,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09583/"
+  },
+  {
+   "name": "『SL』",
+   "lat": 33.2366973,
+   "lng": 131.6049702,
+   "address": "大分県大分市中央町２丁目４",
+   "access": "大分駅から北へ約460m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "久大本線",
+    "大分市",
+    "大分県",
+    "日豊本線",
+    "豊肥本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12640/"
   },
   {
    "name": "『SL広場』",
@@ -15687,6 +15741,24 @@
    "url": "https://www.memorial-object.jp/06808/"
   },
   {
+   "name": "『エントランス広場公園モニュメント』",
+   "lat": 32.0225263,
+   "lng": 131.4750348,
+   "address": "宮崎県宮崎市佐土原町下田島",
+   "access": "佐土原駅から西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "宮崎市",
+    "宮崎県",
+    "日豊本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12611/"
+  },
+  {
    "name": "『エンパイア・ステート・ビル』",
    "lat": 36.8065435,
    "lng": 139.7115991,
@@ -17132,6 +17204,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02199/"
+  },
+  {
+   "name": "『サッカードイツ代表キャンプ記念碑』",
+   "lat": 31.9515895,
+   "lng": 131.4646433,
+   "address": "宮崎県宮崎市山崎町",
+   "access": "蓮ヶ池駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "サッカー",
+    "スポーツ",
+    "宮崎市",
+    "宮崎県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12621/"
   },
   {
    "name": "『サビエル記念碑』",
@@ -21723,7 +21815,7 @@
     "歴史",
     "発祥の地"
    ],
-   "image": "",
+   "image": "https://www.memorial-object.jp/wp-content/uploads/2026/12/01266_1-1024x768.jpg",
    "url": "https://www.memorial-object.jp/01266/"
   },
   {
@@ -21906,6 +21998,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11260/"
+  },
+  {
+   "name": "『レオタードの女』",
+   "lat": 33.2388214,
+   "lng": 131.6069916,
+   "address": "大分県大分市中央町１丁目５",
+   "access": "大分駅から北へ約690m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR九州",
+    "久大本線",
+    "大分市",
+    "大分県",
+    "日豊本線",
+    "豊肥本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12641/"
   },
   {
    "name": "『ロシア人日本初上陸の地』",
@@ -22625,6 +22737,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08012/"
+  },
+  {
+   "name": "『一般国道10号花見改良工事竣工記念碑』",
+   "lat": 31.9455873,
+   "lng": 131.340232,
+   "address": "宮崎県宮崎市高岡町花見",
+   "access": "宮崎神宮駅から約8.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12622/"
   },
   {
    "name": "『一般寄付者芳名』",
@@ -29110,6 +29240,23 @@
    "url": "https://www.memorial-object.jp/06523/"
   },
   {
+   "name": "『中央広場モニュメント』",
+   "lat": 31.8248102,
+   "lng": 131.4466081,
+   "address": "宮崎県宮崎市大字熊野",
+   "access": "運動公園駅から北東へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12612/"
+  },
+  {
    "name": "『中央線 降雨防災の碑』",
    "lat": 35.6717358,
    "lng": 138.7429506,
@@ -33103,6 +33250,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11965/"
+  },
+  {
+   "name": "『五所稲荷 拝殿御造營記念』",
+   "lat": 31.9357902,
+   "lng": 131.4246442,
+   "address": "宮崎県宮崎市神宮２丁目",
+   "access": "宮崎神宮駅から南西へ約630m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR九州",
+    "宮崎市",
+    "宮崎県",
+    "日豊本線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12613/"
   },
   {
    "name": "『五拾貫余』",
@@ -44417,6 +44583,29 @@
    "url": "https://www.memorial-object.jp/07182/"
   },
   {
+   "name": "『創立25周年記念』",
+   "lat": 34.8100769,
+   "lng": 135.3412183,
+   "address": "兵庫県宝塚市栄町２丁目３",
+   "access": "宝塚駅から南東へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "兵庫県",
+    "宝塚市",
+    "宝塚線",
+    "碑文",
+    "福知山線",
+    "阪急今津線",
+    "阪急宝塚本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/07182/"
+  },
+  {
    "name": "『創立80周年記念モニュメントについて』",
    "lat": 34.7513094,
    "lng": 135.4027616,
@@ -44467,6 +44656,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03483/"
+  },
+  {
+   "name": "『創設記念碑』",
+   "lat": 31.9071678,
+   "lng": 131.3859489,
+   "address": "宮崎県宮崎市大塚町",
+   "access": "南宮崎駅から約3.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12623/"
   },
   {
    "name": "『創造の塔』",
@@ -49301,6 +49508,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09012/"
+  },
+  {
+   "name": "『厄払い記念 植樹』",
+   "lat": 31.9609948,
+   "lng": 131.2932988,
+   "address": "宮崎県宮崎市高岡町内山",
+   "access": "宮崎神宮駅から約13.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12624/"
   },
   {
    "name": "『厄神　祭紀五十年』",
@@ -54782,6 +55005,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11984/"
+  },
+  {
+   "name": "『和御魂』",
+   "lat": 31.948045,
+   "lng": 131.4144577,
+   "address": "宮崎県宮崎市下北方町",
+   "access": "宮崎神宮駅から約1.9km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12625/"
   },
   {
    "name": "『和泉式部の腰掛石』",
@@ -69590,6 +69829,25 @@
    "url": "https://www.memorial-object.jp/04322/"
   },
   {
+   "name": "『天皇皇后両陛下御参拝記念』",
+   "lat": 31.935715,
+   "lng": 131.4244566,
+   "address": "宮崎県宮崎市神宮２丁目",
+   "access": "宮崎神宮駅から南西へ約650m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR九州",
+    "宮崎市",
+    "宮崎県",
+    "日豊本線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12614/"
+  },
+  {
    "name": "『天皇皇后両陛下御野立所跡』",
    "lat": 34.9012143,
    "lng": 139.8881518,
@@ -71091,6 +71349,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08552/"
+  },
+  {
+   "name": "『奇御魂』",
+   "lat": 31.9480928,
+   "lng": 131.4145641,
+   "address": "宮崎県宮崎市下北方町",
+   "access": "宮崎神宮駅から約1.8km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12626/"
   },
   {
    "name": "『奇縁氷人石』",
@@ -76269,6 +76543,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10374/"
+  },
+  {
+   "name": "『宮崎県本庄高等学校高岡分校跡』",
+   "lat": 31.9578269,
+   "lng": 131.2983349,
+   "address": "宮崎県宮崎市高岡町内山",
+   "access": "宮崎神宮駅から約12.6km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12627/"
   },
   {
    "name": "『宮川陣屋跡』",
@@ -82085,6 +82376,40 @@
    "url": "https://www.memorial-object.jp/03492/"
   },
   {
+   "name": "『岩戸びらき開運 天鈿女命(アメノウズメノミコト)の像』",
+   "lat": 31.8256623,
+   "lng": 131.4469062,
+   "address": "宮崎県宮崎市大字熊野",
+   "access": "運動公園駅から北東へ約780m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12616/"
+  },
+  {
+   "name": "『岩戸びらき開運』",
+   "lat": 31.8256624,
+   "lng": 131.4469069,
+   "address": "宮崎県宮崎市大字熊野",
+   "access": "運動公園駅から北東へ約780m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12615/"
+  },
+  {
    "name": "『岩木山百沢登山口』",
    "lat": 40.6214814,
    "lng": 140.3405962,
@@ -87537,6 +87862,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05611/"
+  },
+  {
+   "name": "『幸御魂』",
+   "lat": 31.9481147,
+   "lng": 131.4144837,
+   "address": "宮崎県宮崎市下北方町",
+   "access": "宮崎神宮駅から約1.9km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12628/"
   },
   {
    "name": "『幸手一里塚跡』",
@@ -100078,6 +100419,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02766/"
+  },
+  {
+   "name": "『心・技・体』",
+   "lat": 31.8282162,
+   "lng": 131.4466706,
+   "address": "宮崎県宮崎市大字熊野",
+   "access": "木花駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12629/"
   },
   {
    "name": "『心字池』",
@@ -116650,6 +117007,26 @@
    "url": "https://www.memorial-object.jp/00022_meiji100shinmachi/"
   },
   {
+   "name": "『明治百年記念碑』",
+   "lat": 31.9357424,
+   "lng": 131.4246174,
+   "address": "宮崎県宮崎市神宮２丁目",
+   "access": "宮崎神宮駅から南西へ約630m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR九州",
+    "宮崎市",
+    "宮崎県",
+    "日豊本線",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12617/"
+  },
+  {
    "name": "『明治神宮外苑之記』",
    "lat": 35.6724009,
    "lng": 139.7209749,
@@ -119044,6 +119421,22 @@
    "url": "https://www.memorial-object.jp/06638/"
   },
   {
+   "name": "『木との？？』",
+   "lat": 31.9574718,
+   "lng": 131.4663304,
+   "address": "宮崎県宮崎市山崎町",
+   "access": "蓮ヶ池駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12630/"
+  },
+  {
    "name": "『木の実ナナ』",
    "lat": 35.7178727,
    "lng": 139.808796,
@@ -120075,6 +120468,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02719/"
+  },
+  {
+   "name": "『本町橋架橋熊本工兵鎮魂碑』",
+   "lat": 31.9060507,
+   "lng": 131.4239214,
+   "address": "宮崎県宮崎市川原町",
+   "access": "南宮崎駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12631/"
   },
   {
    "name": "『本町２丁目 延命地蔵尊』",
@@ -128997,6 +129407,22 @@
    "url": "https://www.memorial-object.jp/03726/"
   },
   {
+   "name": "『橘橋』",
+   "lat": 31.9072034,
+   "lng": 131.4212811,
+   "address": "宮崎県宮崎市橘通東１丁目",
+   "access": "南宮崎駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12632/"
+  },
+  {
    "name": "『機銃掃射の塀』",
    "lat": 34.7168344,
    "lng": 135.4152424,
@@ -129356,6 +129782,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03830/"
+  },
+  {
+   "name": "『歌舞伎』",
+   "lat": 33.2380149,
+   "lng": 131.6049002,
+   "address": "大分県大分市中央町３丁目４",
+   "access": "大分駅から北へ約610m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR九州",
+    "久大本線",
+    "大分市",
+    "大分県",
+    "日豊本線",
+    "豊肥本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12642/"
   },
   {
    "name": "『歓』",
@@ -137846,6 +138292,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09287/"
+  },
+  {
+   "name": "『海光夢』",
+   "lat": 33.2444824,
+   "lng": 131.7205782,
+   "address": "大分県大分市大在中央１丁目１４",
+   "access": "大在駅から北東へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "大分市",
+    "大分県",
+    "日豊本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12643/"
   },
   {
    "name": "『海峡』",
@@ -147611,6 +148075,22 @@
    "url": "https://www.memorial-object.jp/06448/"
   },
   {
+   "name": "『生目八十八箇所霊場開場記念』",
+   "lat": 31.9484916,
+   "lng": 131.3859958,
+   "address": "宮崎県宮崎市大字跡江",
+   "access": "宮崎神宮駅から約4.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12633/"
+  },
+  {
    "name": "『生野義挙趾』",
    "lat": 35.1676681,
    "lng": 134.7924198,
@@ -153473,6 +153953,22 @@
    "url": "https://www.memorial-object.jp/09344/"
   },
   {
+   "name": "『石の広場』",
+   "lat": 31.9356426,
+   "lng": 131.4168185,
+   "address": "宮崎県宮崎市船塚３丁目",
+   "access": "宮崎神宮駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12634/"
+  },
+  {
    "name": "『石の親子』",
    "lat": 34.6912067,
    "lng": 135.1839764,
@@ -157721,26 +158217,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06845/"
-  },
-  {
-   "name": "『神戸港移民船乗船記念碑』",
-   "lat": 34.68149,
-   "lng": 135.18947,
-   "address": "兵庫県神戸市中央区波止場町",
-   "access": "みなと元町駅から南東へ約710m",
-   "categories": [
-    "公園"
-   ],
-   "tags": [
-    "兵庫県",
-    "碑文",
-    "神戸市",
-    "神戸市営地下鉄",
-    "神戸市営地下鉄海岸線",
-    "記念碑"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/06846/"
   },
   {
    "name": "『神戸港移民船乗船記念碑』",
@@ -173507,6 +173983,27 @@
    "url": "https://www.memorial-object.jp/05948/"
   },
   {
+   "name": "『若山牧水の歌碑』",
+   "lat": 31.9137052,
+   "lng": 131.433896,
+   "address": "宮崎県宮崎市宮崎駅東１丁目",
+   "access": "宮崎駅から南東へ約290m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "宮崎市",
+    "宮崎県",
+    "宮崎空港線",
+    "日豊本線",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12618/"
+  },
+  {
    "name": "『若山牧水歌碑』",
    "lat": 39.7201862,
    "lng": 140.1247619,
@@ -174412,6 +174909,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11877/"
+  },
+  {
+   "name": "『荒御魂』",
+   "lat": 31.9480236,
+   "lng": 131.4145383,
+   "address": "宮崎県宮崎市下北方町",
+   "access": "宮崎神宮駅から約1.8km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "宮崎市",
+    "宮崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12635/"
   },
   {
    "name": "『荒湯 湯村温泉』",
@@ -181035,6 +181548,25 @@
   },
   {
    "name": "『記念碑』",
+   "lat": 31.946165,
+   "lng": 131.418902,
+   "address": "宮崎県宮崎市下北方町",
+   "access": "宮崎神宮駅から約1.4km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1910年代",
+    "宮崎市",
+    "宮崎県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12619/"
+  },
+  {
+   "name": "『記念碑』",
    "lat": 40.2669933,
    "lng": 140.5517358,
    "address": "秋田県大館市中神明町",
@@ -184751,6 +185283,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08184/"
+  },
+  {
+   "name": "『豊洲女学校跡』",
+   "lat": 33.2319574,
+   "lng": 131.6122473,
+   "address": "大分県大分市顕徳町１丁目１",
+   "access": "大分駅から東へ約580m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR九州",
+    "久大本線",
+    "大分市",
+    "大分県",
+    "日豊本線",
+    "歴史",
+    "豊肥本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12644/"
   },
   {
    "name": "『豊玉彦命』",
@@ -205317,6 +205870,24 @@
    "url": "https://www.memorial-object.jp/10915/"
   },
   {
+   "name": "『馬形埴輪』",
+   "lat": 31.8698855,
+   "lng": 131.4364398,
+   "address": "宮崎県宮崎市大字赤江",
+   "access": "宮崎空港駅から南西へ約450m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "宮崎市",
+    "宮崎県",
+    "宮崎空港線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12620/"
+  },
+  {
    "name": "『馬橋旧跡の石碑』",
    "lat": 34.738502,
    "lng": 135.4370098,
@@ -218980,6 +219551,27 @@
    "url": "https://www.memorial-object.jp/00203/"
   },
   {
+   "name": "塩塚隆生アトリエ『100年の樹』",
+   "lat": 33.2314392,
+   "lng": 131.6054711,
+   "address": "大分県大分市東大道１丁目２",
+   "access": "大分駅から南へ約140m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "久大本線",
+    "塩塚隆生アトリエ",
+    "大分市",
+    "大分県",
+    "日豊本線",
+    "豊肥本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12636/"
+  },
+  {
    "name": "増田セバスチャン『ぽっかりあいた穴の秘密』",
    "lat": 35.3258709,
    "lng": 139.9824585,
@@ -228655,6 +229247,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03529/"
+  },
+  {
+   "name": "鈴木 ヒラク『点が線の夢を見る』",
+   "lat": 33.2370741,
+   "lng": 131.6073584,
+   "address": "大分県大分市中央町１丁目３",
+   "access": "大分駅から北へ約510m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "久大本線",
+    "大分市",
+    "大分県",
+    "日豊本線",
+    "豊肥本線",
+    "鈴木ヒラク"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12637/"
   },
   {
    "name": "鈴木 久雄『風化儀式11「さようなら！ガリバー！」』",
