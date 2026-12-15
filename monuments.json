@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-14",
- "count": 13040,
+ "generated": "2026-12-15",
+ "count": 13406,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -1333,6 +1333,24 @@
    "url": "https://www.memorial-object.jp/10497/"
   },
   {
+   "name": "James Turrell『Blue Planet Sky』",
+   "lat": 36.5606604,
+   "lng": 136.6577409,
+   "address": "石川県金沢市広坂１丁目２",
+   "access": "野町駅から約1.4km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "2000年代前半",
+    "James Turrell",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13495/"
+  },
+  {
    "name": "Jaume Plensa『Roots』",
    "lat": 35.6671049,
    "lng": 139.7488765,
@@ -1579,6 +1597,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11161/"
+  },
+  {
+   "name": "Koutetsu Okamura『Breakfast』",
+   "lat": 36.5722337,
+   "lng": 136.6559531,
+   "address": "石川県金沢市尾張町２丁目",
+   "access": "北鉄金沢駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "Koutetsu Okamura",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13528/"
   },
   {
    "name": "Leandro Erlich『Cloud』",
@@ -4164,6 +4199,22 @@
    "url": "https://www.memorial-object.jp/00656/"
   },
   {
+   "name": "『D51形822号蒸気機関車』",
+   "lat": 36.5267138,
+   "lng": 136.5671376,
+   "address": "石川県白山市殿町３１４",
+   "access": "松任駅から東へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "白山市",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13513/"
+  },
+  {
    "name": "『DAYBREAK』",
    "lat": 35.6262862,
    "lng": 139.3390771,
@@ -5350,6 +5401,22 @@
    "url": "https://www.memorial-object.jp/01679/"
   },
   {
+   "name": "『Memorial Of William Adams』",
+   "lat": 34.9716709,
+   "lng": 139.100147,
+   "address": "静岡県伊東市渚町",
+   "access": "伊東駅から約0.8km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13205/"
+  },
+  {
    "name": "『Memorial Time Capsule』",
    "lat": 35.6711034,
    "lng": 139.7858977,
@@ -5969,6 +6036,22 @@
    "url": "https://www.memorial-object.jp/05569/"
   },
   {
+   "name": "『Shinto Shrine』",
+   "lat": 35.2045897,
+   "lng": 138.9166942,
+   "address": "静岡県裾野市深良",
+   "access": "岩波駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "裾野市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13283/"
+  },
+  {
    "name": "『Site Of The Tokyo 2020 Olympic Village and Paralympic Village』",
    "lat": 35.6522766,
    "lng": 139.7778248,
@@ -6153,6 +6236,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02356/"
+  },
+  {
+   "name": "『TOKYO2020大会レガシーモニュメント』",
+   "lat": 35.3513366,
+   "lng": 138.8953919,
+   "address": "静岡県御殿場市柴怒田",
+   "access": "御殿場駅から約6.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "御殿場市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13275/"
   },
   {
    "name": "『TOKYOワードマークモニュメント』",
@@ -6706,6 +6805,22 @@
    "url": "https://www.memorial-object.jp/01428/"
   },
   {
+   "name": "『masaharu』",
+   "lat": 34.7499911,
+   "lng": 137.670009,
+   "address": "静岡県浜松市中央区伊左地町",
+   "access": "気賀駅から約6.6km",
+   "categories": [
+    "田園・農地"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13403/"
+  },
+  {
    "name": "『mimi duka』",
    "lat": 35.7498855,
    "lng": 139.6365235,
@@ -7071,6 +7186,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01683/"
+  },
+  {
+   "name": "『「トルソ」梅田勝裕』",
+   "lat": 34.7574666,
+   "lng": 138.825589,
+   "address": "静岡県賀茂郡松崎町大澤",
+   "access": "稲梓駅から約12.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "松崎町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13323/"
   },
   {
    "name": "『「万治の石仏」岡本太郎』",
@@ -7512,6 +7643,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12806/"
+  },
+  {
+   "name": "『「赤い靴」の女の子母子像』",
+   "lat": 34.9743558,
+   "lng": 138.4660706,
+   "address": "静岡県静岡市清水区村松",
+   "access": "県立美術館前駅から約3.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13396/"
   },
   {
    "name": "『「関東 省営バス発祥の地」記念碑』",
@@ -8246,6 +8393,23 @@
    "url": "https://www.memorial-object.jp/07294/"
   },
   {
+   "name": "『うない松跡』",
+   "lat": 34.6814453,
+   "lng": 137.5123943,
+   "address": "静岡県湖西市白須賀",
+   "access": "鷲津駅から約5.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歴史",
+    "湖西市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13285/"
+  },
+  {
    "name": "『うなぎ地蔵』",
    "lat": 34.7663854,
    "lng": 137.6134368,
@@ -8261,6 +8425,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12982/"
+  },
+  {
+   "name": "『うなぎ観音』",
+   "lat": 34.6950416,
+   "lng": 137.5946159,
+   "address": "静岡県浜松市中央区舞阪町弁天島",
+   "access": "弁天島駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1930年代",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13145/"
   },
   {
    "name": "『うねりの広場　〜「酒島（さけしま）の霊泉」より第二場面～』",
@@ -8380,6 +8561,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05837/"
+  },
+  {
+   "name": "『おこり地蔵』",
+   "lat": 34.7298331,
+   "lng": 137.6432005,
+   "address": "静岡県浜松市中央区古人見町",
+   "access": "舞阪駅から約5.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13405/"
   },
   {
    "name": "『おせんころがし』",
@@ -9220,6 +9418,22 @@
    "url": "https://www.memorial-object.jp/00265/"
   },
   {
+   "name": "『お松の方像』",
+   "lat": 36.5658041,
+   "lng": 136.6550946,
+   "address": "石川県金沢市尾山町１１",
+   "access": "北鉄金沢駅から約1.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13529/"
+  },
+  {
    "name": "『お水屋』",
    "lat": 35.534721,
    "lng": 139.7296877,
@@ -9740,6 +9954,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10342/"
+  },
+  {
+   "name": "『かがやきの像』",
+   "lat": 34.6795922,
+   "lng": 137.6156779,
+   "address": "静岡県浜松市中央区舞阪町舞阪",
+   "access": "舞阪駅から約1.2km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13406/"
   },
   {
    "name": "『かくれ薬師』",
@@ -10306,6 +10536,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00974/"
+  },
+  {
+   "name": "『かんざんじ八景 富士見山より眺める細江・引佐』",
+   "lat": 34.7696967,
+   "lng": 137.6139622,
+   "address": "静岡県浜松市中央区舘山寺町",
+   "access": "寸座駅から約2.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13407/"
   },
   {
    "name": "『かんざんじ八景 聖観音より見る舘山寺』",
@@ -11243,6 +11490,23 @@
    "url": "https://www.memorial-object.jp/08493/"
   },
   {
+   "name": "『さは地蔵』",
+   "lat": 35.2408367,
+   "lng": 137.9039422,
+   "address": "静岡県浜松市天竜区水窪町奥領家",
+   "access": "平岡駅から約5.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13457/"
+  },
+  {
    "name": "『さわやかまちかど　三ッ沢せせらぎ緑道』",
    "lat": 35.4757954,
    "lng": 139.6073337,
@@ -11931,6 +12195,23 @@
    "url": "https://www.memorial-object.jp/00096/"
   },
   {
+   "name": "『たまご』",
+   "lat": 34.7588771,
+   "lng": 137.6915198,
+   "address": "静岡県浜松市中央区高丘西４丁目",
+   "access": "上島駅から約5.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代後半",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13146/"
+  },
+  {
    "name": "『たんきり子育地蔵尊』",
    "lat": 35.689122,
    "lng": 139.7192148,
@@ -12119,6 +12400,22 @@
    "url": "https://www.memorial-object.jp/04074/"
   },
   {
+   "name": "『つながる』",
+   "lat": 34.9729577,
+   "lng": 139.1006307,
+   "address": "静岡県伊東市東松原町",
+   "access": "伊東駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13206/"
+  },
+  {
    "name": "『てすと』",
    "lat": 35.7047604,
    "lng": 140.0691516,
@@ -12150,6 +12447,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12473/"
+  },
+  {
+   "name": "『とけて、のびる』",
+   "lat": 36.5589276,
+   "lng": 136.6829078,
+   "address": "石川県金沢市もりの里３丁目２２６",
+   "access": "野町駅から約3.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13530/"
   },
   {
    "name": "『とげぬき地蔵分尊』",
@@ -12411,6 +12724,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00657/"
+  },
+  {
+   "name": "『なぎさ』",
+   "lat": 34.9728336,
+   "lng": 139.1006862,
+   "address": "静岡県伊東市東松原町",
+   "access": "伊東駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13207/"
   },
   {
    "name": "『なでぼとけ』",
@@ -13236,6 +13565,22 @@
    "url": "https://www.memorial-object.jp/04046/"
   },
   {
+   "name": "『ふらまる』",
+   "lat": 34.7632058,
+   "lng": 137.6344211,
+   "address": "静岡県浜松市中央区平松町",
+   "access": "寸座駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13408/"
+  },
+  {
    "name": "『ふるさとの丘』",
    "lat": 35.6760487,
    "lng": 139.5245817,
@@ -13430,6 +13775,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07453/"
+  },
+  {
+   "name": "『ふれあい』",
+   "lat": 36.6336185,
+   "lng": 136.6341872,
+   "address": "石川県河北郡内灘町字アカシア１丁目１",
+   "access": "内灘駅から北へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "内灘町",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13520/"
   },
   {
    "name": "『ふれあい』",
@@ -13714,6 +14075,22 @@
    "url": "https://www.memorial-object.jp/03135/"
   },
   {
+   "name": "『ほろよい横町』",
+   "lat": 34.9225422,
+   "lng": 139.1193781,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13208/"
+  },
+  {
    "name": "『ほんしょうかるた』",
    "lat": 36.2407471,
    "lng": 139.1832201,
@@ -13920,6 +14297,54 @@
    "url": "https://www.memorial-object.jp/00089/"
   },
   {
+   "name": "『まぼろし舞台』",
+   "lat": 34.9225296,
+   "lng": 139.1195282,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13209/"
+  },
+  {
+   "name": "『まぼろし観音』",
+   "lat": 34.9224693,
+   "lng": 139.1197452,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13210/"
+  },
+  {
+   "name": "『まぼろし駅』",
+   "lat": 34.9218986,
+   "lng": 139.1193525,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13211/"
+  },
+  {
    "name": "『まり塚』",
    "lat": 35.5342386,
    "lng": 139.7300745,
@@ -13936,6 +14361,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03365/"
+  },
+  {
+   "name": "『まる』",
+   "lat": 36.5607098,
+   "lng": 136.6572819,
+   "address": "石川県金沢市広坂１丁目３",
+   "access": "野町駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13531/"
   },
   {
    "name": "『まろと様』",
@@ -13987,6 +14428,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09627/"
+  },
+  {
+   "name": "『みかんの青島温州生みの親　青島平十翁之像』",
+   "lat": 34.9807233,
+   "lng": 138.3837703,
+   "address": "静岡県静岡市葵区駿府城公園",
+   "access": "新静岡駅から北西へ約640m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13132/"
   },
   {
    "name": "『みかんロボ(タイヤのオブジェ)』",
@@ -14562,6 +15021,24 @@
   },
   {
    "name": "『やすらぎの塔』",
+   "lat": 34.9792816,
+   "lng": 138.381481,
+   "address": "静岡県静岡市葵区駿府城公園",
+   "access": "新静岡駅から北西へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13133/"
+  },
+  {
+   "name": "『やすらぎの塔』",
    "lat": 34.472476,
    "lng": 134.314953,
    "address": "香川県小豆郡小豆島町馬木",
@@ -14594,6 +15071,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02593/"
+  },
+  {
+   "name": "『やすらぎ地蔵』",
+   "lat": 34.7059846,
+   "lng": 137.6631285,
+   "address": "静岡県浜松市中央区西鴨江町",
+   "access": "高塚駅から約2.4km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "地蔵",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13409/"
   },
   {
    "name": "『やまびこ11号第1号車輪』",
@@ -14676,6 +15170,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00658/"
+  },
+  {
+   "name": "『やまんばの郷　山香　2002』",
+   "lat": 35.0797146,
+   "lng": 137.8414721,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13458/"
   },
   {
    "name": "『やや遠き光となりて見ゆる湖 六十年の心を照らせ』",
@@ -16057,6 +16567,22 @@
    "url": "https://www.memorial-object.jp/09733/"
   },
   {
+   "name": "『ウルトラヒーローモニュメント』",
+   "lat": 35.2937739,
+   "lng": 138.7844542,
+   "address": "静岡県裾野市須山",
+   "access": "南御殿場駅から約12.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "裾野市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13284/"
+  },
+  {
    "name": "『ウルトラマン モニュメント』",
    "lat": 35.6427901,
    "lng": 139.6087391,
@@ -16212,6 +16738,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06808/"
+  },
+  {
+   "name": "『エレーヌジュグラリス記念碑』",
+   "lat": 34.9942344,
+   "lng": 138.5223112,
+   "address": "静岡県静岡市清水区三保",
+   "access": "新清水駅から約4.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13397/"
   },
   {
    "name": "『エントランス広場公園モニュメント』",
@@ -17605,6 +18149,22 @@
    "url": "https://www.memorial-object.jp/05001/"
   },
   {
+   "name": "『サイン石』",
+   "lat": 34.7048606,
+   "lng": 137.6356284,
+   "address": "静岡県浜松市中央区雄踏町宇布見",
+   "access": "舞阪駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13410/"
+  },
+  {
    "name": "『サウディアラビア王国代表チームキャンプ地・調布』",
    "lat": 35.6638062,
    "lng": 139.5247307,
@@ -18550,6 +19110,23 @@
    "url": "https://www.memorial-object.jp/02200/"
   },
   {
+   "name": "『スルメイカのモニュメント』",
+   "lat": 37.3122067,
+   "lng": 137.2300987,
+   "address": "石川県鳳珠郡能登町字市之瀬１",
+   "access": "恋路駅から約6.7km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "2020年代前半",
+    "石川県",
+    "鳳珠郡能登町字市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13527/"
+  },
+  {
    "name": "『セミナリヨ跡』",
    "lat": 35.1501383,
    "lng": 136.1353013,
@@ -18748,6 +19325,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08387/"
+  },
+  {
+   "name": "『ソロモン海戦戦没者慰霊碑』",
+   "lat": 34.9054281,
+   "lng": 138.3168968,
+   "address": "静岡県焼津市坂本",
+   "access": "焼津駅から約3.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "焼津市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13228/"
   },
   {
    "name": "『ゾフィーのウルトラマンゲート』",
@@ -19177,6 +19771,26 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/03/00069_terracotta4.png",
    "url": "https://www.memorial-object.jp/00069_terracotta/"
+  },
+  {
+   "name": "『テレビジョン発祥地記念碑』",
+   "lat": 34.7197163,
+   "lng": 137.725266,
+   "address": "静岡県浜松市中央区下池川町",
+   "access": "八幡駅から約1.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歴史",
+    "浜松市",
+    "発祥の地",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13411/"
   },
   {
    "name": "『デカイ貝』",
@@ -20849,6 +21463,40 @@
   },
   {
    "name": "『プラモニュメント』",
+   "lat": 34.9892731,
+   "lng": 138.4124148,
+   "address": "静岡県静岡市葵区長沼１丁目",
+   "access": "長沼駅から北へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13135/"
+  },
+  {
+   "name": "『プラモニュメント』",
+   "lat": 34.9755421,
+   "lng": 138.3848326,
+   "address": "静岡県静岡市葵区駿府町",
+   "access": "新静岡駅から西へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13134/"
+  },
+  {
+   "name": "『プラモニュメント』",
    "lat": 34.9721449,
    "lng": 138.3836848,
    "address": "静岡県静岡市葵区昭和町２",
@@ -21078,6 +21726,22 @@
    "url": "https://www.memorial-object.jp/12987/"
   },
   {
+   "name": "『ペット観音菩薩』",
+   "lat": 34.7024106,
+   "lng": 137.688928,
+   "address": "静岡県浜松市中央区入野町",
+   "access": "高塚駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13412/"
+  },
+  {
    "name": "『ペディーポーリー モニュメント』",
    "lat": 34.2128336,
    "lng": 133.8779247,
@@ -21208,6 +21872,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01442/"
+  },
+  {
+   "name": "『ペンギン山』",
+   "lat": 34.9223657,
+   "lng": 139.1193743,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13212/"
   },
   {
    "name": "『ペンシルロケット模型』",
@@ -21366,6 +22046,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07297/"
+  },
+  {
+   "name": "『ボラ待ち櫓』",
+   "lat": 37.2281247,
+   "lng": 136.9056586,
+   "address": "石川県鳳珠郡穴水町字大町３",
+   "access": "穴水駅から東へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "石川県",
+    "穴水町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13521/"
   },
   {
    "name": "『ボルグンド教会堂』",
@@ -22165,6 +22861,22 @@
    "url": "https://www.memorial-object.jp/06821/"
   },
   {
+   "name": "『メルヘンルーム』",
+   "lat": 34.9219796,
+   "lng": 139.1195364,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13213/"
+  },
+  {
    "name": "『メンカウラー王のピラミッド』",
    "lat": 36.8063105,
    "lng": 139.7119702,
@@ -22742,6 +23454,22 @@
    "url": "https://www.memorial-object.jp/12641/"
   },
   {
+   "name": "『レモン釣れちゃいました』",
+   "lat": 35.0420844,
+   "lng": 139.172956,
+   "address": "静岡県熱海市初島",
+   "access": "網代駅から約8.3km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "熱海市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13194/"
+  },
+  {
    "name": "『ロシア人日本初上陸の地』",
    "lat": 35.1174038,
    "lng": 140.1489945,
@@ -22809,6 +23537,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04578/"
+  },
+  {
+   "name": "『ロータリーの森』",
+   "lat": 34.6634882,
+   "lng": 137.7450559,
+   "address": "静岡県浜松市中央区中田島町",
+   "access": "浜松駅から約4.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1980年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13147/"
   },
   {
    "name": "『ロータリー創立100周年記念』",
@@ -23006,6 +23752,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09972/"
+  },
+  {
+   "name": "『一ノ瀬の塩の道碑』",
+   "lat": 34.9118792,
+   "lng": 137.9375734,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約8.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13339/"
   },
   {
    "name": "『一丁』",
@@ -23388,6 +24151,24 @@
    "url": "https://www.memorial-object.jp/02204/"
   },
   {
+   "name": "『一条堤』",
+   "lat": 34.6642479,
+   "lng": 137.7413652,
+   "address": "静岡県浜松市中央区中田島町",
+   "access": "浜松駅から約4.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2020年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13148/"
+  },
+  {
    "name": "『一橋徳川家 屋敷跡』",
    "lat": 35.6905355,
    "lng": 139.7590723,
@@ -23422,6 +24203,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11653/"
+  },
+  {
+   "name": "『一生我慢』",
+   "lat": 34.890233,
+   "lng": 138.1852389,
+   "address": "静岡県島田市大草",
+   "access": "六合駅から約6.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "島田市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13225/"
   },
   {
    "name": "『一番星見つけた。』",
@@ -23682,6 +24479,25 @@
    "url": "https://www.memorial-object.jp/06084/"
   },
   {
+   "name": "『一里塚 趾』",
+   "lat": 34.6839782,
+   "lng": 137.615943,
+   "address": "静岡県浜松市中央区舞阪町舞阪１６４０",
+   "access": "舞阪駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "歴史",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12988/"
+  },
+  {
    "name": "『一里塚』",
    "lat": 36.0701728,
    "lng": 138.0961128,
@@ -23797,6 +24613,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11304/"
+  },
+  {
+   "name": "『一里塚跡』",
+   "lat": 34.6886958,
+   "lng": 137.7133248,
+   "address": "静岡県浜松市中央区東若林町",
+   "access": "新浜松駅から約2.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1970年代後半",
+    "一里塚",
+    "歴史",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13149/"
   },
   {
    "name": "『一里塚跡』",
@@ -24073,6 +24909,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06867/"
+  },
+  {
+   "name": "『七人塚』",
+   "lat": 34.9118336,
+   "lng": 137.9366357,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約8.9km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13340/"
   },
   {
    "name": "『七十二峰庵十湖句碑』",
@@ -24661,6 +25514,24 @@
    "url": "https://www.memorial-object.jp/02424/"
   },
   {
+   "name": "『万歳坂道標（戦国夢街道石標）』",
+   "lat": 34.9182721,
+   "lng": 137.9344876,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約9.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "道標",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13341/"
+  },
+  {
    "name": "『万治の石造大日如来』",
    "lat": 36.2594792,
    "lng": 138.3617619,
@@ -24824,6 +25695,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12444/"
+  },
+  {
+   "name": "『三つ山晴嵐』",
+   "lat": 34.7100663,
+   "lng": 137.6853757,
+   "address": "静岡県浜松市中央区大平台２丁目４５",
+   "access": "高塚駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12989/"
   },
   {
    "name": "『三の丸』",
@@ -25136,6 +26024,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09670/"
+  },
+  {
+   "name": "『三倉川災害復旧事業完成記念碑「治山治水」』",
+   "lat": 34.8627946,
+   "lng": 137.9369856,
+   "address": "静岡県周智郡森町問詰",
+   "access": "戸綿駅から約3.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13342/"
   },
   {
    "name": "『三倍谷橋改修寄附芳名』",
@@ -25646,6 +26550,23 @@
    "url": "https://www.memorial-object.jp/02425/"
   },
   {
+   "name": "『三宅雪嶺生家跡』",
+   "lat": 36.555363,
+   "lng": 136.656393,
+   "address": "石川県金沢市新竪町３丁目４",
+   "access": "野町駅から約1.1km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "歴史",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13532/"
+  },
+  {
    "name": "『三宝寺池沼沢植物群落』",
    "lat": 35.7377121,
    "lng": 139.5967385,
@@ -25929,6 +26850,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04022/"
+  },
+  {
+   "name": "『三島由紀夫文学碑』",
+   "lat": 34.8414793,
+   "lng": 138.7612232,
+   "address": "静岡県賀茂郡西伊豆町安良里",
+   "access": "稲梓駅から約21.7km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "歌碑",
+    "碑文",
+    "西伊豆町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13329/"
   },
   {
    "name": "『三島神社修復工事寄附者芳名碑』",
@@ -27312,6 +28251,24 @@
    "url": "https://www.memorial-object.jp/07918/"
   },
   {
+   "name": "『上内田小学校の塩の道碑』",
+   "lat": 34.7467113,
+   "lng": 138.0424106,
+   "address": "静岡県掛川市上内田",
+   "access": "掛川駅から約3.5km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "学校",
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13229/"
+  },
+  {
    "name": "『上冨田子安観世音』",
    "lat": 36.1990155,
    "lng": 140.4532393,
@@ -27364,6 +28321,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07014/"
+  },
+  {
+   "name": "『上安原南の移り変わり』",
+   "lat": 36.5585757,
+   "lng": 136.5908401,
+   "address": "石川県金沢市上安原南４９",
+   "access": "野々市駅から約2.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13533/"
   },
   {
    "name": "『上小子育地蔵尊』",
@@ -29589,6 +30563,22 @@
    "url": "https://www.memorial-object.jp/00401/"
   },
   {
+   "name": "『世界連邦平和宣言』",
+   "lat": 34.7132282,
+   "lng": 137.7252135,
+   "address": "静岡県浜松市中央区松城町",
+   "access": "遠州病院駅から約0.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13413/"
+  },
+  {
    "name": "『世界連邦平和宣言都市』",
    "lat": 35.701427699999996,
    "lng": 139.50639139999998,
@@ -30183,6 +31173,22 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/07/00135_1.png",
    "url": "https://www.memorial-object.jp/00135/"
+  },
+  {
+   "name": "『中将岩』",
+   "lat": 35.0615199,
+   "lng": 138.8928473,
+   "address": "静岡県沼津市大平",
+   "access": "原木駅から約4.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "沼津市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13186/"
   },
   {
    "name": "『中尾再現V』",
@@ -31491,6 +32497,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07342/"
+  },
+  {
+   "name": "『丹那断層公園』",
+   "lat": 35.096532,
+   "lng": 139.0177121,
+   "address": "静岡県田方郡函南町畑",
+   "access": "十国登り口駅から約3.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函南町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13330/"
+  },
+  {
+   "name": "『丹野池用水記念石碑』",
+   "lat": 34.7305581,
+   "lng": 138.1289283,
+   "address": "静岡県菊川市丹野",
+   "access": "菊川駅から約5.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "菊川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13305/"
   },
   {
    "name": "『主基斎田跡』",
@@ -34123,6 +35162,23 @@
    "url": "https://www.memorial-object.jp/09956/"
   },
   {
+   "name": "『二本杉峠碑』",
+   "lat": 35.1163039,
+   "lng": 137.8298723,
+   "address": "静岡県浜松市天竜区佐久間町佐久間",
+   "access": "相月駅から約2.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13459/"
+  },
+  {
    "name": "『二条城二の丸御殿』",
    "lat": 36.8077858,
    "lng": 139.7124145,
@@ -34517,6 +35573,23 @@
    "url": "https://www.memorial-object.jp/02858/"
   },
   {
+   "name": "『五智如来地蔵尊』",
+   "lat": 34.9044152,
+   "lng": 139.0937235,
+   "address": "静岡県伊東市池",
+   "access": "城ヶ崎海岸駅から約3.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "伊東市",
+    "地蔵",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13214/"
+  },
+  {
    "name": "『五條橋』",
    "lat": 35.6704252,
    "lng": 139.6727206,
@@ -34909,6 +35982,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04504/"
+  },
+  {
+   "name": "『井上靖記念碑』",
+   "lat": 35.0928465,
+   "lng": 138.848333,
+   "address": "静岡県沼津市本",
+   "access": "沼津駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "沼津市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13187/"
   },
   {
    "name": "『井伊大老歌碑』",
@@ -35356,6 +36447,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02765/"
+  },
+  {
+   "name": "『交通安全地蔵』",
+   "lat": 35.1100622,
+   "lng": 138.1395015,
+   "address": "静岡県榛原郡川根本町千頭",
+   "access": "千頭駅から北東へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大井川鐵道井川線",
+    "川根本町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13130/"
   },
   {
    "name": "『交通安全地蔵尊』",
@@ -37357,6 +38466,24 @@
    "url": "https://www.memorial-object.jp/04383/"
   },
   {
+   "name": "『伊場遺跡』",
+   "lat": 34.6954539,
+   "lng": 137.7133287,
+   "address": "静岡県浜松市中央区南伊場町",
+   "access": "新浜松駅から約2.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13415/"
+  },
+  {
    "name": "『伊奈半左衛門忠順の像』",
    "lat": 35.3622881,
    "lng": 138.8724142,
@@ -38393,6 +39520,24 @@
    "url": "https://www.memorial-object.jp/05972/"
   },
   {
+   "name": "『住吉市場跡地』",
+   "lat": 36.5722322,
+   "lng": 136.6547127,
+   "address": "石川県金沢市武蔵町１５",
+   "access": "北鉄金沢駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13534/"
+  },
+  {
    "name": "『住吉村道路元標』",
    "lat": 34.7183223,
    "lng": 135.2601622,
@@ -38640,6 +39785,24 @@
    "url": "https://www.memorial-object.jp/12526/"
   },
   {
+   "name": "『佐渡山古墳群の碑』",
+   "lat": 34.9482583,
+   "lng": 138.3569345,
+   "address": "静岡県静岡市駿河区丸子",
+   "access": "安倍川駅から約1.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13392/"
+  },
+  {
    "name": "『佐白山観光道路完成之碑』",
    "lat": 36.3841961,
    "lng": 140.2668554,
@@ -38806,6 +39969,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12824/"
+  },
+  {
+   "name": "『佐鳴観音』",
+   "lat": 34.7032619,
+   "lng": 137.6884545,
+   "address": "静岡県浜松市中央区入野町",
+   "access": "高塚駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13416/"
   },
   {
    "name": "『体育会』",
@@ -40022,6 +41201,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08027/"
+  },
+  {
+   "name": "『停車場往来大正通』",
+   "lat": 36.526363,
+   "lng": 136.5682706,
+   "address": "石川県白山市旭町６４",
+   "access": "松任駅から東へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "白山市",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13514/"
   },
   {
    "name": "『停車場拡張記念碑』",
@@ -41279,6 +42474,23 @@
    "url": "https://www.memorial-object.jp/08771/"
   },
   {
+   "name": "『八ヶ岳地蔵尊』",
+   "lat": 34.9031719,
+   "lng": 139.0960587,
+   "address": "静岡県伊東市池",
+   "access": "城ヶ崎海岸駅から約2.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "伊東市",
+    "地蔵",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13215/"
+  },
+  {
    "name": "『八丁』",
    "lat": 34.9398071,
    "lng": 135.2403481,
@@ -41505,6 +42717,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07740/"
+  },
+  {
+   "name": "『八坂神社 御降臨跡』",
+   "lat": 35.0536481,
+   "lng": 138.941407,
+   "address": "静岡県伊豆の国市四日町",
+   "access": "韮山駅から西へ約370m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "伊豆の国市",
+    "伊豆箱根鉄道駿豆線",
+    "歴史",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13128/"
   },
   {
    "name": "『八坂神社御跡地』",
@@ -41930,6 +43160,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09024/"
+  },
+  {
+   "name": "『八幡神社遥拝之碑』",
+   "lat": 34.7454985,
+   "lng": 137.6562183,
+   "address": "静岡県浜松市中央区伊左地町",
+   "access": "寸座駅から約6.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "2000年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13150/"
   },
   {
    "name": "『八幡神社遥拝所』",
@@ -42846,6 +44094,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07624/"
+  },
+  {
+   "name": "『六地蔵』",
+   "lat": 34.7431209,
+   "lng": 137.661847,
+   "address": "静岡県浜松市中央区伊左地町",
+   "access": "高塚駅から約6.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13417/"
+  },
+  {
+   "name": "『六地蔵』",
+   "lat": 35.1371454,
+   "lng": 138.9565668,
+   "address": "静岡県三島市市山新田",
+   "access": "函南駅から約3.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "三島市",
+    "地蔵",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13197/"
   },
   {
    "name": "『六地蔵』",
@@ -44244,6 +45526,23 @@
    "url": "https://www.memorial-object.jp/06744/"
   },
   {
+   "name": "『内山竹蔵君之像』",
+   "lat": 34.7422194,
+   "lng": 137.6447228,
+   "address": "静岡県浜松市中央区佐浜町",
+   "access": "寸座駅から約6.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1950年代後半",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13151/"
+  },
+  {
    "name": "『内川新田開拓記念碑』",
    "lat": 35.2314355,
    "lng": 139.7052678,
@@ -44810,6 +46109,39 @@
    "url": "https://www.memorial-object.jp/11688/"
   },
   {
+   "name": "『冷陽山福来寺の灯籠』",
+   "lat": 34.7953286,
+   "lng": 137.9748894,
+   "address": "静岡県掛川市家代",
+   "access": "細谷駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "掛川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13231/"
+  },
+  {
+   "name": "『冷陽山福来寺の碑』",
+   "lat": 34.7953294,
+   "lng": 137.9748735,
+   "address": "静岡県掛川市家代",
+   "access": "細谷駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13232/"
+  },
+  {
    "name": "『凍傷者 カァヤン・カァヤンと 呼びて逝く』",
    "lat": 36.4049165,
    "lng": 138.2444698,
@@ -44843,6 +46175,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13096/"
+  },
+  {
+   "name": "『凱旋紀念門』",
+   "lat": 34.9242582,
+   "lng": 137.6863279,
+   "address": "静岡県浜松市浜名区引佐町渋川",
+   "access": "三河大野駅から約8.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13454/"
   },
   {
    "name": "『凱旋記念碑』",
@@ -45595,6 +46944,22 @@
    "url": "https://www.memorial-object.jp/12892/"
   },
   {
+   "name": "『初島の電気』",
+   "lat": 35.0424066,
+   "lng": 139.1716678,
+   "address": "静岡県熱海市初島",
+   "access": "網代駅から約8.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "熱海市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13195/"
+  },
+  {
    "name": "『初島海底送水記念碑』",
    "lat": 35.042419,
    "lng": 139.169622,
@@ -45640,6 +47005,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06377/"
+  },
+  {
+   "name": "『初景寿老人』",
+   "lat": 34.7983648,
+   "lng": 138.9328035,
+   "address": "静岡県賀茂郡河津町梨本",
+   "access": "河津駅から約8.1km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "河津町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13322/"
   },
   {
    "name": "『初暦めくれば月日流れそむ』",
@@ -46185,6 +47566,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09338/"
+  },
+  {
+   "name": "『前田利家公像』",
+   "lat": 36.565824,
+   "lng": 136.6552636,
+   "address": "石川県金沢市尾山町１１",
+   "access": "北鉄金沢駅から約1.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13535/"
   },
   {
    "name": "『前耕地観世音』",
@@ -47033,6 +48430,23 @@
    "url": "https://www.memorial-object.jp/08971/"
   },
   {
+   "name": "『動橋村道路元標』",
+   "lat": 36.3271699,
+   "lng": 136.3867798,
+   "address": "石川県加賀市動橋町１０４",
+   "access": "動橋駅から東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "加賀市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13509/"
+  },
+  {
    "name": "『動物』",
    "lat": 35.1306543,
    "lng": 136.0916391,
@@ -47775,6 +49189,23 @@
    "url": "https://www.memorial-object.jp/03255/"
   },
   {
+   "name": "『匂坂さんの宝篋印塔』",
+   "lat": 34.8891276,
+   "lng": 137.8208484,
+   "address": "静岡県浜松市天竜区船明",
+   "access": "天竜二俣駅から約3.3km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13460/"
+  },
+  {
    "name": "『包丁塚』",
    "lat": 34.8603285,
    "lng": 135.4020105,
@@ -48336,6 +49767,39 @@
    "url": "https://www.memorial-object.jp/06532/"
   },
   {
+   "name": "『北斗欄干』",
+   "lat": 35.1767884,
+   "lng": 139.010856,
+   "address": "静岡県田方郡函南町桑原",
+   "access": "十国登り口駅から約6.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "函南町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13331/"
+  },
+  {
+   "name": "『北条峠地蔵』",
+   "lat": 35.1248494,
+   "lng": 137.8366722,
+   "address": "静岡県浜松市天竜区佐久間町奥領家",
+   "access": "相月駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13461/"
+  },
+  {
    "name": "『北条早雲碑』",
    "lat": 35.1413841,
    "lng": 138.8071372,
@@ -48400,6 +49864,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00181_1.jpg",
    "url": "https://www.memorial-object.jp/00181/"
+  },
+  {
+   "name": "『北條義時(江間小四郎義時)屋敷跡　江間村尋常高等小学校跡』",
+   "lat": 35.0546311,
+   "lng": 138.9336661,
+   "address": "静岡県伊豆の国市南江間",
+   "access": "韮山駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "伊豆の国市",
+    "学校",
+    "歴史",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13315/"
   },
   {
    "name": "『北沢大石棒』",
@@ -49048,23 +50531,6 @@
    "url": "https://www.memorial-object.jp/06940/"
   },
   {
-   "name": "『十三丁』",
-   "lat": 35.1014513,
-   "lng": 134.4262943,
-   "address": "兵庫県佐用郡佐用町船越",
-   "access": "平福駅から直線で約8.1km（徒歩では遠く、車などでの移動が必要です）",
-   "categories": [
-    "山林・山道"
-   ],
-   "tags": [
-    "佐用町",
-    "兵庫県",
-    "碑文"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/06940/"
-  },
-  {
    "name": "『十三州について』",
    "lat": 35.6252186,
    "lng": 139.2436624,
@@ -49413,23 +50879,6 @@
   },
   {
    "name": "『十五丁』",
-   "lat": 35.0990198,
-   "lng": 134.4278298,
-   "address": "兵庫県佐用郡佐用町船越",
-   "access": "平福駅から直線で約8.0km（徒歩では遠く、車などでの移動が必要です）",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "佐用町",
-    "兵庫県",
-    "碑文"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/06941/"
-  },
-  {
-   "name": "『十五丁』",
    "lat": 34.8863094,
    "lng": 134.6612196,
    "address": "兵庫県姫路市書写",
@@ -49642,6 +51091,22 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/12/03145_1-1024x768.jpg",
    "url": "https://www.memorial-object.jp/03145/"
+  },
+  {
+   "name": "『千代尼塚』",
+   "lat": 36.523093,
+   "lng": 136.56431,
+   "address": "石川県白山市中町５８",
+   "access": "松任駅から南西へ約430m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "白山市",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13515/"
   },
   {
    "name": "『千代岬瘞骨志碑』",
@@ -50129,6 +51594,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04438/"
+  },
+  {
+   "name": "『升形』",
+   "lat": 36.5736061,
+   "lng": 136.6531476,
+   "address": "石川県金沢市本町１丁目１",
+   "access": "北鉄金沢駅から南東へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13501/"
   },
   {
    "name": "『午』",
@@ -50733,6 +52215,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07020/"
+  },
+  {
+   "name": "『南無妙法蓮華経』",
+   "lat": 34.711912,
+   "lng": 137.7250214,
+   "address": "静岡県浜松市中央区元城町",
+   "access": "遠州病院駅から西へ約770m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "浜松市",
+    "遠州鉄道鉄道線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13152/"
   },
   {
    "name": "『南無妙法蓮華経』",
@@ -51881,6 +53380,24 @@
    "url": "https://www.memorial-object.jp/05004/"
   },
   {
+   "name": "『原田浜人歌碑』",
+   "lat": 34.7641998,
+   "lng": 137.6121346,
+   "address": "静岡県浜松市中央区舘山寺町２３１５",
+   "access": "寸座駅から約2.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歌碑",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12999/"
+  },
+  {
    "name": "『厳島神社』",
    "lat": 35.5663015,
    "lng": 140.3636195,
@@ -52119,6 +53636,24 @@
    "url": "https://www.memorial-object.jp/02378/"
   },
   {
+   "name": "『参道竣功記念』",
+   "lat": 34.7355988,
+   "lng": 137.6442162,
+   "address": "静岡県浜松市中央区大人見町",
+   "access": "舞阪駅から約5.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1970年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13153/"
+  },
+  {
    "name": "『参道舗装奉納記念碑』",
    "lat": 40.2671559,
    "lng": 140.5533958,
@@ -52187,6 +53722,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00784/"
+  },
+  {
+   "name": "『友和』",
+   "lat": 34.7125429,
+   "lng": 137.7250625,
+   "address": "静岡県浜松市中央区松城町",
+   "access": "遠州病院駅から西へ約790m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "遠州鉄道鉄道線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13154/"
   },
   {
    "name": "『友情』",
@@ -52980,6 +54532,25 @@
   },
   {
    "name": "『句碑』",
+   "lat": 34.8163065,
+   "lng": 138.0971122,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約2.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "句碑",
+    "掛川市",
+    "歌碑",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13233/"
+  },
+  {
+   "name": "『句碑』",
    "lat": 39.7982397,
    "lng": 140.0753307,
    "address": "秋田県秋田市下新城笠岡",
@@ -53177,6 +54748,23 @@
    "url": "https://www.memorial-object.jp/08068/"
   },
   {
+   "name": "『可美村民憲章』",
+   "lat": 34.6885409,
+   "lng": 137.6954355,
+   "address": "静岡県浜松市中央区若林町",
+   "access": "高塚駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13418/"
+  },
+  {
    "name": "『台北101』",
    "lat": 36.8076729,
    "lng": 139.7126867,
@@ -53192,6 +54780,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08411/"
+  },
+  {
+   "name": "『台場跡』",
+   "lat": 34.6709297,
+   "lng": 137.7063744,
+   "address": "静岡県浜松市中央区堤町",
+   "access": "高塚駅から約3.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1950年代後半",
+    "歴史",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13155/"
   },
   {
    "name": "『台徳院霊廟唐金灯籠群』",
@@ -53860,6 +55467,24 @@
    "url": "https://www.memorial-object.jp/10768/"
   },
   {
+   "name": "『史跡 髙天神城跡』",
+   "lat": 34.6994123,
+   "lng": 138.0347029,
+   "address": "静岡県掛川市上土方嶺向",
+   "access": "掛川駅から約7.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "掛川市",
+    "歴史",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13234/"
+  },
+  {
    "name": "『史跡 龍岡城址』",
    "lat": 36.1995154,
    "lng": 138.5005631,
@@ -54140,6 +55765,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06326/"
+  },
+  {
+   "name": "『史跡太刀洗池』",
+   "lat": 34.7157506,
+   "lng": 137.7018159,
+   "address": "静岡県浜松市中央区富塚町",
+   "access": "遠州病院駅から約2.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "歴史",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13419/"
   },
   {
    "name": "『史跡姫路城』",
@@ -54546,6 +56189,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12324/"
+  },
+  {
+   "name": "『史蹟 山中城趾記念之碑』",
+   "lat": 35.1550699,
+   "lng": 138.994796,
+   "address": "静岡県三島市山中新田",
+   "access": "十国登り口駅から約4.9km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "三島市",
+    "歴史",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13198/"
+  },
+  {
+   "name": "『史蹟 山中城阯』",
+   "lat": 35.1558551,
+   "lng": 138.9916945,
+   "address": "静岡県三島市山中新田",
+   "access": "十国登り口駅から約5.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "三島市",
+    "歴史",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13199/"
   },
   {
    "name": "『史蹟 山形城址』",
@@ -55942,6 +57621,22 @@
    "url": "https://www.memorial-object.jp/00619/"
   },
   {
+   "name": "『名栗の東海道松並木』",
+   "lat": 34.760439,
+   "lng": 137.957126,
+   "address": "静岡県袋井市広岡",
+   "access": "愛野駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "袋井市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13277/"
+  },
+  {
    "name": "『名栗武州世直し一揆』",
    "lat": 35.8727594,
    "lng": 139.1855802,
@@ -56212,6 +57907,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08598/"
+  },
+  {
+   "name": "『吟道之碑』",
+   "lat": 35.0213711,
+   "lng": 138.790139,
+   "address": "静岡県沼津市西浦江梨",
+   "access": "沼津駅から約11.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "沼津市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13188/"
   },
   {
    "name": "『吟道碑』",
@@ -57081,6 +58793,22 @@
   },
   {
    "name": "『和』",
+   "lat": 34.972748,
+   "lng": 139.1005813,
+   "address": "静岡県伊東市東松原町",
+   "access": "伊東駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13216/"
+  },
+  {
+   "name": "『和』",
    "lat": 34.7333965,
    "lng": 137.6536267,
    "address": "静岡県浜松市中央区大人見町８００",
@@ -57149,6 +58877,23 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00271_1.jpg",
    "url": "https://www.memorial-object.jp/00271/"
+  },
+  {
+   "name": "『和み優』",
+   "lat": 34.7470037,
+   "lng": 138.9964189,
+   "address": "静岡県賀茂郡河津町浜",
+   "access": "河津駅から南東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "伊豆急行線",
+    "河津町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13129/"
   },
   {
    "name": "『和久田口の碑』",
@@ -58790,6 +60535,23 @@
    "url": "https://www.memorial-object.jp/01166/"
   },
   {
+   "name": "『四郡境柱』",
+   "lat": 34.8192432,
+   "lng": 138.1075775,
+   "address": "静岡県島田市佐夜鹿",
+   "access": "金谷駅から約1.6km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "島田市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13226/"
+  },
+  {
    "name": "『四郷整地碑』",
    "lat": 35.2805285,
    "lng": 136.6422591,
@@ -60124,6 +61886,23 @@
    "url": "https://www.memorial-object.jp/04393/"
   },
   {
+   "name": "『國幣小社 小國神社』",
+   "lat": 34.844788,
+   "lng": 137.9002002,
+   "address": "静岡県周智郡森町一宮",
+   "access": "森町病院前駅から約2.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13343/"
+  },
+  {
    "name": "『國底立大神』",
    "lat": 35.0874176,
    "lng": 134.5867554,
@@ -60302,6 +62081,116 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09724/"
+  },
+  {
+   "name": "『土地改良事業完成記念碑』",
+   "lat": 34.7685248,
+   "lng": 137.6558466,
+   "address": "静岡県浜松市中央区和地町",
+   "access": "気賀駅から約4.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13423/"
+  },
+  {
+   "name": "『土地改良事業完成記念碑』",
+   "lat": 34.7573448,
+   "lng": 137.6804706,
+   "address": "静岡県浜松市中央区湖東町",
+   "access": "気賀駅から約6.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13422/"
+  },
+  {
+   "name": "『土地改良事業完成記念碑』",
+   "lat": 34.7546099,
+   "lng": 137.6744179,
+   "address": "静岡県浜松市中央区伊左地町",
+   "access": "気賀駅から約6.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13421/"
+  },
+  {
+   "name": "『土地改良事業完成記念碑』",
+   "lat": 34.7576025,
+   "lng": 137.6237865,
+   "address": "静岡県浜松市中央区舘山寺町",
+   "access": "寸座駅から約3.7km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13420/"
+  },
+  {
+   "name": "『土地改良事業完成記念碑』",
+   "lat": 34.7843592,
+   "lng": 137.6898067,
+   "address": "静岡県浜松市中央区大山町",
+   "access": "金指駅から約3.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13157/"
+  },
+  {
+   "name": "『土地改良事業完成記念碑』",
+   "lat": 34.7643089,
+   "lng": 137.6882695,
+   "address": "静岡県浜松市中央区湖東町",
+   "access": "岡地駅から約5.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1980年代前半",
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13156/"
   },
   {
    "name": "『土地改良事業完成記念碑』",
@@ -61426,6 +63315,57 @@
   },
   {
    "name": "『地蔵』",
+   "lat": 34.9140254,
+   "lng": 137.9388219,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約9.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "森町(静岡)",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13344/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 34.7811442,
+   "lng": 137.986842,
+   "address": "静岡県掛川市下垂木",
+   "access": "西掛川駅から約1.3km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "地蔵",
+    "掛川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13235/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 34.8140215,
+   "lng": 137.9494507,
+   "address": "静岡県掛川市幡鎌",
+   "access": "原田駅から南西へ約730m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "地蔵",
+    "掛川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13111/"
+  },
+  {
+   "name": "『地蔵』",
    "lat": 35.2403077,
    "lng": 136.2218939,
    "address": "滋賀県彦根市日夏町６６０",
@@ -62390,6 +64330,23 @@
   },
   {
    "name": "『地蔵尊』",
+   "lat": 34.7136617,
+   "lng": 138.027517,
+   "address": "静岡県掛川市上土方旦付新田",
+   "access": "掛川駅から約6.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "掛川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13236/"
+  },
+  {
+   "name": "『地蔵尊』",
    "lat": 39.7288865,
    "lng": 140.1210086,
    "address": "秋田県秋田市保戸野八丁８",
@@ -62902,6 +64859,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03840/"
+  },
+  {
+   "name": "『地蔵森』",
+   "lat": 34.9201176,
+   "lng": 137.9267404,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約9.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "森町(静岡)",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13345/"
   },
   {
    "name": "『地蔵祠』",
@@ -63651,6 +65625,22 @@
    "url": "https://www.memorial-object.jp/04357/"
   },
   {
+   "name": "『城ヶ崎ブルース』",
+   "lat": 34.8909598,
+   "lng": 139.1389565,
+   "address": "静岡県伊東市富戸",
+   "access": "城ヶ崎海岸駅から約1.6km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13217/"
+  },
+  {
    "name": "『城下橋』",
    "lat": 35.6455247,
    "lng": 139.6488442,
@@ -63719,6 +65709,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09236/"
+  },
+  {
+   "name": "『城代 』",
+   "lat": 34.9758628,
+   "lng": 138.3848606,
+   "address": "静岡県静岡市葵区追手町",
+   "access": "新静岡駅から西へ約260m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13136/"
   },
   {
    "name": "『城代家老 水野三郎右衛門元宣像』",
@@ -64393,6 +66401,23 @@
    "url": "https://www.memorial-object.jp/03812/"
   },
   {
+   "name": "『堤城の塩の道碑』",
+   "lat": 34.7117696,
+   "lng": 138.0827058,
+   "address": "静岡県菊川市下平川",
+   "access": "菊川駅から約5.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "菊川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13307/"
+  },
+  {
    "name": "『堤防決潰記念碑』",
    "lat": 33.928128,
    "lng": 133.138173,
@@ -64588,6 +66613,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12963/"
+  },
+  {
+   "name": "『塩の道　八丁坂』",
+   "lat": 35.0880284,
+   "lng": 137.8425952,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13468/"
+  },
+  {
+   "name": "『塩の道路標』",
+   "lat": 34.6988216,
+   "lng": 138.1403026,
+   "address": "静岡県御前崎市新野",
+   "access": "菊川駅から約8.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "御前崎市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13294/"
   },
   {
    "name": "『塩入観音』",
@@ -64876,6 +66935,40 @@
    "url": "https://www.memorial-object.jp/01732/"
   },
   {
+   "name": "『塩買坂の三夜灯』",
+   "lat": 34.7004264,
+   "lng": 138.1368677,
+   "address": "静岡県御前崎市新野",
+   "access": "菊川駅から約8.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "御前崎市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13295/"
+  },
+  {
+   "name": "『塩買坂古戦場跡石灯籠』",
+   "lat": 34.6993473,
+   "lng": 138.1286739,
+   "address": "静岡県菊川市高橋",
+   "access": "菊川駅から約8.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "菊川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13308/"
+  },
+  {
    "name": "『塩釜明神 大宮能女之大神』",
    "lat": 34.719709,
    "lng": 135.4126667,
@@ -65054,6 +67147,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06900/"
+  },
+  {
+   "name": "『増田平四郎の像』",
+   "lat": 35.1366512,
+   "lng": 138.738002,
+   "address": "静岡県富士市沼田新田",
+   "access": "東田子の浦駅から西へ約740m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東海",
+    "富士市",
+    "東海道本線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13105/"
+  },
+  {
+   "name": "『増田茂翁之像』",
+   "lat": 34.9806711,
+   "lng": 138.3837207,
+   "address": "静岡県静岡市葵区駿府城公園",
+   "access": "新静岡駅から北西へ約640m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13137/"
   },
   {
    "name": "『増長天』",
@@ -65971,6 +68100,23 @@
    "url": "https://www.memorial-object.jp/08756/"
   },
   {
+   "name": "『夜泣き石跡』",
+   "lat": 34.8052277,
+   "lng": 138.0837941,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約4.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "掛川市",
+    "歴史",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13237/"
+  },
+  {
    "name": "『夢』",
    "lat": 35.6207943,
    "lng": 135.060801,
@@ -66430,6 +68576,39 @@
    "url": "https://www.memorial-object.jp/08633/"
   },
   {
+   "name": "『大井橋の塩の道碑』",
+   "lat": 35.0764223,
+   "lng": 137.8419034,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13469/"
+  },
+  {
+   "name": "『大井橋の石仏群』",
+   "lat": 35.0763561,
+   "lng": 137.8420102,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13470/"
+  },
+  {
    "name": "『大井玄洞』",
    "lat": 35.7108091,
    "lng": 139.730791,
@@ -66482,6 +68661,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01589/"
+  },
+  {
+   "name": "『大仏大日如来』",
+   "lat": 34.7970724,
+   "lng": 137.9152261,
+   "address": "静岡県周智郡森町飯田",
+   "access": "円田駅から約2.7km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13346/"
   },
   {
    "name": "『大倉山公園』",
@@ -67557,6 +69752,23 @@
    "url": "https://www.memorial-object.jp/07797/"
   },
   {
+   "name": "『大屋橋夕照』",
+   "lat": 34.709853,
+   "lng": 137.6851388,
+   "address": "静岡県浜松市中央区大平台２丁目４５",
+   "access": "高塚駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13004/"
+  },
+  {
    "name": "『大山倍達記念碑』",
    "lat": 35.1599597,
    "lng": 140.1491178,
@@ -67573,6 +69785,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09415/"
+  },
+  {
+   "name": "『大山夜雨』",
+   "lat": 34.7100955,
+   "lng": 137.6853409,
+   "address": "静岡県浜松市中央区大平台２丁目４５",
+   "access": "高塚駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13005/"
   },
   {
    "name": "『大山巌像』",
@@ -68124,6 +70353,23 @@
    "url": "https://www.memorial-object.jp/09707/"
   },
   {
+   "name": "『大手町』",
+   "lat": 36.5685114,
+   "lng": 136.6608258,
+   "address": "石川県金沢市大手町３",
+   "access": "北鉄金沢駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13536/"
+  },
+  {
    "name": "『大手町の地蔵』",
    "lat": 35.3808045,
    "lng": 136.2681123,
@@ -68305,6 +70551,24 @@
    "url": "https://www.memorial-object.jp/02664/"
   },
   {
+   "name": "『大日山道標』",
+   "lat": 34.9021207,
+   "lng": 137.9455008,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約8.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "道標",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13347/"
+  },
+  {
    "name": "『大日本中央標準時子午線通過地識標』",
    "lat": 34.6453673,
    "lng": 135.0011956,
@@ -68400,6 +70664,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05008/"
+  },
+  {
+   "name": "『大日道標』",
+   "lat": 34.9406389,
+   "lng": 137.9282225,
+   "address": "静岡県浜松市天竜区春野町堀之内",
+   "access": "戸綿駅から約12.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "道標",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13471/"
+  },
+  {
+   "name": "『大望』",
+   "lat": 36.5585842,
+   "lng": 136.5908511,
+   "address": "石川県金沢市上安原南４９",
+   "access": "野々市駅から約2.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13537/"
   },
   {
    "name": "『大木戸森右衛門生誕の地碑』",
@@ -68869,6 +71167,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07285/"
+  },
+  {
+   "name": "『大東亜聖戦大碑』",
+   "lat": 36.5595329,
+   "lng": 136.6650026,
+   "address": "石川県金沢市石引４丁目１",
+   "access": "野町駅から約1.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13538/"
   },
   {
    "name": "『大東京市拡張記念碑』",
@@ -72655,6 +74970,24 @@
   },
   {
    "name": "『天皇皇后両陛下行幸啓記念』",
+   "lat": 34.7742393,
+   "lng": 137.6910746,
+   "address": "静岡県浜松市中央区西丘町",
+   "access": "岡地駅から約4.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2000年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13158/"
+  },
+  {
+   "name": "『天皇皇后両陛下行幸啓記念』",
    "lat": 34.7817692,
    "lng": 135.4137642,
    "address": "兵庫県伊丹市宮ノ前１丁目１",
@@ -72747,6 +75080,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09496/"
+  },
+  {
+   "name": "『天皇陛下御乗船止』",
+   "lat": 34.718877,
+   "lng": 137.5458874,
+   "address": "静岡県湖西市鷲津",
+   "access": "鷲津駅から北へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東海",
+    "東海道本線",
+    "湖西市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13126/"
   },
   {
    "name": "『天皇陛下御即位30周年記念植樹』",
@@ -73051,6 +75402,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12836/"
+  },
+  {
+   "name": "『天野康景碑』",
+   "lat": 35.141385,
+   "lng": 138.8071214,
+   "address": "静岡県沼津市根古屋",
+   "access": "原駅から約2.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "沼津市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13189/"
   },
   {
    "name": "『天野神社由緒』",
@@ -76078,6 +78446,23 @@
   },
   {
    "name": "『子安地蔵尊』",
+   "lat": 34.970207,
+   "lng": 137.8758149,
+   "address": "静岡県浜松市天竜区春野町領家",
+   "access": "天竜二俣駅から約13.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13472/"
+  },
+  {
+   "name": "『子安地蔵尊』",
    "lat": 34.699082,
    "lng": 137.6378567,
    "address": "静岡県浜松市中央区雄踏町宇布見５３２３",
@@ -76427,6 +78812,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10262/"
+  },
+  {
+   "name": "『子持観音』",
+   "lat": 34.8912371,
+   "lng": 138.1596885,
+   "address": "静岡県島田市千葉",
+   "access": "神尾駅から約5.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "島田市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13227/"
   },
   {
    "name": "『子授地蔵尊』",
@@ -77451,6 +79852,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06407/"
+  },
+  {
+   "name": "『學は以て已むべからず』",
+   "lat": 36.5656086,
+   "lng": 136.6616593,
+   "address": "石川県金沢市丸の内８",
+   "access": "北鉄金沢駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13539/"
   },
   {
    "name": "『宇佐美夫妻像』",
@@ -79233,6 +81651,24 @@
    "url": "https://www.memorial-object.jp/07330/"
   },
   {
+   "name": "『室生犀星文学碑』",
+   "lat": 36.554822,
+   "lng": 136.654723,
+   "address": "石川県金沢市中川除町４０",
+   "access": "野町駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歌碑",
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13540/"
+  },
+  {
    "name": "『宮の脇の地蔵尊』",
    "lat": 34.7805335,
    "lng": 134.736306,
@@ -79535,6 +81971,23 @@
    "url": "https://www.memorial-object.jp/12627/"
   },
   {
+   "name": "『宮崎通之助先生之像』",
+   "lat": 34.9806673,
+   "lng": 138.3837663,
+   "address": "静岡県静岡市葵区駿府城公園",
+   "access": "新静岡駅から北西へ約640m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13138/"
+  },
+  {
    "name": "『宮川陣屋跡』",
    "lat": 35.3824543,
    "lng": 136.2929148,
@@ -79810,6 +82263,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06168/"
+  },
+  {
+   "name": "『家康公愛馬の霊碑』",
+   "lat": 34.9652821,
+   "lng": 138.4681392,
+   "address": "静岡県静岡市駿河区根古屋",
+   "access": "県立美術館前駅から約4.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13393/"
+  },
+  {
+   "name": "『家族』",
+   "lat": 34.9730081,
+   "lng": 139.1004985,
+   "address": "静岡県伊東市東松原町",
+   "access": "伊東駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13218/"
   },
   {
    "name": "『家族』",
@@ -80493,6 +82979,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09586/"
+  },
+  {
+   "name": "『富士見地蔵』",
+   "lat": 34.9620255,
+   "lng": 138.2260825,
+   "address": "静岡県藤枝市岡部町新舟",
+   "access": "西焼津駅から約12.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "藤枝市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13270/"
   },
   {
    "name": "『富士見櫓』",
@@ -81189,6 +83692,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02713/"
+  },
+  {
+   "name": "『寸又峡温泉について』",
+   "lat": 35.1756626,
+   "lng": 138.11854,
+   "address": "静岡県榛原郡川根本町千頭",
+   "access": "アプトいちしろ駅から約2.6km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "川根本町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13337/"
   },
   {
    "name": "『寺井堰完成記念碑』",
@@ -82825,6 +85344,24 @@
    "url": "https://www.memorial-object.jp/04296/"
   },
   {
+   "name": "『小笠東小学校の塩の道碑』",
+   "lat": 34.7020713,
+   "lng": 138.1141468,
+   "address": "静岡県菊川市川上",
+   "access": "菊川駅から約7.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "学校",
+    "碑文",
+    "菊川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13309/"
+  },
+  {
    "name": "『小簑塚の碑』",
    "lat": 34.799572,
    "lng": 134.7243,
@@ -84086,6 +86623,23 @@
   },
   {
    "name": "『山の神』",
+   "lat": 35.325851,
+   "lng": 138.5604487,
+   "address": "静岡県富士宮市佐折",
+   "access": "甲斐大島駅から約9.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富士宮市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13202/"
+  },
+  {
+   "name": "『山の神』",
    "lat": 36.1116084,
    "lng": 137.977325,
    "address": "長野県塩尻市大字塩尻町",
@@ -84509,6 +87063,22 @@
    "url": "https://www.memorial-object.jp/02262/"
   },
   {
+   "name": "『山姥の像』",
+   "lat": 35.0796507,
+   "lng": 137.8412989,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13473/"
+  },
+  {
    "name": "『山姥様』",
    "lat": 33.4196049,
    "lng": 132.7384412,
@@ -84757,6 +87327,22 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/06/00132_1.png",
    "url": "https://www.memorial-object.jp/00132/"
+  },
+  {
+   "name": "『山本平三郎像』",
+   "lat": 34.6804834,
+   "lng": 138.1949321,
+   "address": "静岡県牧之原市波津",
+   "access": "菊川駅から約13.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "牧之原市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13318/"
   },
   {
    "name": "『山本鼎記念館』",
@@ -85045,6 +87631,23 @@
    "url": "https://www.memorial-object.jp/06329/"
   },
   {
+   "name": "『山田順策氏之像』",
+   "lat": 34.9806749,
+   "lng": 138.3836241,
+   "address": "静岡県静岡市葵区駿府城公園",
+   "access": "新静岡駅から北西へ約650m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13139/"
+  },
+  {
    "name": "『山田顕義「風折烏帽子」・加藤ひな子の碑』",
    "lat": 35.7261093,
    "lng": 139.8407477,
@@ -85281,6 +87884,42 @@
    "url": "https://www.memorial-object.jp/11349/"
   },
   {
+   "name": "『山頭火の句碑』",
+   "lat": 35.0763392,
+   "lng": 137.8420365,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "句碑",
+    "歌碑",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13474/"
+  },
+  {
+   "name": "『山香の塩の道碑』",
+   "lat": 35.0796505,
+   "lng": 137.8410466,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13475/"
+  },
+  {
    "name": "『山鹿素行像』",
    "lat": 34.7473297,
    "lng": 134.3888602,
@@ -85475,6 +88114,22 @@
    "url": "https://www.memorial-object.jp/07597/"
   },
   {
+   "name": "『岩切観世音菩薩』",
+   "lat": 34.9021668,
+   "lng": 137.9455845,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約8.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13348/"
+  },
+  {
    "name": "『岩国鵜飼音頭』",
    "lat": 34.1695917,
    "lng": 132.1782964,
@@ -85507,6 +88162,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07248/"
+  },
+  {
+   "name": "『岩地観音』",
+   "lat": 34.670073,
+   "lng": 138.138348,
+   "address": "静岡県御前崎市下朝比奈",
+   "access": "菊川駅から約11.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "御前崎市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13296/"
   },
   {
    "name": "『岩屋大師』",
@@ -86566,6 +89237,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10726/"
+  },
+  {
+   "name": "『川中のお地蔵様』",
+   "lat": 34.7019861,
+   "lng": 138.111072,
+   "address": "静岡県菊川市川上",
+   "access": "菊川駅から約7.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "菊川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13310/"
   },
   {
    "name": "『川原盛行翁頌徳碑』",
@@ -88779,6 +91467,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04326/"
+  },
+  {
+   "name": "『帰国記念植樹碑』",
+   "lat": 34.7116783,
+   "lng": 137.7247052,
+   "address": "静岡県浜松市中央区元城町",
+   "access": "遠州病院駅から西へ約800m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "遠州鉄道鉄道線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13159/"
   },
   {
    "name": "『帰納場』",
@@ -92394,6 +95100,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08338/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 34.9459194,
+   "lng": 138.2591978,
+   "address": "静岡県藤枝市岡部町羽佐間",
+   "access": "用宗駅から約9.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "藤枝市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13272/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 34.9571039,
+   "lng": 138.239686,
+   "address": "静岡県藤枝市岡部町新舟",
+   "access": "安倍川駅から約11.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "庚申塔",
+    "碑文",
+    "藤枝市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13271/"
   },
   {
    "name": "『庚申塔』",
@@ -99084,6 +101826,22 @@
   },
   {
    "name": "『弁財天』",
+   "lat": 34.9446796,
+   "lng": 137.8162901,
+   "address": "静岡県浜松市天竜区横山町",
+   "access": "天竜二俣駅から約9.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13476/"
+  },
+  {
+   "name": "『弁財天』",
    "lat": 36.7590125,
    "lng": 139.5959187,
    "address": "栃木県日光市山内",
@@ -100297,6 +103055,24 @@
   },
   {
    "name": "『彰徳碑』",
+   "lat": 34.7628518,
+   "lng": 137.6471623,
+   "address": "静岡県浜松市中央区和地町",
+   "access": "寸座駅から約4.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "1950年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13160/"
+  },
+  {
+   "name": "『彰徳碑』",
    "lat": 36.5363694,
    "lng": 140.1847462,
    "address": "栃木県芳賀郡茂木町大字茂木",
@@ -100311,6 +103087,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08472/"
+  },
+  {
+   "name": "『彰德碑』",
+   "lat": 34.6995705,
+   "lng": 138.0345748,
+   "address": "静岡県掛川市上土方嶺向",
+   "access": "掛川駅から約7.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13240/"
   },
   {
    "name": "『彰忠碑』",
@@ -100527,6 +103320,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00519/"
+  },
+  {
+   "name": "『征清軍凱於記念』",
+   "lat": 34.6985161,
+   "lng": 138.0361757,
+   "address": "静岡県掛川市上土方嶺向",
+   "access": "掛川駅から約8.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13241/"
   },
   {
    "name": "『征清陣兦軍人招魂碑』",
@@ -101546,6 +104356,24 @@
    "url": "https://www.memorial-object.jp/03345/"
   },
   {
+   "name": "『御大典昇格紀念』",
+   "lat": 34.7354654,
+   "lng": 137.6441424,
+   "address": "静岡県浜松市中央区大人見町",
+   "access": "舞阪駅から約5.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1920年代",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13161/"
+  },
+  {
    "name": "『御大典紀念樹』",
    "lat": 34.7436022,
    "lng": 134.8030662,
@@ -102265,6 +105093,23 @@
    "url": "https://www.memorial-object.jp/07954/"
   },
   {
+   "name": "『御旅屋跡』",
+   "lat": 36.522692,
+   "lng": 136.565565,
+   "address": "石川県白山市中町２０",
+   "access": "松任駅から南へ約440m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "白山市",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13516/"
+  },
+  {
    "name": "『御旅所跡』",
    "lat": 35.6248746,
    "lng": 135.0608548,
@@ -102678,6 +105523,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03850/"
+  },
+  {
+   "name": "『御神木』",
+   "lat": 37.2352357,
+   "lng": 136.9052937,
+   "address": "石川県鳳珠郡穴水町字川島７０",
+   "access": "穴水駅から北へ約800m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "穴水町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13522/"
   },
   {
    "name": "『御神木』",
@@ -103435,6 +106297,23 @@
    "url": "https://www.memorial-object.jp/06420/"
   },
   {
+   "name": "『復興之碑』",
+   "lat": 37.2282185,
+   "lng": 136.9057523,
+   "address": "石川県鳳珠郡穴水町字大町３",
+   "access": "穴水駅から東へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "穴水町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13523/"
+  },
+  {
    "name": "『復興地蔵尊』",
    "lat": 35.7075258,
    "lng": 139.7685868,
@@ -103943,6 +106822,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06709/"
+  },
+  {
+   "name": "『徽軫灯籠』",
+   "lat": 36.5632438,
+   "lng": 136.6627814,
+   "address": "石川県金沢市兼六町１",
+   "access": "野町駅から約1.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13541/"
   },
   {
    "name": "『心 水井川改修町道改良記念』",
@@ -105305,6 +108200,23 @@
   },
   {
    "name": "『忠霊塔』",
+   "lat": 34.7046224,
+   "lng": 137.6361944,
+   "address": "静岡県浜松市中央区雄踏町宇布見",
+   "access": "舞阪駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13424/"
+  },
+  {
+   "name": "『忠霊塔』",
    "lat": 34.9780388,
    "lng": 138.4933338,
    "address": "静岡県静岡市清水区迎山町１",
@@ -105612,6 +108524,23 @@
   },
   {
    "name": "『忠魂』",
+   "lat": 34.7749253,
+   "lng": 137.6548393,
+   "address": "静岡県浜松市中央区深萩町",
+   "access": "気賀駅から約3.6km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13425/"
+  },
+  {
+   "name": "『忠魂』",
    "lat": 34.7637002,
    "lng": 137.6536569,
    "address": "静岡県浜松市中央区和地町２７５２",
@@ -105750,6 +108679,148 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08173/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.9246678,
+   "lng": 137.6848906,
+   "address": "静岡県浜松市浜名区引佐町渋川",
+   "access": "三河大野駅から約8.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13455/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.6842558,
+   "lng": 137.6555371,
+   "address": "静岡県浜松市中央区篠原町",
+   "access": "高塚駅から約2.4km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13426/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.7616044,
+   "lng": 137.6518471,
+   "address": "静岡県浜松市中央区和地町",
+   "access": "寸座駅から約4.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "1950年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13167/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.7630022,
+   "lng": 137.6474727,
+   "address": "静岡県浜松市中央区和地町",
+   "access": "寸座駅から約4.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1950年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13166/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.7730468,
+   "lng": 137.6758515,
+   "address": "静岡県浜松市中央区大山町",
+   "access": "気賀駅から約4.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1950年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13165/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.7424958,
+   "lng": 137.6456221,
+   "address": "静岡県浜松市中央区佐浜町",
+   "access": "寸座駅から約6.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1920年代",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13164/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.7520778,
+   "lng": 137.6845499,
+   "address": "静岡県浜松市中央区湖東町",
+   "access": "曳馬駅から約5.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1950年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13163/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.7015706,
+   "lng": 137.6556629,
+   "address": "静岡県浜松市中央区志都呂町",
+   "access": "高塚駅から約2.6km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "明治時代",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13162/"
   },
   {
    "name": "『忠魂碑』",
@@ -107044,6 +110115,40 @@
    "url": "https://www.memorial-object.jp/12846/"
   },
   {
+   "name": "『忠魂記念碑』",
+   "lat": 34.7848455,
+   "lng": 137.6728142,
+   "address": "静岡県浜松市中央区和光町",
+   "access": "気賀駅から約3.1km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1950年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13168/"
+  },
+  {
+   "name": "『快便様』",
+   "lat": 34.922555,
+   "lng": 139.1196243,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13219/"
+  },
+  {
    "name": "『念ずれば 花ひらく』",
    "lat": 34.3366399,
    "lng": 134.7483873,
@@ -107350,6 +110455,22 @@
   },
   {
    "name": "『恐竜』",
+   "lat": 34.921951,
+   "lng": 139.1195334,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13220/"
+  },
+  {
+   "name": "『恐竜』",
    "lat": 35.7034101,
    "lng": 140.1019634,
    "address": "千葉県千葉市花見川区柏井４丁目２",
@@ -107520,22 +110641,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00627/"
-  },
-  {
-   "name": "『恵比寿』",
-   "lat": 34.3580189,
-   "lng": 134.1015951,
-   "address": "香川県高松市屋島東町",
-   "access": "琴電屋島駅から直線で約1.9km（最寄りのバス停：屋島山上 約70m）",
-   "categories": [
-    "寺社境内"
-   ],
-   "tags": [
-    "香川県",
-    "高松市"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/04552/"
   },
   {
    "name": "『恵比寿』",
@@ -107945,6 +111050,22 @@
    "url": "https://www.memorial-object.jp/04083/"
   },
   {
+   "name": "『愛の第一楽章』",
+   "lat": 34.9573276,
+   "lng": 138.908809,
+   "address": "静岡県伊豆市大平",
+   "access": "修善寺駅から約4.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "伊豆市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13293/"
+  },
+  {
    "name": "『愛の鍵モニュメント』",
    "lat": 34.6974872,
    "lng": 135.1806176,
@@ -107964,6 +111085,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06628/"
+  },
+  {
+   "name": "『愛の鐘』",
+   "lat": 35.2373067,
+   "lng": 138.9285189,
+   "address": "静岡県御殿場市神山",
+   "access": "富士岡駅から約2.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "御殿場市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13124/"
   },
   {
    "name": "『愛の鐘』",
@@ -108271,6 +111408,43 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05564/"
+  },
+  {
+   "name": "『愛犬供養塔』",
+   "lat": 34.7573659,
+   "lng": 138.0838476,
+   "address": "静岡県菊川市半済",
+   "access": "菊川駅から南へ約490m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR東海",
+    "供養塔",
+    "東海道本線",
+    "碑文",
+    "菊川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13127/"
+  },
+  {
+   "name": "『愛郷』",
+   "lat": 34.774154,
+   "lng": 137.6866451,
+   "address": "静岡県浜松市中央区花川町１９１１",
+   "access": "岡地駅から約4.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13022/"
   },
   {
    "name": "『愛郷』",
@@ -109949,6 +113123,176 @@
    "url": "https://www.memorial-object.jp/01295/"
   },
   {
+   "name": "『戦国夢街道　小沢の宿』",
+   "lat": 34.9379048,
+   "lng": 137.9284992,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約11.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13351/"
+  },
+  {
+   "name": "『戦国夢街道　小沢の宿』",
+   "lat": 34.9369116,
+   "lng": 137.9279839,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約11.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13350/"
+  },
+  {
+   "name": "『戦国夢街道入口』",
+   "lat": 34.9118571,
+   "lng": 137.9375126,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約8.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13352/"
+  },
+  {
+   "name": "『戦国夢街道石標』",
+   "lat": 34.928568,
+   "lng": 137.9284869,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約10.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13359/"
+  },
+  {
+   "name": "『戦国夢街道石標』",
+   "lat": 34.9279465,
+   "lng": 137.9296098,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約10.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13358/"
+  },
+  {
+   "name": "『戦国夢街道石標』",
+   "lat": 34.9241188,
+   "lng": 137.9292827,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約10.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13357/"
+  },
+  {
+   "name": "『戦国夢街道石標』",
+   "lat": 34.9206519,
+   "lng": 137.9249499,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約9.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13356/"
+  },
+  {
+   "name": "『戦国夢街道石標』",
+   "lat": 34.9194579,
+   "lng": 137.9286222,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約9.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13355/"
+  },
+  {
+   "name": "『戦国夢街道石標』",
+   "lat": 34.9138754,
+   "lng": 137.9376487,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約9.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13354/"
+  },
+  {
+   "name": "『戦国夢街道石標』",
+   "lat": 34.9139427,
+   "lng": 137.9388753,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約9.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13353/"
+  },
+  {
    "name": "『戦場ケ原開拓之碑』",
    "lat": 36.7781641,
    "lng": 139.4570679,
@@ -110261,6 +113605,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04299/"
+  },
+  {
+   "name": "『戦没者慰霊碑』",
+   "lat": 34.7061641,
+   "lng": 137.6631713,
+   "address": "静岡県浜松市中央区西鴨江町",
+   "access": "高塚駅から約2.4km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13427/"
   },
   {
    "name": "『戦没者慰霊碑』",
@@ -110682,6 +114043,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07509/"
+  },
+  {
+   "name": "『戰役記念碑』",
+   "lat": 34.7424911,
+   "lng": 137.645571,
+   "address": "静岡県浜松市中央区佐浜町",
+   "access": "寸座駅から約6.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1920年代",
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13170/"
+  },
+  {
+   "name": "『戰捷紀念碑』",
+   "lat": 34.7354806,
+   "lng": 137.6442583,
+   "address": "静岡県浜松市中央区大人見町",
+   "access": "舞阪駅から約5.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13428/"
   },
   {
    "name": "『戰歿者慰靈塔』",
@@ -111672,6 +115069,41 @@
   },
   {
    "name": "『招魂碑』",
+   "lat": 34.7354788,
+   "lng": 137.6442809,
+   "address": "静岡県浜松市中央区大人見町",
+   "access": "舞阪駅から約5.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13429/"
+  },
+  {
+   "name": "『招魂碑』",
+   "lat": 34.7726338,
+   "lng": 137.6727,
+   "address": "静岡県浜松市中央区大山町",
+   "access": "気賀駅から約4.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "明治時代",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13171/"
+  },
+  {
+   "name": "『招魂碑』",
    "lat": 34.7648405,
    "lng": 137.6549249,
    "address": "静岡県浜松市中央区和地町２８３２",
@@ -112061,6 +115493,63 @@
    "url": "https://www.memorial-object.jp/07289/"
   },
   {
+   "name": "『掛川公園』",
+   "lat": 34.7746496,
+   "lng": 138.0149954,
+   "address": "静岡県掛川市掛川",
+   "access": "掛川駅から北へ約570m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "掛川市",
+    "東海道本線",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13112/"
+  },
+  {
+   "name": "『掛川城公園』",
+   "lat": 34.7748542,
+   "lng": 138.0149863,
+   "address": "静岡県掛川市掛川",
+   "access": "掛川駅から北へ約590m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "掛川市",
+    "東海道本線",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13114/"
+  },
+  {
+   "name": "『掛川城公園』",
+   "lat": 34.774746,
+   "lng": 138.0135986,
+   "address": "静岡県掛川市掛川",
+   "access": "掛川駅から北へ約580m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "掛川市",
+    "東海道本線",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13113/"
+  },
+  {
    "name": "『掛川城天守閣』",
    "lat": 34.7751497,
    "lng": 138.0139547,
@@ -112114,6 +115603,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12760/"
+  },
+  {
+   "name": "『掛川市役所』",
+   "lat": 34.7746493,
+   "lng": 138.0152167,
+   "address": "静岡県掛川市掛川",
+   "access": "掛川駅から北へ約570m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "掛川市",
+    "東海道本線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13115/"
+  },
+  {
+   "name": "『掛川市民憲章』",
+   "lat": 34.7692192,
+   "lng": 137.9982422,
+   "address": "静岡県掛川市長谷１丁目",
+   "access": "掛川市役所前駅から南西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "市民憲章",
+    "掛川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13116/"
   },
   {
    "name": "『掛川藩主井伊直勝公墓』",
@@ -112680,6 +116204,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10018/"
+  },
+  {
+   "name": "『改修記念碑』",
+   "lat": 34.7745835,
+   "lng": 138.0136345,
+   "address": "静岡県掛川市掛川",
+   "access": "掛川駅から北へ約560m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "掛川市",
+    "東海道本線",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13117/"
   },
   {
    "name": "『改修記念碑』",
@@ -113415,6 +116959,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07573/"
+  },
+  {
+   "name": "『敬神祟祖』",
+   "lat": 34.8451319,
+   "lng": 137.900001,
+   "address": "静岡県周智郡森町一宮",
+   "access": "森町病院前駅から約2.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13360/"
   },
   {
    "name": "『整地碑』",
@@ -114264,6 +117825,23 @@
    "url": "https://www.memorial-object.jp/03222/"
   },
   {
+   "name": "『新天地地蔵尊』",
+   "lat": 36.5608124,
+   "lng": 136.651823,
+   "address": "石川県金沢市片町２丁目３",
+   "access": "野町駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13542/"
+  },
+  {
    "name": "『新奥の細道』",
    "lat": 39.7259665,
    "lng": 140.1440444,
@@ -114366,6 +117944,39 @@
    "url": "https://www.memorial-object.jp/00360/"
   },
   {
+   "name": "『新居町奉行所跡』",
+   "lat": 34.689372,
+   "lng": 137.561583,
+   "address": "静岡県湖西市新居町浜名",
+   "access": "新居町駅から約0.9km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "歴史",
+    "湖西市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13286/"
+  },
+  {
+   "name": "『新居町民憲章』",
+   "lat": 34.6824169,
+   "lng": 137.5875934,
+   "address": "静岡県湖西市新居町新居",
+   "access": "弁天島駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "湖西市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13287/"
+  },
+  {
    "name": "『新山名橋』",
    "lat": 35.6907677,
    "lng": 139.8106322,
@@ -114405,6 +118016,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01298/"
+  },
+  {
+   "name": "『新川放水路通水記念』",
+   "lat": 34.7078208,
+   "lng": 137.6818925,
+   "address": "静岡県浜松市中央区入野町",
+   "access": "高塚駅から約1.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2000年代前半",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13172/"
   },
   {
    "name": "『新川西　火の見櫓』",
@@ -115208,6 +118836,23 @@
    "url": "https://www.memorial-object.jp/02555/"
   },
   {
+   "name": "『新野原の塩の道碑』",
+   "lat": 34.6980323,
+   "lng": 138.1441516,
+   "address": "静岡県御前崎市新野",
+   "access": "菊川駅から約8.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "御前崎市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13297/"
+  },
+  {
    "name": "『新館』",
    "lat": 40.7193554,
    "lng": 140.6077534,
@@ -115792,6 +119437,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08341/"
+  },
+  {
+   "name": "『日入沢の塩の道碑』",
+   "lat": 35.0191844,
+   "lng": 137.8440777,
+   "address": "静岡県浜松市天竜区龍山町下平山",
+   "access": "下川合駅から約7.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13477/"
+  },
+  {
+   "name": "『日入沢石仏群（秋葉古道）』",
+   "lat": 35.0174518,
+   "lng": 137.8444806,
+   "address": "静岡県浜松市天竜区龍山町下平山",
+   "access": "下川合駅から約7.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13478/"
   },
   {
    "name": "『日切地蔵尊(引取地蔵尊)』",
@@ -116720,6 +120398,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09302/"
+  },
+  {
+   "name": "『日本平』",
+   "lat": 34.9767319,
+   "lng": 138.4666186,
+   "address": "静岡県静岡市清水区馬走",
+   "access": "県立美術館前駅から約3.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13398/"
   },
   {
    "name": "『日本庭球発祥之地』",
@@ -118168,6 +121862,23 @@
    "url": "https://www.memorial-object.jp/12859/"
   },
   {
+   "name": "『日露紀念碑』",
+   "lat": 34.730001,
+   "lng": 137.6337923,
+   "address": "静岡県浜松市中央区古人見町７１６",
+   "access": "舞阪駅から約5.0km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13026/"
+  },
+  {
    "name": "『日露軍馬紀念碑』",
    "lat": 36.3454807,
    "lng": 139.9472762,
@@ -118908,6 +122619,23 @@
    "url": "https://www.memorial-object.jp/03764/"
   },
   {
+   "name": "『旧弓ノ町』",
+   "lat": 36.57472,
+   "lng": 136.652504,
+   "address": "石川県金沢市本町１丁目３",
+   "access": "北鉄金沢駅から南東へ約480m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13502/"
+  },
+  {
    "name": "『旧弘岡橋橋名板』",
    "lat": 35.4262421,
    "lng": 139.6000639,
@@ -119385,6 +123113,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05886/"
+  },
+  {
+   "name": "『旧玉井町』",
+   "lat": 36.5771079,
+   "lng": 136.6488069,
+   "address": "石川県金沢市木ノ新保町２",
+   "access": "金沢駅から南東へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "ハピラインふくい線",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13503/"
+  },
+  {
+   "name": "『旧田丸町』",
+   "lat": 36.5754,
+   "lng": 136.6499083,
+   "address": "石川県金沢市本町２丁目１８",
+   "access": "北鉄金沢駅から南へ約320m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13504/"
   },
   {
    "name": "『旧甲州街道一里塚跡』",
@@ -120046,6 +123809,40 @@
    "url": "https://www.memorial-object.jp/07426/"
   },
   {
+   "name": "『明光寺入口』",
+   "lat": 35.0859913,
+   "lng": 137.8424263,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13479/"
+  },
+  {
+   "name": "『明光寺入口の塩の道碑』",
+   "lat": 35.0860647,
+   "lng": 137.8423906,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13480/"
+  },
+  {
    "name": "『明和の大火死者供養墓』",
    "lat": 35.6627904,
    "lng": 139.7456512,
@@ -120080,6 +123877,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02506/"
+  },
+  {
+   "name": "『明徳吒枳尼真天』",
+   "lat": 34.7628708,
+   "lng": 137.6470403,
+   "address": "静岡県浜松市中央区和地町",
+   "access": "寸座駅から約4.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13430/"
   },
   {
    "name": "『明徳稲荷神社由来』",
@@ -120833,6 +124646,22 @@
    "url": "https://www.memorial-object.jp/11922/"
   },
   {
+   "name": "『明治天皇御小休址』",
+   "lat": 35.1707783,
+   "lng": 139.0055506,
+   "address": "静岡県田方郡函南町桑原",
+   "access": "十国登り口駅から約5.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "函南町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13332/"
+  },
+  {
    "name": "『明治天皇御小休所』",
    "lat": 35.8398625,
    "lng": 138.3029909,
@@ -121446,6 +125275,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07837/"
+  },
+  {
+   "name": "『明治天皇遺蹟之碑』",
+   "lat": 34.6837086,
+   "lng": 137.5076475,
+   "address": "静岡県湖西市白須賀",
+   "access": "新所原駅から約4.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "湖西市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13288/"
   },
   {
    "name": "『明治天皇駐蹕之処の碑』",
@@ -122071,6 +125917,23 @@
    "url": "https://www.memorial-object.jp/00474/"
   },
   {
+   "name": "『春日の塩の道碑』",
+   "lat": 34.7027266,
+   "lng": 138.1006896,
+   "address": "静岡県菊川市棚草",
+   "access": "菊川駅から約6.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "菊川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13311/"
+  },
+  {
    "name": "『春日大社』",
    "lat": 36.807895,
    "lng": 139.7124792,
@@ -122593,6 +126456,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05615/"
+  },
+  {
+   "name": "『昭和新田竣工記念碑』",
+   "lat": 34.7116893,
+   "lng": 137.618812,
+   "address": "静岡県浜松市中央区雄踏町山崎",
+   "access": "弁天島駅から約2.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1940年代",
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13173/"
   },
   {
    "name": "『昭和橋』",
@@ -123171,6 +127053,22 @@
    "url": "https://www.memorial-object.jp/00584/"
   },
   {
+   "name": "『暁烏敏師像』",
+   "lat": 36.5267906,
+   "lng": 136.5674209,
+   "address": "石川県白山市殿町３１４",
+   "access": "松任駅から東へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "白山市",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13517/"
+  },
+  {
    "name": "『暗室の王』",
    "lat": 34.7719083,
    "lng": 134.593703,
@@ -123521,6 +127419,23 @@
    "url": "https://www.memorial-object.jp/00628/"
   },
   {
+   "name": "『最福寺の秋葉山常夜灯』",
+   "lat": 34.8138973,
+   "lng": 137.9496197,
+   "address": "静岡県掛川市幡鎌",
+   "access": "原田駅から南西へ約730m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13118/"
+  },
+  {
    "name": "『月すみて 松風すみて 須磨の浦』",
    "lat": 34.6490186,
    "lng": 135.1120714,
@@ -123865,6 +127780,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05616/"
+  },
+  {
+   "name": "『有東木沢災害復興之碑』",
+   "lat": 35.207375,
+   "lng": 138.368849,
+   "address": "静岡県静岡市葵区有東木",
+   "access": "寄畑駅から約11.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1980年代後半",
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13140/"
   },
   {
    "name": "『有栖川たる仁しんおうの銅像』",
@@ -124304,6 +128237,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07370/"
+  },
+  {
+   "name": "『木下惠介 生誕100年碑』",
+   "lat": 34.7635316,
+   "lng": 137.6339165,
+   "address": "静岡県浜松市中央区平松町",
+   "access": "寸座駅から約3.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13431/"
   },
   {
    "name": "『木下杢太郎文学碑』",
@@ -125741,6 +129691,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02455/"
+  },
+  {
+   "name": "『杉山孝三郎翁像』",
+   "lat": 34.9807689,
+   "lng": 138.3837763,
+   "address": "静岡県静岡市葵区駿府城公園",
+   "access": "新静岡駅から北西へ約650m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13141/"
   },
   {
    "name": "『杉山本念寺仏像』",
@@ -128043,6 +132011,23 @@
    "url": "https://www.memorial-object.jp/05387/"
   },
   {
+   "name": "『条里制遺跡』",
+   "lat": 34.7701831,
+   "lng": 138.2444563,
+   "address": "静岡県榛原郡吉田町片岡",
+   "access": "六合駅から約8.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "吉田町",
+    "歴史",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13335/"
+  },
+  {
    "name": "『杣保神社趾』",
    "lat": 35.8041214,
    "lng": 139.3003855,
@@ -129351,6 +133336,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01221/"
+  },
+  {
+   "name": "『東洋紡績浜松工場跡』",
+   "lat": 34.6995465,
+   "lng": 137.7166915,
+   "address": "静岡県浜松市中央区東伊場２丁目",
+   "access": "新浜松駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "2000年代前半",
+    "歴史",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13174/"
   },
   {
    "name": "『東海七福神めぐり発祥の地』",
@@ -131524,6 +135528,22 @@
    "url": "https://www.memorial-object.jp/10837/"
   },
   {
+   "name": "『栂の木』",
+   "lat": 34.9197109,
+   "lng": 137.9279092,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約9.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13361/"
+  },
+  {
    "name": "『栃山毅翁彰徳碑』",
    "lat": 35.3135269,
    "lng": 139.8924505,
@@ -131595,6 +135615,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08296/"
+  },
+  {
+   "name": "『栄光の碑』",
+   "lat": 34.6796465,
+   "lng": 137.615407,
+   "address": "静岡県浜松市中央区舞阪町舞阪",
+   "access": "舞阪駅から約1.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13432/"
   },
   {
    "name": "『栄嶽霊神』",
@@ -132520,6 +136557,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01310/"
+  },
+  {
+   "name": "『桶田の塩の道碑』",
+   "lat": 34.7459826,
+   "lng": 138.0546759,
+   "address": "静岡県掛川市上内田",
+   "access": "菊川駅から約3.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13243/"
   },
   {
    "name": "『梅』",
@@ -133733,6 +137787,22 @@
    "url": "https://www.memorial-object.jp/03074/"
   },
   {
+   "name": "『榛村純一之像』",
+   "lat": 34.7691852,
+   "lng": 137.9982784,
+   "address": "静岡県掛川市長谷１丁目",
+   "access": "掛川市役所前駅から南西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "掛川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13119/"
+  },
+  {
    "name": "『榧樹碑』",
    "lat": 35.7148231,
    "lng": 139.7972304,
@@ -134505,6 +138575,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01482/"
+  },
+  {
+   "name": "『樹林の精』",
+   "lat": 36.5761879,
+   "lng": 136.6486406,
+   "address": "石川県金沢市昭和町１６",
+   "access": "金沢駅から南へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "ハピラインふくい線",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13506/"
   },
   {
    "name": "『樺太島日露国境天測標』",
@@ -135736,6 +139824,25 @@
    "url": "https://www.memorial-object.jp/10267/"
   },
   {
+   "name": "『此花町小学校跡地』",
+   "lat": 36.5768946,
+   "lng": 136.6524882,
+   "address": "石川県金沢市此花町２",
+   "access": "北鉄金沢駅から南東へ約310m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "学校",
+    "歴史",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13507/"
+  },
+  {
    "name": "『武内大臣手植楠』",
    "lat": 33.999557,
    "lng": 130.9572701,
@@ -135938,6 +140045,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10379/"
+  },
+  {
+   "name": "『武田信玄公腰掛岩』",
+   "lat": 35.2512514,
+   "lng": 137.9095348,
+   "address": "静岡県浜松市天竜区水窪町奥領家",
+   "access": "平岡駅から約5.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13481/"
   },
   {
    "name": "『武田信玄公訓言』",
@@ -136309,6 +140433,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06185/"
+  },
+  {
+   "name": "『歩兵第３４連隊址』",
+   "lat": 34.9786176,
+   "lng": 138.3848309,
+   "address": "静岡県静岡市葵区駿府城公園",
+   "access": "新静岡駅から北西へ約400m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13142/"
   },
   {
    "name": "『歯神さん』",
@@ -137643,6 +141784,22 @@
    "url": "https://www.memorial-object.jp/04495/"
   },
   {
+   "name": "『水出観音』",
+   "lat": 34.7719642,
+   "lng": 137.6560692,
+   "address": "静岡県浜松市中央区深萩町",
+   "access": "気賀駅から約3.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13433/"
+  },
+  {
    "name": "『水原の白鳥の像』",
    "lat": 35.713793,
    "lng": 139.7712047,
@@ -137857,6 +142014,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00955/"
+  },
+  {
+   "name": "『水子地蔵尊』",
+   "lat": 34.7025735,
+   "lng": 137.6889588,
+   "address": "静岡県浜松市中央区入野町",
+   "access": "高塚駅から約1.5km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "地蔵",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13434/"
   },
   {
    "name": "『水子地蔵尊』",
@@ -141196,6 +145370,22 @@
    "url": "https://www.memorial-object.jp/12680/"
   },
   {
+   "name": "『沼津市芹沢光治良記念館』",
+   "lat": 35.0749161,
+   "lng": 138.861184,
+   "address": "静岡県沼津市我入道",
+   "access": "沼津駅から約3.1km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "沼津市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13191/"
+  },
+  {
    "name": "『沼津機関区の碑』",
    "lat": 35.1023868,
    "lng": 138.8596424,
@@ -141785,6 +145975,22 @@
    "url": "https://www.memorial-object.jp/06117/"
   },
   {
+   "name": "『波切大師』",
+   "lat": 34.7208031,
+   "lng": 137.6703107,
+   "address": "静岡県浜松市中央区神ケ谷町",
+   "access": "高塚駅から約3.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13435/"
+  },
+  {
    "name": "『波功不動明王』",
    "lat": 34.7197294,
    "lng": 134.8465724,
@@ -142342,6 +146548,23 @@
    "url": "https://www.memorial-object.jp/03791/"
   },
   {
+   "name": "『洋式帆船建造地跡』",
+   "lat": 34.9696119,
+   "lng": 138.7712155,
+   "address": "静岡県沼津市戸田",
+   "access": "大仁駅から約15.4km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "歴史",
+    "沼津市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13192/"
+  },
+  {
    "name": "『洗い場』",
    "lat": 35.5880302,
    "lng": 139.6870761,
@@ -142849,6 +147072,22 @@
    "url": "https://www.memorial-object.jp/07515/"
   },
   {
+   "name": "『活人剣』",
+   "lat": 34.7746412,
+   "lng": 137.9194686,
+   "address": "静岡県袋井市久能",
+   "access": "袋井駅から約3.7km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "袋井市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13278/"
+  },
+  {
    "name": "『活魚塚』",
    "lat": 35.6635943,
    "lng": 139.7716334,
@@ -142961,6 +147200,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06854/"
+  },
+  {
+   "name": "『浄土地蔵尊』",
+   "lat": 34.7031231,
+   "lng": 137.6891176,
+   "address": "静岡県浜松市中央区入野町",
+   "access": "高塚駅から約1.6km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "地蔵",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13436/"
   },
   {
    "name": "『浄土宗 西方寺』",
@@ -143436,6 +147692,24 @@
    "url": "https://www.memorial-object.jp/09387/"
   },
   {
+   "name": "『浅間神社御鎮座千百年記念碑』",
+   "lat": 34.9837588,
+   "lng": 138.3763218,
+   "address": "静岡県静岡市葵区宮ヶ崎町",
+   "access": "新静岡駅から約1.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13383/"
+  },
+  {
    "name": "『浅陰沼趾の碑』",
    "lat": 34.847728,
    "lng": 134.639831,
@@ -143471,6 +147745,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09480/"
+  },
+  {
+   "name": "『浜名湖環境憲章』",
+   "lat": 34.7039522,
+   "lng": 137.6100969,
+   "address": "静岡県浜松市中央区",
+   "access": "弁天島駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "環境",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13437/"
   },
   {
    "name": "『浜地蔵』",
@@ -143525,6 +147817,23 @@
    "url": "https://www.memorial-object.jp/07840/"
   },
   {
+   "name": "『浜岡砂丘』",
+   "lat": 34.6302849,
+   "lng": 138.1216159,
+   "address": "静岡県御前崎市池新田",
+   "access": "菊川駅から約15.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "御前崎市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13299/"
+  },
+  {
    "name": "『浜左衛門恵比須』",
    "lat": 35.6318249,
    "lng": 134.808777,
@@ -143577,6 +147886,42 @@
    "url": "https://www.memorial-object.jp/12868/"
   },
   {
+   "name": "『浜松城本丸跡』",
+   "lat": 34.7116063,
+   "lng": 137.7254724,
+   "address": "静岡県浜松市中央区元城町",
+   "access": "遠州病院駅から西へ約730m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "浜松市",
+    "遠州鉄道鉄道線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13176/"
+  },
+  {
+   "name": "『浜松市・可美村合併記念』",
+   "lat": 34.6885624,
+   "lng": 137.6954511,
+   "address": "静岡県浜松市中央区若林町",
+   "access": "高塚駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1990年代前半",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13177/"
+  },
+  {
    "name": "『浜松市佐鳴湖東岸土地区画整理事業完成記念』",
    "lat": 34.7045056,
    "lng": 137.693591,
@@ -143594,6 +147939,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12869/"
+  },
+  {
+   "name": "『浜松市戦災被爆者慰霊碑』",
+   "lat": 34.7123347,
+   "lng": 137.7248904,
+   "address": "静岡県浜松市中央区松城町",
+   "access": "遠州病院駅から西へ約800m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "遠州鉄道鉄道線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13178/"
   },
   {
    "name": "『浜空の碑』",
@@ -144079,6 +148442,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09152/"
+  },
+  {
+   "name": "『海・讃歌』",
+   "lat": 34.9728861,
+   "lng": 139.1007819,
+   "address": "静岡県伊東市東松原町",
+   "access": "伊東駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13221/"
   },
   {
    "name": "『海中出現七百年記念』",
@@ -146638,6 +151017,23 @@
    "url": "https://www.memorial-object.jp/01633/"
   },
   {
+   "name": "『渋川地蔵尊』",
+   "lat": 34.7511692,
+   "lng": 138.7796377,
+   "address": "静岡県賀茂郡松崎町松崎",
+   "access": "稲梓駅から約15.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "松崎町",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13328/"
+  },
+  {
    "name": "『渋江政光君三百年祭記念碑』",
    "lat": 39.7211753,
    "lng": 140.1236494,
@@ -147507,6 +151903,22 @@
    "url": "https://www.memorial-object.jp/09366/"
   },
   {
+   "name": "『源頼朝公ブロンズ像』",
+   "lat": 35.0118333,
+   "lng": 138.9202909,
+   "address": "静岡県伊豆の国市小坂",
+   "access": "田京駅から約2.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊豆の国市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13316/"
+  },
+  {
    "name": "『源頼朝公上陸地』",
    "lat": 34.9747634,
    "lng": 139.7625655,
@@ -148096,6 +152508,23 @@
    "url": "https://www.memorial-object.jp/03585/"
   },
   {
+   "name": "『潮見公園跡』",
+   "lat": 34.6836526,
+   "lng": 137.5079926,
+   "address": "静岡県湖西市白須賀",
+   "access": "新所原駅から約4.9km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "歴史",
+    "湖西市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13289/"
+  },
+  {
    "name": "『潮騒』",
    "lat": 34.704188,
    "lng": 135.1954993,
@@ -148112,6 +152541,55 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06440/"
+  },
+  {
+   "name": "『潮騒の像』",
+   "lat": 34.5970914,
+   "lng": 138.2201092,
+   "address": "静岡県御前崎市御前崎",
+   "access": "菊川駅から約22.0km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "御前崎市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13300/"
+  },
+  {
+   "name": "『潮鳴り』",
+   "lat": 34.6796963,
+   "lng": 137.6154603,
+   "address": "静岡県浜松市中央区舞阪町舞阪",
+   "access": "舞阪駅から約1.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13438/"
+  },
+  {
+   "name": "『澤井軍曹之碑』",
+   "lat": 34.9828111,
+   "lng": 138.3763117,
+   "address": "静岡県静岡市葵区宮ヶ崎町",
+   "access": "新静岡駅から約1.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13384/"
   },
   {
    "name": "『澤村政夫宮司嘉像』",
@@ -148988,6 +153466,108 @@
   },
   {
    "name": "『灯籠』",
+   "lat": 34.978454,
+   "lng": 137.8614216,
+   "address": "静岡県浜松市天竜区春野町領家",
+   "access": "早瀬駅から約12.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13484/"
+  },
+  {
+   "name": "『灯籠』",
+   "lat": 34.9807846,
+   "lng": 137.8658813,
+   "address": "静岡県浜松市天竜区春野町領家",
+   "access": "早瀬駅から約12.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13483/"
+  },
+  {
+   "name": "『灯籠』",
+   "lat": 35.0804187,
+   "lng": 137.8413463,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13482/"
+  },
+  {
+   "name": "『灯籠』",
+   "lat": 34.9051802,
+   "lng": 137.9438175,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約8.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13363/"
+  },
+  {
+   "name": "『灯籠』",
+   "lat": 34.8938411,
+   "lng": 137.943766,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約7.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13362/"
+  },
+  {
+   "name": "『灯籠』",
+   "lat": 34.8100483,
+   "lng": 137.8769349,
+   "address": "静岡県袋井市川会",
+   "access": "遠江一宮駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "袋井市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13279/"
+  },
+  {
+   "name": "『灯籠』",
    "lat": 39.7181832,
    "lng": 140.1221339,
    "address": "秋田県秋田市千秋明徳町",
@@ -149373,6 +153953,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12082/"
+  },
+  {
+   "name": "『点燈記念碑』",
+   "lat": 35.0423912,
+   "lng": 139.1717175,
+   "address": "静岡県熱海市初島",
+   "access": "網代駅から約8.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "熱海市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13196/"
   },
   {
    "name": "『為後世記之』",
@@ -150615,6 +155213,22 @@
   },
   {
    "name": "『牛頭観世音』",
+   "lat": 35.3929,
+   "lng": 138.582815,
+   "address": "静岡県富士宮市麓",
+   "access": "下部温泉駅から約10.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富士宮市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13203/"
+  },
+  {
+   "name": "『牛頭観世音』",
    "lat": 35.7298419,
    "lng": 139.9638972,
    "address": "千葉県船橋市藤原１丁目２０",
@@ -151116,6 +155730,23 @@
    "url": "https://www.memorial-object.jp/01404/"
   },
   {
+   "name": "『狐石』",
+   "lat": 35.0697098,
+   "lng": 138.3130418,
+   "address": "静岡県静岡市葵区足久保奥組",
+   "access": "新静岡駅から約12.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13385/"
+  },
+  {
    "name": "『狐碑』",
    "lat": 35.5844511,
    "lng": 139.721434,
@@ -151271,6 +155902,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05624/"
+  },
+  {
+   "name": "『狛犬』",
+   "lat": 34.9792266,
+   "lng": 137.8617949,
+   "address": "静岡県浜松市天竜区龍山町戸倉",
+   "access": "早瀬駅から約12.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13485/"
   },
   {
    "name": "『狛犬』",
@@ -152848,6 +157495,23 @@
    "url": "https://www.memorial-object.jp/11622/"
   },
   {
+   "name": "『猿田彦神社の塩の道碑』",
+   "lat": 34.8179319,
+   "lng": 137.9526349,
+   "address": "静岡県掛川市幡鎌",
+   "access": "原田駅から南へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13120/"
+  },
+  {
    "name": "『猿田彦神社参道』",
    "lat": 35.9828412,
    "lng": 139.1067777,
@@ -153598,6 +158262,23 @@
    "url": "https://www.memorial-object.jp/03292/"
   },
   {
+   "name": "『琉球塚』",
+   "lat": 34.7062039,
+   "lng": 137.6631742,
+   "address": "静岡県浜松市中央区西鴨江町",
+   "access": "高塚駅から約2.4km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13439/"
+  },
+  {
    "name": "『琴古流尺八顕彰碑』",
    "lat": 35.6869385,
    "lng": 139.7178803,
@@ -154206,6 +158887,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08072/"
+  },
+  {
+   "name": "『生々流転の逆川』",
+   "lat": 34.7746083,
+   "lng": 138.0136341,
+   "address": "静岡県掛川市掛川",
+   "access": "掛川駅から北へ約560m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "掛川市",
+    "東海道本線",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13121/"
   },
   {
    "name": "『生命』",
@@ -155878,6 +160578,22 @@
    "url": "https://www.memorial-object.jp/12469/"
   },
   {
+   "name": "『畄魂記』",
+   "lat": 34.9882781,
+   "lng": 138.3772288,
+   "address": "静岡県静岡市葵区大岩本町",
+   "access": "新静岡駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13386/"
+  },
+  {
    "name": "『畑村道路元標』",
    "lat": 35.0902974,
    "lng": 135.2568483,
@@ -156812,6 +161528,23 @@
    "url": "https://www.memorial-object.jp/04369/"
   },
   {
+   "name": "『白糸ノ滝』",
+   "lat": 35.313626,
+   "lng": 138.588512,
+   "address": "静岡県富士宮市上井出",
+   "access": "西富士宮駅から約9.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富士宮市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13204/"
+  },
+  {
    "name": "『白菜』",
    "lat": 35.8434888,
    "lng": 139.7989798,
@@ -157032,6 +161765,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01321/"
+  },
+  {
+   "name": "『百体地蔵尊』",
+   "lat": 35.0116852,
+   "lng": 138.9200914,
+   "address": "静岡県伊豆の国市神島",
+   "access": "田京駅から約2.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊豆の国市",
+    "地蔵",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13317/"
   },
   {
    "name": "『百体観音 一番』",
@@ -160675,6 +165425,38 @@
   },
   {
    "name": "『石仏』",
+   "lat": 35.0891976,
+   "lng": 137.8432559,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "相月駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13486/"
+  },
+  {
+   "name": "『石仏』",
+   "lat": 34.7953308,
+   "lng": 137.9748813,
+   "address": "静岡県掛川市家代",
+   "access": "細谷駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "掛川市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13246/"
+  },
+  {
+   "name": "『石仏』",
    "lat": 34.7952571,
    "lng": 137.9745004,
    "address": "静岡県掛川市家代１３９７",
@@ -164018,6 +168800,22 @@
    "url": "https://www.memorial-object.jp/07485/"
   },
   {
+   "name": "『祖霊殿』",
+   "lat": 34.7460135,
+   "lng": 137.6446168,
+   "address": "静岡県浜松市中央区佐浜町",
+   "access": "寸座駅から約5.7km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13441/"
+  },
+  {
    "name": "『祖靈碑』",
    "lat": 34.683485,
    "lng": 137.7050054,
@@ -165206,6 +170004,24 @@
    "url": "https://www.memorial-object.jp/13044/"
   },
   {
+   "name": "『神物宗椿之碑』",
+   "lat": 34.7473781,
+   "lng": 137.641587,
+   "address": "静岡県浜松市中央区佐浜町",
+   "access": "寸座駅から約5.4km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "1930年代",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13179/"
+  },
+  {
    "name": "『神田上水石樋』",
    "lat": 35.703326,
    "lng": 139.7602054,
@@ -165667,6 +170483,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11534/"
+  },
+  {
+   "name": "『禁葷酒』",
+   "lat": 34.6776698,
+   "lng": 137.7057316,
+   "address": "静岡県浜松市中央区堤町１２２",
+   "access": "高塚駅から約2.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13047/"
   },
   {
    "name": "『禁葷酒』",
@@ -166767,6 +171600,24 @@
   },
   {
    "name": "『秋葉古道の道標』",
+   "lat": 34.8151846,
+   "lng": 137.9515684,
+   "address": "静岡県掛川市幡鎌",
+   "access": "原田駅から南へ約540m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "道標",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13122/"
+  },
+  {
+   "name": "『秋葉古道の道標』",
    "lat": 34.8105487,
    "lng": 137.955513,
    "address": "静岡県掛川市本郷１４４９",
@@ -166784,6 +171635,24 @@
    "url": "https://www.memorial-object.jp/12762/"
   },
   {
+   "name": "『秋葉古道・塩の道の道標』",
+   "lat": 34.7539195,
+   "lng": 138.0346529,
+   "address": "静岡県掛川市板沢",
+   "access": "掛川駅から約2.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "道標",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13247/"
+  },
+  {
    "name": "『秋葉古道碑』",
    "lat": 34.7760596,
    "lng": 137.9954379,
@@ -166799,6 +171668,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12763/"
+  },
+  {
+   "name": "『秋葉大権現・金毘羅大権現』",
+   "lat": 35.083801,
+   "lng": 137.8429735,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13487/"
   },
   {
    "name": "『秋葉大権現常夜燈籠』",
@@ -166835,6 +171721,91 @@
   },
   {
    "name": "『秋葉山常夜灯』",
+   "lat": 34.9596944,
+   "lng": 137.8781906,
+   "address": "静岡県浜松市天竜区春野町領家",
+   "access": "天竜二俣駅から約12.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13489/"
+  },
+  {
+   "name": "『秋葉山常夜灯』",
+   "lat": 34.9579379,
+   "lng": 137.8931198,
+   "address": "静岡県浜松市天竜区春野町堀之内",
+   "access": "天竜二俣駅から約12.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13488/"
+  },
+  {
+   "name": "『秋葉山常夜灯』",
+   "lat": 34.7814805,
+   "lng": 137.7512006,
+   "address": "静岡県浜松市浜名区内野",
+   "access": "積志駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13456/"
+  },
+  {
+   "name": "『秋葉山常夜灯』",
+   "lat": 34.878706,
+   "lng": 137.9439459,
+   "address": "静岡県周智郡森町西俣",
+   "access": "戸綿駅から約5.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13365/"
+  },
+  {
+   "name": "『秋葉山常夜灯』",
+   "lat": 34.8649874,
+   "lng": 137.9372864,
+   "address": "静岡県周智郡森町問詰",
+   "access": "戸綿駅から約3.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13364/"
+  },
+  {
+   "name": "『秋葉山常夜灯』",
    "lat": 34.788686,
    "lng": 137.9835585,
    "address": "静岡県掛川市下垂木１１６８",
@@ -166849,6 +171820,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12932/"
+  },
+  {
+   "name": "『秋葉山常夜燈』",
+   "lat": 34.6926853,
+   "lng": 138.1559689,
+   "address": "静岡県御前崎市上朝比奈",
+   "access": "菊川駅から約10.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "御前崎市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13301/"
   },
   {
    "name": "『秋葉山辻道標』",
@@ -166867,6 +171855,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12764/"
+  },
+  {
+   "name": "『秋葉常夜灯』",
+   "lat": 34.8285088,
+   "lng": 137.9334379,
+   "address": "静岡県周智郡森町睦実",
+   "access": "戸綿駅から南東へ約400m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13131/"
   },
   {
    "name": "『秋葉常夜灯』",
@@ -166903,6 +171908,39 @@
    "url": "https://www.memorial-object.jp/12933/"
   },
   {
+   "name": "『秋葉常夜燈』",
+   "lat": 34.8394453,
+   "lng": 137.9246183,
+   "address": "静岡県周智郡森町森",
+   "access": "遠州森駅から約0.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13366/"
+  },
+  {
+   "name": "『秋葉灯籠』",
+   "lat": 34.9445746,
+   "lng": 137.829942,
+   "address": "静岡県浜松市天竜区西雲名",
+   "access": "天竜二俣駅から約9.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13491/"
+  },
+  {
    "name": "『秋葉燈籠』",
    "lat": 34.6877141,
    "lng": 138.1937725,
@@ -166935,6 +171973,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10780/"
+  },
+  {
+   "name": "『秋葉神社参道』",
+   "lat": 34.9471044,
+   "lng": 137.8342309,
+   "address": "静岡県浜松市天竜区東雲名",
+   "access": "天竜二俣駅から約9.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13492/"
+  },
+  {
+   "name": "『秋葉道七里』",
+   "lat": 34.9341591,
+   "lng": 137.9254962,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約11.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13367/"
   },
   {
    "name": "『秋谷の立石』",
@@ -167747,6 +172819,22 @@
    "url": "https://www.memorial-object.jp/06987/"
   },
   {
+   "name": "『稲蒼魂神』",
+   "lat": 34.8598248,
+   "lng": 137.9069875,
+   "address": "静岡県周智郡森町橘",
+   "access": "遠州森駅から約3.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13368/"
+  },
+  {
    "name": "『稲野村道路元標』",
    "lat": 34.7806613,
    "lng": 135.3985139,
@@ -167877,6 +172965,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10611/"
+  },
+  {
+   "name": "『穴水町坂本三十次後援会』",
+   "lat": 37.232798,
+   "lng": 136.9028644,
+   "address": "石川県鳳珠郡穴水町字川島２",
+   "access": "穴水駅から北へ約540m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "穴水町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13524/"
   },
   {
    "name": "『空から噴き落ちる、地上に憑依する炎』",
@@ -177771,6 +182876,25 @@
    "url": "https://www.memorial-object.jp/12249/"
   },
   {
+   "name": "『羽咋町道路元標』",
+   "lat": 36.8973591,
+   "lng": 136.7761461,
+   "address": "石川県羽咋市本町９６",
+   "access": "羽咋駅から西へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "七尾線",
+    "石川県",
+    "碑文",
+    "羽咋市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13512/"
+  },
+  {
    "name": "『羽場庚申』",
    "lat": 35.9549035,
    "lng": 137.9832177,
@@ -178182,6 +183306,23 @@
    "url": "https://www.memorial-object.jp/11872/"
   },
   {
+   "name": "『耕地整理記念』",
+   "lat": 34.7258913,
+   "lng": 137.738961,
+   "address": "静岡県浜松市中央区曳馬１丁目",
+   "access": "助信駅から北へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "浜松市",
+    "遠州鉄道鉄道線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13180/"
+  },
+  {
    "name": "『耕地整理記念之碑』",
    "lat": 36.0154182,
    "lng": 139.6740572,
@@ -178201,6 +183342,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09904/"
+  },
+  {
+   "name": "『耕地整理記念碑』",
+   "lat": 34.7154611,
+   "lng": 137.6436067,
+   "address": "静岡県浜松市中央区大久保町",
+   "access": "舞阪駅から約3.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1950年代前半",
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13181/"
   },
   {
    "name": "『耕地整理記念碑』",
@@ -178525,6 +183685,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02469/"
+  },
+  {
+   "name": "『聖徳太子像』",
+   "lat": 34.9220411,
+   "lng": 139.1197336,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13223/"
   },
   {
    "name": "『聖徳太子像』",
@@ -179033,6 +184209,23 @@
    "url": "https://www.memorial-object.jp/01823/"
   },
   {
+   "name": "『胞衣塚碑』",
+   "lat": 34.6974688,
+   "lng": 137.633452,
+   "address": "静岡県浜松市中央区雄踏町宇布見４９０７",
+   "access": "舞阪駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13054/"
+  },
+  {
    "name": "『胴切れの地蔵』",
    "lat": 34.7633482,
    "lng": 134.8414054,
@@ -179050,6 +184243,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05690/"
+  },
+  {
+   "name": "『能楽の始祖・観阿弥の碑』",
+   "lat": 34.9836588,
+   "lng": 138.3763352,
+   "address": "静岡県静岡市葵区宮ヶ崎町",
+   "access": "新静岡駅から約1.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13387/"
   },
   {
    "name": "『脇本陣(大金子屋)跡』",
@@ -179130,6 +184340,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11506/"
+  },
+  {
+   "name": "『脱皮』",
+   "lat": 34.7685828,
+   "lng": 138.0151768,
+   "address": "静岡県掛川市亀の甲１丁目",
+   "access": "掛川駅から南へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東海",
+    "掛川市",
+    "東海道本線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13123/"
   },
   {
    "name": "『腹切地蔵』",
@@ -180303,6 +185531,63 @@
   },
   {
    "name": "『芭蕉句碑』",
+   "lat": 34.8104293,
+   "lng": 138.0903196,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約3.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "句碑",
+    "掛川市",
+    "歌碑",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13252/"
+  },
+  {
+   "name": "『芭蕉句碑』",
+   "lat": 34.8064546,
+   "lng": 138.0866892,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約3.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "句碑",
+    "掛川市",
+    "歌碑",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13251/"
+  },
+  {
+   "name": "『芭蕉句碑』",
+   "lat": 34.805932,
+   "lng": 138.0852029,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約4.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "句碑",
+    "掛川市",
+    "歌碑",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13250/"
+  },
+  {
+   "name": "『芭蕉句碑』",
    "lat": 38.2405471,
    "lng": 140.3288384,
    "address": "山形県山形市八日町２丁目３",
@@ -181130,6 +186415,23 @@
    "url": "https://www.memorial-object.jp/09484/"
   },
   {
+   "name": "『若き日の徳川家康像』",
+   "lat": 34.7118772,
+   "lng": 137.7254443,
+   "address": "静岡県浜松市中央区元城町",
+   "access": "遠州病院駅から西へ約740m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "遠州鉄道鉄道線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13182/"
+  },
+  {
    "name": "『若カエルさま』",
    "lat": 34.7388431,
    "lng": 135.204509,
@@ -181196,6 +186498,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05948/"
+  },
+  {
+   "name": "『若山牧水の歌碑』",
+   "lat": 34.6511802,
+   "lng": 138.9650969,
+   "address": "静岡県下田市須崎",
+   "access": "伊豆急下田駅から約3.7km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "下田市",
+    "歌碑",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13282/"
   },
   {
    "name": "『若山牧水の歌碑』",
@@ -181438,6 +186758,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12941/"
+  },
+  {
+   "name": "『英國機遭難地』",
+   "lat": 35.3307993,
+   "lng": 138.803361,
+   "address": "静岡県御殿場市印野",
+   "access": "御殿場駅から約12.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "御殿場市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13125/"
   },
   {
    "name": "『英賀保村道路元標』",
@@ -182927,6 +188264,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11528/"
+  },
+  {
+   "name": "『萩多和城跡』",
+   "lat": 35.1047959,
+   "lng": 138.2562778,
+   "address": "静岡県静岡市葵区諸子沢",
+   "access": "奥大井湖上駅から約9.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歴史",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13388/"
   },
   {
    "name": "『萬國戰歿者供養塔』",
@@ -185806,6 +191160,23 @@
    "url": "https://www.memorial-object.jp/12360/"
   },
   {
+   "name": "『袈裟切り地蔵』",
+   "lat": 34.6838463,
+   "lng": 137.5064866,
+   "address": "静岡県湖西市白須賀",
+   "access": "新所原駅から約4.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "湖西市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13290/"
+  },
+  {
    "name": "『袈裟塚の耳無不動』",
    "lat": 35.7350537,
    "lng": 139.7826318,
@@ -186014,6 +191385,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02411/"
+  },
+  {
+   "name": "『西倉沢一里塚』",
+   "lat": 35.081567,
+   "lng": 138.546578,
+   "address": "静岡県静岡市清水区由比西倉澤",
+   "access": "由比駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "歴史",
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13401/"
+  },
+  {
+   "name": "『西南之〇樹勲紀念』",
+   "lat": 34.698817,
+   "lng": 138.03587,
+   "address": "静岡県掛川市上土方嶺向",
+   "access": "掛川駅から約8.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13253/"
   },
   {
    "name": "『西南戦歿軍人之碑』",
@@ -187085,6 +192492,25 @@
    "url": "https://www.memorial-object.jp/11196/"
   },
   {
+   "name": "『西川島土地区画整理事業 完工碑』",
+   "lat": 37.2327885,
+   "lng": 136.9041319,
+   "address": "石川県鳳珠郡穴水町字川島１８",
+   "access": "穴水駅から北へ約520m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "1980年代後半",
+    "土地区画整理事業",
+    "石川県",
+    "碑文",
+    "穴水町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13500/"
+  },
+  {
    "name": "『西庄村道路元標』",
    "lat": 34.9892047,
    "lng": 134.3132915,
@@ -187296,6 +192722,23 @@
    "url": "https://www.memorial-object.jp/04094/"
   },
   {
+   "name": "『西湖山晩鐘』",
+   "lat": 34.709998,
+   "lng": 137.6853192,
+   "address": "静岡県浜松市中央区大平台２丁目４５",
+   "access": "高塚駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13064/"
+  },
+  {
    "name": "『西澤曠野先生墓碑』",
    "lat": 35.8897498,
    "lng": 139.619036,
@@ -187471,6 +192914,41 @@
    "url": "https://www.memorial-object.jp/08455/"
   },
   {
+   "name": "『西行歌碑』",
+   "lat": 34.815668,
+   "lng": 138.0967092,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約2.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "掛川市",
+    "歌碑",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13254/"
+  },
+  {
+   "name": "『西行法師』",
+   "lat": 34.8143076,
+   "lng": 138.0969973,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約2.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13255/"
+  },
+  {
    "name": "『西行法師』",
    "lat": 34.7822947,
    "lng": 135.397779,
@@ -187486,6 +192964,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07264/"
+  },
+  {
+   "name": "『西行法師の歌』",
+   "lat": 37.2279035,
+   "lng": 136.9070168,
+   "address": "石川県鳳珠郡穴水町字大町１",
+   "access": "穴水駅から東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "穴水町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13525/"
   },
   {
    "name": "『西谷村道路元標』",
@@ -187806,6 +193301,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09755/"
+  },
+  {
+   "name": "『見渡し御朱印』",
+   "lat": 34.9021348,
+   "lng": 137.9454944,
+   "address": "静岡県周智郡森町三倉",
+   "access": "戸綿駅から約8.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13369/"
   },
   {
    "name": "『見返り柳』",
@@ -188318,6 +193829,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13065/"
+  },
+  {
+   "name": "『観音』",
+   "lat": 34.6835742,
+   "lng": 138.1860052,
+   "address": "静岡県牧之原市大沢",
+   "access": "菊川駅から約12.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "牧之原市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13319/"
   },
   {
    "name": "『観音』",
@@ -189202,6 +194729,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07817/"
+  },
+  {
+   "name": "『記念碑』",
+   "lat": 34.772817,
+   "lng": 137.6836827,
+   "address": "静岡県浜松市中央区花川町",
+   "access": "岡地駅から約4.7km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "1980年代後半",
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13183/"
   },
   {
    "name": "『記念碑』",
@@ -191979,6 +197525,23 @@
    "url": "https://www.memorial-object.jp/04860/"
   },
   {
+   "name": "『誉田健雄先生之碑』",
+   "lat": 34.7981568,
+   "lng": 138.0755751,
+   "address": "静岡県掛川市八坂",
+   "access": "菊川駅から約4.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13256/"
+  },
+  {
    "name": "『認識路』",
    "lat": 35.7215735,
    "lng": 139.6748766,
@@ -192618,6 +198181,22 @@
    "url": "https://www.memorial-object.jp/08270/"
   },
   {
+   "name": "『護国塔』",
+   "lat": 34.7755101,
+   "lng": 137.9176688,
+   "address": "静岡県袋井市久能",
+   "access": "袋井駅から約3.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "袋井市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13280/"
+  },
+  {
    "name": "『護国慰霊之碑』",
    "lat": 35.7023687,
    "lng": 139.7682857,
@@ -193062,6 +198641,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09390/"
+  },
+  {
+   "name": "『豊田佐吉胸像』",
+   "lat": 34.7102946,
+   "lng": 137.5277658,
+   "address": "静岡県湖西市吉美",
+   "access": "鷲津駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "湖西市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13291/"
   },
   {
    "name": "『豊田芙雄子像』",
@@ -194498,6 +200093,23 @@
    "url": "https://www.memorial-object.jp/08457/"
   },
   {
+   "name": "『足柄の関跡』",
+   "lat": 35.3200584,
+   "lng": 139.0128886,
+   "address": "静岡県駿東郡小山町竹之下",
+   "access": "足柄駅から約3.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "小山町",
+    "歴史",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13334/"
+  },
+  {
    "name": "『足柄山の金太郎』",
    "lat": 35.333149,
    "lng": 138.9812343,
@@ -194595,6 +200207,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02177/"
+  },
+  {
+   "name": "『距熊坂縣境 参里弐十四町』",
+   "lat": 36.3271472,
+   "lng": 136.3867798,
+   "address": "石川県加賀市動橋町１０４",
+   "access": "動橋駅から東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "加賀市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13510/"
   },
   {
    "name": "『跨線人道橋完成記念』",
@@ -196076,6 +201705,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03659/"
+  },
+  {
+   "name": "『追分一里塚』",
+   "lat": 34.7588972,
+   "lng": 137.726523,
+   "address": "静岡県浜松市中央区初生町",
+   "access": "上島駅から約2.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "歴史",
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13447/"
   },
   {
    "name": "『追分石』",
@@ -198421,6 +204068,41 @@
    "url": "https://www.memorial-object.jp/09565/"
   },
   {
+   "name": "『遠州入野御所跡』",
+   "lat": 34.7030208,
+   "lng": 137.6890799,
+   "address": "静岡県浜松市中央区入野町",
+   "access": "高塚駅から約1.6km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "歴史",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13448/"
+  },
+  {
+   "name": "『遠江國一宮 勅使参道』",
+   "lat": 34.8452519,
+   "lng": 137.9000681,
+   "address": "静岡県周智郡森町一宮",
+   "access": "森町病院前駅から約2.7km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13370/"
+  },
+  {
    "name": "『遠藤屋敷址』",
    "lat": 35.453216,
    "lng": 136.2700937,
@@ -198957,6 +204639,23 @@
    "url": "https://www.memorial-object.jp/07548/"
   },
   {
+   "name": "『郷社 高天神社』",
+   "lat": 34.6995964,
+   "lng": 138.0348303,
+   "address": "静岡県掛川市上土方嶺向",
+   "access": "掛川駅から約7.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13257/"
+  },
+  {
    "name": "『郷社八幡神社』",
    "lat": 34.8640025,
    "lng": 134.9615693,
@@ -199301,6 +205000,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08827/"
+  },
+  {
+   "name": "『酒乱童子』",
+   "lat": 34.922686,
+   "lng": 139.1196023,
+   "address": "静岡県伊東市富戸",
+   "access": "富戸駅から約1.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "伊東市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13224/"
   },
   {
    "name": "『酒井量惠先生碑』",
@@ -201576,6 +207291,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06731/"
+  },
+  {
+   "name": "『金銀石』",
+   "lat": 34.8471013,
+   "lng": 137.8994311,
+   "address": "静岡県周智郡森町一宮",
+   "access": "森町病院前駅から約2.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "森町(静岡)",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13371/"
   },
   {
    "name": "『金鳳山平林寺跡』",
@@ -203944,6 +209676,23 @@
    "url": "https://www.memorial-object.jp/00958/"
   },
   {
+   "name": "『長道磐神』",
+   "lat": 34.7198836,
+   "lng": 137.6750394,
+   "address": "静岡県浜松市中央区神ケ谷町",
+   "access": "高塚駅から約3.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13449/"
+  },
+  {
    "name": "『長野県消防防災航空隊殉職者慰霊碑』",
    "lat": 36.1664039,
    "lng": 137.9281304,
@@ -205203,6 +210952,23 @@
    "url": "https://www.memorial-object.jp/02181/"
   },
   {
+   "name": "『阪本藤吉製茶之碑』",
+   "lat": 34.9827731,
+   "lng": 138.3762809,
+   "address": "静岡県静岡市葵区宮ヶ崎町",
+   "access": "新静岡駅から約1.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13389/"
+  },
+  {
    "name": "『阪神・淡路大震災 慰霊碑』",
    "lat": 34.7518937,
    "lng": 135.3353123,
@@ -206146,6 +211912,40 @@
    "url": "https://www.memorial-object.jp/05427/"
   },
   {
+   "name": "『阿佛尼歌碑』",
+   "lat": 34.8186405,
+   "lng": 138.1002285,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約2.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "掛川市",
+    "歌碑",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13263/"
+  },
+  {
+   "name": "『阿吽』",
+   "lat": 35.0948649,
+   "lng": 138.8645428,
+   "address": "静岡県沼津市御幸町",
+   "access": "沼津駅から約1.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "沼津市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13193/"
+  },
+  {
    "name": "『阿吽』",
    "lat": 34.7755788,
    "lng": 138.0143692,
@@ -206873,6 +212673,23 @@
    "url": "https://www.memorial-object.jp/03081/"
   },
   {
+   "name": "『陸軍歩兵一等卒春田啓作君之碑』",
+   "lat": 34.698802,
+   "lng": 138.0358486,
+   "address": "静岡県掛川市上土方嶺向",
+   "access": "掛川駅から約8.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13264/"
+  },
+  {
    "name": "『陸軍省』",
    "lat": 35.7198565,
    "lng": 139.7251276,
@@ -207229,6 +213046,23 @@
    "url": "https://www.memorial-object.jp/13071/"
   },
   {
+   "name": "『雄踏町民憲章』",
+   "lat": 34.7013884,
+   "lng": 137.6349211,
+   "address": "静岡県浜松市中央区雄踏町宇布見",
+   "access": "舞阪駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13450/"
+  },
+  {
    "name": "『雄飛』",
    "lat": 35.6103833,
    "lng": 140.1204116,
@@ -207518,6 +213352,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10001/"
+  },
+  {
+   "name": "『雲助徳利の墓』",
+   "lat": 35.1573522,
+   "lng": 138.9957364,
+   "address": "静岡県三島市山中新田",
+   "access": "十国登り口駅から約5.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "三島市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13200/"
   },
   {
    "name": "『雲山先生看梅詩碑』",
@@ -208369,6 +214219,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11301/"
+  },
+  {
+   "name": "『青崩峠へ』",
+   "lat": 35.2504534,
+   "lng": 137.9092299,
+   "address": "静岡県浜松市天竜区水窪町奥領家",
+   "access": "平岡駅から約5.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13493/"
   },
   {
    "name": "『青州文庫跡』",
@@ -209968,6 +215835,24 @@
    "url": "https://www.memorial-object.jp/03947/"
   },
   {
+   "name": "『青面金剛塔』",
+   "lat": 34.7012158,
+   "lng": 137.6773287,
+   "address": "静岡県浜松市中央区入野町",
+   "access": "高塚駅から約1.2km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "江戸時代",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13185/"
+  },
+  {
    "name": "『青面金剛尊』",
    "lat": 39.7079553,
    "lng": 140.1321797,
@@ -210352,6 +216237,25 @@
    "url": "https://www.memorial-object.jp/12213/"
   },
   {
+   "name": "『静岡の由来の碑』",
+   "lat": 34.9757843,
+   "lng": 138.3825764,
+   "address": "静岡県静岡市葵区追手町",
+   "access": "新静岡駅から西へ約470m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13143/"
+  },
+  {
    "name": "『静岡市オマハ市姉妹都市記念碑』",
    "lat": 34.9750026,
    "lng": 138.3816326,
@@ -210369,6 +216273,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12801/"
+  },
+  {
+   "name": "『静岡県最南端』",
+   "lat": 34.5951047,
+   "lng": 138.2267536,
+   "address": "静岡県御前崎市御前崎",
+   "access": "菊川駅から約22.6km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "御前崎市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13302/"
+  },
+  {
+   "name": "『静岡茶発祥の碑』",
+   "lat": 35.073223,
+   "lng": 138.3058528,
+   "address": "静岡県静岡市葵区足久保奥組",
+   "access": "新静岡駅から約13.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13390/"
   },
   {
    "name": "『静御前之像』",
@@ -211888,6 +217827,40 @@
    "url": "https://www.memorial-object.jp/00928/"
   },
   {
+   "name": "『須々木原の塩の道碑』",
+   "lat": 34.6902652,
+   "lng": 138.1746578,
+   "address": "静岡県牧之原市大沢",
+   "access": "菊川駅から約11.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "牧之原市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13320/"
+  },
+  {
+   "name": "『須々木原の馬頭観音』",
+   "lat": 34.6902275,
+   "lng": 138.1746952,
+   "address": "静岡県牧之原市大沢",
+   "access": "菊川駅から約11.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "牧之原市",
+    "静岡県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13321/"
+  },
+  {
    "name": "『須佐之男大神』",
    "lat": 35.0874202,
    "lng": 134.5867846,
@@ -213383,6 +219356,25 @@
   },
   {
    "name": "『飛翔』",
+   "lat": 35.1515221,
+   "lng": 138.6511544,
+   "address": "静岡県富士市本町",
+   "access": "富士駅から東へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東海",
+    "富士市",
+    "東海道本線",
+    "身延線",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13108/"
+  },
+  {
+   "name": "『飛翔』",
    "lat": 40.5099683,
    "lng": 141.4304813,
    "address": "青森県八戸市大字尻内町",
@@ -213865,6 +219857,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08301/"
+  },
+  {
+   "name": "『養魚供養碑』",
+   "lat": 35.2836885,
+   "lng": 138.3441775,
+   "address": "静岡県静岡市葵区梅ヶ島",
+   "access": "内船駅から約10.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "供養塔",
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13391/"
   },
   {
    "name": "『餓死供養塔』",
@@ -214625,6 +220635,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10137/"
+  },
+  {
+   "name": "『馬頭観世音』",
+   "lat": 34.8071087,
+   "lng": 138.0879759,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約3.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "掛川市",
+    "静岡県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13265/"
   },
   {
    "name": "『馬頭観世音』",
@@ -215643,6 +221670,23 @@
   },
   {
    "name": "『馬頭観世音菩薩』",
+   "lat": 34.6775706,
+   "lng": 137.7079047,
+   "address": "静岡県浜松市中央区堤町",
+   "access": "高塚駅から約2.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13451/"
+  },
+  {
+   "name": "『馬頭観世音菩薩』",
    "lat": 35.7947258,
    "lng": 139.410529,
    "address": "埼玉県所沢市三ケ島３丁目１４５３",
@@ -215866,6 +221910,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00719/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 34.688085,
+   "lng": 137.7119363,
+   "address": "静岡県浜松市中央区東若林町",
+   "access": "新浜松駅から約2.5km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13452/"
+  },
+  {
+   "name": "『馬頭観音』",
+   "lat": 35.1575466,
+   "lng": 138.9282857,
+   "address": "静岡県三島市徳倉",
+   "access": "裾野駅から約2.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "三島市",
+    "静岡県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13201/"
   },
   {
    "name": "『馬頭観音』",
@@ -217679,6 +223757,25 @@
    "url": "https://www.memorial-object.jp/12803/"
   },
   {
+   "name": "『駿府銀座発祥の地町奉行所趾』",
+   "lat": 34.9757927,
+   "lng": 138.3825324,
+   "address": "静岡県静岡市葵区追手町",
+   "access": "新静岡駅から西へ約470m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "歴史",
+    "発祥の地",
+    "静岡市",
+    "静岡県",
+    "静岡鉄道静岡清水線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13144/"
+  },
+  {
    "name": "『騎兵第一旅団司令部跡』",
    "lat": 35.6906571,
    "lng": 140.0525077,
@@ -217771,6 +223868,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00437/"
+  },
+  {
+   "name": "『高天神城合戦将士英魂之碑』",
+   "lat": 34.698291,
+   "lng": 138.0344501,
+   "address": "静岡県掛川市上土方嶺向",
+   "access": "掛川駅から約8.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13266/"
+  },
+  {
+   "name": "『高天神城址』",
+   "lat": 34.6987888,
+   "lng": 138.0358891,
+   "address": "静岡県掛川市上土方嶺向",
+   "access": "掛川駅から約8.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13267/"
   },
   {
    "name": "『高射砲跡』",
@@ -218260,6 +224391,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04502/"
+  },
+  {
+   "name": "『高柳健次郎先生像』",
+   "lat": 34.7251457,
+   "lng": 137.7189366,
+   "address": "静岡県浜松市中央区城北３丁目",
+   "access": "八幡駅から約1.8km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13453/"
   },
   {
    "name": "『高橋尚子 (マラソン)』",
@@ -218797,6 +224944,23 @@
    "url": "https://www.memorial-object.jp/10138/"
   },
   {
+   "name": "『髙天神社参道』",
+   "lat": 34.7022597,
+   "lng": 138.0351052,
+   "address": "静岡県掛川市上土方嶺向",
+   "access": "掛川駅から約7.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "掛川市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13268/"
+  },
+  {
    "name": "『髙濵村道路元標』",
    "lat": 34.8044834,
    "lng": 134.6827946,
@@ -218830,6 +224994,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09692/"
+  },
+  {
+   "name": "『髭題目碑』",
+   "lat": 34.9304519,
+   "lng": 138.3037271,
+   "address": "静岡県藤枝市岡部町岡部",
+   "access": "用宗駅から約5.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "藤枝市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13274/"
   },
   {
    "name": "『鬼太郎の家滑り台』",
@@ -221575,6 +227756,23 @@
    "url": "https://www.memorial-object.jp/04427/"
   },
   {
+   "name": "『鳳至神社総代会』",
+   "lat": 37.235208,
+   "lng": 136.9054192,
+   "address": "石川県鳳珠郡穴水町字川島１",
+   "access": "穴水駅から北へ約790m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "穴水町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13526/"
+  },
+  {
    "name": "『鴨塚の碑』",
    "lat": 35.6598384,
    "lng": 139.7615319,
@@ -221632,6 +227830,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06976/"
+  },
+  {
+   "name": "『鴻村句碑』",
+   "lat": 34.8161641,
+   "lng": 138.0972719,
+   "address": "静岡県掛川市佐夜鹿",
+   "access": "金谷駅から約2.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "句碑",
+    "掛川市",
+    "歌碑",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13269/"
   },
   {
    "name": "『鴻池稲荷祠碑・鴻池村山中家跡』",
@@ -221970,6 +228187,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11017/"
+  },
+  {
+   "name": "『鷹』",
+   "lat": 35.2353626,
+   "lng": 138.9239671,
+   "address": "静岡県御殿場市神山",
+   "access": "岩波駅から約2.3km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "御殿場市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13276/"
   },
   {
    "name": "『鷹揚園』",
@@ -236022,6 +242255,24 @@
    "url": "https://www.memorial-object.jp/01146/"
   },
   {
+   "name": "矩 幸成作『岬』",
+   "lat": 36.5735858,
+   "lng": 136.6543626,
+   "address": "石川県金沢市安江町１１",
+   "access": "北鉄金沢駅から南東へ約680m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "矩幸成作",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13498/"
+  },
+  {
    "name": "石川 幸二『球体人間（プラトンに捧ぐ）』",
    "lat": 36.2306812,
    "lng": 138.1392273,
@@ -238613,6 +244864,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03626/"
+  },
+  {
+   "name": "長谷川八十『郵太郎』",
+   "lat": 36.5786596,
+   "lng": 136.6473122,
+   "address": "石川県金沢市広岡１丁目７",
+   "access": "金沢駅から北西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1950年代前半",
+    "JR西日本",
+    "ハピラインふくい線",
+    "石川県",
+    "金沢市",
+    "長谷川八十"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13494/"
   },
   {
    "name": "長谷川昂『浦島太郎君像』",
