@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-15",
- "count": 13406,
+ "count": 13427,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -12148,6 +12148,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03133/"
+  },
+  {
+   "name": "『たぬき天神』",
+   "lat": 37.3943095,
+   "lng": 136.9066201,
+   "address": "石川県輪島市河井町４",
+   "access": "穴水駅から約18.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "石川県",
+    "輪島市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13560/"
   },
   {
    "name": "『たね』",
@@ -31032,6 +31048,23 @@
    "url": "https://www.memorial-object.jp/08501/"
   },
   {
+   "name": "『中国人殉難烈士慰霊碑』",
+   "lat": 37.0474667,
+   "lng": 136.9754712,
+   "address": "石川県七尾市矢田新町１９",
+   "access": "七尾駅から約1.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "七尾市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13559/"
+  },
+  {
    "name": "『中国同盟会発祥の地碑』",
    "lat": 35.6664964,
    "lng": 139.744652,
@@ -38464,6 +38497,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04383/"
+  },
+  {
+   "name": "『伊右ェ門小路』",
+   "lat": 37.3962497,
+   "lng": 136.9023306,
+   "address": "石川県輪島市河井町２",
+   "access": "穴水駅から約18.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "輪島市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13561/"
   },
   {
    "name": "『伊場遺跡』",
@@ -121127,6 +121177,22 @@
    "url": "https://www.memorial-object.jp/09478/"
   },
   {
+   "name": "『日蓮上人銅像』",
+   "lat": 36.5698295,
+   "lng": 136.6757679,
+   "address": "石川県金沢市末広町４",
+   "access": "北鉄金沢駅から約2.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13543/"
+  },
+  {
    "name": "『日蓮大聖人経塚』",
    "lat": 35.2395736,
    "lng": 140.0680752,
@@ -122968,6 +123034,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08576/"
+  },
+  {
+   "name": "『旧栄町』",
+   "lat": 36.571116,
+   "lng": 136.6544803,
+   "address": "石川県金沢市武蔵町２",
+   "access": "北鉄金沢駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13545/"
   },
   {
    "name": "『旧毛塚村馬頭観音型道標』",
@@ -128237,6 +128320,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07370/"
+  },
+  {
+   "name": "『木下小路』",
+   "lat": 37.3960079,
+   "lng": 136.9028201,
+   "address": "石川県輪島市河井町２",
+   "access": "穴水駅から約18.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "輪島市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13562/"
   },
   {
    "name": "『木下惠介 生誕100年碑』",
@@ -140265,6 +140365,22 @@
    "url": "https://www.memorial-object.jp/02746/"
   },
   {
+   "name": "『武蔵辻』",
+   "lat": 36.5721889,
+   "lng": 136.6556815,
+   "address": "石川県金沢市武蔵町１５",
+   "access": "北鉄金沢駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13546/"
+  },
+  {
    "name": "『武蔵野の路』",
    "lat": 35.8077974,
    "lng": 139.8012447,
@@ -145763,6 +145879,22 @@
    "url": "https://www.memorial-object.jp/10234/"
   },
   {
+   "name": "『法然上人尊像』",
+   "lat": 36.5535482,
+   "lng": 136.6748534,
+   "address": "石川県金沢市小立野５丁目１",
+   "access": "野町駅から約2.7km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13547/"
+  },
+  {
    "name": "『法燈無盡』",
    "lat": 34.773496,
    "lng": 135.3300472,
@@ -149234,6 +149366,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10713/"
+  },
+  {
+   "name": "『海石塔』",
+   "lat": 36.5626265,
+   "lng": 136.6610455,
+   "address": "石川県金沢市兼六町１",
+   "access": "野町駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13548/"
   },
   {
    "name": "『海老塚』",
@@ -166396,6 +166544,23 @@
    "url": "https://www.memorial-object.jp/08541/"
   },
   {
+   "name": "『石川縣里程元標』",
+   "lat": 36.5709117,
+   "lng": 136.6635174,
+   "address": "石川県金沢市尾張町１丁目７",
+   "access": "北鉄金沢駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13549/"
+  },
+  {
    "name": "『石幢六角地蔵尊』",
    "lat": 35.7364239,
    "lng": 139.5363673,
@@ -173449,6 +173614,23 @@
    "url": "https://www.memorial-object.jp/08722/"
   },
   {
+   "name": "『竜石』",
+   "lat": 36.5615924,
+   "lng": 136.6638484,
+   "address": "石川県金沢市兼六町１",
+   "access": "野町駅から約1.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13550/"
+  },
+  {
    "name": "『竣功記念』",
    "lat": 35.7760931,
    "lng": 139.30162,
@@ -174295,6 +174477,22 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00213_1.jpg",
    "url": "https://www.memorial-object.jp/00213/"
+  },
+  {
+   "name": "『竹根石手水鉢』",
+   "lat": 36.5628012,
+   "lng": 136.6611294,
+   "address": "石川県金沢市兼六町１",
+   "access": "野町駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13551/"
   },
   {
    "name": "『竹橋門跡』",
@@ -185222,6 +185420,22 @@
    "url": "https://www.memorial-object.jp/02644/"
   },
   {
+   "name": "『芋掘り藤五郎夫婦像』",
+   "lat": 36.5249713,
+   "lng": 136.6540566,
+   "address": "石川県金沢市山科町７４",
+   "access": "馬替駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13552/"
+  },
+  {
    "name": "『芝公園十時体地蔵尊』",
    "lat": 35.659315,
    "lng": 139.747124,
@@ -193580,6 +193794,22 @@
   },
   {
    "name": "『親鸞聖人像』",
+   "lat": 36.5629563,
+   "lng": 136.5883165,
+   "address": "石川県金沢市上安原町４７７",
+   "access": "野々市駅から約2.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13553/"
+  },
+  {
+   "name": "『親鸞聖人像』",
    "lat": 35.6666053,
    "lng": 139.7712431,
    "address": "東京都中央区築地３丁目１６",
@@ -200026,6 +200256,22 @@
    "url": "https://www.memorial-object.jp/01502/"
   },
   {
+   "name": "『越路野村道路元標』",
+   "lat": 36.9235954,
+   "lng": 136.785173,
+   "address": "石川県羽咋市柳田町４３",
+   "access": "千路駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "羽咋市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13573/"
+  },
+  {
    "name": "『趣意』",
    "lat": 35.6506187,
    "lng": 134.832019,
@@ -204752,6 +204998,22 @@
    "url": "https://www.memorial-object.jp/01839/"
   },
   {
+   "name": "『都会の回路』",
+   "lat": 36.5528471,
+   "lng": 136.6732107,
+   "address": "石川県金沢市石引２丁目９",
+   "access": "野町駅から約2.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13554/"
+  },
+  {
    "name": "『都市公園コンクール　建設大臣賞』",
    "lat": 34.8371888,
    "lng": 134.6903229,
@@ -207519,6 +207781,24 @@
    "url": "https://www.memorial-object.jp/11381/"
   },
   {
+   "name": "『鈴木大拙誕生地記念碑』",
+   "lat": 36.5564969,
+   "lng": 136.6606458,
+   "address": "石川県金沢市本多町３丁目７",
+   "access": "野町駅から約1.5km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "記念碑",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13555/"
+  },
+  {
    "name": "『鈴木隆翁之壽像』",
    "lat": 35.2631646,
    "lng": 139.8632069,
@@ -207877,6 +208157,23 @@
    "url": "https://www.memorial-object.jp/06851/"
   },
   {
+   "name": "『銅像の台座石』",
+   "lat": 36.561536,
+   "lng": 136.6620147,
+   "address": "石川県金沢市兼六町１",
+   "access": "野町駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13556/"
+  },
+  {
    "name": "『銅像地蔵菩薩坐像』",
    "lat": 35.7341477,
    "lng": 139.7366182,
@@ -208061,6 +208358,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09371/"
+  },
+  {
+   "name": "『銭屋五兵衛銅像』",
+   "lat": 36.607656,
+   "lng": 136.596891,
+   "address": "石川県金沢市金石北２丁目５",
+   "access": "三ツ屋駅から約4.4km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13557/"
   },
   {
    "name": "『銭形平次』",
@@ -220378,6 +220691,23 @@
    "url": "https://www.memorial-object.jp/12165/"
   },
   {
+   "name": "『馬出し小路』",
+   "lat": 37.396024,
+   "lng": 136.9029444,
+   "address": "石川県輪島市河井町２",
+   "access": "穴水駅から約18.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "輪島市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13565/"
+  },
+  {
    "name": "『馬力神』",
    "lat": 36.5536418,
    "lng": 139.9337192,
@@ -220426,6 +220756,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08302/"
+  },
+  {
+   "name": "『馬場川に設置された旧蓮田水門石柱』",
+   "lat": 36.5640223,
+   "lng": 136.588565,
+   "address": "石川県金沢市上安原町４０３",
+   "access": "野々市駅から約2.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13558/"
   },
   {
    "name": "『馬場川遊歩道公園』",
