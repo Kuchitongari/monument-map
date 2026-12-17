@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-17",
- "count": 13825,
+ "count": 14075,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -266,6 +266,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03534/"
+  },
+  {
+   "name": "Bartlomiej Struzik『The Sundial』",
+   "lat": 36.5750967,
+   "lng": 136.6535122,
+   "address": "石川県金沢市本町１丁目７",
+   "access": "北鉄金沢駅から南東へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "Bartlomiej Struzik",
+    "ハピラインふくい線",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13496/"
   },
   {
    "name": "Bernd Altenstein『書斎机の人』",
@@ -1806,6 +1824,44 @@
    "url": "https://www.memorial-object.jp/09262/"
   },
   {
+   "name": "MOMENT『タンゴ』",
+   "lat": 43.0677768,
+   "lng": 141.3503981,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "MOMENT",
+    "北海道",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14220/"
+  },
+  {
+   "name": "MOMENT『ラウンド アンド ラウンド』",
+   "lat": 43.0677807,
+   "lng": 141.3504269,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "MOMENT",
+    "北海道",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14225/"
+  },
+  {
    "name": "Marc Couturier『自由の炎』",
    "lat": 35.6241491,
    "lng": 139.7739592,
@@ -2608,6 +2664,42 @@
    "url": "https://www.memorial-object.jp/06310/"
   },
   {
+   "name": "Shin Hongo 本郷新『讃歌』",
+   "lat": 43.0601233,
+   "lng": 141.3358878,
+   "address": "北海道札幌市中央区北一条西１４丁目",
+   "access": "西11丁目駅から西へ約470m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "Shin Hongo 本郷新",
+    "北海道",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14262/"
+  },
+  {
+   "name": "Shin Hongo 本郷新『躍進　Yakushin』",
+   "lat": 43.0601644,
+   "lng": 141.3358033,
+   "address": "北海道札幌市中央区北一条西１４丁目１",
+   "access": "西11丁目駅から西へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "Shin Hongo 本郷新",
+    "北海道",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14160/"
+  },
+  {
    "name": "Shinji Kikukawa『大地のうた』",
    "lat": 34.6824304,
    "lng": 135.1740069,
@@ -3007,6 +3099,22 @@
    "url": "https://www.memorial-object.jp/00087/"
   },
   {
+   "name": "UNIT02『はじまりの舟』",
+   "lat": 43.7651745,
+   "lng": 142.3504037,
+   "address": "北海道旭川市宮下通２丁目",
+   "access": "旭川駅から北西へ約660m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14191/"
+  },
+  {
    "name": "Walter De Maria『Seen / Unseen Known / Unkown』",
    "lat": 34.4448057,
    "lng": 133.9914533,
@@ -3188,6 +3296,61 @@
    "url": "https://www.memorial-object.jp/06436/"
   },
   {
+   "name": "Émile-Antoine Bourdelle『サッフォー』",
+   "lat": 41.7937967,
+   "lng": 140.754782,
+   "address": "北海道函館市五稜郭町３７",
+   "access": "五稜郭駅から約2.1km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1920年代",
+    "Émile-Antoine Bourdelle",
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14137/"
+  },
+  {
+   "name": "Émile-Antoine Bourdelle『自由』",
+   "lat": 41.7936834,
+   "lng": 140.7549794,
+   "address": "北海道函館市五稜郭町３７",
+   "access": "五稜郭駅から約2.1km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1920年代",
+    "Émile-Antoine Bourdelle",
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14138/"
+  },
+  {
+   "name": "⾦井聡和『花降る石』",
+   "lat": 43.0678031,
+   "lng": 141.350944,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "金井聡和"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14260/"
+  },
+  {
    "name": "『(株)近藤商店跡地（旧居留地108番地）』",
    "lat": 34.6876289,
    "lng": 135.1948601,
@@ -3330,6 +3493,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06486/"
+  },
+  {
+   "name": "『1991年6月3日　「職務に殉じた3人の仲間がここに眠る」　テレビ長崎』",
+   "lat": 32.752973,
+   "lng": 130.337437,
+   "address": "長崎県島原市",
+   "access": "島原港駅から約3.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14020/"
   },
   {
    "name": "『2014年 宝塚歌劇100周年を記念して』",
@@ -5062,6 +5241,23 @@
    "url": "https://www.memorial-object.jp/02352/"
   },
   {
+   "name": "『KITAYA』",
+   "lat": 43.05683,
+   "lng": 141.348831,
+   "address": "北海道札幌市中央区南二条西６丁目１",
+   "access": "すすきの駅から北西へ約400m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14208/"
+  },
+  {
    "name": "『KOBE KAIENTAI』",
    "lat": 34.6814739,
    "lng": 135.1899442,
@@ -5708,6 +5904,22 @@
    "url": "https://www.memorial-object.jp/00445/"
   },
   {
+   "name": "『Nyoria Buddhist Statues』",
+   "lat": 34.2966435,
+   "lng": 129.290129,
+   "address": "長崎県対馬市美津島町黒瀬",
+   "access": "たびら平戸口駅から約107.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "対馬市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14055/"
+  },
+  {
    "name": "『OH-6』",
    "lat": 40.5519662,
    "lng": 141.4516407,
@@ -5738,6 +5950,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04999/"
+  },
+  {
+   "name": "『PONSA』",
+   "lat": 43.0568669,
+   "lng": 141.3496436,
+   "address": "北海道札幌市中央区南二条西６丁目１",
+   "access": "すすきの駅から北西へ約350m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14209/"
   },
   {
    "name": "『Particles in the Air』",
@@ -6287,6 +6516,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02853/"
+  },
+  {
+   "name": "『TAP90s』",
+   "lat": 44.0209345,
+   "lng": 144.2609596,
+   "address": "北海道網走市南三条西４丁目１９",
+   "access": "網走駅から東へ約560m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "網走市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14202/"
   },
   {
    "name": "『TH-55J』",
@@ -6983,6 +7229,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00973/"
+  },
+  {
+   "name": "『necco』",
+   "lat": 43.0570652,
+   "lng": 141.33933,
+   "address": "北海道札幌市中央区南一条西１２丁目３２２",
+   "access": "西11丁目駅から南西へ約250m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14212/"
   },
   {
    "name": "『ono city』",
@@ -8010,6 +8273,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00438/"
+  },
+  {
+   "name": "『あけぼの』",
+   "lat": 44.020973,
+   "lng": 144.2693818,
+   "address": "北海道網走市南四条東１丁目１１",
+   "access": "桂台駅から北西へ約540m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北海道",
+    "網走市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14203/"
   },
   {
    "name": "『あげつち（揚土）』",
@@ -9841,6 +10120,23 @@
    "url": "https://www.memorial-object.jp/01686/"
   },
   {
+   "name": "『お糸地獄』",
+   "lat": 32.7405105,
+   "lng": 130.2634445,
+   "address": "長崎県雲仙市小浜町雲仙",
+   "access": "島原港駅から約10.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "碑文",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14074/"
+  },
+  {
    "name": "『お艶が岩』",
    "lat": 36.4153982,
    "lng": 139.0500116,
@@ -11189,6 +11485,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00541/"
+  },
+  {
+   "name": "『ここぞ、常盤小学校』",
+   "lat": 41.7670928,
+   "lng": 140.7020756,
+   "address": "北海道函館市船見町１３",
+   "access": "函館駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "学校"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14274/"
   },
   {
    "name": "『ここに千葉駅ありき』",
@@ -17225,6 +17538,22 @@
    "url": "https://www.memorial-object.jp/09330/"
   },
   {
+   "name": "『オベリスク』",
+   "lat": 32.6192775,
+   "lng": 128.6137368,
+   "address": "長崎県五島市玉之浦町玉之浦",
+   "access": "坑道奥部停留所駅から約97.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "五島市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14060/"
+  },
+  {
    "name": "『オランダ領事館跡』",
    "lat": 35.4816459,
    "lng": 139.6408167,
@@ -17847,6 +18176,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03499/"
+  },
+  {
+   "name": "『キリシタン墓碑群』",
+   "lat": 32.6790192,
+   "lng": 130.2999164,
+   "address": "長崎県南島原市有家町尾上",
+   "access": "島原港駅から約11.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14085/"
   },
   {
    "name": "『キリシタン灯篭』",
@@ -18706,6 +19052,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12424/"
+  },
+  {
+   "name": "『サムライブルー龍馬像』",
+   "lat": 32.7450686,
+   "lng": 130.3735891,
+   "address": "長崎県島原市平成町",
+   "access": "島原港駅から約2.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14021/"
   },
   {
    "name": "『サモトラケのニケ（模刻）』",
@@ -23473,6 +23835,23 @@
    "url": "https://www.memorial-object.jp/02367/"
   },
   {
+   "name": "『モヨロ人漁撈の像』",
+   "lat": 44.0203626,
+   "lng": 144.2541482,
+   "address": "北海道網走市新町２丁目２",
+   "access": "網走駅から北へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "網走市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14204/"
+  },
+  {
    "name": "『モルツマーメイド2号』",
    "lat": 34.6432867,
    "lng": 135.0173454,
@@ -23653,6 +24032,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09971/"
+  },
+  {
+   "name": "『ヨハネ五島生誕伝説の碑』",
+   "lat": 32.7548056,
+   "lng": 129.0017382,
+   "address": "長崎県五島市本窯町",
+   "access": "坑道奥部停留所駅から約57.9km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "五島市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14061/"
   },
   {
    "name": "『ヨハンシュトラウス二世像』",
@@ -24001,6 +24397,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13194/"
+  },
+  {
+   "name": "『ロシア人墓地』",
+   "lat": 41.7680739,
+   "lng": 140.6977154,
+   "address": "北海道函館市船見町２３",
+   "access": "函館駅から約2.5km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14275/"
   },
   {
    "name": "『ロシア人日本初上陸の地』",
@@ -27989,6 +28401,23 @@
    "url": "https://www.memorial-object.jp/11236/"
   },
   {
+   "name": "『三浦按針の墓』",
+   "lat": 33.374487,
+   "lng": 129.5548068,
+   "address": "長崎県平戸市大久保町",
+   "access": "たびら平戸口駅から約2.9km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14043/"
+  },
+  {
    "name": "『三浦敏正』",
    "lat": 36.1122499,
    "lng": 137.9463847,
@@ -28936,22 +29365,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13229/"
-  },
-  {
-   "name": "『上冨田子安観世音』",
-   "lat": 36.1990155,
-   "lng": 140.4532393,
-   "address": "茨城県鉾田市上冨田",
-   "access": "徳宿駅から直線で約5.6km（徒歩では遠く、車などでの移動が必要です）",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "茨城県",
-    "鉾田市"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/08254/"
   },
   {
    "name": "『上冨田子安観世音』",
@@ -32778,6 +33191,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09487/"
+  },
+  {
+   "name": "『中祖大村喜前公遺徳碑』",
+   "lat": 32.8974266,
+   "lng": 129.95685,
+   "address": "長崎県大村市玖島１丁目",
+   "access": "大村駅から約1.6km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "大村市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14028/"
   },
   {
    "name": "『中華街南門（朱雀）』",
@@ -36947,6 +37377,24 @@
    "url": "https://www.memorial-object.jp/04504/"
   },
   {
+   "name": "『井上靖文学碑』",
+   "lat": 43.768139,
+   "lng": 142.362053,
+   "address": "北海道旭川市四条通８丁目１７０５",
+   "access": "旭川駅から北東へ約680m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14193/"
+  },
+  {
    "name": "『井上靖記念碑』",
    "lat": 35.0928465,
    "lng": 138.848333,
@@ -36963,6 +37411,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13187/"
+  },
+  {
+   "name": "『井之上富之助 碑』",
+   "lat": 43.0526105,
+   "lng": 141.355549,
+   "address": "北海道札幌市中央区南七条西３丁目１",
+   "access": "豊水すすきの駅から南西へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東豊線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14230/"
   },
   {
    "name": "『井伊大老歌碑』",
@@ -38149,6 +38615,22 @@
    "url": "https://www.memorial-object.jp/09490/"
   },
   {
+   "name": "『今井市右衛門』",
+   "lat": 41.765491,
+   "lng": 140.7093504,
+   "address": "北海道函館市元町１２",
+   "access": "函館駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14276/"
+  },
+  {
    "name": "『今井神社改修記念』",
    "lat": 35.5781153,
    "lng": 139.6523935,
@@ -39171,6 +39653,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12823/"
+  },
+  {
+   "name": "『伊ノ浦台場跡』",
+   "lat": 33.0517641,
+   "lng": 129.7596142,
+   "address": "長崎県西海市西彼町小迎郷",
+   "access": "南風崎駅から約5.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "歴史",
+    "西海市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14067/"
   },
   {
    "name": "『伊丹市南野・安堂寺土地区画整理事業竣工記念碑』",
@@ -40626,6 +41125,23 @@
    "url": "https://www.memorial-object.jp/05724/"
   },
   {
+   "name": "『住吉神社 宮地嶽神社』",
+   "lat": 33.3670207,
+   "lng": 129.5563542,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14044/"
+  },
+  {
    "name": "『住宅団地発祥の地』",
    "lat": 35.7011387,
    "lng": 140.0898363,
@@ -41896,6 +42412,23 @@
   },
   {
    "name": "『修行大師』",
+   "lat": 43.0525182,
+   "lng": 141.3552915,
+   "address": "北海道札幌市中央区南七条西３丁目１",
+   "access": "豊水すすきの駅から南西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14231/"
+  },
+  {
+   "name": "『修行大師』",
    "lat": 34.8216359,
    "lng": 135.3523879,
    "address": "兵庫県宝塚市米谷１",
@@ -42799,6 +43332,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02881/"
+  },
+  {
+   "name": "『元町公園』",
+   "lat": 41.765386,
+   "lng": 140.7090471,
+   "address": "北海道函館市元町１２",
+   "access": "函館駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14277/"
   },
   {
    "name": "『元禄地蔵尊』",
@@ -47787,6 +48337,46 @@
    "url": "https://www.memorial-object.jp/11342/"
   },
   {
+   "name": "『函館市立旭中学校跡記念碑』",
+   "lat": 41.7656661,
+   "lng": 140.7297187,
+   "address": "北海道函館市大森町２",
+   "access": "函館駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "学校",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14279/"
+  },
+  {
+   "name": "『函館朝市発祥の地』",
+   "lat": 41.7720338,
+   "lng": 140.725446,
+   "address": "北海道函館市若松町９",
+   "access": "函館駅から南へ約260m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR北海道",
+    "函館市",
+    "北海道",
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "道南いさりび鉄道線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14185/"
+  },
+  {
    "name": "『刀匠 山浦生誕之郷』",
    "lat": 36.3552164,
    "lng": 138.3754001,
@@ -48736,6 +49326,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09338/"
+  },
+  {
+   "name": "『前田利家公之像』",
+   "lat": 36.5655288,
+   "lng": 136.6623151,
+   "address": "石川県金沢市丸の内",
+   "access": "北鉄金沢駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13593/"
   },
   {
    "name": "『前田利家公像』",
@@ -50592,6 +51199,23 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2025/11/kitaageo_shunko2-1024x678.png",
    "url": "https://www.memorial-object.jp/00011_kitaageo-square-completed/"
+  },
+  {
+   "name": "『北上木場農業研修所跡』",
+   "lat": 32.7510675,
+   "lng": 130.3402526,
+   "address": "長崎県島原市",
+   "access": "島原港駅から約3.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "島原市",
+    "歴史",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14022/"
   },
   {
    "name": "『北但大震災伝承銅像』",
@@ -53033,6 +53657,26 @@
    "url": "https://www.memorial-object.jp/10344/"
   },
   {
+   "name": "『南串村庄屋屋敷跡 南串山町立第一小学校発祥之地』",
+   "lat": 32.6834422,
+   "lng": 130.1665751,
+   "address": "長崎県雲仙市南串山町甲",
+   "access": "愛野駅から約15.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14076/"
+  },
+  {
    "name": "『南元阿弥陀仏』",
    "lat": 35.2025201,
    "lng": 136.057713,
@@ -53923,6 +54567,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09471/"
+  },
+  {
+   "name": "『南蛮船来航の地』",
+   "lat": 33.0830146,
+   "lng": 129.7038286,
+   "address": "長崎県西海市西海町横瀬郷",
+   "access": "ハウステンボス駅から約8.7km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "西海市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14068/"
   },
   {
    "name": "『南谷戸のおおわらじ』",
@@ -55810,6 +56470,23 @@
    "url": "https://www.memorial-object.jp/04023/"
   },
   {
+   "name": "『古来道今甦る榎田路』",
+   "lat": 32.6568296,
+   "lng": 130.3053721,
+   "address": "長崎県南島原市有家町小川",
+   "access": "島原港駅から約13.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14087/"
+  },
+  {
    "name": "『古橋廣之進顕彰碑』",
    "lat": 34.7108199,
    "lng": 137.6195557,
@@ -56241,6 +56918,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07692/"
+  },
+  {
+   "name": "『史跡 キリシタン墓碑群七基』",
+   "lat": 32.6912556,
+   "lng": 130.3513814,
+   "address": "長崎県南島原市布津町乙",
+   "access": "島原港駅から約8.8km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14088/"
   },
   {
    "name": "『史跡 丸亀城跡』",
@@ -57408,6 +58103,59 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09013/"
+  },
+  {
+   "name": "『史跡日野江城跡』",
+   "lat": 32.6598635,
+   "lng": 130.2526516,
+   "address": "長崎県南島原市北有馬町戊",
+   "access": "島原港駅から約16.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14089/"
+  },
+  {
+   "name": "『史跡日野江城跡大手口』",
+   "lat": 32.6594291,
+   "lng": 130.2555716,
+   "address": "長崎県南島原市北有馬町戊",
+   "access": "島原港駅から約16.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14090/"
+  },
+  {
+   "name": "『史跡日野江城跡浦口』",
+   "lat": 32.659606,
+   "lng": 130.2496241,
+   "address": "長崎県南島原市北有馬町戊",
+   "access": "島原港駅から約16.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14091/"
   },
   {
    "name": "『史跡根城跡』",
@@ -62608,6 +63356,41 @@
    "url": "https://www.memorial-object.jp/05676/"
   },
   {
+   "name": "『国指定史跡 原城跡』",
+   "lat": 32.6349518,
+   "lng": 130.2576493,
+   "address": "長崎県南島原市南有馬町丁",
+   "access": "島原港駅から約18.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14093/"
+  },
+  {
+   "name": "『国指定史跡 原城跡』",
+   "lat": 32.6282289,
+   "lng": 130.2525759,
+   "address": "長崎県南島原市南有馬町乙",
+   "access": "島原港駅から約19.1km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14092/"
+  },
+  {
    "name": "『国指定史跡 唐沢山城跡』",
    "lat": 36.3542282,
    "lng": 139.5982159,
@@ -62716,6 +63499,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03671/"
+  },
+  {
+   "name": "『国指定天然記念物 大村神社のオオムラザクラ』",
+   "lat": 32.8973512,
+   "lng": 129.9573171,
+   "address": "長崎県大村市玖島１丁目",
+   "access": "大村駅から約1.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大村市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14029/"
   },
   {
    "name": "『国指定重要文化財 三光堂』",
@@ -63348,6 +64147,23 @@
    "url": "https://www.memorial-object.jp/04922/"
   },
   {
+   "name": "『國士浦敬一之碑』",
+   "lat": 33.3673147,
+   "lng": 129.556204,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14045/"
+  },
+  {
    "name": "『國學院大学 開校の地』",
    "lat": 35.7009096,
    "lng": 139.7475032,
@@ -63572,6 +64388,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04393/"
+  },
+  {
+   "name": "『國幣大社氣多神社』",
+   "lat": 36.924957,
+   "lng": 136.7673356,
+   "address": "石川県羽咋市寺家町",
+   "access": "千路駅から約3.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "羽咋市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13568/"
   },
   {
    "name": "『國幣小社 小國神社』",
@@ -64299,6 +65132,25 @@
    "url": "https://www.memorial-object.jp/00788/"
   },
   {
+   "name": "『土方歳三最期の地碑』",
+   "lat": 41.7772799,
+   "lng": 140.7313788,
+   "address": "北海道函館市若松町３３",
+   "access": "函館駅から北東へ約540m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR北海道",
+    "函館市",
+    "北海道",
+    "碑文",
+    "道南いさりび鉄道線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14187/"
+  },
+  {
    "name": "『土木学会技術賞受賞記念碑(山口貯水池堤体強化工事)』",
    "lat": 35.7748879,
    "lng": 139.4148057,
@@ -64998,6 +65850,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12507/"
+  },
+  {
+   "name": "『地神荒神魂』",
+   "lat": 32.6350491,
+   "lng": 130.2582335,
+   "address": "長崎県南島原市南有馬町丁",
+   "access": "島原港駅から約18.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "南島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14094/"
   },
   {
    "name": "『地花善』",
@@ -67656,6 +68524,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07755/"
+  },
+  {
+   "name": "『城山神社』",
+   "lat": 37.0088409,
+   "lng": 136.9841132,
+   "address": "石川県七尾市古城町",
+   "access": "七尾駅から約4.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "七尾市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13618/"
   },
   {
    "name": "『城山観世音』",
@@ -70965,6 +71850,25 @@
    "url": "https://www.memorial-object.jp/03718/"
   },
   {
+   "name": "『大友亀太郎像』",
+   "lat": 43.0599793,
+   "lng": 141.3572598,
+   "address": "北海道札幌市中央区南一条西１丁目１",
+   "access": "大通駅から南東へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市",
+    "東西線",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14234/"
+  },
+  {
    "name": "『大友宗麟候』",
    "lat": 33.2337084,
    "lng": 131.6063978,
@@ -72426,6 +73330,24 @@
    "url": "https://www.memorial-object.jp/02944/"
   },
   {
+   "name": "『大抜焼野農道記念碑』",
+   "lat": 32.6194808,
+   "lng": 130.212661,
+   "address": "長崎県南島原市南有馬町甲",
+   "access": "島原港駅から約22.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "記念碑",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14095/"
+  },
+  {
    "name": "『大日如来』",
    "lat": 32.5449541,
    "lng": 130.6796534,
@@ -73033,6 +73955,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02945/"
+  },
+  {
+   "name": "『大村純凞公』",
+   "lat": 32.8974591,
+   "lng": 129.9569399,
+   "address": "長崎県大村市玖島１丁目",
+   "access": "大村駅から約1.6km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "大村市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14030/"
   },
   {
    "name": "『大東の富士塚の庚申塔』",
@@ -73748,6 +74686,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12751/"
+  },
+  {
+   "name": "『大池改脩記念』",
+   "lat": 32.63723,
+   "lng": 130.2201062,
+   "address": "長崎県南島原市南有馬町丙",
+   "access": "島原港駅から約20.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14096/"
   },
   {
    "name": "『大池橋の東海道碑』",
@@ -75628,6 +76583,22 @@
    "url": "https://www.memorial-object.jp/08802/"
   },
   {
+   "name": "『大黒天磨崖仏』",
+   "lat": 32.7489189,
+   "lng": 130.2534722,
+   "address": "長崎県雲仙市小浜町雲仙",
+   "access": "島原港駅から約11.1km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14077/"
+  },
+  {
    "name": "『大黒天（青梅七福神）』",
    "lat": 35.7882958,
    "lng": 139.2610354,
@@ -77372,6 +78343,24 @@
    "url": "https://www.memorial-object.jp/04323/"
   },
   {
+   "name": "『天皇陛下行幸記念碑』",
+   "lat": 36.9250679,
+   "lng": 136.7673632,
+   "address": "石川県羽咋市寺家町",
+   "access": "千路駅から約3.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "羽咋市",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13569/"
+  },
+  {
    "name": "『天磐戸』",
    "lat": 35.4240963,
    "lng": 139.9530884,
@@ -77512,6 +78501,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13943/"
+  },
+  {
+   "name": "『天草四郎像』",
+   "lat": 32.6291883,
+   "lng": 130.2548574,
+   "address": "長崎県南島原市南有馬町乙",
+   "access": "島原港駅から約18.9km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "南島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14098/"
   },
   {
    "name": "『天草海軍航空隊 神風特別攻撃隊慰霊之碑』",
@@ -82117,6 +83122,23 @@
    "url": "https://www.memorial-object.jp/06407/"
   },
   {
+   "name": "『孫文先生故縁之地』",
+   "lat": 32.743117,
+   "lng": 129.8806764,
+   "address": "長崎県長崎市油屋町",
+   "access": "First floor駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14011/"
+  },
+  {
    "name": "『學は以て已むべからず』",
    "lat": 36.5656086,
    "lng": 136.6616593,
@@ -83646,6 +84668,22 @@
    "url": "https://www.memorial-object.jp/09977/"
   },
   {
+   "name": "『定点』",
+   "lat": 32.7526608,
+   "lng": 130.3372072,
+   "address": "長崎県島原市",
+   "access": "島原港駅から約3.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14023/"
+  },
+  {
    "name": "『定自在王菩薩』",
    "lat": 34.9373494,
    "lng": 134.8290799,
@@ -83998,6 +85036,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07330/"
+  },
+  {
+   "name": "『室生犀星の墓』",
+   "lat": 36.533985,
+   "lng": 136.661661,
+   "address": "石川県金沢市野田町",
+   "access": "野町駅から約2.7km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13595/"
   },
   {
    "name": "『室生犀星文学碑』",
@@ -86541,6 +87595,22 @@
    "url": "https://www.memorial-object.jp/00571/"
   },
   {
+   "name": "『小佐々氏墓所』",
+   "lat": 32.9708684,
+   "lng": 129.6473763,
+   "address": "長崎県西海市大瀬戸町多以良内郷",
+   "access": "坑外停留所駅から約10.1km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "西海市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14069/"
+  },
+  {
    "name": "『小作台開村 百年記念の碑』",
    "lat": 35.7766339,
    "lng": 139.3017698,
@@ -88364,6 +89434,24 @@
    "url": "https://www.memorial-object.jp/02503/"
   },
   {
+   "name": "『少年海員の碑』",
+   "lat": 41.7593152,
+   "lng": 140.7147188,
+   "address": "北海道函館市青柳町１２",
+   "access": "函館駅から約1.9km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "少年",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14283/"
+  },
+  {
    "name": "『少彦名命』",
    "lat": 35.7017883,
    "lng": 139.767533,
@@ -90133,6 +91221,24 @@
    "url": "https://www.memorial-object.jp/11726/"
   },
   {
+   "name": "『山田右衛門作住居跡』",
+   "lat": 32.6114913,
+   "lng": 130.1997104,
+   "address": "長崎県南島原市口之津町丁",
+   "access": "愛野駅から約23.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14100/"
+  },
+  {
    "name": "『山田岸松氏之像』",
    "lat": 34.6275348,
    "lng": 135.0543925,
@@ -90945,6 +92051,22 @@
    "url": "https://www.memorial-object.jp/08595/"
   },
   {
+   "name": "『岩永和泉守忠茂の墓』",
+   "lat": 32.9980641,
+   "lng": 129.7570107,
+   "address": "長崎県西海市西彼町喰場郷",
+   "access": "小串郷駅から約10.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "西海市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14070/"
+  },
+  {
    "name": "『岩瀬一里塚跡』",
    "lat": 40.272477,
    "lng": 140.4585384,
@@ -91227,6 +92349,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13893/"
+  },
+  {
+   "name": "『島原・天草一揆供養碑』",
+   "lat": 32.6278674,
+   "lng": 130.2484385,
+   "address": "長崎県南島原市南有馬町乙",
+   "access": "島原港駅から約19.3km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "供養塔",
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14101/"
   },
   {
    "name": "『島原城大手門跡』",
@@ -91683,6 +92823,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03068/"
+  },
+  {
+   "name": "『島永祐術壽像』",
+   "lat": 33.7248578,
+   "lng": 129.6515119,
+   "address": "長崎県壱岐市郷ノ浦町原島",
+   "access": "御厨駅から約39.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "壱岐市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14058/"
   },
   {
    "name": "『島田修二歌碑』",
@@ -94113,6 +95269,26 @@
    "url": "https://www.memorial-object.jp/11933/"
   },
   {
+   "name": "『帯広市民憲章』",
+   "lat": 42.9235702,
+   "lng": 143.1967409,
+   "address": "北海道帯広市西五条南７丁目１",
+   "access": "帯広駅から北西へ約740m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "市民憲章",
+    "帯広市",
+    "根室本線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14201/"
+  },
+  {
    "name": "『帯解地蔵尊』",
    "lat": 35.2332776,
    "lng": 139.60422,
@@ -94994,6 +96170,22 @@
    "url": "https://www.memorial-object.jp/14004/"
   },
   {
+   "name": "『平和の像』",
+   "lat": 32.7758407,
+   "lng": 129.8632278,
+   "address": "長崎県長崎市松山町",
+   "access": "浦上駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14012/"
+  },
+  {
    "name": "『平和の光』",
    "lat": 36.3283706,
    "lng": 138.415443,
@@ -95611,6 +96803,22 @@
   },
   {
    "name": "『平和祈念像』",
+   "lat": 32.640392,
+   "lng": 130.2308228,
+   "address": "長崎県南島原市南有馬町丙",
+   "access": "島原港駅から約19.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "南島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14102/"
+  },
+  {
+   "name": "『平和祈念像』",
    "lat": 32.7769421,
    "lng": 129.8639597,
    "address": "長崎県長崎市松山町９",
@@ -95888,6 +97096,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12512/"
+  },
+  {
+   "name": "『平塚時蔵』",
+   "lat": 41.7655082,
+   "lng": 140.7093283,
+   "address": "北海道函館市元町１２",
+   "access": "函館駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14284/"
   },
   {
    "name": "『平家様』",
@@ -96330,6 +97554,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05809/"
+  },
+  {
+   "name": "『平田文右衛門』",
+   "lat": 41.7654967,
+   "lng": 140.7093431,
+   "address": "北海道函館市元町１２",
+   "access": "函館駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14285/"
   },
   {
    "name": "『平田篤胤終焉の地』",
@@ -106088,6 +107328,23 @@
    "url": "https://www.memorial-object.jp/09519/"
   },
   {
+   "name": "『往月菊花着千秋』",
+   "lat": 43.0585251,
+   "lng": 141.3454383,
+   "address": "北海道札幌市中央区南一条西８丁目１１",
+   "access": "西11丁目駅から東へ約330m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14237/"
+  },
+  {
    "name": "『征清従軍者旌功紀念碑』",
    "lat": 33.9986977,
    "lng": 130.9564117,
@@ -106804,6 +108061,25 @@
    "url": "https://www.memorial-object.jp/02951/"
   },
   {
+   "name": "『御使御差遣記念碑』",
+   "lat": 43.0582112,
+   "lng": 141.3455104,
+   "address": "北海道札幌市中央区南一条西８丁目１１",
+   "access": "西11丁目駅から東へ約340m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東西線",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14238/"
+  },
+  {
    "name": "『御前曲輪』",
    "lat": 36.4048873,
    "lng": 138.9511468,
@@ -107296,6 +108572,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11438/"
+  },
+  {
+   "name": "『御大典記念』",
+   "lat": 33.3679408,
+   "lng": 129.5565688,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14046/"
   },
   {
    "name": "『御大典記念』",
@@ -108800,6 +110093,24 @@
    "url": "https://www.memorial-object.jp/11555/"
   },
   {
+   "name": "『御親閲記念碑』",
+   "lat": 41.7821876,
+   "lng": 140.7667711,
+   "address": "北海道函館市広野町６",
+   "access": "函館駅から約3.5km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14286/"
+  },
+  {
    "name": "『御観兵榎』",
    "lat": 35.6759341,
    "lng": 139.7208478,
@@ -109176,6 +110487,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06419/"
+  },
+  {
+   "name": "『復興の碑』",
+   "lat": 32.7445218,
+   "lng": 130.3767912,
+   "address": "長崎県島原市平成町",
+   "access": "島原港駅から約2.8km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14024/"
   },
   {
    "name": "『復興の誓い』",
@@ -110870,6 +112198,22 @@
    "url": "https://www.memorial-object.jp/01609/"
   },
   {
+   "name": "『志士沖禎介君』",
+   "lat": 33.3674996,
+   "lng": 129.5566969,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "平戸市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14047/"
+  },
+  {
    "name": "『志摩城跡』",
    "lat": 35.7226909,
    "lng": 140.4730957,
@@ -111695,6 +113039,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08173/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 33.7662997,
+   "lng": 129.7000652,
+   "address": "長崎県壱岐市郷ノ浦町柳田触",
+   "access": "西唐津駅から約41.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "壱岐市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14059/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 36.882407,
+   "lng": 136.7791629,
+   "address": "石川県羽咋市兵庫町",
+   "access": "南羽咋駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "羽咋市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13570/"
   },
   {
    "name": "『忠魂碑』",
@@ -114156,6 +115534,24 @@
    "url": "https://www.memorial-object.jp/05832/"
   },
   {
+   "name": "『愛国之士 沖禎介 横川省三 顕彰碑』",
+   "lat": 33.3675264,
+   "lng": 129.5567116,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14048/"
+  },
+  {
    "name": "『愛媛・八棟造りの民家』",
    "lat": 36.8077448,
    "lng": 139.712005,
@@ -114368,6 +115764,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03600/"
+  },
+  {
+   "name": "『愛染明王』",
+   "lat": 43.0526622,
+   "lng": 141.3554681,
+   "address": "北海道札幌市中央区南七条西３丁目１",
+   "access": "豊水すすきの駅から南西へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14240/"
   },
   {
    "name": "『愛染明王』",
@@ -114752,6 +116165,22 @@
    "url": "https://www.memorial-object.jp/11107/"
   },
   {
+   "name": "『慰霊の鐘』",
+   "lat": 32.7508955,
+   "lng": 130.3403804,
+   "address": "長崎県島原市",
+   "access": "島原港駅から約3.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14025/"
+  },
+  {
    "name": "『慰霊並災害復興之碑』",
    "lat": 35.653986,
    "lng": 138.989298,
@@ -115063,6 +116492,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06013/"
+  },
+  {
+   "name": "『慰霊碑』",
+   "lat": 33.3674136,
+   "lng": 129.5561846,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14049/"
   },
   {
    "name": "『慰霊碑』",
@@ -119597,6 +121043,24 @@
    "url": "https://www.memorial-object.jp/09202/"
   },
   {
+   "name": "『故 谷太夫 紀念碑』",
+   "lat": 43.0526252,
+   "lng": 141.3555453,
+   "address": "北海道札幌市中央区南七条西３丁目１",
+   "access": "豊水すすきの駅から南西へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東豊線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14241/"
+  },
+  {
    "name": "『故・古賀政男 (作曲家)』",
    "lat": 35.711443,
    "lng": 139.7733708,
@@ -121271,6 +122735,23 @@
    "url": "https://www.memorial-object.jp/01298/"
   },
   {
+   "name": "『新島襄海外渡航の地碑』",
+   "lat": 41.7690918,
+   "lng": 140.712245,
+   "address": "北海道函館市大町１１",
+   "access": "函館駅から約1.3km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14287/"
+  },
+  {
    "name": "『新川放水路通水記念』",
    "lat": 34.7078208,
    "lng": 137.6818925,
@@ -121980,6 +123461,23 @@
   },
   {
    "name": "『新観光百選の地』",
+   "lat": 32.6599984,
+   "lng": 130.2527375,
+   "address": "長崎県南島原市北有馬町戊",
+   "access": "島原港駅から約16.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14103/"
+  },
+  {
+   "name": "『新観光百選の地』",
    "lat": 32.7384313,
    "lng": 129.8727429,
    "address": "長崎県長崎市東山手町２",
@@ -122086,6 +123584,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10125/"
+  },
+  {
+   "name": "『新選組最後の地』",
+   "lat": 41.7728858,
+   "lng": 140.7041384,
+   "address": "北海道函館市入舟町７",
+   "access": "函館駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14288/"
   },
   {
    "name": "『新選組永倉新八墓』",
@@ -123774,6 +125288,23 @@
    "url": "https://www.memorial-object.jp/02276/"
   },
   {
+   "name": "『日本最初 たばこ種子渡来之地』",
+   "lat": 33.368479,
+   "lng": 129.5564444,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14050/"
+  },
+  {
    "name": "『日本最初 萬靈殿』",
    "lat": 34.8117954,
    "lng": 135.35243,
@@ -123834,6 +125365,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13903/"
+  },
+  {
+   "name": "『日本本土最西端の地』",
+   "lat": 33.217612,
+   "lng": 129.5535989,
+   "address": "長崎県佐世保市小佐々町楠泊",
+   "access": "小浦駅から約8.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "佐世保市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14018/"
   },
   {
    "name": "『日本橋 さくら通り』",
@@ -123996,6 +125543,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02954/"
+  },
+  {
+   "name": "『日本海海戦記念碑』",
+   "lat": 34.6644968,
+   "lng": 129.4907486,
+   "address": "長崎県対馬市上対馬町西泊",
+   "access": "三苫駅から約136.6km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "対馬市",
+    "碑文",
+    "記念碑",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14056/"
   },
   {
    "name": "『日本発祥 おのころ島神社』",
@@ -124182,6 +125747,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07575/"
+  },
+  {
+   "name": "『日本釧路種』",
+   "lat": 43.0096762,
+   "lng": 144.2729008,
+   "address": "北海道釧路市大楽毛４丁目５",
+   "access": "大楽毛駅から北西へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "根室本線",
+    "釧路市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14199/"
   },
   {
    "name": "『日本電気創立当時の建物基礎』",
@@ -124673,6 +126256,44 @@
    "url": "https://www.memorial-object.jp/07227/"
   },
   {
+   "name": "『日野江城跡』",
+   "lat": 32.6597802,
+   "lng": 130.2525946,
+   "address": "長崎県南島原市北有馬町戊",
+   "access": "島原港駅から約16.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14104/"
+  },
+  {
+   "name": "『日野江神社鳥居建立記念碑』",
+   "lat": 32.6596831,
+   "lng": 130.252547,
+   "address": "長崎県南島原市北有馬町戊",
+   "access": "島原港駅から約16.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "動物",
+    "南島原市",
+    "碑文",
+    "記念碑",
+    "長崎県",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14105/"
+  },
+  {
    "name": "『日野熊蔵之像』",
    "lat": 35.6685779,
    "lng": 139.6932127,
@@ -124749,6 +126370,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12667/"
+  },
+  {
+   "name": "『日露慰霊の碑』",
+   "lat": 34.6645294,
+   "lng": 129.4908123,
+   "address": "長崎県対馬市上対馬町西泊",
+   "access": "三苫駅から約136.6km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "対馬市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14057/"
   },
   {
    "name": "『日露戦争従軍記念碑』",
@@ -125668,6 +127306,25 @@
    "url": "https://www.memorial-object.jp/03386/"
   },
   {
+   "name": "『旧函館駅所在地』",
+   "lat": 41.7734221,
+   "lng": 140.7262433,
+   "address": "北海道函館市若松町１３",
+   "access": "函館駅から南へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "函館市",
+    "北海道",
+    "碑文",
+    "道南いさりび鉄道線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14188/"
+  },
+  {
    "name": "『旧北海道庁舎』",
    "lat": 36.8077415,
    "lng": 139.7118941,
@@ -125890,6 +127547,22 @@
    "url": "https://www.memorial-object.jp/08593/"
   },
   {
+   "name": "『旧大藪小路』",
+   "lat": 36.5617625,
+   "lng": 136.652168,
+   "address": "石川県金沢市片町２丁目７",
+   "access": "野町駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13544/"
+  },
+  {
    "name": "『旧宇田川家住宅』",
    "lat": 35.6617418,
    "lng": 139.8921988,
@@ -125906,6 +127579,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08594/"
+  },
+  {
+   "name": "『旧官修墳墓（新政府軍の墓）』",
+   "lat": 41.7597946,
+   "lng": 140.7131262,
+   "address": "北海道函館市青柳町７",
+   "access": "函館駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14289/"
   },
   {
    "name": "『旧富岡橋親柱』",
@@ -126737,6 +128427,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08070/"
+  },
+  {
+   "name": "『旧白銀町』",
+   "lat": 36.573575,
+   "lng": 136.6512521,
+   "address": "石川県金沢市玉川町１２",
+   "access": "北鉄金沢駅から南へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13505/"
   },
   {
    "name": "『旧石材埋設箇所』",
@@ -128413,6 +130120,23 @@
    "url": "https://www.memorial-object.jp/09741/"
   },
   {
+   "name": "『明治天皇御駐蹕之地碑』",
+   "lat": 43.0409419,
+   "lng": 141.3438256,
+   "address": "北海道札幌市中央区南十四条西１０丁目１",
+   "access": "西線11条駅から南東へ約760m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14243/"
+  },
+  {
    "name": "『明治天皇御駐蹕之處』",
    "lat": 36.2428011,
    "lng": 137.9685254,
@@ -128560,6 +130284,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08103/"
+  },
+  {
+   "name": "『明治天皇聖蹟』",
+   "lat": 43.0624554,
+   "lng": 141.3537831,
+   "address": "北海道札幌市中央区北一条西２丁目１",
+   "access": "大通駅から北西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市",
+    "東西線",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14244/"
   },
   {
    "name": "『明治天皇聖蹟』",
@@ -128794,6 +130537,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10737/"
+  },
+  {
+   "name": "『明治天皇行幸記念』",
+   "lat": 41.7657783,
+   "lng": 140.7096934,
+   "address": "北海道函館市元町１２",
+   "access": "函館駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14290/"
   },
   {
    "name": "『明治天皇遙拝所』",
@@ -130670,6 +132429,25 @@
    "url": "https://www.memorial-object.jp/01780/"
   },
   {
+   "name": "『曙小学校校歌碑』",
+   "lat": 43.0453824,
+   "lng": 141.34427,
+   "address": "北海道札幌市中央区南十一条西９丁目４",
+   "access": "西線11条駅から東へ約680m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北海道",
+    "学校",
+    "札幌市",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14246/"
+  },
+  {
    "name": "『曳舟中之橋』",
    "lat": 35.7521604,
    "lng": 139.8425972,
@@ -131056,6 +132834,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09363/"
+  },
+  {
+   "name": "『月光仮面の像』",
+   "lat": 41.7727154,
+   "lng": 140.7323217,
+   "address": "北海道函館市松風町１７",
+   "access": "函館駅から東へ約530m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR北海道",
+    "函館市",
+    "北海道",
+    "道南いさりび鉄道線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14189/"
   },
   {
    "name": "『月光王菩薩』",
@@ -131445,6 +133241,24 @@
    "url": "https://www.memorial-object.jp/11806/"
   },
   {
+   "name": "『有馬セミナリヨ跡』",
+   "lat": 32.6569254,
+   "lng": 130.2495394,
+   "address": "長崎県南島原市北有馬町戊",
+   "access": "島原港駅から約16.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14107/"
+  },
+  {
    "name": "『有馬富士公園』",
    "lat": 34.9199689,
    "lng": 135.2291748,
@@ -131822,6 +133636,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13562/"
+  },
+  {
+   "name": "『木下弥八郎顕彰碑』",
+   "lat": 43.0489134,
+   "lng": 141.3568393,
+   "address": "北海道札幌市中央区南十条西２丁目１",
+   "access": "中島公園駅から北東へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市",
+    "碑文",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14248/"
   },
   {
    "name": "『木下惠介 生誕100年碑』",
@@ -133183,6 +135016,47 @@
    "url": "https://www.memorial-object.jp/12797/"
   },
   {
+   "name": "『札幌冬季オリンピック聖火台』",
+   "lat": 43.0614823,
+   "lng": 141.3545234,
+   "address": "北海道札幌市中央区大通西２丁目１",
+   "access": "大通駅から北西へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市",
+    "東西線",
+    "東豊線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14250/"
+  },
+  {
+   "name": "『札幌市民憲章』",
+   "lat": 43.0613871,
+   "lng": 141.3544423,
+   "address": "北海道札幌市中央区大通西２丁目１",
+   "access": "大通駅から北西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "市民憲章",
+    "札幌市",
+    "東西線",
+    "東豊線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14251/"
+  },
+  {
    "name": "『札幌時計台』",
    "lat": 36.8077065,
    "lng": 139.7118865,
@@ -133199,6 +135073,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08437/"
+  },
+  {
+   "name": "『札幌遠友夜学校跡地』",
+   "lat": 43.057264,
+   "lng": 141.3628309,
+   "address": "北海道札幌市中央区南四条東４丁目１",
+   "access": "バスセンター前駅から南へ約480m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "学校",
+    "札幌市",
+    "東西線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14252/"
   },
   {
    "name": "『朱舜水記念碑』",
@@ -138910,6 +140804,22 @@
    "url": "https://www.memorial-object.jp/09772/"
   },
   {
+   "name": "『柳に緑 花に紅』",
+   "lat": 37.388959,
+   "lng": 136.9065464,
+   "address": "石川県輪島市河井町２０",
+   "access": "穴水駅から約17.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "輪島市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13563/"
+  },
+  {
    "name": "『柳の精』",
    "lat": 35.5189434,
    "lng": 139.4785083,
@@ -139436,6 +141346,24 @@
    "url": "https://www.memorial-object.jp/10085/"
   },
   {
+   "name": "『栗田末松君 木尾久雄君 彰徳碑』",
+   "lat": 36.4521999,
+   "lng": 136.6240581,
+   "address": "石川県白山市鶴来本町４丁目",
+   "access": "鶴来駅から東へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北陸鉄道石川線",
+    "白山市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13591/"
+  },
+  {
    "name": "『栗田種夫君頌徳碑』",
    "lat": 33.5907574,
    "lng": 132.6389218,
@@ -139937,6 +141865,25 @@
    "url": "https://www.memorial-object.jp/07199/"
   },
   {
+   "name": "『桑園延命地蔵尊』",
+   "lat": 43.0671493,
+   "lng": 141.3399505,
+   "address": "北海道札幌市中央区北六条西１０丁目１",
+   "access": "桑園駅から南東へ約760m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "地蔵",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14253/"
+  },
+  {
    "name": "『桑崎砂丘』",
    "lat": 36.1765436,
    "lng": 139.5121605,
@@ -140008,6 +141955,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05940/"
+  },
+  {
+   "name": "『桜之碑』",
+   "lat": 41.7551254,
+   "lng": 140.7156491,
+   "address": "北海道函館市青柳町１７",
+   "access": "函館駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14291/"
   },
   {
    "name": "『桜台ニュータウン』",
@@ -141490,6 +143454,23 @@
    "url": "https://www.memorial-object.jp/03074/"
   },
   {
+   "name": "『榎田道路改修記念』",
+   "lat": 32.658298,
+   "lng": 130.3049148,
+   "address": "長崎県南島原市有家町小川",
+   "access": "島原港駅から約13.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14108/"
+  },
+  {
    "name": "『榛村純一之像』",
    "lat": 34.7691852,
    "lng": 137.9982784,
@@ -142481,6 +144462,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06432/"
+  },
+  {
+   "name": "『橘三喜翁顕彰碑』",
+   "lat": 33.368101,
+   "lng": 129.556668,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "平戸市",
+    "歴史",
+    "碑文",
+    "長崎県",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14051/"
+  },
+  {
+   "name": "『橘周太中佐像』",
+   "lat": 32.7844472,
+   "lng": 130.204172,
+   "address": "長崎県雲仙市千々石町戊",
+   "access": "愛野駅から約5.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14078/"
   },
   {
    "name": "『橘家圓蔵之碑』",
@@ -143526,6 +145542,23 @@
    "url": "https://www.memorial-object.jp/03939/"
   },
   {
+   "name": "『正覺院』",
+   "lat": 36.9259605,
+   "lng": 136.7668509,
+   "address": "石川県羽咋市寺家町",
+   "access": "千路駅から約3.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "羽咋市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13571/"
+  },
+  {
    "name": "『正雪地蔵尊』",
    "lat": 35.7019609,
    "lng": 139.7325042,
@@ -144222,6 +146255,23 @@
    "url": "https://www.memorial-object.jp/06434/"
   },
   {
+   "name": "『歩兵少佐佐藤嘉平次君碑』",
+   "lat": 32.8966448,
+   "lng": 129.9571536,
+   "address": "長崎県大村市玖島１丁目",
+   "access": "大村駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大村市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14034/"
+  },
+  {
    "name": "『歩兵第十七聯隊之碑』",
    "lat": 39.7216537,
    "lng": 140.1235273,
@@ -144539,6 +146589,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00871/"
+  },
+  {
+   "name": "『殉国慰霊塔』",
+   "lat": 32.6042298,
+   "lng": 130.1967809,
+   "address": "長崎県南島原市口之津町甲",
+   "access": "愛野駅から約24.1km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14109/"
   },
   {
    "name": "『殉国碑』",
@@ -148867,6 +150934,24 @@
    "url": "https://www.memorial-object.jp/03108/"
   },
   {
+   "name": "『沖縄戦戦没者慰霊碑』",
+   "lat": 43.0410684,
+   "lng": 141.3528517,
+   "address": "北海道札幌市中央区南十五条西５丁目１",
+   "access": "幌平橋駅から西へ約270m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14254/"
+  },
+  {
    "name": "『沖野忠雄先生』",
    "lat": 35.4810735,
    "lng": 134.8703534,
@@ -152570,6 +154655,24 @@
    "url": "https://www.memorial-object.jp/09521/"
   },
   {
+   "name": "『浮体式洋上風力発電「はえんかぜ」発祥の地』",
+   "lat": 32.7562642,
+   "lng": 128.9895867,
+   "address": "長崎県五島市伊福貴町",
+   "access": "坑道奥部停留所駅から約59.0km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "五島市",
+    "歴史",
+    "発祥の地",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14063/"
+  },
+  {
    "name": "『浮庵 Fuan』",
    "lat": 35.409475,
    "lng": 138.860582,
@@ -155781,6 +157884,22 @@
    "url": "https://www.memorial-object.jp/08310/"
   },
   {
+   "name": "『渡邉熊四郎』",
+   "lat": 41.7655025,
+   "lng": 140.7093357,
+   "address": "北海道函館市元町１２",
+   "access": "函館駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14292/"
+  },
+  {
    "name": "『渥美清』",
    "lat": 35.711364,
    "lng": 139.7733955,
@@ -157878,6 +159997,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11448/"
+  },
+  {
+   "name": "『火砕流被災校舎保存記念』",
+   "lat": 32.7455725,
+   "lng": 130.3405091,
+   "address": "長崎県南島原市深江町戊",
+   "access": "島原港駅から約3.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "南島原市",
+    "学校",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14110/"
   },
   {
    "name": "『火防地蔵』",
@@ -160114,6 +162250,23 @@
    "url": "https://www.memorial-object.jp/10838/"
   },
   {
+   "name": "『牛魂碑』",
+   "lat": 33.194303,
+   "lng": 129.0708524,
+   "address": "長崎県北松浦郡小値賀町前方郷",
+   "access": "西田平駅から約51.1km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "小値賀町",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14121/"
+  },
+  {
    "name": "『牡丹』",
    "lat": 35.5651897,
    "lng": 138.50193,
@@ -160754,6 +162907,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05624/"
+  },
+  {
+   "name": "『狛犬』",
+   "lat": 43.0408691,
+   "lng": 141.3536188,
+   "address": "北海道札幌市中央区南十五条西５丁目１",
+   "access": "幌平橋駅から西へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14256/"
   },
   {
    "name": "『狛犬』",
@@ -161669,6 +163839,22 @@
    "url": "https://www.memorial-object.jp/07176/"
   },
   {
+   "name": "『猪垣起点』",
+   "lat": 33.0347079,
+   "lng": 129.6834561,
+   "address": "長崎県西海市西海町中浦北郷",
+   "access": "ハウステンボス駅から約12.3km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "西海市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14072/"
+  },
+  {
    "name": "『猪戸温泉通りの由来』",
    "lat": 34.972822,
    "lng": 139.0951277,
@@ -162021,6 +164207,38 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02529/"
+  },
+  {
+   "name": "『猿田彦大神』",
+   "lat": 32.7165046,
+   "lng": 130.3491797,
+   "address": "長崎県南島原市深江町丙",
+   "access": "島原港駅から約6.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14112/"
+  },
+  {
+   "name": "『猿田彦大神』",
+   "lat": 32.8650567,
+   "lng": 130.2508382,
+   "address": "長崎県雲仙市瑞穂町西郷甲",
+   "access": "西郷駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14079/"
   },
   {
    "name": "『猿田彦大神』",
@@ -163086,6 +165304,24 @@
    "url": "https://www.memorial-object.jp/03162/"
   },
   {
+   "name": "『玖島城址石垣復元完成記念碑』",
+   "lat": 32.897011,
+   "lng": 129.9571317,
+   "address": "長崎県大村市玖島１丁目",
+   "access": "大村駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大村市",
+    "碑文",
+    "記念碑",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14036/"
+  },
+  {
    "name": "『珠算碑』",
    "lat": 34.3572985,
    "lng": 134.8387201,
@@ -163860,6 +166096,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06841/"
+  },
+  {
+   "name": "『生命の木: 平和の贈り物』",
+   "lat": 32.7757815,
+   "lng": 129.8633099,
+   "address": "長崎県長崎市松山町",
+   "access": "浦上駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14014/"
   },
   {
    "name": "『生姜塚』",
@@ -166338,6 +168590,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09482/"
+  },
+  {
+   "name": "『白寿観音』",
+   "lat": 36.9257793,
+   "lng": 136.766694,
+   "address": "石川県羽咋市寺家町",
+   "access": "千路駅から約3.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "石川県",
+    "羽咋市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13572/"
   },
   {
    "name": "『白山大明神』",
@@ -168963,6 +171231,24 @@
   },
   {
    "name": "『皇太子殿下行啓記念碑』",
+   "lat": 41.7635723,
+   "lng": 140.7119334,
+   "address": "北海道函館市元町４",
+   "access": "函館駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14293/"
+  },
+  {
+   "name": "『皇太子殿下行啓記念碑』",
    "lat": 34.1672377,
    "lng": 132.1792398,
    "address": "山口県岩国市岩国１丁目２",
@@ -169426,6 +171712,25 @@
    "url": "https://www.memorial-object.jp/00481/"
   },
   {
+   "name": "『相撲力士石碑』",
+   "lat": 36.8911092,
+   "lng": 136.7790825,
+   "address": "石川県羽咋市南中央町１５２",
+   "access": "羽咋駅から南西へ約730m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "七尾線",
+    "石川県",
+    "碑文",
+    "羽咋市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13511/"
+  },
+  {
    "name": "『相生の松』",
    "lat": 36.0925446,
    "lng": 139.1034906,
@@ -169513,6 +171818,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07780/"
+  },
+  {
+   "name": "『眉山治山祈念公苑』",
+   "lat": 32.7755473,
+   "lng": 130.3583651,
+   "address": "長崎県島原市上の原３丁目",
+   "access": "島原港駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14026/"
   },
   {
    "name": "『県営かんがい排水事業南小畔地区竣工記念碑』",
@@ -169670,6 +171991,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09078/"
+  },
+  {
+   "name": "『県指定史跡 大村藩お船蔵跡』",
+   "lat": 32.8962237,
+   "lng": 129.9555901,
+   "address": "長崎県大村市玖島１丁目",
+   "access": "大村駅から約1.7km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "大村市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14037/"
+  },
+  {
+   "name": "『県指定天然記念物 大村神社のクシマザクラ』",
+   "lat": 32.8971984,
+   "lng": 129.957128,
+   "address": "長崎県大村市玖島１丁目",
+   "access": "大村駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大村市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14038/"
   },
   {
    "name": "『県指定有形文化財 防府天満宮の石大鳥居』",
@@ -171486,6 +173842,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01642/"
+  },
+  {
+   "name": "『石川啄木像・歌碑』",
+   "lat": 43.762584,
+   "lng": 142.359534,
+   "address": "北海道旭川市宮下通９丁目３",
+   "access": "旭川駅から東へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14194/"
+  },
+  {
+   "name": "『石川啄木宿泊の地』",
+   "lat": 43.7645101,
+   "lng": 142.3587758,
+   "address": "北海道旭川市宮下通８丁目１９５３",
+   "access": "旭川駅から北へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14195/"
   },
   {
    "name": "『石川孫市碑』",
@@ -174478,6 +176868,22 @@
    "url": "https://www.memorial-object.jp/12517/"
   },
   {
+   "name": "『神居古潭石』",
+   "lat": 43.762696,
+   "lng": 142.35738,
+   "address": "北海道旭川市宮下通８丁目３",
+   "access": "旭川駅から西へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14196/"
+  },
+  {
    "name": "『神山霊土歌碑』",
    "lat": 35.7829552,
    "lng": 139.149715,
@@ -176090,6 +178496,23 @@
    "url": "https://www.memorial-object.jp/08966/"
   },
   {
+   "name": "『福徳円満大満潮大神』",
+   "lat": 32.629248,
+   "lng": 130.254902,
+   "address": "長崎県南島原市南有馬町乙",
+   "access": "島原港駅から約18.9km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14114/"
+  },
+  {
    "name": "『福徳子育地蔵尊』",
    "lat": 35.7447307,
    "lng": 139.7968628,
@@ -177168,6 +179591,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12932/"
+  },
+  {
+   "name": "『秋葉山常夜燈』",
+   "lat": 34.9435842,
+   "lng": 137.9224616,
+   "address": "静岡県浜松市天竜区春野町堀之内",
+   "access": "戸綿駅から約12.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13490/"
   },
   {
    "name": "『秋葉山常夜燈』",
@@ -179661,6 +182101,24 @@
    "url": "https://www.memorial-object.jp/09654/"
   },
   {
+   "name": "『童謡「チューリップ」の歌碑』",
+   "lat": 41.759708,
+   "lng": 140.7141427,
+   "address": "北海道函館市青柳町９",
+   "access": "函館駅から約1.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14294/"
+  },
+  {
    "name": "『竪穴式住居』",
    "lat": 39.7388581,
    "lng": 140.0843736,
@@ -179760,6 +182218,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00213_1.jpg",
    "url": "https://www.memorial-object.jp/00213/"
+  },
+  {
+   "name": "『竹村まや女史の歌碑』",
+   "lat": 43.0406997,
+   "lng": 141.3536499,
+   "address": "北海道札幌市中央区南十五条西５丁目１",
+   "access": "幌平橋駅から西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14258/"
   },
   {
    "name": "『竹根石手水鉢』",
@@ -185517,6 +187994,22 @@
    "url": "https://www.memorial-object.jp/10971/"
   },
   {
+   "name": "『箱館郵便役所跡の碑 (北海道初の郵便局)』",
+   "lat": 41.7707962,
+   "lng": 140.7098391,
+   "address": "北海道函館市大町１３−１",
+   "access": "函館駅から約1.4km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14295/"
+  },
+  {
    "name": "『築地塀』",
    "lat": 39.7400228,
    "lng": 140.082828,
@@ -187404,6 +189897,24 @@
    "url": "https://www.memorial-object.jp/06231/"
   },
   {
+   "name": "『網走消防百年記念之碑「義勇」』",
+   "lat": 44.0175324,
+   "lng": 144.270487,
+   "address": "北海道網走市桂町２丁目１",
+   "access": "桂台駅から西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "碑文",
+    "網走市",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14205/"
+  },
+  {
    "name": "『網野小学校跡』",
    "lat": 35.6821848,
    "lng": 135.0252423,
@@ -189202,6 +191713,22 @@
    "url": "https://www.memorial-object.jp/05407/"
   },
   {
+   "name": "『聖テレジア（テレサ）の像』",
+   "lat": 43.0465058,
+   "lng": 141.3416596,
+   "address": "北海道札幌市中央区南十条西１１丁目１",
+   "access": "西線11条駅から北東へ約510m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14259/"
+  },
+  {
    "name": "『聖フランシス』",
    "lat": 35.7214751,
    "lng": 139.6734425,
@@ -189591,6 +192118,22 @@
    "url": "https://www.memorial-object.jp/03116/"
   },
   {
+   "name": "『聖母マリア』",
+   "lat": 32.8391653,
+   "lng": 129.7156295,
+   "address": "長崎県長崎市下黒崎町",
+   "access": "坑道奥部停留所駅から約11.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14015/"
+  },
+  {
    "name": "『聖母像』",
    "lat": 35.4362094,
    "lng": 139.6472623,
@@ -189676,6 +192219,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01822/"
+  },
+  {
+   "name": "『聖観世音菩薩立像』",
+   "lat": 32.7755773,
+   "lng": 130.3581406,
+   "address": "長崎県島原市上の原３丁目",
+   "access": "島原港駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14027/"
   },
   {
    "name": "『聖観音』",
@@ -190338,6 +192897,22 @@
    "url": "https://www.memorial-object.jp/01928/"
   },
   {
+   "name": "『至誠報徳』",
+   "lat": 32.745551,
+   "lng": 130.3405078,
+   "address": "長崎県南島原市深江町戊",
+   "access": "島原港駅から約3.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "南島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14115/"
+  },
+  {
    "name": "『臼田亜浪句碑』",
    "lat": 36.3258328,
    "lng": 138.4172493,
@@ -190884,6 +193459,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08767/"
+  },
+  {
+   "name": "『船溜まり記念碑』",
+   "lat": 32.7531916,
+   "lng": 128.9700207,
+   "address": "長崎県五島市伊福貴町",
+   "access": "坑道奥部停留所駅から約60.8km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "五島市",
+    "碑文",
+    "記念碑",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14064/"
   },
   {
    "name": "『船越山』",
@@ -195860,6 +198453,24 @@
    "url": "https://www.memorial-object.jp/09362/"
   },
   {
+   "name": "『藩主の御居間跡の碑』",
+   "lat": 32.8978297,
+   "lng": 129.9574977,
+   "address": "長崎県大村市玖島１丁目",
+   "access": "大村駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大村市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14040/"
+  },
+  {
    "name": "『藩祖津軽為信公像』",
    "lat": 40.6071773,
    "lng": 140.4686979,
@@ -196064,6 +198675,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00753/"
+  },
+  {
+   "name": "『虫塚』",
+   "lat": 41.7558759,
+   "lng": 140.7146416,
+   "address": "北海道函館市青柳町１７",
+   "access": "函館駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14296/"
   },
   {
    "name": "『虫尾郷』",
@@ -199201,6 +201829,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11337/"
+  },
+  {
+   "name": "『要石』",
+   "lat": 37.3941952,
+   "lng": 136.9061725,
+   "address": "石川県輪島市河井町４",
+   "access": "穴水駅から約18.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "石川県",
+    "輪島市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13564/"
   },
   {
    "name": "『要石建立由来之碑』",
@@ -203677,6 +206321,22 @@
    "url": "https://www.memorial-object.jp/13445/"
   },
   {
+   "name": "『語らい』",
+   "lat": 43.0412221,
+   "lng": 141.3445383,
+   "address": "北海道札幌市中央区南十四条西１０丁目１",
+   "access": "西線11条駅から南東へ約790m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14261/"
+  },
+  {
    "name": "『誠愛剣法発祥地』",
    "lat": 35.4652839,
    "lng": 139.6108313,
@@ -204128,6 +206788,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03295/"
+  },
+  {
+   "name": "『諸国民友好の像』",
+   "lat": 32.7759496,
+   "lng": 129.863282,
+   "address": "長崎県長崎市松山町",
+   "access": "浦上駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14016/"
   },
   {
    "name": "『諸島稲荷神社参道』",
@@ -204842,6 +207518,23 @@
    "url": "https://www.memorial-object.jp/12287/"
   },
   {
+   "name": "『豊臣頼高 中村（村里）美濃一定公之廟所』",
+   "lat": 32.8657353,
+   "lng": 130.2974852,
+   "address": "長崎県雲仙市国見町多比良丙",
+   "access": "多比良駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14080/"
+  },
+  {
    "name": "『豐川吒枳尼眞天』",
    "lat": 35.4831067,
    "lng": 139.570227,
@@ -205482,6 +208175,24 @@
    "url": "https://www.memorial-object.jp/08299/"
   },
   {
+   "name": "『贈正五位 小川幸三先生故宅碑』",
+   "lat": 36.44928,
+   "lng": 136.629614,
+   "address": "石川県白山市鶴来日詰町３５",
+   "access": "鶴来駅から南東へ約600m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "北陸鉄道石川線",
+    "白山市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13518/"
+  },
+  {
    "name": "『贈正五位阿江興助翁像』",
    "lat": 34.9453653,
    "lng": 134.9625401,
@@ -205516,6 +208227,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07351/"
+  },
+  {
+   "name": "『赤い靴の歌碑』",
+   "lat": 43.0404955,
+   "lng": 141.3439049,
+   "address": "北海道札幌市中央区南十四条西１０丁目２",
+   "access": "西線11条駅から南東へ約790m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14263/"
   },
   {
    "name": "『赤とんぼ歌碑』",
@@ -206151,6 +208880,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07377/"
+  },
+  {
+   "name": "『越木岩神社震災復旧復興の碑』",
+   "lat": 34.7576945,
+   "lng": 135.3225229,
+   "address": "兵庫県西宮市甑岩町",
+   "access": "甲陽園駅から南西へ約780m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "兵庫県",
+    "碑文",
+    "西宮市",
+    "阪急甲陽線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/07378/"
   },
   {
    "name": "『越木岩神社震災復旧復興の碑』",
@@ -207321,6 +210069,22 @@
    "url": "https://www.memorial-object.jp/13626/"
   },
   {
+   "name": "『輪島朝市』",
+   "lat": 37.3956712,
+   "lng": 136.9037354,
+   "address": "石川県輪島市河井町２",
+   "access": "穴水駅から約18.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "輪島市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13508/"
+  },
+  {
    "name": "『輪廻の森』",
    "lat": 34.9572567,
    "lng": 134.7645716,
@@ -207390,6 +210154,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12212/"
+  },
+  {
+   "name": "『辞本涯』",
+   "lat": 32.7843277,
+   "lng": 128.6645544,
+   "address": "長崎県五島市三井楽町柏",
+   "access": "坑道奥部停留所駅から約88.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "五島市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14065/"
   },
   {
    "name": "『辨財天』",
@@ -207542,6 +210322,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10289/"
+  },
+  {
+   "name": "『農道拡幅記念』",
+   "lat": 32.6194938,
+   "lng": 130.2126114,
+   "address": "長崎県南島原市南有馬町甲",
+   "access": "島原港駅から約22.2km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14116/"
   },
   {
    "name": "『農道改修記念碑』",
@@ -210094,6 +212891,23 @@
   },
   {
    "name": "『道路元標』",
+   "lat": 36.8824333,
+   "lng": 136.7792454,
+   "address": "石川県羽咋市兵庫町",
+   "access": "南羽咋駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "羽咋市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13574/"
+  },
+  {
+   "name": "『道路元標』",
    "lat": 35.792533,
    "lng": 139.447567,
    "address": "埼玉県所沢市上新井２丁目７０",
@@ -211055,6 +213869,23 @@
    "url": "https://www.memorial-object.jp/01839/"
   },
   {
+   "name": "『都もどり地蔵』",
+   "lat": 36.3266609,
+   "lng": 136.3733184,
+   "address": "石川県加賀市八日市町１",
+   "access": "動橋駅から約0.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "加賀市",
+    "地蔵",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13567/"
+  },
+  {
    "name": "『都会の回路』",
    "lat": 36.549066,
    "lng": 136.7102697,
@@ -211418,6 +214249,23 @@
    "url": "https://www.memorial-object.jp/06477/"
   },
   {
+   "name": "『酔ひどれも 踊りつかれて ぬくい雨　山頭火』",
+   "lat": 33.3674223,
+   "lng": 129.5566164,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14052/"
+  },
+  {
    "name": "『酪農翁 十河友八郎之碑』",
    "lat": 34.2782333,
    "lng": 134.7974216,
@@ -211738,6 +214586,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09486/"
+  },
+  {
+   "name": "『重なる形』",
+   "lat": 43.055255,
+   "lng": 141.3533248,
+   "address": "北海道札幌市中央区南四条西４丁目１",
+   "access": "すすきの駅から南へ約10m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14265/"
   },
   {
    "name": "『重ね福銭』",
@@ -212072,6 +214937,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08021/"
+  },
+  {
+   "name": "『野口雨情詩碑』",
+   "lat": 42.9858963,
+   "lng": 144.3837015,
+   "address": "北海道釧路市北大通８丁目２",
+   "access": "釧路駅から南へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "根室本線",
+    "歌碑",
+    "碑文",
+    "詩碑",
+    "釧路市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14200/"
   },
   {
    "name": "『野島貝塚』",
@@ -213204,6 +216090,23 @@
    "url": "https://www.memorial-object.jp/13612/"
   },
   {
+   "name": "『金濵眼鏡橋』",
+   "lat": 32.7091106,
+   "lng": 130.1875309,
+   "address": "長崎県雲仙市小浜町南木指",
+   "access": "愛野駅から約12.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "碑文",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14081/"
+  },
+  {
    "name": "『金照寺山卅三観音 観音札所』",
    "lat": 39.7019599,
    "lng": 140.1296828,
@@ -214210,31 +217113,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10227/"
-  },
-  {
-   "name": "『銀座出世地蔵尊』",
-   "lat": 35.6714976,
-   "lng": 139.7659697,
-   "address": "東京都中央区銀座４丁目６",
-   "access": "銀座駅から東へ約60m",
-   "categories": [
-    "駅前"
-   ],
-   "tags": [
-    "JR東日本",
-    "地蔵",
-    "山手線",
-    "東京メトロ",
-    "東京メトロ丸ノ内線",
-    "東京メトロ日比谷線",
-    "東京メトロ銀座線",
-    "東京都",
-    "東京都中央区",
-    "都営地下鉄",
-    "都営浅草線"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/01415/"
   },
   {
    "name": "『銀座出世地蔵尊』",
@@ -215852,6 +218730,23 @@
    "url": "https://www.memorial-object.jp/13940/"
   },
   {
+   "name": "『長崎県新観光百選の地』",
+   "lat": 32.6301659,
+   "lng": 130.2540645,
+   "address": "長崎県南島原市南有馬町乙",
+   "access": "島原港駅から約18.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14117/"
+  },
+  {
    "name": "『長崎電話交換局之跡』",
    "lat": 32.7429633,
    "lng": 129.874156,
@@ -216158,6 +219053,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12240/"
+  },
+  {
+   "name": "『長浜萬藏像』",
+   "lat": 43.0417583,
+   "lng": 141.4150144,
+   "address": "北海道札幌市白石区本郷通８丁目北７",
+   "access": "南郷7丁目駅から北東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14272/"
   },
   {
    "name": "『長浦小学校跡』",
@@ -216812,6 +219724,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02911/"
+  },
+  {
+   "name": "『開通記念碑』",
+   "lat": 32.6639286,
+   "lng": 130.3046966,
+   "address": "長崎県南島原市有家町中須川",
+   "access": "島原港駅から約13.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "記念碑",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14118/"
   },
   {
    "name": "『開通記念碑』",
@@ -219512,6 +222442,24 @@
    "url": "https://www.memorial-object.jp/03125/"
   },
   {
+   "name": "『陸軍顕彰之碑』",
+   "lat": 33.3677516,
+   "lng": 129.5574264,
+   "address": "長崎県平戸市岩の上町",
+   "access": "たびら平戸口駅から約2.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14054/"
+  },
+  {
    "name": "『陸軍騎兵 花澤政治氏之碑』",
    "lat": 35.6307166,
    "lng": 140.4486909,
@@ -221056,6 +224004,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00414/"
+  },
+  {
+   "name": "『青年寄宿舎跡の碑』",
+   "lat": 43.0657284,
+   "lng": 141.3419791,
+   "address": "北海道札幌市中央区北五条西９丁目１７",
+   "access": "さっぽろ駅から西へ約710m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市",
+    "東豊線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14268/"
   },
   {
    "name": "『青年眞田幸村(信繁)公之像』",
@@ -223158,6 +226126,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12884/"
+  },
+  {
+   "name": "『面高唐人墓』",
+   "lat": 33.0817488,
+   "lng": 129.6786536,
+   "address": "長崎県西海市西海町面高郷",
+   "access": "佐世保駅から約10.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "西海市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14073/"
   },
   {
    "name": "『韓国動乱参戦記念碑』",
@@ -225367,6 +228351,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05217/"
+  },
+  {
+   "name": "『顔ハメ看板 ペンギンの散歩』",
+   "lat": 43.7627778,
+   "lng": 142.3577578,
+   "address": "北海道旭川市宮下通８丁目３",
+   "access": "旭川駅から西へ約10m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14198/"
   },
   {
    "name": "『顕彰』",
@@ -234169,6 +237169,24 @@
    "url": "https://www.memorial-object.jp/01421/"
   },
   {
+   "name": "『鯨供養碑』",
+   "lat": 33.1932884,
+   "lng": 129.054175,
+   "address": "長崎県北松浦郡小値賀町笛吹郷",
+   "access": "たびら平戸口駅から約52.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "供養塔",
+    "小値賀町",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14122/"
+  },
+  {
    "name": "『鯨波村道路元標』",
    "lat": 37.3546522,
    "lng": 138.5131171,
@@ -235080,6 +238098,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10371/"
+  },
+  {
+   "name": "『鶴来節由来碑』",
+   "lat": 36.448965,
+   "lng": 136.629908,
+   "address": "石川県白山市鶴来日詰町７４",
+   "access": "鶴来駅から南東へ約650m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北陸鉄道石川線",
+    "歴史",
+    "白山市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13519/"
   },
   {
    "name": "『鶴澤勝造碑』",
@@ -236087,6 +239124,23 @@
    "url": "https://www.memorial-object.jp/08536/"
   },
   {
+   "name": "『龍峰山 蓮江寺』",
+   "lat": 37.3957575,
+   "lng": 136.9005158,
+   "address": "石川県輪島市河井町１",
+   "access": "穴水駅から約18.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "石川県",
+    "碑文",
+    "輪島市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13566/"
+  },
+  {
    "name": "『龍崖山コース』",
    "lat": 35.8559935,
    "lng": 139.2954998,
@@ -236911,6 +239965,25 @@
    "url": "https://www.memorial-object.jp/00607/"
   },
   {
+   "name": "アンテ ヴォジュノヴィック『ミス・ホリゾン』",
+   "lat": 43.067766,
+   "lng": 141.3503163,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南西へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "アンテヴォジュノヴィック",
+    "北海道",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14224/"
+  },
+  {
    "name": "ウチノサトシ『青春のポスト』",
    "lat": 35.6504662,
    "lng": 139.4468719,
@@ -237049,6 +240122,24 @@
    "url": "https://www.memorial-object.jp/06372/"
   },
   {
+   "name": "オラファー・エリアソン『カラー・アクティビティ・ハウス』",
+   "lat": 36.5611046,
+   "lng": 136.6590499,
+   "address": "石川県金沢市広坂１丁目２",
+   "access": "野町駅から約1.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "2010年代前半",
+    "オラファー・エリアソン",
+    "石川県",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13497/"
+  },
+  {
    "name": "クワルシゥス（ショーン・ピーターソン）『絆を讃えて』",
    "lat": 34.6863022,
    "lng": 135.1972215,
@@ -237084,6 +240175,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10656/"
+  },
+  {
+   "name": "サトウアサミ『dazzle』",
+   "lat": 43.0674162,
+   "lng": 141.3505496,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南へ約140m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "サトウアサミ",
+    "北海道",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14211/"
   },
   {
    "name": "サトル•タカダ『子午線』",
@@ -237177,6 +240287,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04450/"
+  },
+  {
+   "name": "ジャン・フランソワ＝ブラン『ダブル・ムーン』",
+   "lat": 43.0677459,
+   "lng": 141.3508734,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2000年代前半",
+    "JR北海道",
+    "ジャン・フランソワ=ブラン",
+    "北海道",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14171/"
   },
   {
    "name": "ジャン＝ピエール・レイノー『オープン・カフェテラス（赤い植木鉢）』",
@@ -237621,6 +240751,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00327/"
+  },
+  {
+   "name": "ワグナー・ナンドール『母子像・ふるさと』",
+   "lat": 43.0571104,
+   "lng": 141.3136554,
+   "address": "北海道札幌市中央区北一条西２８丁目３",
+   "access": "西28丁目駅から南へ約440m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "ワグナー・ナンドール",
+    "北海道",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14157/"
   },
   {
    "name": "ワン・テユ(王德瑜)『No.105』",
@@ -238494,6 +241642,26 @@
    "url": "https://www.memorial-object.jp/00335/"
   },
   {
+   "name": "久保木彦『軌道と貨車』",
+   "lat": 43.0682435,
+   "lng": 141.3526084,
+   "address": "北海道札幌市中央区北五条西２丁目",
+   "access": "札幌駅から東へ約140m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1990年代後半",
+    "JR北海道",
+    "久保木彦",
+    "北海道",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14181/"
+  },
+  {
    "name": "久保浩『歓び』",
    "lat": 35.72225599828589,
    "lng": 140.15592026959345,
@@ -238600,6 +241768,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00330/"
+  },
+  {
+   "name": "五十嵐威暢『山河風光』",
+   "lat": 43.068206,
+   "lng": 141.3521178,
+   "address": "北海道札幌市中央区北五条西２丁目",
+   "access": "札幌駅から南東へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2000年代前半",
+    "JR北海道",
+    "五十嵐威暢",
+    "北海道",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14174/"
   },
   {
    "name": "五十嵐威暢『布－１』",
@@ -239117,6 +242305,24 @@
    "url": "https://www.memorial-object.jp/00344/"
   },
   {
+   "name": "伊藤隆道『回転螺旋・1月』",
+   "lat": 43.0599858,
+   "lng": 141.3309207,
+   "address": "北海道札幌市中央区北一条西１７丁目１",
+   "access": "西18丁目駅から北へ約310m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "伊藤隆道",
+    "北海道",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14152/"
+  },
+  {
    "name": "伊藤隆道『球の軌跡』",
    "lat": 35.6764542,
    "lng": 139.4741261,
@@ -239462,6 +242668,24 @@
    "url": "https://www.memorial-object.jp/00163/"
   },
   {
+   "name": "佐藤忠良『岩村通俊之像』",
+   "lat": 43.0569877,
+   "lng": 141.3125633,
+   "address": "北海道札幌市中央区宮ケ丘",
+   "access": "西28丁目駅から南へ約480m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "佐藤忠良",
+    "北海道",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14235/"
+  },
+  {
    "name": "佐藤忠良『帽子・裸婦』",
    "lat": 34.6906584,
    "lng": 135.1959769,
@@ -239530,6 +242754,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00596/"
+  },
+  {
+   "name": "佐藤忠良『開拓母の像』",
+   "lat": 43.0609757,
+   "lng": 141.3539322,
+   "address": "北海道札幌市中央区大通西２丁目１",
+   "access": "大通駅から西へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1960年代前半",
+    "佐藤忠良",
+    "北海道",
+    "南北線",
+    "札幌市",
+    "東西線",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14134/"
   },
   {
    "name": "佐藤栄作『日の本 大東亜戦争犠牲壱千二百余万人之霊』",
@@ -239689,6 +242934,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10644/"
+  },
+  {
+   "name": "八鳥治久『テルミヌスを迎える女神たち』",
+   "lat": 43.0682176,
+   "lng": 141.3514669,
+   "address": "北海道札幌市北区北六条西３丁目",
+   "access": "札幌駅から南東へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "八鳥治久",
+    "北海道",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14221/"
   },
   {
    "name": "内堀功『島崎藤村像』",
@@ -240572,6 +243836,25 @@
    "url": "https://www.memorial-object.jp/08285/"
   },
   {
+   "name": "原ななえ『雪イス・雪ベンチ』",
+   "lat": 43.0677689,
+   "lng": 141.3503578,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南西へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "原ななえ",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14266/"
+  },
+  {
    "name": "原田ちあき『ラーズ・ヌートバーデザインマンホール』",
    "lat": 36.0344465,
    "lng": 139.3987908,
@@ -240743,6 +244026,26 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00304_1.jpg",
    "url": "https://www.memorial-object.jp/00304/"
+  },
+  {
+   "name": "吉川聡子『流レ行ク』",
+   "lat": 43.0683002,
+   "lng": 141.3524324,
+   "address": "北海道札幌市中央区北五条西２丁目",
+   "access": "札幌駅から東へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2000年代後半",
+    "JR北海道",
+    "北海道",
+    "吉川聡子",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14177/"
   },
   {
    "name": "吉本 義人『記憶としての構造79-2』",
@@ -241246,6 +244549,46 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/06/00112_1.png",
    "url": "https://www.memorial-object.jp/00112/"
+  },
+  {
+   "name": "國松明日香『KLEIO』",
+   "lat": 43.161159,
+   "lng": 141.4129921,
+   "address": "北海道札幌市北区あいの里二条８丁目",
+   "access": "あいの里公園駅から西へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1990年代前半",
+    "JR北海道",
+    "北海道",
+    "國松明日香",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14184/"
+  },
+  {
+   "name": "國松明日香『NIKE』",
+   "lat": 43.0664703,
+   "lng": 141.3504251,
+   "address": "北海道札幌市中央区北四条西４丁目１",
+   "access": "さっぽろ駅から北へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1990年代前半",
+    "北海道",
+    "南北線",
+    "國松明日香",
+    "札幌市",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14124/"
   },
   {
    "name": "圓鍔元規『さやか』",
@@ -241788,6 +245131,23 @@
    "url": "https://www.memorial-object.jp/06301/"
   },
   {
+   "name": "多田美波『座標』",
+   "lat": 43.765085,
+   "lng": 142.359088,
+   "address": "北海道旭川市一条通８丁目１８７",
+   "access": "旭川駅から北へ約280m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "北海道",
+    "多田美波",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14144/"
+  },
+  {
    "name": "大三喜弘『無有８８ー1』",
    "lat": 34.7155105,
    "lng": 134.8684658,
@@ -242130,6 +245490,26 @@
    "url": "https://www.memorial-object.jp/10651/"
   },
   {
+   "name": "天野翁『鯨族供養塔』",
+   "lat": 41.7694968,
+   "lng": 140.7030497,
+   "address": "北海道函館市弥生町９",
+   "access": "函館駅から約2.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1950年代後半",
+    "供養塔",
+    "函館市",
+    "北海道",
+    "天野翁",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14139/"
+  },
+  {
    "name": "太田 益美『無題』",
    "lat": 36.2286079,
    "lng": 138.1418477,
@@ -242257,6 +245637,25 @@
    "url": "https://www.memorial-object.jp/12603/"
   },
   {
+   "name": "奥村幸弘『百花繚乱』",
+   "lat": 43.0680521,
+   "lng": 141.353028,
+   "address": "北海道札幌市中央区北五条西２丁目１",
+   "access": "札幌駅から東へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "奥村幸弘",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14159/"
+  },
+  {
    "name": "奥田政仁『水を測る』",
    "lat": 35.6900361,
    "lng": 139.7656776,
@@ -242309,6 +245708,25 @@
    "url": "https://www.memorial-object.jp/00261/"
   },
   {
+   "name": "安田 侃『相響』",
+   "lat": 43.0447382,
+   "lng": 141.3534229,
+   "address": "北海道札幌市中央区中島公園",
+   "access": "中島公園駅から南へ約420m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1990年代後半",
+    "北海道",
+    "南北線",
+    "安田侃",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14179/"
+  },
+  {
    "name": "安田侃『天泉』",
    "lat": 31.9342394,
    "lng": 131.4189526,
@@ -242347,6 +245765,80 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03564/"
+  },
+  {
+   "name": "安田侃『天秘』",
+   "lat": 43.7627722,
+   "lng": 142.3576404,
+   "address": "北海道旭川市宮下通８丁目３",
+   "access": "旭川駅から西へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "安田侃",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14142/"
+  },
+  {
+   "name": "安田侃『妙夢』",
+   "lat": 43.0677249,
+   "lng": 141.3501798,
+   "address": "北海道札幌市中央区北五条西４丁目６",
+   "access": "札幌駅から南西へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "安田侃",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14153/"
+  },
+  {
+   "name": "安田侃『意心帰』",
+   "lat": 43.0605505,
+   "lng": 141.3318519,
+   "address": "北海道札幌市中央区北二条西１６丁目",
+   "access": "西18丁目駅から北へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "安田侃",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14239/"
+  },
+  {
+   "name": "安田侃『生棒』",
+   "lat": 43.0604973,
+   "lng": 141.3571109,
+   "address": "北海道札幌市中央区大通西１丁目１４",
+   "access": "大通駅から東へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "安田侃",
+    "札幌市",
+    "東西線",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14158/"
   },
   {
    "name": "安田侃『翔生』",
@@ -242877,6 +246369,63 @@
    "url": "https://www.memorial-object.jp/07000/"
   },
   {
+   "name": "寺島賢幸『Dandelion Compass』",
+   "lat": 43.0682818,
+   "lng": 141.3520907,
+   "address": "北海道札幌市北区北六条西２丁目",
+   "access": "札幌駅から南東へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "寺島賢幸",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14206/"
+  },
+  {
+   "name": "寺島賢幸『Dandelion Compass』",
+   "lat": 43.0681652,
+   "lng": 141.3526598,
+   "address": "北海道札幌市中央区北五条西２丁目１",
+   "access": "札幌駅から東へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "寺島賢幸",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14146/"
+  },
+  {
+   "name": "寺島賢幸『スーパーインポーズド サッポロマップ』",
+   "lat": 43.0682245,
+   "lng": 141.3524592,
+   "address": "北海道札幌市中央区北五条西２丁目",
+   "access": "札幌駅から東へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "寺島賢幸",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14217/"
+  },
+  {
    "name": "小串 英次郎『三角と三角と三角形と自然』",
    "lat": 36.2294621,
    "lng": 138.1405659,
@@ -243037,6 +246586,62 @@
    "url": "https://www.memorial-object.jp/00077_kaze/"
   },
   {
+   "name": "小林令明『五月の風』",
+   "lat": 43.0575566,
+   "lng": 141.3384614,
+   "address": "北海道札幌市中央区南一条西１２丁目４",
+   "access": "西11丁目駅から南西へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北海道",
+    "小林令明",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14148/"
+  },
+  {
+   "name": "小林重予『風に旅する思いの種』",
+   "lat": 43.0679894,
+   "lng": 141.3503156,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "小林重予",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14271/"
+  },
+  {
+   "name": "小林重予『風に旅する思いの種』",
+   "lat": 43.0681799,
+   "lng": 141.351363,
+   "address": "北海道札幌市北区北六条西３丁目",
+   "access": "札幌駅から南東へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "小林重予",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14270/"
+  },
+  {
    "name": "小森邦夫『であい』",
    "lat": 36.3946676,
    "lng": 140.52480509999998,
@@ -243146,6 +246751,25 @@
    "url": "https://www.memorial-object.jp/10657/"
   },
   {
+   "name": "小田 襄『風景の夢』",
+   "lat": 43.0417793,
+   "lng": 141.3551708,
+   "address": "北海道札幌市中央区中島公園１",
+   "access": "幌平橋駅から北へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1970年代前半",
+    "北海道",
+    "南北線",
+    "小田襄",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14135/"
+  },
+  {
    "name": "小田襄『円柱領域』",
    "lat": 35.6731564,
    "lng": 139.4794393,
@@ -243189,6 +246813,43 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/06/00110_1-300x251.png",
    "url": "https://www.memorial-object.jp/00111/"
+  },
+  {
+   "name": "小野健寿『のびゆく子等』",
+   "lat": 43.0472203,
+   "lng": 141.3549571,
+   "address": "北海道札幌市中央区中島公園１",
+   "access": "中島公園駅から南へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1970年代後半",
+    "北海道",
+    "南北線",
+    "小野健寿",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14125/"
+  },
+  {
+   "name": "小野寺紀子『いちばん星』",
+   "lat": 43.0361323,
+   "lng": 141.4743071,
+   "address": "北海道札幌市厚別区厚別中央一条５丁目３",
+   "access": "新さっぽろ駅から南へ約300m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北海道",
+    "小野寺紀子",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14164/"
   },
   {
    "name": "小野田 實『椎名麟三文学碑』",
@@ -243249,6 +246910,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00233_1.jpg",
    "url": "https://www.memorial-object.jp/00233/"
+  },
+  {
+   "name": "山下工美『雲』",
+   "lat": 43.0679835,
+   "lng": 141.350276,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "山下工美",
+    "札幌市",
+    "札沼線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14267/"
   },
   {
    "name": "山下恒雄『ふるさとの詩（通称：カマキリの像）』",
@@ -243312,6 +246992,100 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10418/"
+  },
+  {
+   "name": "山内 壮夫『母と子の像』",
+   "lat": 43.0445821,
+   "lng": 141.3550241,
+   "address": "北海道札幌市中央区中島公園",
+   "access": "中島公園駅から南へ約420m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1960年代前半",
+    "北海道",
+    "南北線",
+    "山内壮夫",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14175/"
+  },
+  {
+   "name": "山内 壮夫『笛を吹く少女』",
+   "lat": 43.0448384,
+   "lng": 141.3551823,
+   "address": "北海道札幌市中央区中島公園",
+   "access": "中島公園駅から南へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1960年代前半",
+    "北海道",
+    "南北線",
+    "少女",
+    "山内壮夫",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14180/"
+  },
+  {
+   "name": "山内 壮夫『鶴の舞』",
+   "lat": 43.0450126,
+   "lng": 141.3548292,
+   "address": "北海道札幌市中央区中島公園",
+   "access": "中島公園駅から南へ約370m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1960年代前半",
+    "北海道",
+    "南北線",
+    "山内壮夫",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14183/"
+  },
+  {
+   "name": "山内壮史『子を守る母たち』",
+   "lat": 43.0595428,
+   "lng": 141.3302314,
+   "address": "北海道札幌市中央区北一条西１７丁目１",
+   "access": "西18丁目駅から北へ約260m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "北海道",
+    "山内壮史",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14154/"
+  },
+  {
+   "name": "山内壮夫『山鼻屯田兵の像』",
+   "lat": 43.0217168,
+   "lng": 141.3457971,
+   "address": "北海道札幌市中央区南二十九条西１１丁目１",
+   "access": "澄川駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1960年代後半",
+    "北海道",
+    "山内壮夫",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14155/"
   },
   {
    "name": "山口克昭『おしくらまんじゅう』",
@@ -245133,6 +248907,24 @@
    "url": "https://www.memorial-object.jp/10549/"
   },
   {
+   "name": "新宮晋『光のリズムⅡ』",
+   "lat": 43.0598525,
+   "lng": 141.3309932,
+   "address": "北海道札幌市中央区北一条西１７丁目１",
+   "access": "西18丁目駅から北へ約300m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "北海道",
+    "新宮晋",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14149/"
+  },
+  {
    "name": "新宮晋『平和の鐘』",
    "lat": 36.591241499999995,
    "lng": 140.661137,
@@ -245195,6 +248987,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00328/"
+  },
+  {
+   "name": "新宮晋『風の対話』",
+   "lat": 43.0598701,
+   "lng": 141.3307008,
+   "address": "北海道札幌市中央区北一条西１７丁目１",
+   "access": "西18丁目駅から北へ約290m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "北海道",
+    "新宮晋",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14163/"
   },
   {
    "name": "新宮晋『風の音符』",
@@ -245861,6 +249671,23 @@
    "url": "https://www.memorial-object.jp/00099/"
   },
   {
+   "name": "木内禮智『手』",
+   "lat": 43.7731078,
+   "lng": 142.3633739,
+   "address": "北海道旭川市八条通８丁目４１",
+   "access": "旭川駅から約1.2km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "木内禮智"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14145/"
+  },
+  {
    "name": "木原均博士記念碑建立準備会（施工：（株）濱田園）『木原均博士研究の地』",
    "lat": 35.4328835,
    "lng": 139.5782874,
@@ -246109,6 +249936,63 @@
    "url": "https://www.memorial-object.jp/10665/"
   },
   {
+   "name": "本田明二『夕翔』",
+   "lat": 44.022341,
+   "lng": 144.2628801,
+   "address": "北海道網走市南二条西３丁目",
+   "access": "網走駅から東へ約750m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "1980年代前半",
+    "JR北海道",
+    "北海道",
+    "本田明二",
+    "網走市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14168/"
+  },
+  {
+   "name": "本田明二『朝翔』",
+   "lat": 44.0222937,
+   "lng": 144.2626709,
+   "address": "北海道網走市南二条西３丁目",
+   "access": "網走駅から東へ約730m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "1980年代前半",
+    "JR北海道",
+    "北海道",
+    "本田明二",
+    "網走市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14169/"
+  },
+  {
+   "name": "本郷 新『嵐の中の母子像』",
+   "lat": 43.0597675,
+   "lng": 141.3309527,
+   "address": "北海道札幌市中央区北一条西１７丁目１",
+   "access": "西18丁目駅から北へ約290m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1950年代前半",
+    "北海道",
+    "本郷新",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14131/"
+  },
+  {
    "name": "本郷　新『老人』",
    "lat": 34.6882992,
    "lng": 135.1968393,
@@ -246150,6 +250034,133 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00256_1.jpg",
    "url": "https://www.memorial-object.jp/00256/"
+  },
+  {
+   "name": "本郷新『わだつみのこえ』",
+   "lat": 43.055261,
+   "lng": 141.2965486,
+   "address": "北海道札幌市中央区宮の森四条１２丁目",
+   "access": "西28丁目駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "本郷新",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14214/"
+  },
+  {
+   "name": "本郷新『ライラックをかざす乙女』",
+   "lat": 43.0552932,
+   "lng": 141.2963381,
+   "address": "北海道札幌市中央区宮の森四条１２丁目１",
+   "access": "西28丁目駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "本郷新",
+    "札幌市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14172/"
+  },
+  {
+   "name": "本郷新『北の母子像』",
+   "lat": 43.0644534,
+   "lng": 141.3485128,
+   "address": "北海道札幌市中央区北三条西５丁目１",
+   "access": "さっぽろ駅から南西へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "本郷新",
+    "札幌市",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14151/"
+  },
+  {
+   "name": "本郷新『泉の像』",
+   "lat": 43.0605939,
+   "lng": 141.3525204,
+   "address": "北海道札幌市中央区大通西３丁目",
+   "access": "大通駅から北東へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1950年代後半",
+    "北海道",
+    "南北線",
+    "本郷新",
+    "札幌市",
+    "東西線",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14176/"
+  },
+  {
+   "name": "本郷新『牧歌』",
+   "lat": 43.0672191,
+   "lng": 141.3507902,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "さっぽろ駅から北へ約140m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "本郷新",
+    "札幌市",
+    "東豊線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14255/"
+  },
+  {
+   "name": "本郷新『石川啄木像』",
+   "lat": 42.9802416,
+   "lng": 144.3823499,
+   "address": "北海道釧路市大町２丁目１",
+   "access": "釧路駅から約1.2km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "北海道",
+    "本郷新",
+    "釧路市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14167/"
+  },
+  {
+   "name": "本郷新『石川啄木座像』",
+   "lat": 41.7723588,
+   "lng": 140.7535815,
+   "address": "北海道函館市日乃出町２５",
+   "access": "函館駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "本郷新"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14165/"
   },
   {
    "name": "朴 憲烈『木と天使 No.4』",
@@ -246763,6 +250774,25 @@
    "url": "https://www.memorial-object.jp/01224/"
   },
   {
+   "name": "林 正美『ヨットと方向』",
+   "lat": 43.0478988,
+   "lng": 141.3545111,
+   "address": "北海道札幌市中央区中島公園１",
+   "access": "中島公園駅から南西へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1980年代後半",
+    "北海道",
+    "南北線",
+    "札幌市",
+    "林正美"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14129/"
+  },
+  {
    "name": "柳原 義達『犬の唄』",
    "lat": 36.2298834,
    "lng": 138.1404382,
@@ -247118,6 +251148,26 @@
    "url": "https://www.memorial-object.jp/09264/"
   },
   {
+   "name": "梅田哲也『サインキャラクター やさい』",
+   "lat": 43.0680339,
+   "lng": 141.3529247,
+   "address": "北海道札幌市中央区北五条西２丁目１",
+   "access": "札幌駅から東へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2000年代前半",
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "梅田哲也"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14128/"
+  },
+  {
    "name": "森啓子『空と』",
    "lat": 31.9147581,
    "lng": 131.4349085,
@@ -247211,6 +251261,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00241_1.jpg",
    "url": "https://www.memorial-object.jp/00241/"
+  },
+  {
+   "name": "楠本晴久『飛遊』",
+   "lat": 43.0541182,
+   "lng": 141.414157,
+   "address": "北海道札幌市白石区平和通３丁目北",
+   "access": "白石駅から南へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東西線",
+    "楠本晴久"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14273/"
   },
   {
    "name": "楠田信吾『COSMIC　IN　HADANO-contour』",
@@ -247834,6 +251902,23 @@
    "url": "https://www.memorial-object.jp/00342/"
   },
   {
+   "name": "江口週『繋がれたアーチ』",
+   "lat": 43.7628231,
+   "lng": 142.3591242,
+   "address": "北海道旭川市宮下通８丁目",
+   "access": "旭川駅から東へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "江口週"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14197/"
+  },
+  {
    "name": "池ヶ谷 務『浸透する空気』",
    "lat": 36.2307222,
    "lng": 138.137964,
@@ -248045,6 +252130,100 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04373/"
+  },
+  {
+   "name": "流政之『TERMINUS』",
+   "lat": 43.0678033,
+   "lng": 141.3509307,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "流政之"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14210/"
+  },
+  {
+   "name": "流政之『サキモリ』",
+   "lat": 43.0603619,
+   "lng": 141.3326425,
+   "address": "北海道札幌市中央区北一条西１６丁目",
+   "access": "西18丁目駅から北東へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東西線",
+    "流政之"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14216/"
+  },
+  {
+   "name": "流政之『映画神像 北海道』",
+   "lat": 43.0680778,
+   "lng": 141.3508831,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "流政之"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14245/"
+  },
+  {
+   "name": "流政之『雲の雫Jr』",
+   "lat": 43.0596268,
+   "lng": 141.3305149,
+   "address": "北海道札幌市中央区北一条西１７丁目１",
+   "access": "西18丁目駅から北へ約270m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東西線",
+    "流政之"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14161/"
+  },
+  {
+   "name": "浅見和司『Legs “旅人の残像”』",
+   "lat": 43.0679565,
+   "lng": 141.3515847,
+   "address": "北海道札幌市中央区北五条西３丁目１",
+   "access": "札幌駅から南東へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2000年代前半",
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "浅見和司"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14123/"
   },
   {
    "name": "浅野 兼司『暗示する形状C-1』",
@@ -249085,6 +253264,25 @@
    "url": "https://www.memorial-object.jp/13712/"
   },
   {
+   "name": "田村 能里子『白い風のソナタ』",
+   "lat": 43.0680481,
+   "lng": 141.3500749,
+   "address": "北海道札幌市北区北六条西４丁目",
+   "access": "札幌駅から南西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "田村能里子"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14257/"
+  },
+  {
    "name": "田村能里子『季の風奏』",
    "lat": 35.457377,
    "lng": 139.635078,
@@ -249214,6 +253412,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12679/"
+  },
+  {
+   "name": "白井美穂『三つの旅』",
+   "lat": 43.0680153,
+   "lng": 141.3502586,
+   "address": "北海道札幌市北区北六条西３丁目",
+   "access": "札幌駅から南西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "白井美穂"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14227/"
+  },
+  {
+   "name": "白井美穂『月あかりの旅』",
+   "lat": 43.0679805,
+   "lng": 141.3502304,
+   "address": "北海道札幌市中央区北五条西３丁目",
+   "access": "札幌駅から南西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "白井美穂"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14247/"
   },
   {
    "name": "盛岡公彦『合氣道開祖　植芝盛平翁之像』",
@@ -249494,6 +253730,44 @@
    "url": "https://www.memorial-object.jp/10614/"
   },
   {
+   "name": "祐成勝枝・フィリップ・シャトラ『音の道』",
+   "lat": 43.0679756,
+   "lng": 141.3521951,
+   "address": "北海道札幌市中央区北五条西２丁目",
+   "access": "札幌駅から南東へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "祐成勝枝・フィリップ・シャトラ"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14269/"
+  },
+  {
+   "name": "祐成政徳『越境』",
+   "lat": 43.0678973,
+   "lng": 141.3520396,
+   "address": "北海道札幌市中央区北五条西２丁目",
+   "access": "札幌駅から南東へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "祐成政徳"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14264/"
+  },
+  {
    "name": "神久呂小学校児童16名・里山育成会『海賊船 「九龍」』",
    "lat": 34.7149673,
    "lng": 137.6512671,
@@ -249525,6 +253799,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03569/"
+  },
+  {
+   "name": "神田比呂子『Le Lac (みずうみ)』",
+   "lat": 43.762458,
+   "lng": 142.359308,
+   "address": "北海道旭川市宮下通８丁目",
+   "access": "旭川駅から東へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "神田比呂子"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14190/"
   },
   {
    "name": "福沢一郎『だるまの詩』",
@@ -249933,6 +254224,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00422/"
+  },
+  {
+   "name": "笹戸千津子『希望』",
+   "lat": 43.768498,
+   "lng": 142.3619642,
+   "address": "北海道旭川市四条通８丁目１７０５",
+   "access": "旭川駅から北東へ約720m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "笹戸千津子"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14143/"
   },
   {
    "name": "笹戸千津子『足を組む女』",
@@ -250800,6 +255108,25 @@
    "url": "https://www.memorial-object.jp/03575/"
   },
   {
+   "name": "蓮田修吾郎『金沢市制百周年記念事業モニュメント「悠颺」』",
+   "lat": 36.5788852,
+   "lng": 136.6463933,
+   "address": "石川県金沢市広岡１丁目８",
+   "access": "金沢駅から北西へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "ハピラインふくい線",
+    "石川県",
+    "蓮田修吾郎",
+    "金沢市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13499/"
+  },
+  {
    "name": "蔡國強『Cultural Melting Bath: Project for Naoshima』",
    "lat": 34.4454798,
    "lng": 133.9896796,
@@ -251252,6 +255579,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10677/"
+  },
+  {
+   "name": "貝澤徹『IWOR-UN-PASE-KAMUY』",
+   "lat": 43.0661092,
+   "lng": 141.3506623,
+   "address": "北海道札幌市中央区北四条西３丁目",
+   "access": "さっぽろ駅から北へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "北海道",
+    "南北線",
+    "札幌市",
+    "東豊線",
+    "貝澤徹"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14207/"
   },
   {
    "name": "赤川政由『南の風が吹く頃 Bon Voyage!』",
@@ -252031,6 +256377,25 @@
    "url": "https://www.memorial-object.jp/01059/"
   },
   {
+   "name": "長谷川仁『ここにも、そこにも』",
+   "lat": 43.0679121,
+   "lng": 141.3526354,
+   "address": "北海道札幌市中央区北五条西２丁目１",
+   "access": "札幌駅から南東へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR北海道",
+    "北海道",
+    "札幌市",
+    "札沼線",
+    "長谷川仁"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14147/"
+  },
+  {
    "name": "長谷川仁『プランクトン』",
    "lat": 35.4584688,
    "lng": 139.6301425,
@@ -252592,6 +256957,43 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03859/"
+  },
+  {
+   "name": "飯田 勝幸『ふれあいの輪』",
+   "lat": 43.0563993,
+   "lng": 141.3531548,
+   "address": "北海道札幌市中央区南三条西３丁目",
+   "access": "すすきの駅から北へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1980年代前半",
+    "北海道",
+    "南北線",
+    "札幌市",
+    "飯田勝幸"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14170/"
+  },
+  {
+   "name": "飯田善国『時間の風景』",
+   "lat": 43.0597525,
+   "lng": 141.330041,
+   "address": "北海道札幌市中央区北一条西１７丁目１",
+   "access": "西18丁目駅から北へ約280m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "東西線",
+    "飯田善国"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14156/"
   },
   {
    "name": "馬場美文『静と動』",
@@ -253625,6 +258027,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10561/"
+  },
+  {
+   "name": "黒川晃彦『サキソフォン吹きと猫』",
+   "lat": 43.767315,
+   "lng": 142.360057,
+   "address": "北海道旭川市三条通７丁目",
+   "access": "旭川駅から北へ約530m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "黒川晃彦"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14192/"
   },
   {
    "name": "黒川晃彦『プリーズ・リクエスト』",
