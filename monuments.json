@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-17",
- "count": 14075,
+ "count": 14110,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -8222,6 +8222,22 @@
    "url": "https://www.memorial-object.jp/09788/"
   },
   {
+   "name": "『あい』",
+   "lat": 43.828364,
+   "lng": 142.369966,
+   "address": "北海道旭川市春光台四条１０丁目１",
+   "access": "永山駅から約5.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14299/"
+  },
+  {
    "name": "『あかりの木』",
    "lat": 34.6884484,
    "lng": 135.1959546,
@@ -8603,6 +8619,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11530/"
+  },
+  {
+   "name": "『いつくしみの像』",
+   "lat": 43.828836,
+   "lng": 142.371023,
+   "address": "北海道旭川市春光台四条１０丁目１",
+   "access": "永山駅から約5.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14300/"
   },
   {
    "name": "『いと塚』",
@@ -10013,6 +10045,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10038/"
+  },
+  {
+   "name": "『お百度石』",
+   "lat": 34.7615247,
+   "lng": 135.3535384,
+   "address": "兵庫県西宮市門戸西町２",
+   "access": "門戸厄神駅から北西へ約620m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "兵庫県",
+    "碑文",
+    "西宮市",
+    "阪急今津線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/07011/"
   },
   {
    "name": "『お百度石』",
@@ -23014,6 +23065,24 @@
    "url": "https://www.memorial-object.jp/06819/"
   },
   {
+   "name": "『マイバウム』",
+   "lat": 43.0589551,
+   "lng": 141.3406477,
+   "address": "北海道札幌市中央区大通西１１丁目",
+   "access": "西11丁目駅から北西へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1970年代後半",
+    "北海道",
+    "札幌市",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14323/"
+  },
+  {
    "name": "『マイルストーン「まぐろと大根」』",
    "lat": 35.1430228,
    "lng": 139.6408794,
@@ -25054,6 +25123,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11261/"
+  },
+  {
+   "name": "『一揆敗れて山河あり』",
+   "lat": 36.3669363,
+   "lng": 136.6007423,
+   "address": "石川県白山市三坂町",
+   "access": "鶴来駅から約9.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "白山市",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13635/"
   },
   {
    "name": "『一本杉』",
@@ -29745,6 +29830,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04381/"
+  },
+  {
+   "name": "『上田一徳翁之碑』",
+   "lat": 43.0353696,
+   "lng": 141.3252099,
+   "address": "北海道札幌市中央区伏見２丁目２",
+   "access": "西線11条駅から約1.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "北海道",
+    "札幌市",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14324/"
   },
   {
    "name": "『上田南嶺』",
@@ -39569,6 +39672,22 @@
    "url": "https://www.memorial-object.jp/08168/"
   },
   {
+   "name": "『仰げ大宮』",
+   "lat": 44.0145934,
+   "lng": 144.2380857,
+   "address": "北海道網走市大曲１丁目１",
+   "access": "網走駅から約1.4km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "北海道",
+    "網走市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14322/"
+  },
+  {
    "name": "『仰之碑』",
    "lat": 34.3574321,
    "lng": 134.1011311,
@@ -40753,6 +40872,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09470/"
+  },
+  {
+   "name": "『伏見小学校メモリアル』",
+   "lat": 43.0373467,
+   "lng": 141.3350635,
+   "address": "北海道札幌市中央区南十七条西１６丁目１",
+   "access": "西線11条駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "学校",
+    "札幌市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14325/"
   },
   {
    "name": "『休天神社』",
@@ -51806,6 +51943,27 @@
    "url": "https://www.memorial-object.jp/12301/"
   },
   {
+   "name": "『北海道庁立札幌高等女学校記念碑』",
+   "lat": 43.0617834,
+   "lng": 141.3402356,
+   "address": "北海道札幌市中央区北二条西１１丁目",
+   "access": "西11丁目駅から北へ約350m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "1990年代前半",
+    "北海道",
+    "学校",
+    "札幌市",
+    "東西線",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14326/"
+  },
+  {
    "name": "『北温海岸防波堤竣工記念』",
    "lat": 33.974229,
    "lng": 132.770074,
@@ -53476,6 +53634,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04438/"
+  },
+  {
+   "name": "『千里浜なぎさドライブウェイモニュメント』",
+   "lat": 36.8389351,
+   "lng": 136.749604,
+   "address": "石川県羽咋郡宝達志水町今浜",
+   "access": "敷浪駅から約2.3km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "宝達志水町",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13646/"
   },
   {
    "name": "『升形』",
@@ -78216,6 +78390,23 @@
    "url": "https://www.memorial-object.jp/09122/"
   },
   {
+   "name": "『天皇陛下御参拝記念』",
+   "lat": 36.4356349,
+   "lng": 136.6358169,
+   "address": "石川県白山市三宮町",
+   "access": "鶴来駅から約2.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "白山市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13639/"
+  },
+  {
    "name": "『天皇陛下御参拝記念樹』",
    "lat": 36.4349633,
    "lng": 136.6359349,
@@ -80524,6 +80715,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10095/"
+  },
+  {
+   "name": "『奥能登絶景海道』",
+   "lat": 37.5291193,
+   "lng": 137.2719209,
+   "address": "石川県珠洲市折戸町",
+   "access": "宗玄駅から約17.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "珠洲市",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13628/"
   },
   {
    "name": "『奥谷村道路元標』",
@@ -113059,6 +113266,23 @@
   },
   {
    "name": "『忠魂碑』",
+   "lat": 37.4310233,
+   "lng": 137.2556442,
+   "address": "石川県珠洲市上戸町北方",
+   "access": "宗玄駅から約6.6km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "珠洲市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13629/"
+  },
+  {
+   "name": "『忠魂碑』",
    "lat": 36.882407,
    "lng": 136.7791629,
    "address": "石川県羽咋市兵庫町",
@@ -118167,6 +118391,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11794/"
+  },
+  {
+   "name": "『戦没者慰霊塔』",
+   "lat": 37.4473545,
+   "lng": 137.2710023,
+   "address": "石川県珠洲市野々江町",
+   "access": "宗玄駅から約8.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "珠洲市",
+    "石川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13630/"
   },
   {
    "name": "『戦没者慰霊塔』",
@@ -127916,6 +128156,23 @@
    "url": "https://www.memorial-object.jp/01385/"
   },
   {
+   "name": "『旧旭川小学校モニュメント』",
+   "lat": 43.7668804,
+   "lng": 142.4442444,
+   "address": "北海道旭川市東旭川町上兵村５４９",
+   "access": "東旭川駅から約1.1km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "北海道",
+    "学校",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14310/"
+  },
+  {
    "name": "『旧有馬道　石標』",
    "lat": 34.7584967,
    "lng": 135.2667186,
@@ -133509,6 +133766,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02744/"
+  },
+  {
+   "name": "『朝光の白山葱の先揃ふ』",
+   "lat": 36.4355065,
+   "lng": 136.6352811,
+   "address": "石川県白山市三宮町",
+   "access": "鶴来駅から約2.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "白山市",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13640/"
   },
   {
    "name": "『朝日地蔵尊』",
@@ -141110,6 +141384,22 @@
   },
   {
    "name": "『栂の木』",
+   "lat": 35.2848626,
+   "lng": 138.3406457,
+   "address": "静岡県静岡市葵区梅ヶ島",
+   "access": "甲斐大島駅から約11.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13381/"
+  },
+  {
+   "name": "『栂の木』",
    "lat": 34.9197109,
    "lng": 137.9279092,
    "address": "静岡県周智郡森町三倉",
@@ -142740,6 +143030,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06838/"
+  },
+  {
+   "name": "『森の中に』",
+   "lat": 43.828882,
+   "lng": 142.371987,
+   "address": "北海道旭川市春光台四条１０丁目１",
+   "access": "永山駅から約5.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14312/"
   },
   {
    "name": "『森の水車』",
@@ -149844,6 +150150,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00750/"
+  },
+  {
+   "name": "『永山武四郎像』",
+   "lat": 43.7737353,
+   "lng": 142.3581627,
+   "address": "北海道旭川市七条通５丁目２５００",
+   "access": "旭川駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14313/"
   },
   {
    "name": "『永峰晃先生顕彰碑』",
@@ -178257,6 +178579,23 @@
    "url": "https://www.memorial-object.jp/13045/"
   },
   {
+   "name": "『禁酒碑』",
+   "lat": 36.7376675,
+   "lng": 136.7969758,
+   "address": "石川県河北郡津幡町字上河合",
+   "access": "高松駅から約7.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "津幡町",
+    "石川県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13644/"
+  },
+  {
    "name": "『禄聚殿』",
    "lat": 35.7275089,
    "lng": 140.8306255,
@@ -201189,6 +201528,23 @@
    "url": "https://www.memorial-object.jp/13500/"
   },
   {
+   "name": "『西川徹郎・森村誠一記念石碑』",
+   "lat": 43.772005,
+   "lng": 142.363541,
+   "address": "北海道旭川市七条通８丁目３９",
+   "access": "旭川駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14314/"
+  },
+  {
    "name": "『西庄村道路元標』",
    "lat": 34.9892047,
    "lng": 134.3132915,
@@ -204202,6 +204558,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04749/"
+  },
+  {
+   "name": "『詫間88か所第17番』",
+   "lat": 34.2221629,
+   "lng": 133.6544942,
+   "address": "香川県三豊市詫間町詫間",
+   "access": "詫間駅から直線で約3.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "三豊市",
+    "香川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/04750/"
   },
   {
    "name": "『詫間88か所第17番』",
@@ -208901,25 +209273,6 @@
    "url": "https://www.memorial-object.jp/07378/"
   },
   {
-   "name": "『越木岩神社震災復旧復興の碑』",
-   "lat": 34.7576945,
-   "lng": 135.3225229,
-   "address": "兵庫県西宮市甑岩町",
-   "access": "甲陽園駅から南西へ約780m",
-   "categories": [
-    "山林・山道"
-   ],
-   "tags": [
-    "兵庫県",
-    "碑文",
-    "西宮市",
-    "阪急甲陽線",
-    "阪急電鉄"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/07378/"
-  },
-  {
    "name": "『越路吹雪の碑』",
    "lat": 35.6533075,
    "lng": 139.7331849,
@@ -211340,6 +211693,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04307/"
+  },
+  {
+   "name": "『道南口説節の碑』",
+   "lat": 41.7741643,
+   "lng": 140.7937075,
+   "address": "北海道函館市高松町５",
+   "access": "函館駅から約5.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "函館市",
+    "北海道",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14297/"
   },
   {
    "name": "『道善御房供養塚』",
@@ -219563,6 +219933,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07326/"
+  },
+  {
+   "name": "『開拓の塔』",
+   "lat": 43.7721561,
+   "lng": 142.3628668,
+   "address": "北海道旭川市七条通８丁目３８",
+   "access": "旭川駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14316/"
   },
   {
    "name": "『開拓の碑』",
@@ -228952,6 +229338,22 @@
    "url": "https://www.memorial-object.jp/00207/"
   },
   {
+   "name": "『風の中の母子像』",
+   "lat": 43.829011,
+   "lng": 142.3718,
+   "address": "北海道旭川市春光台四条１０丁目１",
+   "access": "永山駅から約5.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14318/"
+  },
+  {
    "name": "『風の吹くところ』",
    "lat": 35.6522267,
    "lng": 139.7290047,
@@ -234156,6 +234558,27 @@
    "url": "https://www.memorial-object.jp/03898/"
   },
   {
+   "name": "『高座郡大野村在郷軍人会寄贈樹』",
+   "lat": 35.5310852,
+   "lng": 139.4914468,
+   "address": "神奈川県横浜市緑区長津田町２２９７",
+   "access": "長津田駅から西へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "東急こどもの国線",
+    "東急田園都市線",
+    "東急電鉄",
+    "横浜市",
+    "横浜線",
+    "神奈川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/03898/"
+  },
+  {
    "name": "『高昌寺ねはん佛』",
    "lat": 33.5595091,
    "lng": 132.6536156,
@@ -237339,6 +237762,24 @@
    "url": "https://www.memorial-object.jp/02536/"
   },
   {
+   "name": "『鳥人譜』",
+   "lat": 43.7723366,
+   "lng": 142.3629665,
+   "address": "北海道旭川市七条通８丁目３９",
+   "access": "旭川駅から約1.1km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "動物",
+    "北海道",
+    "旭川市",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14320/"
+  },
+  {
    "name": "『鳥塚』",
    "lat": 35.7120096,
    "lng": 139.7709814,
@@ -239632,6 +240073,22 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/03/00065_swan6.png",
    "url": "https://www.memorial-object.jp/00065_swan/"
+  },
+  {
+   "name": "『ＮＨＫ函館放送局誕生の地放送記念塔』",
+   "lat": 41.7614223,
+   "lng": 140.714573,
+   "address": "北海道函館市元町１８",
+   "access": "函館駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "函館市",
+    "北海道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14298/"
   },
   {
    "name": "【かつて存在】『核兵器廃絶平和宣言都市』",
@@ -243375,6 +243832,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01141/"
+  },
+  {
+   "name": "加藤顕清『夜』",
+   "lat": 43.770244,
+   "lng": 142.36373,
+   "address": "北海道旭川市六条通９丁目",
+   "access": "旭川駅から約1.0km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "加藤顕清",
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14304/"
+  },
+  {
+   "name": "加藤顕清『昼』",
+   "lat": 43.770358,
+   "lng": 142.363822,
+   "address": "北海道旭川市六条通９丁目",
+   "access": "旭川駅から約1.0km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "加藤顕清",
+    "北海道",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14311/"
   },
   {
    "name": "北原白秋歌碑",
@@ -249025,6 +249516,23 @@
    "url": "https://www.memorial-object.jp/03661/"
   },
   {
+   "name": "新田実『青年像』",
+   "lat": 43.770764,
+   "lng": 142.364152,
+   "address": "北海道旭川市六条通９丁目",
+   "access": "旭川駅から約1.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "北海道",
+    "新田実",
+    "旭川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14317/"
+  },
+  {
    "name": "新谷 琇紀『≪愛のモニュメント≫』",
    "lat": 36.2301664,
    "lng": 138.1384518,
@@ -250036,6 +250544,23 @@
    "url": "https://www.memorial-object.jp/00256/"
   },
   {
+   "name": "本郷新 (Hongo Shin)『風雪の群像 (fusetsu no gunzo)』",
+   "lat": 43.7745455,
+   "lng": 142.3563052,
+   "address": "北海道旭川市常磐公園",
+   "access": "旭川駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "本郷新"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14319/"
+  },
+  {
    "name": "本郷新『わだつみのこえ』",
    "lat": 43.055261,
    "lng": 141.2965486,
@@ -250051,6 +250576,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14214/"
+  },
+  {
+   "name": "本郷新『オホーツクの塔』",
+   "lat": 44.1106879,
+   "lng": 144.2473749,
+   "address": "北海道網走市字美岬",
+   "access": "網走駅から約10.1km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "北海道",
+    "本郷新",
+    "網走市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14321/"
   },
   {
    "name": "本郷新『ライラックをかざす乙女』",
@@ -254205,6 +254747,23 @@
    "url": "https://www.memorial-object.jp/12608/"
   },
   {
+   "name": "笹戸千津子『交差する形』",
+   "lat": 43.828327,
+   "lng": 142.370478,
+   "address": "北海道旭川市春光台四条１０丁目",
+   "access": "永山駅から約5.4km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "笹戸千津子"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14303/"
+  },
+  {
    "name": "笹戸千津子『少女』",
    "lat": 35.6750575,
    "lng": 139.4905393,
@@ -254241,6 +254800,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14143/"
+  },
+  {
+   "name": "笹戸千津子『微風』",
+   "lat": 43.7760857,
+   "lng": 142.3683993,
+   "address": "北海道旭川市東一条１丁目",
+   "access": "新旭川駅から約1.4km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "笹戸千津子"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14309/"
   },
   {
    "name": "笹戸千津子『足を組む女』",
@@ -257166,6 +257742,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00308/"
+  },
+  {
+   "name": "高橋清『親和』",
+   "lat": 43.771383,
+   "lng": 142.365383,
+   "address": "北海道旭川市八条通９丁目",
+   "access": "旭川駅から約1.1km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "北海道",
+    "旭川市",
+    "高橋清"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14315/"
   },
   {
    "name": "高橋秀『上昇』",
