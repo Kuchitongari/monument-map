@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-16",
- "count": 13677,
+ "generated": "2026-12-17",
+ "count": 13825,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -3918,6 +3918,22 @@
    "url": "https://www.memorial-object.jp/11147/"
   },
   {
+   "name": "『Aコール』",
+   "lat": 32.7758493,
+   "lng": 129.8631235,
+   "address": "長崎県長崎市松山町９",
+   "access": "浦上駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13906/"
+  },
+  {
    "name": "『A桟橋』",
    "lat": 36.806726,
    "lng": 139.7116154,
@@ -4086,6 +4102,23 @@
    "url": "https://www.memorial-object.jp/00044_c57dorin/"
   },
   {
+   "name": "『CMウィリアムズ宣教師館跡』",
+   "lat": 32.7385379,
+   "lng": 129.8742674,
+   "address": "長崎県長崎市東山手町",
+   "access": "First floor駅から北へ約630m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13982/"
+  },
+  {
    "name": "『COSMIC ELEMENTS』",
    "lat": 34.6873633,
    "lng": 135.1970111,
@@ -4229,6 +4262,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00815/"
+  },
+  {
+   "name": "『DC-3 シスター・アン』",
+   "lat": 34.735648,
+   "lng": 137.6164978,
+   "address": "静岡県浜松市中央区白洲町",
+   "access": "弁天島駅から約5.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13402/"
+  },
+  {
+   "name": "『DUTCH WELL』",
+   "lat": 33.3725091,
+   "lng": 129.5566343,
+   "address": "長崎県平戸市崎方町８９６",
+   "access": "たびら平戸口駅から約2.7km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13957/"
   },
   {
    "name": "『Doraemon’s Door to the Future』",
@@ -4880,6 +4946,22 @@
    "url": "https://www.memorial-object.jp/11104/"
   },
   {
+   "name": "『Jan Paweł II』",
+   "lat": 32.7761763,
+   "lng": 129.8679745,
+   "address": "長崎県長崎市本尾町",
+   "access": "浦上駅から約1.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13983/"
+  },
+  {
    "name": "『John K. Emmerson』",
    "lat": 36.7647811,
    "lng": 139.5936466,
@@ -5060,6 +5142,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01678/"
+  },
+  {
+   "name": "『Kato Kiyomasa』",
+   "lat": 32.8178823,
+   "lng": 130.6841277,
+   "address": "熊本県熊本市西区花園４丁目",
+   "access": "上熊本駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13860/"
   },
   {
    "name": "『Keita Shibata』",
@@ -7236,6 +7334,22 @@
    "url": "https://www.memorial-object.jp/13323/"
   },
   {
+   "name": "『「モアイ」』",
+   "lat": 34.701241,
+   "lng": 137.6345439,
+   "address": "静岡県浜松市中央区雄踏町宇布見",
+   "access": "舞阪駅から約1.9km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13404/"
+  },
+  {
    "name": "『「万治の石仏」岡本太郎』",
    "lat": 36.0820494,
    "lng": 138.0808321,
@@ -8301,6 +8415,23 @@
   },
   {
    "name": "『いぼとり地蔵』",
+   "lat": 32.7306442,
+   "lng": 130.2079875,
+   "address": "長崎県雲仙市小浜町北本町６",
+   "access": "愛野駅から約10.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13964/"
+  },
+  {
+   "name": "『いぼとり地蔵』",
    "lat": 35.4507807,
    "lng": 134.6021492,
    "address": "兵庫県美方郡香美町村岡区高井",
@@ -8571,6 +8702,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02539/"
+  },
+  {
+   "name": "『おお、私の鳥よ』",
+   "lat": 32.7754831,
+   "lng": 129.863448,
+   "address": "長崎県長崎市松山町８",
+   "access": "浦上駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "動物",
+    "長崎市",
+    "長崎県",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13908/"
   },
   {
    "name": "『おかえりなさい達磨』",
@@ -11905,6 +12054,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03428/"
+  },
+  {
+   "name": "『じゃがたら娘像』",
+   "lat": 33.3707891,
+   "lng": 129.5531734,
+   "address": "長崎県平戸市宮の町６５５",
+   "access": "たびら平戸口駅から約2.9km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "平戸市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13958/"
   },
   {
    "name": "『すがもんのおしり』",
@@ -16514,6 +16679,24 @@
    "url": "https://www.memorial-object.jp/02758/"
   },
   {
+   "name": "『イギリス商館遺跡碑』",
+   "lat": 33.3679555,
+   "lng": 129.5523379,
+   "address": "長崎県平戸市木引田町４４２",
+   "access": "たびら平戸口駅から約2.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "平戸市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13959/"
+  },
+  {
    "name": "『イギリス領事館跡』",
    "lat": 35.4735711,
    "lng": 139.631034,
@@ -17005,6 +17188,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09121/"
+  },
+  {
+   "name": "『オキチモズク』",
+   "lat": 32.8498274,
+   "lng": 130.3243307,
+   "address": "長崎県島原市有明町湯江甲",
+   "access": "有明湯江駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13987/"
   },
   {
    "name": "『オブジェ「泉」』",
@@ -17827,6 +18027,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08377/"
+  },
+  {
+   "name": "『クリスと信者発見百周年記念碑』",
+   "lat": 32.7343936,
+   "lng": 129.870338,
+   "address": "長崎県長崎市南山手町５",
+   "access": "4階のりば駅から北西へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1960年代後半",
+    "碑文",
+    "記念碑",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13874/"
   },
   {
    "name": "『グエルパーク』",
@@ -20099,6 +20318,22 @@
    "url": "https://www.memorial-object.jp/02523/"
   },
   {
+   "name": "『トトロのバス停』",
+   "lat": 32.802533,
+   "lng": 129.9353113,
+   "address": "長崎県長崎市平間町１８２０",
+   "access": "現川駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13910/"
+  },
+  {
    "name": "『トマスブレークモア碑』",
    "lat": 35.7425913,
    "lng": 139.1895456,
@@ -20839,6 +21074,23 @@
    "url": "https://www.memorial-object.jp/08391/"
   },
   {
+   "name": "『バドミントン伝来之地』",
+   "lat": 32.7435203,
+   "lng": 129.8731931,
+   "address": "長崎県長崎市出島町６",
+   "access": "長崎駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13911/"
+  },
+  {
    "name": "『バルカン像』",
    "lat": 36.6092248,
    "lng": 140.6570018,
@@ -21238,6 +21490,22 @@
    "url": "https://www.memorial-object.jp/09035/"
   },
   {
+   "name": "『ピエル・ロチ寓居の地』",
+   "lat": 32.7393008,
+   "lng": 129.8752967,
+   "address": "長崎県長崎市十人町２",
+   "access": "First floor駅から北東へ約750m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13881/"
+  },
+  {
    "name": "『ピエール・ド・クーベルタン』",
    "lat": 35.6752103,
    "lng": 139.7150853,
@@ -21491,6 +21759,22 @@
    "url": "https://www.memorial-object.jp/04215/"
   },
   {
+   "name": "『フレンドシップメモリー』",
+   "lat": 32.7433184,
+   "lng": 129.8739994,
+   "address": "長崎県長崎市出島町１６",
+   "access": "長崎駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13912/"
+  },
+  {
    "name": "『フーテンの寅』",
    "lat": 35.7569182,
    "lng": 139.875661,
@@ -21641,6 +21925,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05226/"
+  },
+  {
+   "name": "『プチジヤン司教之像』",
+   "lat": 32.7344015,
+   "lng": 129.8704473,
+   "address": "長崎県長崎市南山手町５",
+   "access": "３階のりば駅から北西へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13882/"
   },
   {
    "name": "『プラブータ・ラトナ(多宝)』",
@@ -22207,6 +22507,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03254/"
+  },
+  {
+   "name": "『ボウリング日本発祥の地』",
+   "lat": 32.7356015,
+   "lng": 129.8697762,
+   "address": "長崎県長崎市南山手町１",
+   "access": "３階のりば駅から北西へ約330m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "発祥の地",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13883/"
   },
   {
    "name": "『ボウリング発祥の地』",
@@ -23631,6 +23949,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11260/"
+  },
+  {
+   "name": "『ルフィ像』",
+   "lat": 32.7891547,
+   "lng": 130.7412664,
+   "address": "熊本県熊本市中央区水前寺６丁目",
+   "access": "水前寺駅から約1.4km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13842/"
   },
   {
    "name": "『レオタードの女』",
@@ -28450,6 +28784,24 @@
    "url": "https://www.memorial-object.jp/01521/"
   },
   {
+   "name": "『三郎村創立記念碑』",
+   "lat": 32.8010646,
+   "lng": 130.7562872,
+   "address": "熊本県熊本市中央区帯山６丁目",
+   "access": "東海学園前駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13843/"
+  },
+  {
    "name": "『三郎青年倶楽部跡』",
    "lat": 32.7997515,
    "lng": 130.7562144,
@@ -28584,6 +28936,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13229/"
+  },
+  {
+   "name": "『上冨田子安観世音』",
+   "lat": 36.1990155,
+   "lng": 140.4532393,
+   "address": "茨城県鉾田市上冨田",
+   "access": "徳宿駅から直線で約5.6km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "茨城県",
+    "鉾田市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/08254/"
   },
   {
    "name": "『上冨田子安観世音』",
@@ -30804,6 +31172,24 @@
    "url": "https://www.memorial-object.jp/12503/"
   },
   {
+   "name": "『与論島民住居の跡』",
+   "lat": 32.6095771,
+   "lng": 130.1961448,
+   "address": "長崎県南島原市口之津町丁５５８０",
+   "access": "愛野駅から約23.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13970/"
+  },
+  {
    "name": "『与謝野鉄幹 晶子 居住跡』",
    "lat": 35.697673,
    "lng": 139.7427703,
@@ -31384,6 +31770,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10093/"
+  },
+  {
+   "name": "『中国人原爆犧牲者追悼碑』",
+   "lat": 32.7750901,
+   "lng": 129.8632246,
+   "address": "長崎県長崎市松山町８",
+   "access": "浦上駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13913/"
   },
   {
    "name": "『中国人殉難烈士慰霊塔』",
@@ -32377,6 +32780,54 @@
    "url": "https://www.memorial-object.jp/09487/"
   },
   {
+   "name": "『中華街南門（朱雀）』",
+   "lat": 32.7409482,
+   "lng": 129.8748789,
+   "address": "長崎県長崎市新地町７",
+   "access": "First floor駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13915/"
+  },
+  {
+   "name": "『中華街東門（青龍）』",
+   "lat": 32.7411537,
+   "lng": 129.8758046,
+   "address": "長崎県長崎市新地町１２",
+   "access": "First floor駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13916/"
+  },
+  {
+   "name": "『中華街西門 (白虎)』",
+   "lat": 32.741756,
+   "lng": 129.8747974,
+   "address": "長崎県長崎市新地町２",
+   "access": "First floor駅から約1.0km",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13917/"
+  },
+  {
    "name": "『中藤小学校跡』",
    "lat": 35.5209798,
    "lng": 135.021547,
@@ -33366,6 +33817,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10956/"
+  },
+  {
+   "name": "『乙女の像』",
+   "lat": 32.7760254,
+   "lng": 129.8631389,
+   "address": "長崎県長崎市松山町",
+   "access": "浦上駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14007/"
   },
   {
    "name": "『乙女の像』",
@@ -37386,6 +37853,22 @@
    "url": "https://www.memorial-object.jp/00293/"
   },
   {
+   "name": "『人生の喜び』",
+   "lat": 32.7758925,
+   "lng": 129.8632601,
+   "address": "長崎県長崎市松山町",
+   "access": "浦上駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14008/"
+  },
+  {
    "name": "『人生必須之処在』",
    "lat": 35.7216993,
    "lng": 139.6741428,
@@ -37460,6 +37943,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07359/"
+  },
+  {
+   "name": "『人類の危機』",
+   "lat": 32.7894268,
+   "lng": 130.3676862,
+   "address": "長崎県島原市城内１丁目",
+   "access": "島原駅から西へ約310m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1950年代後半",
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13942/"
   },
   {
    "name": "『人魚像』",
@@ -39154,6 +39654,25 @@
    "url": "https://www.memorial-object.jp/08115/"
   },
   {
+   "name": "『伊東静雄詩碑』",
+   "lat": 32.8452262,
+   "lng": 130.048117,
+   "address": "長崎県諫早市高城町１",
+   "access": "本諫早駅から北西へ約600m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歌碑",
+    "碑文",
+    "詩碑",
+    "諫早市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13896/"
+  },
+  {
    "name": "『伊根村道路元標』",
    "lat": 35.6759373,
    "lng": 135.2874322,
@@ -39273,6 +39792,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01962/"
+  },
+  {
+   "name": "『伊能忠敬天測之地』",
+   "lat": 32.696345,
+   "lng": 128.846346,
+   "address": "長崎県五島市栄町８",
+   "access": "坑道奥部停留所駅から約73.7km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "五島市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13963/"
   },
   {
    "name": "『伊能忠敬測地遺功表』",
@@ -46694,6 +47229,22 @@
    "url": "https://www.memorial-object.jp/09446/"
   },
   {
+   "name": "『冬を胸に 春は希望に満ちる』",
+   "lat": 32.7759609,
+   "lng": 129.8630838,
+   "address": "長崎県長崎市松山町９",
+   "access": "浦上駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13918/"
+  },
+  {
    "name": "『冬樹佐々木先生之碑』",
    "lat": 39.6797545,
    "lng": 140.1334399,
@@ -47000,6 +47551,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05770/"
+  },
+  {
+   "name": "『出島共学顕彰薬園碑所在標』",
+   "lat": 32.7435457,
+   "lng": 129.8732581,
+   "address": "長崎県長崎市出島町６",
+   "access": "長崎駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13919/"
   },
   {
    "name": "『出町大いと場跡』",
@@ -50418,6 +50986,23 @@
    "url": "https://www.memorial-object.jp/13461/"
   },
   {
+   "name": "『北条峠碑』",
+   "lat": 35.1248718,
+   "lng": 137.836685,
+   "address": "静岡県浜松市天竜区佐久間町奥領家",
+   "access": "相月駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13462/"
+  },
+  {
    "name": "『北条早雲碑』",
    "lat": 35.1413841,
    "lng": 138.8071372,
@@ -53452,6 +54037,22 @@
    "url": "https://www.memorial-object.jp/09754/"
   },
   {
+   "name": "『南部霊園』",
+   "lat": 32.7324631,
+   "lng": 129.9021773,
+   "address": "長崎県長崎市早坂町",
+   "access": "First floor駅から約2.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14009/"
+  },
+  {
    "name": "『南門復興記念碑』",
    "lat": 34.7342865,
    "lng": 135.3351253,
@@ -53957,6 +54558,24 @@
    "url": "https://www.memorial-object.jp/07506/"
   },
   {
+   "name": "『原城跡』",
+   "lat": 32.6291528,
+   "lng": 130.2547149,
+   "address": "長崎県南島原市南有馬町乙",
+   "access": "島原港駅から約18.9km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14001/"
+  },
+  {
    "name": "『原子橋』",
    "lat": 35.7217532,
    "lng": 139.6735369,
@@ -54069,6 +54688,23 @@
    "url": "https://www.memorial-object.jp/05004/"
   },
   {
+   "name": "『原爆落下中心碑』",
+   "lat": 32.7737502,
+   "lng": 129.8632546,
+   "address": "長崎県長崎市松山町５",
+   "access": "浦上駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13884/"
+  },
+  {
    "name": "『原田浜人歌碑』",
    "lat": 34.7641998,
    "lng": 137.6121346,
@@ -54101,6 +54737,38 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13810/"
+  },
+  {
+   "name": "『原真一君之像』",
+   "lat": 32.9838696,
+   "lng": 129.1161988,
+   "address": "長崎県南松浦郡新上五島町有川郷６３８",
+   "access": "坑外停留所駅から約46.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "新上五島町",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13978/"
+  },
+  {
+   "name": "『原萬一郎君之像』",
+   "lat": 32.983852,
+   "lng": 129.1161276,
+   "address": "長崎県南松浦郡新上五島町有川郷６３８",
+   "access": "坑外停留所駅から約46.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "新上五島町",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13979/"
   },
   {
    "name": "『厳島神社』",
@@ -55692,6 +56360,40 @@
    "url": "https://www.memorial-object.jp/05728/"
   },
   {
+   "name": "『史跡 出島和蘭商館跡』",
+   "lat": 32.7441229,
+   "lng": 129.8719513,
+   "address": "長崎県長崎市出島町",
+   "access": "長崎駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14010/"
+  },
+  {
+   "name": "『史跡 出島和蘭商館跡』",
+   "lat": 32.7433992,
+   "lng": 129.874089,
+   "address": "長崎県長崎市出島町１６",
+   "access": "長崎駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13920/"
+  },
+  {
    "name": "『史跡 千人塚』",
    "lat": 35.570895,
    "lng": 140.4767557,
@@ -55895,6 +56597,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10249/"
+  },
+  {
+   "name": "『史跡 水月山円通寺跡』",
+   "lat": 32.628596,
+   "lng": 130.1682383,
+   "address": "長崎県南島原市加津佐町己２５６",
+   "access": "愛野駅から約21.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13971/"
   },
   {
    "name": "『史跡 江戸城外濠跡』",
@@ -56356,6 +57076,43 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02547/"
+  },
+  {
+   "name": "『史跡キリシタン墓碑』",
+   "lat": 32.6663442,
+   "lng": 130.2927807,
+   "address": "長崎県南島原市西有家町里坊",
+   "access": "島原港駅から約13.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1920年代",
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14002/"
+  },
+  {
+   "name": "『史跡セミナリヨ跡』",
+   "lat": 32.661121,
+   "lng": 130.3024435,
+   "address": "長崎県南島原市有家町中須川２９８",
+   "access": "島原港駅から約13.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13972/"
   },
   {
    "name": "『史跡フランス公使館跡』",
@@ -61506,6 +62263,23 @@
    "url": "https://www.memorial-object.jp/10117/"
   },
   {
+   "name": "『団子地蔵』",
+   "lat": 32.7933084,
+   "lng": 130.6987332,
+   "address": "熊本県熊本市中央区紺屋阿弥陀寺町",
+   "access": "熊本駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13844/"
+  },
+  {
    "name": "『困っている道祖神』",
    "lat": 34.6891184,
    "lng": 135.1967378,
@@ -62317,6 +63091,24 @@
    "url": "https://www.memorial-object.jp/08414/"
   },
   {
+   "name": "『国立公園雲仙』",
+   "lat": 32.7392238,
+   "lng": 130.262614,
+   "address": "長崎県雲仙市小浜町雲仙",
+   "access": "島原港駅から約10.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1930年代",
+    "碑文",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13997/"
+  },
+  {
    "name": "『国道地蔵尊』",
    "lat": 34.7249999,
    "lng": 135.2815111,
@@ -62500,6 +63292,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09412/"
+  },
+  {
+   "name": "『圃場整備記念碑』",
+   "lat": 32.8331312,
+   "lng": 130.17187,
+   "address": "長崎県雲仙市吾妻町阿母名",
+   "access": "阿母崎駅から北へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13998/"
   },
   {
    "name": "『圃場整備記念碑』",
@@ -63913,6 +64723,22 @@
    "url": "https://www.memorial-object.jp/00470/"
   },
   {
+   "name": "『地球星座』",
+   "lat": 32.7754991,
+   "lng": 129.8627478,
+   "address": "長崎県長崎市松山町９",
+   "access": "浦上駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13921/"
+  },
+  {
    "name": "『地神』",
    "lat": 35.6079902,
    "lng": 138.5240448,
@@ -64207,6 +65033,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02384/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 32.6693584,
+   "lng": 130.302416,
+   "address": "長崎県南島原市有家町久保１２９",
+   "access": "島原港駅から約12.7km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "南島原市",
+    "地蔵",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13973/"
   },
   {
    "name": "『地蔵』",
@@ -66432,6 +67275,22 @@
   },
   {
    "name": "『坂本龍馬像』",
+   "lat": 32.7458127,
+   "lng": 129.8858931,
+   "address": "長崎県長崎市伊良林３丁目４",
+   "access": "長崎駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13923/"
+  },
+  {
+   "name": "『坂本龍馬像』",
    "lat": 35.5978546,
    "lng": 139.7391112,
    "address": "東京都品川区東大井２丁目２４",
@@ -66988,6 +67847,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08349/"
+  },
+  {
+   "name": "『堀之内城山 大日如来』",
+   "lat": 34.9553403,
+   "lng": 137.8993051,
+   "address": "静岡県浜松市天竜区春野町堀之内",
+   "access": "天竜二俣駅から約12.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13463/"
   },
   {
    "name": "『堀井梁歩生誕之地』",
@@ -67577,6 +68452,74 @@
    "url": "https://www.memorial-object.jp/13468/"
   },
   {
+   "name": "『塩の道　八丁坂』",
+   "lat": 35.087434,
+   "lng": 137.8423029,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13467/"
+  },
+  {
+   "name": "『塩の道　八丁坂』",
+   "lat": 35.0829372,
+   "lng": 137.8423843,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13466/"
+  },
+  {
+   "name": "『塩の道　八丁坂』",
+   "lat": 35.085241,
+   "lng": 137.8425196,
+   "address": "静岡県浜松市天竜区佐久間町大井",
+   "access": "佐久間駅から約3.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13465/"
+  },
+  {
+   "name": "『塩の道』",
+   "lat": 35.2504999,
+   "lng": 137.9091225,
+   "address": "静岡県浜松市天竜区水窪町奥領家",
+   "access": "平岡駅から約5.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13464/"
+  },
+  {
    "name": "『塩の道路標』",
    "lat": 34.6988216,
    "lng": 138.1403026,
@@ -67698,6 +68641,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01587/"
+  },
+  {
+   "name": "『塩塚道路改設記念碑』",
+   "lat": 32.6547496,
+   "lng": 130.2975629,
+   "address": "長崎県南島原市西有家町須川７６",
+   "access": "島原港駅から約14.4km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "南島原市",
+    "碑文",
+    "記念碑",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13974/"
   },
   {
    "name": "『塩尻宿本陣跡』",
@@ -68434,6 +69395,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12835/"
+  },
+  {
+   "name": "『夏目漱石』",
+   "lat": 32.8157189,
+   "lng": 130.727674,
+   "address": "熊本県熊本市中央区黒髪２丁目",
+   "access": "黒髪町駅から約1.0km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13845/"
   },
   {
    "name": "『夏目漱石錦華に学ぶ碑』",
@@ -69622,6 +70599,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13346/"
+  },
+  {
+   "name": "『大保耕地整理記念碑』",
+   "lat": 32.7539356,
+   "lng": 130.6402217,
+   "address": "熊本県熊本市南区並建町",
+   "access": "川尻駅から約3.9km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13868/"
   },
   {
    "name": "『大倉山公園』",
@@ -72700,6 +73695,24 @@
    "url": "https://www.memorial-object.jp/11154/"
   },
   {
+   "name": "『大水害記録碑』",
+   "lat": 32.83552,
+   "lng": 130.18732,
+   "address": "長崎県雲仙市吾妻町牛口名",
+   "access": "吾妻駅から南西へ約600m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1960年代前半",
+    "碑文",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13966/"
+  },
+  {
    "name": "『大江神社』",
    "lat": 35.6185686,
    "lng": 139.7401299,
@@ -75454,6 +76467,23 @@
    "url": "https://www.memorial-object.jp/07834/"
   },
   {
+   "name": "『天然記念物 諫早市城山暖地性樹叢』",
+   "lat": 32.8450449,
+   "lng": 130.0490041,
+   "address": "長崎県諫早市高城町１",
+   "access": "本諫早駅から北西へ約530m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "諫早市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13897/"
+  },
+  {
    "name": "『天然記念物』",
    "lat": 35.593384,
    "lng": 140.4188234,
@@ -76465,6 +77495,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09830/"
+  },
+  {
+   "name": "『天草四郎』",
+   "lat": 32.7891634,
+   "lng": 130.3675454,
+   "address": "長崎県島原市城内１丁目",
+   "access": "島原駅から南西へ約330m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1970年代前半",
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13943/"
   },
   {
    "name": "『天草海軍航空隊 神風特別攻撃隊慰霊之碑』",
@@ -80249,24 +81296,6 @@
    "url": "https://www.memorial-object.jp/02667/"
   },
   {
-   "name": "『子育て庚申』",
-   "lat": 35.8110223,
-   "lng": 139.7649483,
-   "address": "東京都足立区入谷２丁目２５",
-   "access": "見沼代親水公園駅から南西へ約650m",
-   "categories": [
-    "寺社境内"
-   ],
-   "tags": [
-    "庚申塔",
-    "日暮里・舎人ライナー",
-    "東京都",
-    "東京都足立区"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/02667/"
-  },
-  {
    "name": "『子育地蔵』",
    "lat": 35.5319591,
    "lng": 139.4911798,
@@ -81003,6 +82032,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02500/"
+  },
+  {
+   "name": "『孫中山銅像』",
+   "lat": 32.7390873,
+   "lng": 129.8770975,
+   "address": "長崎県長崎市館内町１１",
+   "access": "First floor駅から約0.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13924/"
   },
   {
    "name": "『孫悟空（少年期）』",
@@ -85413,6 +86458,23 @@
    "url": "https://www.memorial-object.jp/08509/"
   },
   {
+   "name": "『将士奮戦之跡』",
+   "lat": 32.8075039,
+   "lng": 130.7023952,
+   "address": "熊本県熊本市中央区二の丸",
+   "access": "藤崎宮前駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13846/"
+  },
+  {
    "name": "『小中川土地改良区小中工区』",
    "lat": 35.5146291,
    "lng": 140.2964042,
@@ -89015,6 +90077,27 @@
    "url": "https://www.memorial-object.jp/08510/"
   },
   {
+   "name": "『山王神社ニ之鳥居（片足鳥居）』",
+   "lat": 32.7674585,
+   "lng": 129.8673603,
+   "address": "長崎県長崎市坂本１丁目４",
+   "access": "浦上駅から北東へ約440m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR九州",
+    "動物",
+    "大村線",
+    "長崎市",
+    "長崎本線",
+    "長崎県",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13885/"
+  },
+  {
    "name": "『山王神社屋根換』",
    "lat": 33.516941,
    "lng": 132.7614577,
@@ -89704,6 +90787,22 @@
    "url": "https://www.memorial-object.jp/07682/"
   },
   {
+   "name": "『岩崎彌太郎之像』",
+   "lat": 32.6579751,
+   "lng": 129.7557646,
+   "address": "長崎県長崎市高島町２７０６",
+   "access": "5階のりば駅から約13.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13925/"
+  },
+  {
    "name": "『岩川村の庚申塔』",
    "lat": 35.5797746,
    "lng": 139.6229868,
@@ -90112,6 +91211,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07948/"
+  },
+  {
+   "name": "『島原の子守唄』",
+   "lat": 32.7901901,
+   "lng": 130.3705367,
+   "address": "長崎県島原市片町５８７",
+   "access": "島原駅から南西へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13893/"
+  },
+  {
+   "name": "『島原城大手門跡』",
+   "lat": 32.787771,
+   "lng": 130.3687716,
+   "address": "長崎県島原市今川町",
+   "access": "島原駅から南西へ約340m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "島原市",
+    "歴史",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13988/"
   },
   {
    "name": "『島四国88箇所第10番』",
@@ -93842,6 +94975,25 @@
    "url": "https://www.memorial-object.jp/08812/"
   },
   {
+   "name": "『平和のモニュメント』",
+   "lat": 32.8196507,
+   "lng": 129.8833685,
+   "address": "長崎県西彼杵郡長与町吉無田郷",
+   "access": "長与駅から東へ約380m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "大村線",
+    "長与町",
+    "長崎本線",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14004/"
+  },
+  {
    "name": "『平和の光』",
    "lat": 36.3283706,
    "lng": 138.415443,
@@ -94458,6 +95610,22 @@
    "url": "https://www.memorial-object.jp/08471/"
   },
   {
+   "name": "『平和祈念像』",
+   "lat": 32.7769421,
+   "lng": 129.8639597,
+   "address": "長崎県長崎市松山町９",
+   "access": "浦上駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13886/"
+  },
+  {
    "name": "『平和祈念碑』",
    "lat": 36.2172463,
    "lng": 138.4494258,
@@ -94895,6 +96063,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08005/"
+  },
+  {
+   "name": "『平成3年雲仙普賢岳噴火災害犠牲者追悼之碑』",
+   "lat": 32.758607,
+   "lng": 130.355095,
+   "address": "長崎県島原市仁田町",
+   "access": "島原港駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代後半",
+    "島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13989/"
   },
   {
    "name": "『平成7年度慈行災害関藝地域 防災がけ崩れ対策事業』",
@@ -95365,6 +96551,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01988/"
+  },
+  {
+   "name": "『平道路記念碑』",
+   "lat": 32.7980128,
+   "lng": 130.6607539,
+   "address": "熊本県熊本市西区池上町",
+   "access": "熊本駅から約2.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13864/"
   },
   {
    "name": "『平重衡とらわれの遺跡』",
@@ -102052,6 +103256,22 @@
    "url": "https://www.memorial-object.jp/06285/"
   },
   {
+   "name": "『廣馬場』",
+   "lat": 32.7406931,
+   "lng": 129.8753688,
+   "address": "長崎県長崎市籠町５",
+   "access": "First floor駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13926/"
+  },
+  {
    "name": "『延命厄除地蔵尊』",
    "lat": 35.4517024,
    "lng": 139.5563657,
@@ -102238,6 +103458,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08514/"
+  },
+  {
+   "name": "『延命地蔵尊』",
+   "lat": 32.7998965,
+   "lng": 130.7559607,
+   "address": "熊本県熊本市中央区東京塚町",
+   "access": "東海学園前駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13847/"
   },
   {
    "name": "『延命地蔵尊』",
@@ -108482,6 +109719,25 @@
    "url": "https://www.memorial-object.jp/08142/"
   },
   {
+   "name": "『徳恵翁主結婚記念碑』",
+   "lat": 34.2039388,
+   "lng": 129.2861306,
+   "address": "長崎県対馬市厳原町今屋敷６７０",
+   "access": "たびら平戸口駅から約97.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "対馬市",
+    "歴史",
+    "碑文",
+    "記念碑",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13962/"
+  },
+  {
    "name": "『徳明地蔵』",
    "lat": 35.6606838,
    "lng": 139.6520661,
@@ -110264,6 +111520,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08350/"
+  },
+  {
+   "name": "『忠魂』",
+   "lat": 32.84524,
+   "lng": 130.0469797,
+   "address": "長崎県諫早市高城町１",
+   "access": "本諫早駅から北西へ約690m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "諫早市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13898/"
   },
   {
    "name": "『忠魂』",
@@ -114898,6 +116171,22 @@
    "url": "https://www.memorial-object.jp/11396/"
   },
   {
+   "name": "『戦争に対する平和の勝利』",
+   "lat": 32.7754147,
+   "lng": 129.8627066,
+   "address": "長崎県長崎市松山町９",
+   "access": "浦上駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13928/"
+  },
+  {
    "name": "『戦力共栄』",
    "lat": 35.9760142,
    "lng": 139.801683,
@@ -115137,6 +116426,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04327/"
+  },
+  {
+   "name": "『戦役慰霊碑』",
+   "lat": 32.7532786,
+   "lng": 130.6365705,
+   "address": "熊本県熊本市南区並建町",
+   "access": "川尻駅から約4.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13869/"
   },
   {
    "name": "『戦役殉難者精霊碑』",
@@ -116708,6 +118014,38 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10996/"
+  },
+  {
+   "name": "『折鶴の塔』",
+   "lat": 32.7767883,
+   "lng": 129.8641208,
+   "address": "長崎県長崎市松山町９",
+   "access": "浦上駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13931/"
+  },
+  {
+   "name": "『折鶴の塔』",
+   "lat": 32.7769422,
+   "lng": 129.8637337,
+   "address": "長崎県長崎市松山町９",
+   "access": "浦上駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13930/"
   },
   {
    "name": "『押部谷村道路元標』",
@@ -118603,6 +119941,22 @@
    "url": "https://www.memorial-object.jp/05558/"
   },
   {
+   "name": "『教皇ヨハネパウロ二世』",
+   "lat": 32.7344384,
+   "lng": 129.8704479,
+   "address": "長崎県長崎市南山手町５",
+   "access": "３階のりば駅から北西へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13887/"
+  },
+  {
    "name": "『教育ニ関スル勅語』",
    "lat": 32.9482002,
    "lng": 131.1162462,
@@ -119649,6 +121003,24 @@
    "url": "https://www.memorial-object.jp/07768/"
   },
   {
+   "name": "『新地蔵跡』",
+   "lat": 32.7415154,
+   "lng": 129.8752756,
+   "address": "長崎県長崎市新地町１０",
+   "access": "First floor駅から約1.0km",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "地蔵",
+    "歴史",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13932/"
+  },
+  {
    "name": "『新地開作大風水害受難之碑』",
    "lat": 34.035408,
    "lng": 131.372489,
@@ -120605,6 +121977,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06068/"
+  },
+  {
+   "name": "『新観光百選の地』",
+   "lat": 32.7384313,
+   "lng": 129.8727429,
+   "address": "長崎県長崎市東山手町２",
+   "access": "First floor駅から北へ約590m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13888/"
   },
   {
    "name": "『新設白岡車站之碑』",
@@ -122431,6 +123820,22 @@
    "url": "https://www.memorial-object.jp/01185/"
   },
   {
+   "name": "『日本最西端の駅』",
+   "lat": 33.3628264,
+   "lng": 129.5825546,
+   "address": "長崎県平戸市田平町山内免４１２",
+   "access": "たびら平戸口駅から北西へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "平戸市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13903/"
+  },
+  {
    "name": "『日本橋 さくら通り』",
    "lat": 35.6816919,
    "lng": 139.7702572,
@@ -123003,6 +124408,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11136/"
+  },
+  {
+   "name": "『日蓮上人』",
+   "lat": 32.7893886,
+   "lng": 130.3675712,
+   "address": "長崎県島原市城内１丁目",
+   "access": "島原駅から西へ約320m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1950年代前半",
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13944/"
   },
   {
    "name": "『日蓮上人』",
@@ -124334,6 +125756,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00994/"
+  },
+  {
+   "name": "『旧国鉄 石部隧道南口跡』",
+   "lat": 34.9039744,
+   "lng": 138.3504078,
+   "address": "静岡県静岡市駿河区石部",
+   "access": "用宗駅から約2.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "歴史",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13394/"
+  },
+  {
+   "name": "『旧城山小学校跡』",
+   "lat": 32.781833,
+   "lng": 130.6593891,
+   "address": "熊本県熊本市西区上代９丁目",
+   "access": "熊本駅から約2.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "熊本市",
+    "熊本県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13865/"
   },
   {
    "name": "『旧埼玉会館女神像』",
@@ -125697,6 +127155,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13815/"
+  },
+  {
+   "name": "『早岐駅の旧給水塔』",
+   "lat": 33.1338646,
+   "lng": 129.8005953,
+   "address": "長崎県佐世保市早岐１丁目",
+   "access": "早岐駅から東へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "佐世保市",
+    "佐世保線",
+    "大村線",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13986/"
   },
   {
    "name": "『早春』",
@@ -140325,6 +141802,25 @@
    "url": "https://www.memorial-object.jp/05389/"
   },
   {
+   "name": "『横井小楠 頌徳碑』",
+   "lat": 32.7788504,
+   "lng": 130.785657,
+   "address": "熊本県熊本市東区沼山津４丁目",
+   "access": "園内モノレールのりば駅から約3.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "木",
+    "植物",
+    "熊本市",
+    "熊本県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13858/"
+  },
+  {
    "name": "『横地社由来記』",
    "lat": 35.6530193,
    "lng": 139.2527805,
@@ -141257,6 +142753,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02292/"
+  },
+  {
+   "name": "『次郎長宅跡』",
+   "lat": 35.0088337,
+   "lng": 138.4939866,
+   "address": "静岡県静岡市清水区港町１丁目",
+   "access": "新清水駅から約1.1km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "歴史",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13400/"
   },
   {
    "name": "『歌川国宗の墓』",
@@ -142748,6 +144261,23 @@
    "url": "https://www.memorial-object.jp/11611/"
   },
   {
+   "name": "『歩兵第十三連隊之跡』",
+   "lat": 32.8057019,
+   "lng": 130.7025332,
+   "address": "熊本県熊本市中央区二の丸",
+   "access": "藤崎宮前駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13848/"
+  },
+  {
    "name": "『歩兵第十連隊後碑』",
    "lat": 34.837921,
    "lng": 134.693859,
@@ -143968,6 +145498,23 @@
    "url": "https://www.memorial-object.jp/09261/"
   },
   {
+   "name": "『民俗資料 キリシタン墓碑』",
+   "lat": 32.7903651,
+   "lng": 130.3667791,
+   "address": "長崎県島原市城内１丁目１１７５",
+   "access": "島原駅から西へ約380m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13894/"
+  },
+  {
    "name": "『民生委員の父　林市蔵翁』",
    "lat": 32.8026617,
    "lng": 130.7049834,
@@ -144736,6 +146283,25 @@
   },
   {
    "name": "『水害復興記念碑』",
+   "lat": 32.928718,
+   "lng": 130.03753,
+   "address": "長崎県諫早市富川町",
+   "access": "岩松駅から約6.7km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "1970年代後半",
+    "碑文",
+    "記念碑",
+    "諫早市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13996/"
+  },
+  {
+   "name": "『水害復興記念碑』",
    "lat": 33.800714,
    "lng": 132.753922,
    "address": "愛媛県伊予郡松前町大字中川原４９９",
@@ -145349,6 +146915,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01022/"
+  },
+  {
+   "name": "『水神』",
+   "lat": 33.3725264,
+   "lng": 129.5566224,
+   "address": "長崎県平戸市崎方町８９６",
+   "access": "たびら平戸口駅から約2.7km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13960/"
   },
   {
    "name": "『水神』",
@@ -146425,6 +148008,23 @@
    "url": "https://www.memorial-object.jp/12700/"
   },
   {
+   "name": "『江口甚右衛門正利翁之像』",
+   "lat": 32.9839517,
+   "lng": 129.1162352,
+   "address": "長崎県南松浦郡新上五島町有川郷６３８",
+   "access": "坑外停留所駅から約46.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "新上五島町",
+    "歴史",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13980/"
+  },
+  {
    "name": "『江古田獅子舞巡行絵巻』",
    "lat": 35.7313367,
    "lng": 139.6661961,
@@ -147102,6 +148702,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07260/"
+  },
+  {
+   "name": "『池松林一翁之像』",
+   "lat": 32.8450136,
+   "lng": 130.0490806,
+   "address": "長崎県諫早市高城町１",
+   "access": "本諫早駅から北西へ約520m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "諫早市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13900/"
   },
   {
    "name": "『池田輝政公髙砂城趾』",
@@ -148801,23 +150418,6 @@
    "url": "https://www.memorial-object.jp/06777/"
   },
   {
-   "name": "『泥付地蔵尊』",
-   "lat": 34.7456062,
-   "lng": 135.3829736,
-   "address": "兵庫県尼崎市南武庫之荘８丁目３０",
-   "access": "甲子園口駅から約1.1km",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "兵庫県",
-    "地蔵",
-    "尼崎市"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/06777/"
-  },
-  {
    "name": "『注連柱』",
    "lat": 33.5750946,
    "lng": 132.7151123,
@@ -149379,6 +150979,24 @@
    "url": "https://www.memorial-object.jp/09184/"
   },
   {
+   "name": "『津波供養碑』",
+   "lat": 32.817221,
+   "lng": 130.595711,
+   "address": "熊本県熊本市西区河内町河内",
+   "access": "熊本駅から約9.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "供養塔",
+    "熊本市",
+    "熊本県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13866/"
+  },
+  {
    "name": "『津波警告の碑』",
    "lat": 35.6683932,
    "lng": 139.8015362,
@@ -149828,6 +151446,122 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09326/"
+  },
+  {
+   "name": "『流死人供養塔』",
+   "lat": 32.834939,
+   "lng": 130.347192,
+   "address": "長崎県島原市有明町大三東甲",
+   "access": "松尾駅から北西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "供養塔",
+    "島原市",
+    "江戸時代",
+    "碑文",
+    "総武本線",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13947/"
+  },
+  {
+   "name": "『流死人供養塔』",
+   "lat": 32.858375,
+   "lng": 130.336175,
+   "address": "長崎県島原市有明町大三東戊",
+   "access": "有明湯江駅から東へ約740m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "供養塔",
+    "島原市",
+    "江戸時代",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13946/"
+  },
+  {
+   "name": "『流死人供養塔』",
+   "lat": 32.859366,
+   "lng": 130.330081,
+   "address": "長崎県島原市有明町湯江甲",
+   "access": "有明湯江駅から北東へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "供養塔",
+    "島原市",
+    "江戸時代",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13945/"
+  },
+  {
+   "name": "『流死供養塔』",
+   "lat": 32.78307,
+   "lng": 130.36992,
+   "address": "長崎県島原市中堀町１２７",
+   "access": "霊丘公園体育館駅から西へ約400m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "供養塔",
+    "島原市",
+    "江戸時代",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13876/"
+  },
+  {
+   "name": "『流死菩提供養塔』",
+   "lat": 32.796436,
+   "lng": 130.369856,
+   "address": "長崎県島原市田町",
+   "access": "島原駅から北へ約680m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "供養塔",
+    "島原市",
+    "江戸時代",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13948/"
+  },
+  {
+   "name": "『流死菩薩供養塔』",
+   "lat": 32.869189,
+   "lng": 130.313528,
+   "address": "長崎県雲仙市国見町多比良甲",
+   "access": "多比良駅から南東へ約520m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "供養塔",
+    "江戸時代",
+    "碑文",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13967/"
   },
   {
    "name": "『流通科学大学』",
@@ -152314,6 +154048,22 @@
    "url": "https://www.memorial-object.jp/08267/"
   },
   {
+   "name": "『涅槃像』",
+   "lat": 32.7814928,
+   "lng": 130.3691233,
+   "address": "長崎県島原市中堀町４０",
+   "access": "霊丘公園体育館駅から西へ約490m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13895/"
+  },
+  {
    "name": "『消防救急発祥之地』",
    "lat": 35.4457133,
    "lng": 139.6432274,
@@ -152332,6 +154082,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03693/"
+  },
+  {
+   "name": "『消防殉職者の碑』",
+   "lat": 32.7445628,
+   "lng": 130.3766953,
+   "address": "長崎県島原市平成町",
+   "access": "島原港駅から約2.7km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "1990年代後半",
+    "島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13992/"
   },
   {
    "name": "『消防殉職者鎮魂之碑』",
@@ -153802,6 +155570,24 @@
    "url": "https://www.memorial-object.jp/11615/"
   },
   {
+   "name": "『渋江耕地整理記念碑』",
+   "lat": 32.7538229,
+   "lng": 130.6360548,
+   "address": "熊本県熊本市南区並建町",
+   "access": "川尻駅から約4.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13870/"
+  },
+  {
    "name": "『渋谷区民憲章碑』",
    "lat": 35.6643356,
    "lng": 139.6985477,
@@ -154127,6 +155913,24 @@
    "url": "https://www.memorial-object.jp/04090/"
   },
   {
+   "name": "『湊会所跡』",
+   "lat": 32.7384936,
+   "lng": 129.8725739,
+   "address": "長崎県長崎市東山手町２",
+   "access": "First floor駅から北へ約590m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13889/"
+  },
+  {
    "name": "『湊八景・日和山の秋月』",
    "lat": 36.3398522,
    "lng": 140.5899952,
@@ -154307,6 +156111,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11820/"
+  },
+  {
+   "name": "『湯江漁港改修記念碑』",
+   "lat": 32.8608143,
+   "lng": 130.3329912,
+   "address": "長崎県島原市有明町湯江甲",
+   "access": "有明湯江駅から北東へ約530m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "島原市",
+    "碑文",
+    "記念碑",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13993/"
   },
   {
    "name": "『湯神』",
@@ -154808,6 +156630,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04466/"
+  },
+  {
+   "name": "『溺死無縁塔』",
+   "lat": 32.781199,
+   "lng": 130.369233,
+   "address": "長崎県島原市中堀町４０",
+   "access": "霊丘公園体育館駅から西へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "島原市",
+    "江戸時代",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13878/"
   },
   {
    "name": "『滄野の碑』",
@@ -157146,6 +158985,22 @@
    "url": "https://www.memorial-object.jp/00589/"
   },
   {
+   "name": "『無限』",
+   "lat": 32.7756454,
+   "lng": 129.8627921,
+   "address": "長崎県長崎市松山町９",
+   "access": "浦上駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13934/"
+  },
+  {
    "name": "『焼米坂』",
    "lat": 35.8454357,
    "lng": 139.6586604,
@@ -157758,6 +159613,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01919/"
+  },
+  {
+   "name": "『爆心地碑』",
+   "lat": 32.7737573,
+   "lng": 129.8632372,
+   "address": "長崎県長崎市松山町５",
+   "access": "浦上駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13890/"
   },
   {
    "name": "『爰宮爰祀維神所止』",
@@ -158882,6 +160754,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05624/"
+  },
+  {
+   "name": "『狛犬』",
+   "lat": 32.7792453,
+   "lng": 130.7823706,
+   "address": "熊本県熊本市東区桜木２丁目",
+   "access": "園内モノレールのりば駅から約3.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13859/"
   },
   {
    "name": "『狛犬』",
@@ -169450,6 +171338,24 @@
    "url": "https://www.memorial-object.jp/08118/"
   },
   {
+   "name": "『石塚龍麿歌碑』",
+   "lat": 34.7627695,
+   "lng": 137.6192931,
+   "address": "静岡県浜松市中央区舘山寺町",
+   "access": "寸座駅から約3.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歌碑",
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13440/"
+  },
+  {
    "name": "『石山寺多宝塔』",
    "lat": 36.8075204,
    "lng": 139.7124251,
@@ -170860,6 +172766,23 @@
    "url": "https://www.memorial-object.jp/08259/"
   },
   {
+   "name": "『石部山お飾りの碑』",
+   "lat": 34.9081268,
+   "lng": 138.3456367,
+   "address": "静岡県静岡市駿河区石部",
+   "access": "用宗駅から約2.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13395/"
+  },
+  {
    "name": "『石部神社』",
    "lat": 35.1534735,
    "lng": 136.1357029,
@@ -171180,6 +173103,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07964/"
+  },
+  {
+   "name": "『碑』",
+   "lat": 32.8450772,
+   "lng": 130.0478601,
+   "address": "長崎県諫早市高城町１",
+   "access": "本諫早駅から北西へ約610m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "諫早市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13901/"
   },
   {
    "name": "『碑之団防消北旭』",
@@ -172054,6 +173994,23 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00221_1.jpg",
    "url": "https://www.memorial-object.jp/00221/"
+  },
+  {
+   "name": "『祖母君神社跡』",
+   "lat": 32.9843279,
+   "lng": 129.116163,
+   "address": "長崎県南松浦郡新上五島町有川郷６３８",
+   "access": "坑外停留所駅から約46.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "新上五島町",
+    "歴史",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13981/"
   },
   {
    "name": "『祖母地蔵』",
@@ -173682,6 +175639,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11358/"
+  },
+  {
+   "name": "『神風連戦死之跡』",
+   "lat": 32.8059533,
+   "lng": 130.7023931,
+   "address": "熊本県熊本市中央区二の丸",
+   "access": "藤崎宮前駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13850/"
+  },
+  {
+   "name": "『神風連討入口』",
+   "lat": 32.8048723,
+   "lng": 130.7021208,
+   "address": "熊本県熊本市中央区二の丸",
+   "access": "藤崎宮前駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13851/"
   },
   {
    "name": "『神馬』",
@@ -176336,6 +178327,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02407/"
+  },
+  {
+   "name": "『穴大師』",
+   "lat": 34.7685218,
+   "lng": 137.6129188,
+   "address": "静岡県浜松市中央区舘山寺町",
+   "access": "寸座駅から約2.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13442/"
   },
   {
    "name": "『穴山小助像』",
@@ -180931,6 +182938,25 @@
    "url": "https://www.memorial-object.jp/10131/"
   },
   {
+   "name": "『第二師範学校跡碑』",
+   "lat": 32.7851373,
+   "lng": 130.7396136,
+   "address": "熊本県熊本市中央区神水１丁目",
+   "access": "子ども列車のりば駅から約1.5km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "熊本市",
+    "熊本県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13852/"
+  },
+  {
    "name": "『第二番 紀三井山金剛宝寺』",
    "lat": 34.8857835,
    "lng": 134.6619049,
@@ -183581,6 +185607,24 @@
    "url": "https://www.memorial-object.jp/07243/"
   },
   {
+   "name": "『築港記念碑』",
+   "lat": 32.8748376,
+   "lng": 130.3084603,
+   "address": "長崎県雲仙市国見町土黒甲２１",
+   "access": "多比良駅から北へ約340m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13904/"
+  },
+  {
    "name": "『篠原北向き地蔵尊』",
    "lat": 34.7677225,
    "lng": 134.8378863,
@@ -183770,6 +185814,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07635/"
+  },
+  {
+   "name": "『簡易水道竣工記念碑』",
+   "lat": 32.7281566,
+   "lng": 130.7129924,
+   "address": "熊本県熊本市南区城南町高",
+   "access": "川尻駅から約3.5km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13871/"
   },
   {
    "name": "『籠工商祖神講』",
@@ -185949,6 +188011,22 @@
    "url": "https://www.memorial-object.jp/12407/"
   },
   {
+   "name": "『織部灯籠』",
+   "lat": 32.7538115,
+   "lng": 129.8933083,
+   "address": "長崎県長崎市鳴滝１丁目４",
+   "access": "長崎駅から約2.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13936/"
+  },
+  {
    "name": "『繖山 観音正寺』",
    "lat": 35.1426798,
    "lng": 136.1614957,
@@ -186939,6 +189017,24 @@
   },
   {
    "name": "『耕地整理記念碑』",
+   "lat": 34.7191116,
+   "lng": 137.6530722,
+   "address": "静岡県浜松市中央区大久保町",
+   "access": "高塚駅から約4.1km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "記念碑",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13443/"
+  },
+  {
+   "name": "『耕地整理記念碑』",
    "lat": 34.7154611,
    "lng": 137.6436067,
    "address": "静岡県浜松市中央区大久保町",
@@ -187511,6 +189607,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04093/"
+  },
+  {
+   "name": "『聖火』",
+   "lat": 32.7893393,
+   "lng": 130.3677308,
+   "address": "長崎県島原市城内１丁目",
+   "access": "島原駅から西へ約310m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1960年代後半",
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13952/"
   },
   {
    "name": "『聖火台』",
@@ -189622,6 +191735,23 @@
    "url": "https://www.memorial-object.jp/05630/"
   },
   {
+   "name": "『花を摘む童』",
+   "lat": 32.7750657,
+   "lng": 130.7080948,
+   "address": "熊本県熊本市南区馬渡１丁目",
+   "access": "平成駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13872/"
+  },
+  {
    "name": "『花一揆梅樹古跡』",
    "lat": 35.7897906,
    "lng": 139.4144484,
@@ -190128,6 +192258,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13182/"
+  },
+  {
+   "name": "『若き日の織田信長』",
+   "lat": 32.7891415,
+   "lng": 130.3675531,
+   "address": "長崎県島原市城内１丁目",
+   "access": "島原駅から南西へ約330m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1960年代後半",
+    "島原市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13955/"
   },
   {
    "name": "『若カエルさま』",
@@ -194304,6 +196451,23 @@
    "url": "https://www.memorial-object.jp/13061/"
   },
   {
+   "name": "『蜆塚諸霊之碑』",
+   "lat": 34.7131273,
+   "lng": 137.7029331,
+   "address": "静岡県浜松市中央区蜆塚４丁目",
+   "access": "遠州病院駅から約2.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13444/"
+  },
+  {
    "name": "『蜜柑と魚と』",
    "lat": 35.0057687,
    "lng": 139.0819134,
@@ -195057,6 +197221,22 @@
    "url": "https://www.memorial-object.jp/11191/"
   },
   {
+   "name": "『被爆当時の地層』",
+   "lat": 32.7731988,
+   "lng": 129.8635322,
+   "address": "長崎県長崎市松山町５",
+   "access": "浦上駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13938/"
+  },
+  {
    "name": "『裸の塔』",
    "lat": 35.9819507,
    "lng": 137.9871958,
@@ -195224,6 +197404,23 @@
    "url": "https://www.memorial-object.jp/13401/"
   },
   {
+   "name": "『西南の役回顧之碑』",
+   "lat": 32.8031898,
+   "lng": 130.7042838,
+   "address": "熊本県熊本市中央区二の丸",
+   "access": "藤崎宮前駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13853/"
+  },
+  {
    "name": "『西南之〇樹勲紀念』",
    "lat": 34.698817,
    "lng": 138.03587,
@@ -195239,6 +197436,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13253/"
+  },
+  {
+   "name": "『西南戦争籠城将校家族避難跡』",
+   "lat": 32.8079602,
+   "lng": 130.7032262,
+   "address": "熊本県熊本市中央区二の丸",
+   "access": "藤崎宮前駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "熊本市",
+    "熊本県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13854/"
   },
   {
    "name": "『西南戦歿軍人之碑』",
@@ -201446,6 +203660,23 @@
    "url": "https://www.memorial-object.jp/03294/"
   },
   {
+   "name": "『誘われて浜松』",
+   "lat": 34.7627787,
+   "lng": 137.6200948,
+   "address": "静岡県浜松市中央区",
+   "access": "寸座駅から約3.1km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "浜松市",
+    "碑文",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13445/"
+  },
+  {
    "name": "『誠愛剣法発祥地』",
    "lat": 35.4652839,
    "lng": 139.6108313,
@@ -203322,6 +205553,23 @@
    "url": "https://www.memorial-object.jp/11046/"
   },
   {
+   "name": "『赤地蔵大菩薩』",
+   "lat": 32.753191,
+   "lng": 129.8942463,
+   "address": "長崎県長崎市鳴滝１丁目６",
+   "access": "長崎駅から約2.4km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "地蔵",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13939/"
+  },
+  {
    "name": "『赤坂供養塔』",
    "lat": 35.6721166,
    "lng": 138.5118092,
@@ -205158,6 +207406,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05085/"
+  },
+  {
+   "name": "『辨財尊天』",
+   "lat": 34.7006205,
+   "lng": 137.6349734,
+   "address": "静岡県浜松市中央区雄踏町宇布見",
+   "access": "舞阪駅から約1.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "浜松市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13446/"
   },
   {
    "name": "『辨財尊天』",
@@ -207796,6 +210060,23 @@
   },
   {
    "name": "『道路元標』",
+   "lat": 32.7279212,
+   "lng": 130.2073884,
+   "address": "長崎県雲仙市小浜町北本町８７７",
+   "access": "愛野駅から約11.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "碑文",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13968/"
+  },
+  {
+   "name": "『道路元標』",
    "lat": 32.8277613,
    "lng": 130.7793891,
    "address": "熊本県熊本市東区長嶺東７丁目１１",
@@ -209529,6 +211810,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06752/"
+  },
+  {
+   "name": "『重要文化財 眼鏡橋』",
+   "lat": 32.8456778,
+   "lng": 130.0491285,
+   "address": "長崎県諫早市高城町１",
+   "access": "本諫早駅から北西へ約570m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "諫早市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13902/"
   },
   {
    "name": "『重要文化財 菩薩立像』",
@@ -211939,6 +214237,31 @@
    "url": "https://www.memorial-object.jp/01415/"
   },
   {
+   "name": "『銀座出世地蔵尊』",
+   "lat": 35.6714976,
+   "lng": 139.7659697,
+   "address": "東京都中央区銀座４丁目６",
+   "access": "銀座駅から東へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "地蔵",
+    "山手線",
+    "東京メトロ",
+    "東京メトロ丸ノ内線",
+    "東京メトロ日比谷線",
+    "東京メトロ銀座線",
+    "東京都",
+    "東京都中央区",
+    "都営地下鉄",
+    "都営浅草線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/01415/"
+  },
+  {
    "name": "『銀座柳の碑』",
    "lat": 35.667213,
    "lng": 139.76111,
@@ -212753,6 +215076,25 @@
    "url": "https://www.memorial-object.jp/05667/"
   },
   {
+   "name": "『鎮西学院発祥の地』",
+   "lat": 32.7384821,
+   "lng": 129.8742194,
+   "address": "長崎県長崎市東山手町",
+   "access": "First floor駅から北へ約620m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "発祥の地",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13985/"
+  },
+  {
    "name": "『鎮魂 海軍少年飛行兵之碑』",
    "lat": 34.2867167,
    "lng": 134.0278209,
@@ -213491,6 +215833,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02756/"
+  },
+  {
+   "name": "『長崎大水害慰霊碑』",
+   "lat": 32.7584394,
+   "lng": 129.8935044,
+   "address": "長崎県長崎市鳴滝２丁目１６",
+   "access": "長崎駅から約2.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13940/"
+  },
+  {
+   "name": "『長崎電話交換局之跡』",
+   "lat": 32.7429633,
+   "lng": 129.874156,
+   "address": "長崎県長崎市出島町１６",
+   "access": "First floor駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13941/"
   },
   {
    "name": "『長州藩下関前田台場跡』",
@@ -214666,6 +217043,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10948/"
+  },
+  {
+   "name": "『関三兄弟生家跡』",
+   "lat": 32.7578088,
+   "lng": 130.1999197,
+   "address": "長崎県雲仙市小浜町富津３０３９",
+   "access": "愛野駅から約7.9km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "歴史",
+    "長崎県",
+    "雲仙市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13969/"
   },
   {
    "name": "『関係Ⅲ-ふたつの宇宙』",
@@ -217690,6 +220084,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12604/"
+  },
+  {
+   "name": "『雲仙岳災害記念碑』",
+   "lat": 32.7512855,
+   "lng": 130.3392932,
+   "address": "長崎県島原市",
+   "access": "島原港駅から約3.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1990年代後半",
+    "島原市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13994/"
   },
   {
    "name": "『雲切不動明王』",
@@ -222698,6 +225110,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07591/"
+  },
+  {
+   "name": "『頼山陽詩碑』",
+   "lat": 32.5199971,
+   "lng": 130.034175,
+   "address": "熊本県天草郡苓北町富岡",
+   "access": "肥前古賀駅から約31.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歌碑",
+    "熊本県",
+    "碑文",
+    "苓北町",
+    "詩碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13838/"
   },
   {
    "name": "『頼朝之塚』",
@@ -228949,6 +231380,24 @@
    "url": "https://www.memorial-object.jp/13314/"
   },
   {
+   "name": "『高橋喜惣勝文学碑』",
+   "lat": 32.5151151,
+   "lng": 130.0366073,
+   "address": "熊本県天草郡苓北町富岡",
+   "access": "肥前古賀駅から約32.4km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "歌碑",
+    "熊本県",
+    "碑文",
+    "苓北町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13839/"
+  },
+  {
    "name": "『高橋尚子 (マラソン)』",
    "lat": 35.7113381,
    "lng": 139.7733995,
@@ -233760,6 +236209,23 @@
    "url": "https://www.memorial-object.jp/12524/"
   },
   {
+   "name": "『龍角寺の石碑』",
+   "lat": 32.7842851,
+   "lng": 130.6759,
+   "address": "熊本県熊本市西区田崎町",
+   "access": "熊本駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "熊本市",
+    "熊本県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13867/"
+  },
+  {
    "name": "『龍角寺古墳群』",
    "lat": 35.8242065,
    "lng": 140.2665717,
@@ -233925,6 +236391,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05521/"
+  },
+  {
+   "name": "『龜岡神社』",
+   "lat": 33.3654,
+   "lng": 129.5555328,
+   "address": "長崎県平戸市岩の上町１２４５",
+   "access": "たびら平戸口駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "平戸市",
+    "碑文",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13961/"
   },
   {
    "name": "『羽田武嗣郎先生之像』",
@@ -242240,6 +244723,26 @@
    "url": "https://www.memorial-object.jp/00038_hikari/"
   },
   {
+   "name": "建畠覚造『波貌 Waving Figure』",
+   "lat": 32.7599495,
+   "lng": 129.8657612,
+   "address": "長崎県長崎市宝町１０",
+   "access": "浦上駅から南へ約650m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "大村線",
+    "建畠覚造",
+    "長崎市",
+    "長崎本線",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13873/"
+  },
+  {
    "name": "建畠覚造『飛翔　ふれあいと参加　平和』",
    "lat": 35.905899298282264,
    "lng": 139.62184406959545,
@@ -244976,6 +247479,23 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/02/00057_dokan4-1024x682.png",
    "url": "https://www.memorial-object.jp/00057_dokan/"
+  },
+  {
+   "name": "橋本活道『慈海』",
+   "lat": 32.8812739,
+   "lng": 129.5927744,
+   "address": "長崎県長崎市池島町",
+   "access": "坑道奥部停留所駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "橋本活道",
+    "長崎市",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13927/"
   },
   {
    "name": "橋本省『流水の門』",
@@ -248645,6 +251165,23 @@
    "url": "https://www.memorial-object.jp/09660/"
   },
   {
+   "name": "西村西望『建国の雄姿』",
+   "lat": 32.622634,
+   "lng": 130.2358502,
+   "address": "長崎県南島原市南有馬町甲",
+   "access": "島原港駅から約20.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "南島原市",
+    "西村西望",
+    "長崎県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13975/"
+  },
+  {
    "name": "西田明未『船出』",
    "lat": 35.457316,
    "lng": 139.6345,
@@ -251106,6 +253643,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03811/"
+  },
+  {
+   "name": "黒川晃彦『安息の日』",
+   "lat": 32.7434694,
+   "lng": 129.8758017,
+   "address": "長崎県長崎市銅座町４",
+   "access": "長崎駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "長崎市",
+    "長崎県",
+    "黒川晃彦"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13875/"
   },
   {
    "name": "黒川晃彦『木陰にて』",
