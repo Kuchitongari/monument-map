@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-18",
- "count": 14628,
+ "generated": "2026-12-19",
+ "count": 14973,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -1284,6 +1284,23 @@
    "url": "https://www.memorial-object.jp/03663/"
   },
   {
+   "name": "Hiroshi Oonari『Sakurajika All-Night Concert Memorial Monument』",
+   "lat": 31.5777494,
+   "lng": 130.6028025,
+   "address": "鹿児島県鹿児島市桜島横山町",
+   "access": "鹿児島駅から約4.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "Hiroshi Oonari",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14839/"
+  },
+  {
    "name": "Hiroshi Sugimoto『SUNDIAL, 2018』",
    "lat": 35.6866341,
    "lng": 139.7664028,
@@ -1758,7 +1775,12 @@
    ],
    "tags": [
     "1990年代後半",
+    "2000年代前半",
     "Louise Bourgeois",
+    "ルイーズ・ブルジョワ",
+    "商業施設",
+    "広場",
+    "文化",
     "東京メトロ",
     "東京メトロ日比谷線",
     "東京都",
@@ -3895,6 +3917,26 @@
    "url": "https://www.memorial-object.jp/09857/"
   },
   {
+   "name": "『8・6豪雨災害之碑』",
+   "lat": 31.5890478,
+   "lng": 130.5452798,
+   "address": "鹿児島県鹿児島市平之町１９",
+   "access": "鹿児島中央駅から北東へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2000年代前半",
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14743/"
+  },
+  {
    "name": "『8時間労働発祥の地の碑』",
    "lat": 34.6774243,
    "lng": 135.1831652,
@@ -4410,6 +4452,10 @@
     "駅前"
    ],
    "tags": [
+    "1950年代前半",
+    "スポーツ",
+    "富永直樹",
+    "日展",
     "東京メトロ",
     "東京メトロ銀座線",
     "東京都",
@@ -4666,6 +4712,23 @@
    "url": "https://www.memorial-object.jp/01250/"
   },
   {
+   "name": "『ERTUGRUL Sehitligi』",
+   "lat": 33.4704837,
+   "lng": 135.859945,
+   "address": "和歌山県東牟婁郡串本町樫野",
+   "access": "古座駅から約6.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14731/"
+  },
+  {
    "name": "『EYE & 愛（鬼太郎 & 目玉おやじ）』",
    "lat": 36.07792541650547,
    "lng": 140.2048570286891,
@@ -4813,6 +4876,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01102/"
+  },
+  {
+   "name": "『Faculty of Fisheries, Kagoshima University – 鹿児島大学水産学部』",
+   "lat": 31.5670731,
+   "lng": 130.5560694,
+   "address": "鹿児島県鹿児島市下荒田４丁目４１",
+   "access": "郡元駅から約1.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "学校",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14838/"
   },
   {
    "name": "『Five Stones』",
@@ -5183,6 +5263,22 @@
    "url": "https://www.memorial-object.jp/04876/"
   },
   {
+   "name": "『HⅡAロケット』",
+   "lat": 31.4639701,
+   "lng": 130.5100681,
+   "address": "鹿児島県鹿児島市平川町",
+   "access": "五位野駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14998/"
+  },
+  {
    "name": "『I am a Girl(元五反田東映)H31212』",
    "lat": 35.6248878,
    "lng": 139.7227906,
@@ -5346,6 +5442,11 @@
     "寺社境内"
    ],
    "tags": [
+    "1980年代前半",
+    "ヨハネ・パウロ2世",
+    "人物",
+    "歴史",
+    "男性",
     "長崎市",
     "長崎県"
    ],
@@ -9479,6 +9580,22 @@
    "url": "https://www.memorial-object.jp/03866/"
   },
   {
+   "name": "『おこけ石』",
+   "lat": 31.7041444,
+   "lng": 130.5013467,
+   "address": "鹿児島県鹿児島市花尾町",
+   "access": "重富駅から約10.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14999/"
+  },
+  {
    "name": "『おこらざる』",
    "lat": 34.6489957,
    "lng": 135.1111735,
@@ -9660,6 +9777,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07295/"
+  },
+  {
+   "name": "『おはら節発祥の地』",
+   "lat": 31.5979902,
+   "lng": 130.5346175,
+   "address": "鹿児島県鹿児島市原良２丁目４",
+   "access": "鹿児島中央駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "発祥の地",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14840/"
   },
   {
    "name": "『おひゃくど石』",
@@ -10621,9 +10756,19 @@
     "公園"
    ],
    "tags": [
+    "1950年代後半",
+    "人物",
+    "仏教",
+    "伝承",
     "前橋市",
+    "山本雅彦",
+    "日展",
+    "歴史",
+    "民話",
+    "淀君",
     "碑文",
-    "群馬県"
+    "群馬県",
+    "観光協会"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11522/"
@@ -10673,8 +10818,15 @@
     "公園"
    ],
    "tags": [
+    "かつて存在",
+    "仏教",
+    "伝承",
     "千葉市",
-    "千葉県"
+    "千葉県",
+    "武将",
+    "歴史",
+    "自然",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08596/"
@@ -11586,6 +11738,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12983/"
+  },
+  {
+   "name": "『がんがら橋』",
+   "lat": 31.5845757,
+   "lng": 130.5584243,
+   "address": "鹿児島県鹿児島市新屋敷町３２",
+   "access": "鹿児島中央駅から約1.6km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14769/"
   },
   {
    "name": "『きかざる』",
@@ -13778,6 +13946,23 @@
   },
   {
    "name": "『なかよし』",
+   "lat": 31.5820212,
+   "lng": 130.5619573,
+   "address": "鹿児島県鹿児島市城南町１",
+   "access": "鹿児島中央駅から約1.9km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14841/"
+  },
+  {
+   "name": "『なかよし』",
    "lat": 35.6643743,
    "lng": 139.6984071,
    "address": "東京都渋谷区宇田川町１",
@@ -14152,6 +14337,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04118/"
+  },
+  {
+   "name": "『はくよう』",
+   "lat": 31.5966826,
+   "lng": 130.5648896,
+   "address": "鹿児島県鹿児島市本港新町３",
+   "access": "鹿児島駅から南へ約610m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14771/"
   },
   {
    "name": "『はさみ塚』",
@@ -17620,6 +17824,24 @@
    "url": "https://www.memorial-object.jp/13959/"
   },
   {
+   "name": "『イギリス鑑、鹿児島湾に現る』",
+   "lat": 31.5875149,
+   "lng": 130.5481693,
+   "address": "鹿児島県鹿児島市西千石町",
+   "access": "鹿児島中央駅から北東へ約740m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14951/"
+  },
+  {
    "name": "『イギリス領事館跡』",
    "lat": 35.4735711,
    "lng": 139.631034,
@@ -17755,6 +17977,43 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04241/"
+  },
+  {
+   "name": "『ウィリス、高木に西洋医学を説く』",
+   "lat": 31.5989379,
+   "lng": 130.5566456,
+   "address": "鹿児島県鹿児島市山下町",
+   "access": "鹿児島駅から南西へ約790m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14952/"
+  },
+  {
+   "name": "『ウィルソン博士顕彰之碑』",
+   "lat": 30.4330542,
+   "lng": 130.5697463,
+   "address": "鹿児島県熊毛郡屋久島町宮之浦",
+   "access": "西大山駅から直線で約84.1km（最寄りのバス停：シーサイドホテル前 約100m）",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "屋久島町",
+    "碑文",
+    "顕彰碑",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14993/"
   },
   {
    "name": "『ウェストン碑』",
@@ -18122,8 +18381,12 @@
     "道路沿い"
    ],
    "tags": [
+    "地理・風土",
     "島原市",
+    "環境",
     "碑文",
+    "自然",
+    "行政",
     "長崎県"
    ],
    "image": "",
@@ -19962,6 +20225,78 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01698/"
+  },
+  {
+   "name": "『ザビエルと薩摩人の像』",
+   "lat": 31.5912806,
+   "lng": 130.5509845,
+   "address": "鹿児島県鹿児島市東千石町",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15000/"
+  },
+  {
+   "name": "『ザビエル上陸記念碑』",
+   "lat": 31.6036964,
+   "lng": 130.5718468,
+   "address": "鹿児島県鹿児島市祇園之洲町",
+   "access": "鹿児島駅から東へ約750m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14953/"
+  },
+  {
+   "name": "『ザビエル像』",
+   "lat": 31.6036823,
+   "lng": 130.5717909,
+   "address": "鹿児島県鹿児島市祇園之洲町",
+   "access": "鹿児島駅から東へ約750m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14954/"
+  },
+  {
+   "name": "『ザビエル胸像』",
+   "lat": 31.5913076,
+   "lng": 130.5511353,
+   "address": "鹿児島県鹿児島市東千石町",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15001/"
   },
   {
    "name": "『ザーンセ・スカンスの風車』",
@@ -21908,6 +22243,27 @@
    "url": "https://www.memorial-object.jp/12965/"
   },
   {
+   "name": "『ニ松学舎跡碑』",
+   "lat": 31.5855352,
+   "lng": 130.546778,
+   "address": "鹿児島県鹿児島市加治屋町２３",
+   "access": "鹿児島中央駅から北東へ約510m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "学校",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14773/"
+  },
+  {
    "name": "『ノイバイシュタイン城』",
    "lat": 36.8065888,
    "lng": 139.7125923,
@@ -22917,6 +23273,24 @@
    "url": "https://www.memorial-object.jp/12647/"
   },
   {
+   "name": "『フランシスコ・ザビエル聖師滞麑記念碑』",
+   "lat": 31.5913533,
+   "lng": 130.5511091,
+   "address": "鹿児島県鹿児島市東千石町",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15002/"
+  },
+  {
    "name": "『フランス領事館跡』",
    "lat": 35.4748576,
    "lng": 139.6310206,
@@ -23379,8 +23753,15 @@
     "駅前"
    ],
    "tags": [
+    "2010年代前半",
+    "ヘレン・ケラー",
+    "ライオンズクラブ",
+    "人物",
     "千葉市",
-    "千葉県"
+    "千葉県",
+    "教育",
+    "福祉",
+    "高崎哲"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08597/"
@@ -24535,6 +24916,22 @@
    "url": "https://www.memorial-object.jp/00675/"
   },
   {
+   "name": "『ムスタファ・ケマル・アタテュルク騎馬像』",
+   "lat": 33.4714731,
+   "lng": 135.861095,
+   "address": "和歌山県東牟婁郡串本町樫野",
+   "access": "古座駅から約6.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14732/"
+  },
+  {
    "name": "『ムルデルの碑』",
    "lat": 35.9158626,
    "lng": 139.9034643,
@@ -24661,6 +25058,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08804/"
+  },
+  {
+   "name": "『メモリアルモニュメント』",
+   "lat": 33.8144181,
+   "lng": 135.8579193,
+   "address": "和歌山県新宮市熊野川町日足",
+   "access": "湯ノ口温泉駅から約6.3km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "和歌山県",
+    "新宮市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14721/"
   },
   {
    "name": "『メリケン地蔵尊』",
@@ -25081,6 +25494,43 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14365/"
+  },
+  {
+   "name": "『ライオンズ広場碑』",
+   "lat": 31.5866505,
+   "lng": 130.5463094,
+   "address": "鹿児島県鹿児島市西千石町",
+   "access": "鹿児島中央駅から北東へ約540m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14955/"
+  },
+  {
+   "name": "『ライオン像』",
+   "lat": 31.5867164,
+   "lng": 130.5461555,
+   "address": "鹿児島県鹿児島市西千石町",
+   "access": "鹿児島中央駅から北東へ約530m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14956/"
   },
   {
    "name": "『ライオン像』",
@@ -26929,6 +27379,24 @@
    "url": "https://www.memorial-object.jp/02077/"
   },
   {
+   "name": "『七ッ島保存記念碑』",
+   "lat": 31.4906826,
+   "lng": 130.5135965,
+   "address": "鹿児島県鹿児島市七ツ島１丁目",
+   "access": "坂之上駅から約1.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14957/"
+  },
+  {
    "name": "『七丁』",
    "lat": 34.9398158,
    "lng": 135.2400725,
@@ -27579,6 +28047,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14578/"
+  },
+  {
+   "name": "『七高生久遠の像』",
+   "lat": 31.5984118,
+   "lng": 130.5554416,
+   "address": "鹿児島県鹿児島市城山町",
+   "access": "鹿児島駅から約0.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15003/"
   },
   {
    "name": "『万年塀』",
@@ -28740,6 +29224,23 @@
    "url": "https://www.memorial-object.jp/13532/"
   },
   {
+   "name": "『三官橋通』",
+   "lat": 31.5899234,
+   "lng": 130.5502008,
+   "address": "鹿児島県鹿児島市西千石町",
+   "access": "鹿児島中央駅から約1.1km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15004/"
+  },
+  {
    "name": "『三宝寺池沼沢植物群落』",
    "lat": 35.7377121,
    "lng": 139.5967385,
@@ -29280,6 +29781,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07641/"
+  },
+  {
+   "name": "『三方限出身名士顕彰碑』",
+   "lat": 31.5783252,
+   "lng": 130.5494837,
+   "address": "鹿児島県鹿児島市高麗町３１",
+   "access": "鹿児島中央駅から約0.9km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "顕彰碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14842/"
   },
   {
    "name": "『三日月村道路元標』",
@@ -30249,14 +30768,24 @@
     "公園"
    ],
    "tags": [
+    "1930年代",
     "JR東日本",
     "中央総武線",
     "中央線",
+    "人物",
+    "北村西望",
     "千代田線",
+    "学校",
+    "実業家",
+    "教育",
     "東京メトロ",
     "東京メトロ丸ノ内線",
     "東京都",
-    "東京都千代田区"
+    "東京都千代田区",
+    "歴史",
+    "男性",
+    "福祉",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01148/"
@@ -30478,6 +31007,26 @@
    "url": "https://www.memorial-object.jp/08820/"
   },
   {
+   "name": "『上之馬場』",
+   "lat": 31.6067028,
+   "lng": 130.5635311,
+   "address": "鹿児島県鹿児島市大竜町",
+   "access": "鹿児島駅から北へ約510m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14958/"
+  },
+  {
    "name": "『上人塚』",
    "lat": 35.1227182,
    "lng": 140.1114387,
@@ -30510,6 +31059,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13715/"
+  },
+  {
+   "name": "『上伊集院青年学校・松元中学校跡』",
+   "lat": 31.6045856,
+   "lng": 130.4380445,
+   "address": "鹿児島県鹿児島市上谷口町１０３６",
+   "access": "薩摩松元駅から南西へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "学校",
+    "歴史",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14774/"
   },
   {
    "name": "『上佐濃村道路元標』",
@@ -31760,6 +32329,22 @@
    "url": "https://www.memorial-object.jp/03186/"
   },
   {
+   "name": "『下村宏』",
+   "lat": 33.4364757,
+   "lng": 135.762023,
+   "address": "和歌山県東牟婁郡串本町潮岬",
+   "access": "串本駅から約4.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14733/"
+  },
+  {
    "name": "『下村観山顕彰碑』",
    "lat": 35.4239355,
    "lng": 139.6637455,
@@ -32299,6 +32884,23 @@
   },
   {
    "name": "『不動明王』",
+   "lat": 31.5453674,
+   "lng": 130.5343057,
+   "address": "鹿児島県鹿児島市宇宿５丁目３",
+   "access": "宇宿駅から北西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14775/"
+  },
+  {
+   "name": "『不動明王』",
    "lat": 36.0098704,
    "lng": 139.0924498,
    "address": "埼玉県秩父市下宮地町５",
@@ -32738,6 +33340,22 @@
    "url": "https://www.memorial-object.jp/13809/"
   },
   {
+   "name": "『不空羂索観音菩薩』",
+   "lat": 31.4407668,
+   "lng": 130.510221,
+   "address": "鹿児島県鹿児島市平川町",
+   "access": "平川駅から約1.1km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15005/"
+  },
+  {
    "name": "『不空見菩薩』",
    "lat": 34.8211173,
    "lng": 135.3673843,
@@ -32919,6 +33537,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12503/"
+  },
+  {
+   "name": "『与次郎ヶ浜の碑』",
+   "lat": 31.5709132,
+   "lng": 130.5595154,
+   "address": "鹿児島県鹿児島市与次郎１丁目",
+   "access": "郡元駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15006/"
   },
   {
    "name": "『与論島民住居の跡』",
@@ -33392,6 +34027,24 @@
    "url": "https://www.memorial-object.jp/10765/"
   },
   {
+   "name": "『中ノ地蔵堂』",
+   "lat": 33.7238183,
+   "lng": 135.9832241,
+   "address": "和歌山県新宮市新宮",
+   "access": "新宮駅から約1.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "地蔵",
+    "新宮市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14722/"
+  },
+  {
    "name": "『中ノ門跡』",
    "lat": 34.8333266,
    "lng": 134.6913568,
@@ -33472,6 +34125,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02935/"
+  },
+  {
+   "name": "『中之馬場』",
+   "lat": 31.5912766,
+   "lng": 130.5420751,
+   "address": "鹿児島県鹿児島市鷹師２丁目６",
+   "access": "鹿児島中央駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14843/"
   },
   {
    "name": "『中井コッフ歌碑』",
@@ -33654,6 +34324,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13559/"
+  },
+  {
+   "name": "『中国人養父母感謝之碑』",
+   "lat": 31.5720983,
+   "lng": 130.5641533,
+   "address": "鹿児島県鹿児島市天保山町",
+   "access": "郡元駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15007/"
   },
   {
    "name": "『中国同盟会発祥の地碑』",
@@ -35222,6 +35909,40 @@
    "url": "https://www.memorial-object.jp/11514/"
   },
   {
+   "name": "『丹下ウメ博士像』",
+   "lat": 31.5927851,
+   "lng": 130.5571908,
+   "address": "鹿児島県鹿児島市金生町２",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代前半",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14776/"
+  },
+  {
+   "name": "『丹下梅子生誕地』",
+   "lat": 31.5938876,
+   "lng": 130.557501,
+   "address": "鹿児島県鹿児島市金生町５",
+   "access": "鹿児島駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14844/"
+  },
+  {
    "name": "『丹後ちりめんモニュメント』",
    "lat": 35.4617551,
    "lng": 134.9376395,
@@ -35276,6 +35997,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07912/"
+  },
+  {
+   "name": "『丹後局荼毘所跡』",
+   "lat": 31.7045958,
+   "lng": 130.5009413,
+   "address": "鹿児島県鹿児島市花尾町２１２３",
+   "access": "重富駅から約10.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歴史",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14845/"
   },
   {
    "name": "『丹波国大嘗祭主基斎田跡』",
@@ -35507,6 +36245,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12446/"
+  },
+  {
+   "name": "『乃木将軍夫人湯地氏誕生之地』",
+   "lat": 31.580844,
+   "lng": 130.5553052,
+   "address": "鹿児島県鹿児島市新屋敷町",
+   "access": "鹿児島中央駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1910年代",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14959/"
+  },
+  {
+   "name": "『乃木静子像』",
+   "lat": 31.5808056,
+   "lng": 130.5553094,
+   "address": "鹿児島県鹿児島市新屋敷町",
+   "access": "鹿児島中央駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2010年代後半",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14960/"
   },
   {
    "name": "『久保田万太郎句碑』",
@@ -36310,6 +37082,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01960/"
+  },
+  {
+   "name": "『亀津海岸埋立完成記念碑』",
+   "lat": 27.7360523,
+   "lng": 129.0214404,
+   "address": "鹿児島県大島郡徳之島町亀津７６４３",
+   "access": "薩摩板敷駅から直線で約412.0km（徳之島にあり、島内に鉄道はありません。平土野・平土野港待合所への船などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "徳之島町",
+    "碑文",
+    "記念碑",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14950/"
   },
   {
    "name": "『亀石』",
@@ -37709,6 +38499,23 @@
    "url": "https://www.memorial-object.jp/02370/"
   },
   {
+   "name": "『二官橋通』",
+   "lat": 31.5888933,
+   "lng": 130.5524665,
+   "address": "鹿児島県鹿児島市山之口町",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15008/"
+  },
+  {
    "name": "『二宮尊徳の墓碑』",
    "lat": 35.7280645,
    "lng": 139.7536793,
@@ -38172,6 +38979,44 @@
    "url": "https://www.memorial-object.jp/13459/"
   },
   {
+   "name": "『二本松馬場』",
+   "lat": 31.5863421,
+   "lng": 130.5488832,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から北東へ約730m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14961/"
+  },
+  {
+   "name": "『二本松馬場』",
+   "lat": 31.5854405,
+   "lng": 130.5469303,
+   "address": "鹿児島県鹿児島市加治屋町２３",
+   "access": "鹿児島中央駅から東へ約520m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14777/"
+  },
+  {
    "name": "『二条城二の丸御殿』",
    "lat": 36.8077858,
    "lng": 139.7124145,
@@ -38331,6 +39176,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01354/"
+  },
+  {
+   "name": "『五代友厚像』",
+   "lat": 31.5941458,
+   "lng": 130.5587384,
+   "address": "鹿児島県鹿児島市泉町５",
+   "access": "鹿児島駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14847/"
   },
   {
    "name": "『五十嵐播水 句碑』",
@@ -38975,6 +39836,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12377/"
+  },
+  {
+   "name": "『井上良馨誕生之地』",
+   "lat": 31.5854708,
+   "lng": 130.5498404,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から東へ約790m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "1960年代後半",
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14848/"
   },
   {
    "name": "『井上通女』",
@@ -39647,6 +40528,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/06/00108_1.png",
    "url": "https://www.memorial-object.jp/00108/"
+  },
+  {
+   "name": "『交通慈母地蔵尊』",
+   "lat": 31.5589083,
+   "lng": 130.5494538,
+   "address": "鹿児島県鹿児島市真砂町８４",
+   "access": "南鹿児島駅から北東へ約670m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "地蔵",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14778/"
   },
   {
    "name": "『交通災害者慰霊碑』",
@@ -41032,8 +41931,14 @@
     "寺社境内"
    ],
    "tags": [
+    "1950年代前半",
     "JR九州",
     "あまくさみすみ線",
+    "仏教",
+    "平和",
+    "復元",
+    "戦争",
+    "歴史",
     "熊本市",
     "熊本県",
     "豊肥本線",
@@ -41716,6 +42621,41 @@
    "url": "https://www.memorial-object.jp/13561/"
   },
   {
+   "name": "『伊地知、吉井、政変について語る』",
+   "lat": 31.5933333,
+   "lng": 130.5535385,
+   "address": "鹿児島県鹿児島市山下町",
+   "access": "鹿児島駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15009/"
+  },
+  {
+   "name": "『伊地知正治誕生之地』",
+   "lat": 31.584722,
+   "lng": 130.5482411,
+   "address": "鹿児島県鹿児島市加治屋町５",
+   "access": "鹿児島中央駅から東へ約620m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14779/"
+  },
+  {
    "name": "『伊場遺跡』",
    "lat": 34.6954539,
    "lng": 137.7133287,
@@ -41799,6 +42739,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07556/"
+  },
+  {
+   "name": "『伊東元帥手植之樹』",
+   "lat": 31.5848373,
+   "lng": 130.5476009,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から東へ約560m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14962/"
   },
   {
    "name": "『伊東小橋』",
@@ -41946,6 +42904,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01449/"
+  },
+  {
+   "name": "『伊能の碑』",
+   "lat": 30.4200322,
+   "lng": 130.5676415,
+   "address": "鹿児島県熊毛郡屋久島町宮之浦",
+   "access": "西大山駅から直線で約85.5km（最寄りのバス停：小原町 約130m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "屋久島町",
+    "碑文",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14994/"
   },
   {
    "name": "『伊能忠敬像』",
@@ -42581,6 +43556,23 @@
    "url": "https://www.memorial-object.jp/05695/"
   },
   {
+   "name": "『会所小路』",
+   "lat": 31.5908221,
+   "lng": 130.5579641,
+   "address": "鹿児島県鹿児島市大黒町２",
+   "access": "鹿児島駅から約1.4km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14849/"
+  },
+  {
    "name": "『伝アインシュタイン・エレベーターの昇降装置(1926年3月竣工)』",
    "lat": 35.7089714,
    "lng": 139.7610672,
@@ -42687,6 +43679,23 @@
    "url": "https://www.memorial-object.jp/12504/"
   },
   {
+   "name": "『伯爵川村純義誕生地』",
+   "lat": 31.5779108,
+   "lng": 130.5481144,
+   "address": "鹿児島県鹿児島市荒田１丁目１",
+   "access": "鹿児島中央駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14850/"
+  },
+  {
    "name": "『伴侶動物慰霊碑』",
    "lat": 42.8693961,
    "lng": 143.1744087,
@@ -42702,6 +43711,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14437/"
+  },
+  {
+   "name": "『伴彦四郎先生頌徳碑』",
+   "lat": 31.584071,
+   "lng": 130.5523362,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15010/"
   },
   {
    "name": "『佃天台地蔵尊』",
@@ -43137,6 +44163,24 @@
    "url": "https://www.memorial-object.jp/09192/"
   },
   {
+   "name": "『佐多愛彦顕彰碑』",
+   "lat": 31.5843889,
+   "lng": 130.5516549,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "顕彰碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15011/"
+  },
+  {
    "name": "『佐敷城跡』",
    "lat": 32.3019961,
    "lng": 130.5028918,
@@ -43299,6 +44343,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09305/"
+  },
+  {
+   "name": "『佐衛門坂』",
+   "lat": 31.607815,
+   "lng": 130.5637259,
+   "address": "鹿児島県鹿児島市大竜町",
+   "access": "鹿児島駅から北へ約630m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14963/"
   },
   {
    "name": "『佐野人形協会』",
@@ -43561,6 +44625,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05181/"
+  },
+  {
+   "name": "『供養塔』",
+   "lat": 31.6242749,
+   "lng": 130.5366265,
+   "address": "鹿児島県鹿児島市伊敷台１丁目２９",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "供養塔",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14851/"
   },
   {
    "name": "『供養塔』",
@@ -44841,6 +45923,23 @@
    "url": "https://www.memorial-object.jp/04219/"
   },
   {
+   "name": "『傘屋小路』",
+   "lat": 31.5885679,
+   "lng": 130.5572507,
+   "address": "鹿児島県鹿児島市船津町２",
+   "access": "鹿児島中央駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14852/"
+  },
+  {
    "name": "『備後一里塚跡』",
    "lat": 35.9620423,
    "lng": 139.7723559,
@@ -45119,6 +46218,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02880/"
+  },
+  {
+   "name": "『元帥公爵大山巌誕生之地』",
+   "lat": 31.5855885,
+   "lng": 130.5490153,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から東へ約710m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14964/"
+  },
+  {
+   "name": "『元帥子爵井上良馨誕生地』",
+   "lat": 31.5833669,
+   "lng": 130.550665,
+   "address": "鹿児島県鹿児島市高麗町２",
+   "access": "鹿児島中央駅から約0.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14853/"
   },
   {
    "name": "『元春日神社址』",
@@ -45653,8 +46788,20 @@
     "学校"
    ],
    "tags": [
+    "人物",
+    "伝承",
+    "古墳",
+    "地名の由来",
+    "太田道灌",
+    "明治時代",
     "横浜市",
-    "神奈川県"
+    "歌人",
+    "武将",
+    "歴史",
+    "民話",
+    "神奈川県",
+    "考古学",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04047/"
@@ -46231,6 +47378,23 @@
    "url": "https://www.memorial-object.jp/04488/"
   },
   {
+   "name": "『八咫烏神社』",
+   "lat": 33.7315164,
+   "lng": 135.984505,
+   "address": "和歌山県新宮市新宮",
+   "access": "新宮駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "新宮市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14723/"
+  },
+  {
    "name": "『八坂大神』",
    "lat": 35.4721914,
    "lng": 134.7670456,
@@ -46562,6 +47726,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10847/"
+  },
+  {
+   "name": "『八幡様通』",
+   "lat": 31.5738865,
+   "lng": 130.5533628,
+   "address": "鹿児島県鹿児島市下荒田２丁目７",
+   "access": "郡元駅から約1.4km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14854/"
   },
   {
    "name": "『八幡橋』",
@@ -50212,6 +51393,24 @@
    "url": "https://www.memorial-object.jp/12219/"
   },
   {
+   "name": "『出逢い杉』",
+   "lat": 31.5838113,
+   "lng": 130.5410996,
+   "address": "鹿児島県鹿児島市武１丁目１",
+   "access": "鹿児島中央駅から西へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14780/"
+  },
+  {
    "name": "『出雲大社新宮教会』",
    "lat": 33.7243405,
    "lng": 135.9845109,
@@ -51926,6 +53125,26 @@
    "url": "https://www.memorial-object.jp/06979/"
   },
   {
+   "name": "『加納知事頌徳碑』",
+   "lat": 31.5985488,
+   "lng": 130.5576668,
+   "address": "鹿児島県鹿児島市山下町１５",
+   "access": "鹿児島駅から南西へ約730m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14781/"
+  },
+  {
    "name": "『加茂井堰之跡』",
    "lat": 34.7669577,
    "lng": 138.0953782,
@@ -52341,6 +53560,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04221/"
+  },
+  {
+   "name": "『動物慰霊碑』",
+   "lat": 31.5497065,
+   "lng": 130.5239656,
+   "address": "鹿児島県鹿児島市桜ヶ丘８丁目",
+   "access": "宇宿駅から約1.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15012/"
   },
   {
    "name": "『動物慰霊碑』",
@@ -52912,6 +54148,22 @@
    "url": "https://www.memorial-object.jp/01721/"
   },
   {
+   "name": "『勢至菩薩像』",
+   "lat": 31.6242877,
+   "lng": 130.536652,
+   "address": "鹿児島県鹿児島市伊敷台１丁目２９",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14855/"
+  },
+  {
    "name": "『勤斎渡部先生記念之碑』",
    "lat": 39.7218825,
    "lng": 140.1233117,
@@ -53018,6 +54270,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01362/"
+  },
+  {
+   "name": "『勲一等国務大臣 宮﨑茂一先生顕彰碑』",
+   "lat": 31.4906578,
+   "lng": 130.5135179,
+   "address": "鹿児島県鹿児島市七ツ島１丁目",
+   "access": "坂之上駅から約1.2km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "碑文",
+    "顕彰碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15013/"
   },
   {
    "name": "『勲一等安房座太神宮 御鎮座』",
@@ -54431,6 +55701,25 @@
    "url": "https://www.memorial-object.jp/02739/"
   },
   {
+   "name": "『医学院跡』",
+   "lat": 31.5930454,
+   "lng": 130.5535056,
+   "address": "鹿児島県鹿児島市照国町１５",
+   "access": "鹿児島駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14856/"
+  },
+  {
    "name": "『區劃整理完成之碑』",
    "lat": 35.7063687,
    "lng": 139.7770491,
@@ -54536,6 +55825,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07744/"
+  },
+  {
+   "name": "『十一面観世音菩薩』",
+   "lat": 31.4407284,
+   "lng": 130.5102708,
+   "address": "鹿児島県鹿児島市平川町",
+   "access": "平川駅から約1.1km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15014/"
   },
   {
    "name": "『十一面観世音菩薩』",
@@ -55114,6 +56419,24 @@
    "url": "https://www.memorial-object.jp/00945/"
   },
   {
+   "name": "『十島村日本復帰 十島村村制施行 七十周年記念の碑』",
+   "lat": 31.5931676,
+   "lng": 130.5606826,
+   "address": "鹿児島県鹿児島市泉町１４",
+   "access": "鹿児島駅から約1.0km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14857/"
+  },
+  {
    "name": "『十日市場駅開設記念碑』",
    "lat": 35.5260426,
    "lng": 139.5169707,
@@ -55536,6 +56859,22 @@
   },
   {
    "name": "『千手観世音菩薩』",
+   "lat": 31.4407807,
+   "lng": 130.510203,
+   "address": "鹿児島県鹿児島市平川町",
+   "access": "平川駅から約1.1km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15015/"
+  },
+  {
+   "name": "『千手観世音菩薩』",
    "lat": 35.5548152,
    "lng": 134.4874969,
    "address": "兵庫県美方郡新温泉町湯",
@@ -55768,15 +57107,20 @@
     "駅前"
    ],
    "tags": [
+    "1990年代後半",
     "JR東日本",
+    "モニュメント",
     "中央総武線",
     "内房線",
     "千葉市",
     "千葉県",
     "千葉都市モノレール",
     "外房線",
+    "安全",
+    "広場",
     "成田線",
-    "総武線"
+    "総武線",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08829/"
@@ -56305,6 +57649,23 @@
    "url": "https://www.memorial-object.jp/07345/"
   },
   {
+   "name": "『南泉院馬場』",
+   "lat": 31.5935726,
+   "lng": 130.5523751,
+   "address": "鹿児島県鹿児島市照国町１７",
+   "access": "鹿児島駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14858/"
+  },
+  {
    "name": "『南洞川上規矩先生』",
    "lat": 35.5379176,
    "lng": 140.117746,
@@ -56339,6 +57700,45 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02116/"
+  },
+  {
+   "name": "『南洲翁終焉之地之碑』",
+   "lat": 31.60154,
+   "lng": 130.555722,
+   "address": "鹿児島県鹿児島市城山町１２",
+   "access": "鹿児島駅から西へ約790m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14758/"
+  },
+  {
+   "name": "『南洲翁開墾地遺跡碑』",
+   "lat": 31.6604377,
+   "lng": 130.6024993,
+   "address": "鹿児島県鹿児島市吉野町",
+   "access": "竜ヶ水駅から約1.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15016/"
   },
   {
    "name": "『南洲西郷先生留魂祠手墨之碑』",
@@ -57813,9 +59213,15 @@
     "海浜"
    ],
    "tags": [
+    "1970年代前半",
+    "北村西望",
     "南島原市",
+    "平和",
+    "戦争",
+    "武将",
     "歴史",
     "碑文",
+    "行政",
     "長崎県"
    ],
    "image": "",
@@ -57943,7 +59349,14 @@
     "公園"
    ],
    "tags": [
+    "1950年代後半",
+    "平和",
+    "平和都市",
+    "戦争",
+    "政治",
+    "歴史",
     "碑文",
+    "行政",
     "長崎市",
     "長崎県"
    ],
@@ -62062,6 +63475,23 @@
    "url": "https://www.memorial-object.jp/06387/"
   },
   {
+   "name": "『司教院眞仁道庄』",
+   "lat": 31.6242658,
+   "lng": 130.5365906,
+   "address": "鹿児島県鹿児島市伊敷台１丁目２９",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14859/"
+  },
+  {
    "name": "『司馬懿』",
    "lat": 34.6536218,
    "lng": 135.1483087,
@@ -62244,6 +63674,25 @@
    "url": "https://www.memorial-object.jp/09282/"
   },
   {
+   "name": "『吉井友実誕生之地』",
+   "lat": 31.5850533,
+   "lng": 130.5494568,
+   "address": "鹿児島県鹿児島市加治屋町５",
+   "access": "鹿児島中央駅から東へ約740m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14782/"
+  },
+  {
    "name": "『吉倉洞道碑』",
    "lat": 35.2854346,
    "lng": 139.6500204,
@@ -62316,6 +63765,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01726/"
+  },
+  {
+   "name": "『吉國滄海先生之碑』",
+   "lat": 31.6139228,
+   "lng": 130.5745845,
+   "address": "鹿児島県鹿児島市吉野町１１４４６",
+   "access": "仙巌園駅から南西へ約360m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14783/"
   },
   {
    "name": "『吉岡守護地蔵尊』",
@@ -62529,6 +63996,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12423/"
+  },
+  {
+   "name": "『吉野寺山之賦』",
+   "lat": 31.6598067,
+   "lng": 130.6068565,
+   "address": "鹿児島県鹿児島市吉野町",
+   "access": "竜ヶ水駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15017/"
   },
   {
    "name": "『名勝 和歌山城西の丸庭園（紅葉渓庭園）』",
@@ -64550,6 +66034,23 @@
    "url": "https://www.memorial-object.jp/02780/"
   },
   {
+   "name": "『咲きにほふ 花のけしきを見るからに 神のこころぞ そらにしらるゝ』",
+   "lat": 33.8405276,
+   "lng": 135.7739759,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14688/"
+  },
+  {
    "name": "『品川台場（第五）の石垣石』",
    "lat": 35.6292453,
    "lng": 139.7573627,
@@ -65171,6 +66672,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09180/"
+  },
+  {
+   "name": "『噫壮烈法亢盛孝君の碑』",
+   "lat": 31.5841999,
+   "lng": 130.5524274,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15018/"
   },
   {
    "name": "『噴水』",
@@ -65842,6 +67360,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11985/"
+  },
+  {
+   "name": "『四方学舎之跡』",
+   "lat": 31.5852355,
+   "lng": 130.5531107,
+   "address": "鹿児島県鹿児島市加治屋町２０",
+   "access": "鹿児島中央駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14860/"
   },
   {
    "name": "『四柱神社之碑』",
@@ -68515,6 +70052,22 @@
    "url": "https://www.memorial-object.jp/08038/"
   },
   {
+   "name": "『土耳其軍艦エルトグルル號 殉難将士之霊地』",
+   "lat": 33.4704318,
+   "lng": 135.8599068,
+   "address": "和歌山県東牟婁郡串本町樫野",
+   "access": "古座駅から約6.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14734/"
+  },
+  {
    "name": "『土肥實平公並夫人像』",
    "lat": 35.14582843876815,
    "lng": 139.1025679389798,
@@ -68672,6 +70225,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03189/"
+  },
+  {
+   "name": "『地球一大虎』",
+   "lat": 31.6348662,
+   "lng": 130.4981147,
+   "address": "鹿児島県鹿児島市犬迫町",
+   "access": "上伊集院駅から約5.8km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15019/"
   },
   {
    "name": "『地球儀』",
@@ -71425,6 +72994,23 @@
    "url": "https://www.memorial-object.jp/04865/"
   },
   {
+   "name": "『坂本龍馬新婚の旅碑』",
+   "lat": 31.5718069,
+   "lng": 130.5637068,
+   "address": "鹿児島県鹿児島市天保山町１３",
+   "access": "郡元駅から約2.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14861/"
+  },
+  {
    "name": "『坂東第九番』",
    "lat": 36.0109441,
    "lng": 139.2300238,
@@ -71458,6 +73044,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12292/"
+  },
+  {
+   "name": "『埋立工事完成記念碑』",
+   "lat": 31.5747365,
+   "lng": 130.5662508,
+   "address": "鹿児島県鹿児島市錦江町",
+   "access": "郡元駅から約2.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15020/"
   },
   {
    "name": "『埋立記念碑』",
@@ -71792,6 +73396,24 @@
    "url": "https://www.memorial-object.jp/00840/"
   },
   {
+   "name": "『城山道路開鑿記念碑』",
+   "lat": 31.598316,
+   "lng": 130.5534017,
+   "address": "鹿児島県鹿児島市城山町",
+   "access": "鹿児島駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15021/"
+  },
+  {
    "name": "『城山遺跡』",
    "lat": 34.6940243,
    "lng": 137.707299,
@@ -71997,6 +73619,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11704/"
+  },
+  {
+   "name": "『堀井鶴畔書碑』",
+   "lat": 31.5843741,
+   "lng": 130.5486763,
+   "address": "鹿児島県鹿児島市加治屋町５",
+   "access": "鹿児島中央駅から東へ約660m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14784/"
   },
   {
    "name": "『堀内桂次郎先生碑』",
@@ -72836,6 +74477,24 @@
    "url": "https://www.memorial-object.jp/07756/"
   },
   {
+   "name": "『塩屋學舍遺跡紀念碑』",
+   "lat": 31.5841959,
+   "lng": 130.5589086,
+   "address": "鹿児島県鹿児島市新屋敷町３２",
+   "access": "鹿児島中央駅から約1.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14862/"
+  },
+  {
    "name": "『塩屋町道路元標』",
    "lat": 34.7591968,
    "lng": 134.3810655,
@@ -72885,6 +74544,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07329/"
+  },
+  {
+   "name": "『塩田跡』",
+   "lat": 31.5713287,
+   "lng": 130.5589706,
+   "address": "鹿児島県鹿児島市下荒田４丁目７",
+   "access": "郡元駅から約1.7km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14863/"
   },
   {
    "name": "『塩船平和観音』",
@@ -73915,11 +75592,18 @@
    ],
    "tags": [
     "1990年代後半",
+    "ドラマ",
+    "地理",
+    "地理・風土",
+    "安全",
     "小田急小田原線",
     "小田急電鉄",
     "東京都",
+    "歴史",
     "狛江市",
-    "碑文"
+    "碑文",
+    "行政",
+    "防災"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00518/"
@@ -74580,6 +76264,60 @@
    "url": "https://www.memorial-object.jp/00982/"
   },
   {
+   "name": "『大久保利通像』",
+   "lat": 31.5865647,
+   "lng": 130.5460874,
+   "address": "鹿児島県鹿児島市西千石町",
+   "access": "鹿児島中央駅から北東へ約510m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14965/"
+  },
+  {
+   "name": "『大久保利通誕生之地』",
+   "lat": 31.583321,
+   "lng": 130.5511168,
+   "address": "鹿児島県鹿児島市高麗町２",
+   "access": "鹿児島中央駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14864/"
+  },
+  {
+   "name": "『大久保利通誕生之地』",
+   "lat": 31.5847855,
+   "lng": 130.5474169,
+   "address": "鹿児島県鹿児島市加治屋町２３",
+   "access": "鹿児島中央駅から東へ約550m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14785/"
+  },
+  {
    "name": "『大久保村道路元標』",
    "lat": 34.682809,
    "lng": 134.9398528,
@@ -75047,22 +76785,38 @@
    "url": "https://www.memorial-object.jp/06700/"
   },
   {
-   "name": "『大原稲荷大神』",
-   "lat": 35.4268968,
-   "lng": 139.6084488,
-   "address": "神奈川県横浜市南区蒔田町１０２",
-   "access": "蒔田駅から南へ約360m",
+   "name": "『大勲位松方正義之像』",
+   "lat": 31.5797739,
+   "lng": 130.5550875,
+   "address": "鹿児島県鹿児島市下荒田１丁目１８",
+   "access": "鹿児島中央駅から約1.3km",
    "categories": [
-    "寺社境内"
+    "公園"
    ],
    "tags": [
-    "横浜市",
-    "横浜市営地下鉄",
-    "横浜市営地下鉄ブルーライン",
-    "神奈川県"
+    "鹿児島市",
+    "鹿児島県"
    ],
    "image": "",
-   "url": "https://www.memorial-object.jp/03717/"
+   "url": "https://www.memorial-object.jp/14865/"
+  },
+  {
+   "name": "『大原土地改良事業記念碑』",
+   "lat": 31.6898153,
+   "lng": 130.5470563,
+   "address": "鹿児島県鹿児島市本名町５５０",
+   "access": "重富駅から約6.5km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14866/"
   },
   {
    "name": "『大原稲荷大神』",
@@ -75276,6 +77030,22 @@
   },
   {
    "name": "『大国主命』",
+   "lat": 31.6242204,
+   "lng": 130.5365708,
+   "address": "鹿児島県鹿児島市伊敷台１丁目２９",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14867/"
+  },
+  {
+   "name": "『大国主命』",
    "lat": 35.6852084,
    "lng": 139.7225705,
    "address": "東京都新宿区須賀町",
@@ -75421,6 +77191,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14470/"
+  },
+  {
+   "name": "『大坪岩次郎邸跡』",
+   "lat": 31.5853526,
+   "lng": 130.5495165,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から東へ約750m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR九州",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14966/"
   },
   {
    "name": "『大堀切』",
@@ -75653,6 +77443,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05246/"
+  },
+  {
+   "name": "『大宮の田の神』",
+   "lat": 31.7044099,
+   "lng": 130.5010495,
+   "address": "鹿児島県鹿児島市花尾町２１２３",
+   "access": "重富駅から約10.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14868/"
   },
   {
    "name": "『大宮八幡』",
@@ -77809,6 +79615,23 @@
    "url": "https://www.memorial-object.jp/04294/"
   },
   {
+   "name": "『大正噴火』",
+   "lat": 31.590723,
+   "lng": 130.603315,
+   "address": "鹿児島県鹿児島市桜島横山町１８９",
+   "access": "仙巌園駅から約3.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1970年代前半",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14786/"
+  },
+  {
    "name": "『大正大震火災石原町遭難者碑』",
    "lat": 35.699714,
    "lng": 139.7961882,
@@ -77892,8 +79715,12 @@
     "山林・山道"
    ],
    "tags": [
+    "1910年代",
+    "交通",
     "千葉県",
+    "地名の由来",
     "松戸市",
+    "歴史",
     "碑文"
    ],
    "image": "",
@@ -77951,6 +79778,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11154/"
+  },
+  {
+   "name": "『大水害碑』",
+   "lat": 33.8209079,
+   "lng": 135.7885988,
+   "address": "和歌山県田辺市本宮町請川",
+   "access": "湯ノ口温泉駅から約10.5km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14689/"
   },
   {
    "name": "『大水害記録碑』",
@@ -79219,6 +81063,58 @@
    "url": "https://www.memorial-object.jp/09554/"
   },
   {
+   "name": "『大門口』",
+   "lat": 31.5863434,
+   "lng": 130.5610547,
+   "address": "鹿児島県鹿児島市南林寺町２６",
+   "access": "鹿児島駅から約1.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14869/"
+  },
+  {
+   "name": "『大門口砲台跡』",
+   "lat": 31.5864427,
+   "lng": 130.5620176,
+   "address": "鹿児島県鹿児島市南林寺町",
+   "access": "鹿児島駅から約1.8km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1920年代",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14967/"
+  },
+  {
+   "name": "『大門王子』",
+   "lat": 33.7973551,
+   "lng": 135.5470483,
+   "address": "和歌山県田辺市中辺路町大川",
+   "access": "紀伊新庄駅から約15.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14690/"
+  },
+  {
    "name": "『大関力士碑』",
    "lat": 35.6710383,
    "lng": 139.7993359,
@@ -79255,6 +81151,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08416/"
+  },
+  {
+   "name": "『大阪本王子』",
+   "lat": 33.8144013,
+   "lng": 135.5885102,
+   "address": "和歌山県田辺市中辺路町近露",
+   "access": "紀伊新庄駅から約20.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14691/"
   },
   {
    "name": "『大雄山地蔵尊』",
@@ -80054,6 +81966,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02125/"
+  },
+  {
+   "name": "『天保山校舎跡地之碑』",
+   "lat": 31.5748831,
+   "lng": 130.5603908,
+   "address": "鹿児島県鹿児島市天保山町",
+   "access": "鹿児島中央駅から約2.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "学校",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15022/"
+  },
+  {
+   "name": "『天保山護岸工事の碑』",
+   "lat": 31.5721931,
+   "lng": 130.564734,
+   "address": "鹿児島県鹿児島市天保山町２４",
+   "access": "郡元駅から約2.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14870/"
   },
   {
    "name": "『天保製長州砲』",
@@ -81355,6 +83302,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13326/"
+  },
+  {
+   "name": "『天璋院篤姫像』",
+   "lat": 31.5988712,
+   "lng": 130.5554899,
+   "address": "鹿児島県鹿児島市城山町",
+   "access": "鹿児島駅から約0.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15023/"
   },
   {
    "name": "『天皇皇后両陛下御参拝記念』",
@@ -82724,6 +84687,23 @@
    "url": "https://www.memorial-object.jp/04913/"
   },
   {
+   "name": "『太平洋戦争民間犠牲者慰霊碑』",
+   "lat": 31.5954083,
+   "lng": 130.5607076,
+   "address": "鹿児島県鹿児島市易居町",
+   "access": "鹿児島駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15024/"
+  },
+  {
    "name": "『太平洋戦全国戦災都市空爆死没者慰霊塔』",
    "lat": 34.8225816,
    "lng": 134.6749607,
@@ -82798,6 +84778,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01282/"
+  },
+  {
+   "name": "『太田水穂歌碑』",
+   "lat": 31.6047223,
+   "lng": 130.5695151,
+   "address": "鹿児島県鹿児島市清水町",
+   "access": "鹿児島駅から北東へ約590m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "歌碑",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14968/"
   },
   {
    "name": "『太田神碑』",
@@ -83243,6 +85244,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08552/"
+  },
+  {
+   "name": "『夫須美大神』",
+   "lat": 33.8405235,
+   "lng": 135.7734807,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14692/"
   },
   {
    "name": "『奇御魂』",
@@ -84246,6 +86263,22 @@
   },
   {
    "name": "『如意輪観世音菩薩』",
+   "lat": 31.4407933,
+   "lng": 130.5101866,
+   "address": "鹿児島県鹿児島市平川町",
+   "access": "平川駅から約1.1km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15025/"
+  },
+  {
+   "name": "『如意輪観世音菩薩』",
    "lat": 35.5324387,
    "lng": 139.7352142,
    "address": "神奈川県川崎市川崎区昭和１丁目",
@@ -84341,6 +86374,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10802/"
+  },
+  {
+   "name": "『妃殿下台臨記念碑』",
+   "lat": 33.4368,
+   "lng": 135.7600217,
+   "address": "和歌山県東牟婁郡串本町潮岬",
+   "access": "串本駅から約4.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14735/"
   },
   {
    "name": "『妓王妓女塔』",
@@ -86350,6 +88401,22 @@
    "url": "https://www.memorial-object.jp/02131/"
   },
   {
+   "name": "『子間姫龍神大神』",
+   "lat": 30.240528,
+   "lng": 130.5485836,
+   "address": "鹿児島県熊毛郡屋久島町尾之間",
+   "access": "西大山駅から直線で約105.5km（最寄りのバス停：Iwasaki Hotel 約240m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "屋久島町",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14995/"
+  },
+  {
    "name": "『子鹿の木さま』",
    "lat": 33.3714885,
    "lng": 132.6845777,
@@ -88043,6 +90110,26 @@
   },
   {
    "name": "『官修墳墓』",
+   "lat": 31.6047097,
+   "lng": 130.5697602,
+   "address": "鹿児島県鹿児島市清水町",
+   "access": "鹿児島駅から北東へ約610m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14969/"
+  },
+  {
+   "name": "『官修墳墓』",
    "lat": 35.314015,
    "lng": 139.6367079,
    "address": "神奈川県横須賀市浦郷町３丁目",
@@ -88289,6 +90376,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09738/"
+  },
+  {
+   "name": "『官幣大社 熊野・・・』",
+   "lat": 33.8403241,
+   "lng": 135.7739595,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14693/"
   },
   {
    "name": "『官幣大社』",
@@ -88653,6 +90757,23 @@
    "url": "https://www.memorial-object.jp/06636/"
   },
   {
+   "name": "『宝物殿』",
+   "lat": 33.839876,
+   "lng": 135.7740412,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.1km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14694/"
+  },
+  {
    "name": "『宝筺印塔』",
    "lat": 35.1582495,
    "lng": 139.832451,
@@ -88856,6 +90977,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03278/"
+  },
+  {
+   "name": "『宣力殉難報國諸士之碑』",
+   "lat": 31.6046937,
+   "lng": 130.5697987,
+   "address": "鹿児島県鹿児島市清水町",
+   "access": "鹿児島駅から北東へ約610m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14970/"
   },
   {
    "name": "『室津村道路元標』",
@@ -89684,6 +91825,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12312/"
+  },
+  {
+   "name": "『家鴨馬場』",
+   "lat": 31.6078293,
+   "lng": 130.5636846,
+   "address": "鹿児島県鹿児島市大竜町",
+   "access": "鹿児島駅から北へ約630m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14971/"
   },
   {
    "name": "『寂静苑』",
@@ -91093,6 +93254,23 @@
    "url": "https://www.memorial-object.jp/13337/"
   },
   {
+   "name": "『寺之馬場』",
+   "lat": 31.5853262,
+   "lng": 130.5599454,
+   "address": "鹿児島県鹿児島市南林寺町５",
+   "access": "鹿児島中央駅から約1.7km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14871/"
+  },
+  {
    "name": "『寺井堰完成記念碑』",
    "lat": 34.8806843,
    "lng": 134.9412466,
@@ -91230,8 +93408,11 @@
     "広場・通り"
    ],
    "tags": [
+    "かつて存在",
+    "伝承",
     "佐倉市",
-    "千葉県"
+    "千葉県",
+    "歴史"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08874/"
@@ -91594,6 +93775,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01456/"
+  },
+  {
+   "name": "『小判地蔵』",
+   "lat": 33.8019384,
+   "lng": 135.5619736,
+   "address": "和歌山県田辺市中辺路町大内川",
+   "access": "紀伊新庄駅から約17.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "地蔵",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14695/"
   },
   {
    "name": "『小割』",
@@ -92052,6 +94250,22 @@
    "url": "https://www.memorial-object.jp/08258/"
   },
   {
+   "name": "『小広王子; Kobiro-Oji』",
+   "lat": 33.8353912,
+   "lng": 135.6567705,
+   "address": "和歌山県田辺市中辺路町野中",
+   "access": "湯ノ口温泉駅から約21.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14696/"
+  },
+  {
    "name": "『小御岳石尊』",
    "lat": 35.3113102,
    "lng": 139.8132041,
@@ -92180,6 +94394,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01184/"
+  },
+  {
+   "name": "『小松帯刀像』",
+   "lat": 31.5946842,
+   "lng": 130.5548779,
+   "address": "鹿児島県鹿児島市山下町３",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14872/"
   },
   {
    "name": "『小林一茶像』",
@@ -94411,6 +96641,25 @@
    "url": "https://www.memorial-object.jp/03887/"
   },
   {
+   "name": "『山下景由翁顕彰碑』",
+   "lat": 31.6897981,
+   "lng": 130.547063,
+   "address": "鹿児島県鹿児島市本名町５５０",
+   "access": "重富駅から約6.5km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "顕彰碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14873/"
+  },
+  {
    "name": "『山下橋』",
    "lat": 35.6754901,
    "lng": 139.67618,
@@ -94484,6 +96733,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03146/"
+  },
+  {
+   "name": "『山之内一次誕生地』",
+   "lat": 31.5802855,
+   "lng": 130.5445122,
+   "address": "鹿児島県鹿児島市上之園町２７",
+   "access": "鹿児島中央駅から南東へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14787/"
+  },
+  {
+   "name": "『山之口馬場』",
+   "lat": 31.5843308,
+   "lng": 130.5480944,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から東へ約600m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14972/"
   },
   {
    "name": "『山伏塚』",
@@ -94945,6 +97232,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13318/"
+  },
+  {
+   "name": "『山本権兵衛誕生之地』",
+   "lat": 31.5870362,
+   "lng": 130.5519298,
+   "address": "鹿児島県鹿児島市加治屋町１６",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1960年代後半",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14788/"
+  },
+  {
+   "name": "『山本英輔誕生之地』",
+   "lat": 31.5870257,
+   "lng": 130.5519376,
+   "address": "鹿児島県鹿児島市加治屋町１６",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1960年代後半",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14789/"
   },
   {
    "name": "『山本鼎記念館』",
@@ -96114,6 +98437,25 @@
    "url": "https://www.memorial-object.jp/08595/"
   },
   {
+   "name": "『岩永三五郎像』",
+   "lat": 31.6053366,
+   "lng": 130.5694519,
+   "address": "鹿児島県鹿児島市清水町２６",
+   "access": "鹿児島駅から北東へ約620m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14790/"
+  },
+  {
    "name": "『岩永和泉守忠茂の墓』",
    "lat": 32.9980641,
    "lng": 129.7570107,
@@ -96923,6 +99265,72 @@
    "url": "https://www.memorial-object.jp/14058/"
   },
   {
+   "name": "『島津久光像』",
+   "lat": 31.5954592,
+   "lng": 130.5510923,
+   "address": "鹿児島県鹿児島市照国町",
+   "access": "鹿児島駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15026/"
+  },
+  {
+   "name": "『島津忠義公像』",
+   "lat": 31.5949936,
+   "lng": 130.5516906,
+   "address": "鹿児島県鹿児島市照国町",
+   "access": "鹿児島駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15027/"
+  },
+  {
+   "name": "『島津斉彬公像』",
+   "lat": 31.5949612,
+   "lng": 130.5505079,
+   "address": "鹿児島県鹿児島市照国町１９",
+   "access": "鹿児島中央駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14874/"
+  },
+  {
+   "name": "『島津斉彬公御陣屋跡』",
+   "lat": 31.5745622,
+   "lng": 130.5600093,
+   "address": "鹿児島県鹿児島市下荒田２丁目３１",
+   "access": "郡元駅から約2.0km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14875/"
+  },
+  {
    "name": "『島田修二歌碑』",
    "lat": 35.2759708,
    "lng": 139.6733128,
@@ -97287,6 +99695,24 @@
    "url": "https://www.memorial-object.jp/00636/"
   },
   {
+   "name": "『川崎正蔵翁誕生地』",
+   "lat": 31.5915626,
+   "lng": 130.5585784,
+   "address": "鹿児島県鹿児島市大黒町４",
+   "access": "鹿児島駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14876/"
+  },
+  {
    "name": "『川崎漁業ゆかりの地』",
    "lat": 35.5025773,
    "lng": 139.759661,
@@ -97625,6 +100051,22 @@
    "url": "https://www.memorial-object.jp/09431/"
   },
   {
+   "name": "『川路利良像』",
+   "lat": 31.5588769,
+   "lng": 130.5575296,
+   "address": "鹿児島県鹿児島市鴨池新町",
+   "access": "南鹿児島駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15028/"
+  },
+  {
    "name": "『川邉勝三郎君頌徳之碑』",
    "lat": 35.3846137,
    "lng": 139.504359,
@@ -97786,6 +100228,11 @@
     "公園"
    ],
    "tags": [
+    "1980年代前半",
+    "平和",
+    "戦争",
+    "政治",
+    "政治家",
     "東京メトロ",
     "東京メトロ有楽町線",
     "東京都",
@@ -98701,6 +101148,23 @@
    "url": "https://www.memorial-object.jp/09647/"
   },
   {
+   "name": "『市立吉田小学校(旧)』",
+   "lat": 31.7373595,
+   "lng": 130.5729831,
+   "address": "鹿児島県鹿児島市東佐多町５３",
+   "access": "姶良駅から約5.3km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "学校",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14877/"
+  },
+  {
    "name": "『市電』",
    "lat": 35.4471394,
    "lng": 139.6221585,
@@ -98717,6 +101181,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04066/"
+  },
+  {
+   "name": "『市電センターポール事業竣工碑』",
+   "lat": 31.5725999,
+   "lng": 130.5407102,
+   "address": "鹿児島県鹿児島市上荒田町４２",
+   "access": "郡元駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14878/"
   },
   {
    "name": "『市電車庫跡地』",
@@ -99320,6 +101801,22 @@
    "url": "https://www.memorial-object.jp/04170/"
   },
   {
+   "name": "『師と友と』",
+   "lat": 31.5827981,
+   "lng": 130.5518621,
+   "address": "鹿児島県鹿児島市高麗町４",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14879/"
+  },
+  {
    "name": "『師子の坂』",
    "lat": 35.6941039,
    "lng": 139.3222155,
@@ -99497,6 +101994,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03279/"
+  },
+  {
+   "name": "『常不軽菩薩』",
+   "lat": 31.5777495,
+   "lng": 130.5550761,
+   "address": "鹿児島県鹿児島市下荒田１丁目１２",
+   "access": "鹿児島中央駅から約1.4km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14880/"
   },
   {
    "name": "『常吉小学校跡』",
@@ -101405,6 +103918,23 @@
    "url": "https://www.memorial-object.jp/11488/"
   },
   {
+   "name": "『平成23年土砂災害慰霊碑』",
+   "lat": 33.7138494,
+   "lng": 135.6218346,
+   "address": "和歌山県田辺市熊野",
+   "access": "朝来駅から約19.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14697/"
+  },
+  {
    "name": "『平成30年7月豪雨災害　復興祈念碑』",
    "lat": 33.377769,
    "lng": 132.646571,
@@ -101738,6 +104268,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12005/"
+  },
+  {
+   "name": "『平田靱負像』",
+   "lat": 31.5915757,
+   "lng": 130.5459069,
+   "address": "鹿児島県鹿児島市平之町６",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14882/"
   },
   {
    "name": "『平癒塚』",
@@ -102454,6 +105000,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13239/"
+  },
+  {
+   "name": "『床次竹二郎之像』",
+   "lat": 31.5834581,
+   "lng": 130.5431094,
+   "address": "鹿児島県鹿児島市中央町",
+   "access": "鹿児島中央駅から東へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14973/"
   },
   {
    "name": "『庖丁塚』",
@@ -108261,8 +110825,13 @@
     "道路沿い"
    ],
    "tags": [
+    "交通安全",
     "千葉県",
+    "安全",
     "庚申塔",
+    "文化",
+    "歴史",
+    "漁業",
     "銚子市",
     "銚子電気鉄道",
     "銚子電気鉄道線"
@@ -108935,6 +111504,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08514/"
+  },
+  {
+   "name": "『延命地蔵尊』",
+   "lat": 33.7812719,
+   "lng": 135.4131835,
+   "address": "和歌山県田辺市上秋津",
+   "access": "紀伊田辺駅から約6.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "地蔵",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14698/"
   },
   {
    "name": "『延命地蔵尊』",
@@ -110111,7 +112697,10 @@
     "山林・山道"
    ],
    "tags": [
+    "伝承",
     "千葉県",
+    "地理・風土",
+    "歴史",
     "鎌ケ谷市"
    ],
    "image": "",
@@ -110463,6 +113052,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11782/"
+  },
+  {
+   "name": "『弔魂碑』",
+   "lat": 33.4703773,
+   "lng": 135.8599286,
+   "address": "和歌山県東牟婁郡串本町樫野",
+   "access": "古座駅から約6.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14736/"
   },
   {
    "name": "『弔魂碑』",
@@ -110856,6 +113462,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06893/"
+  },
+  {
+   "name": "『弘法大師像』",
+   "lat": 31.4387174,
+   "lng": 130.5075956,
+   "address": "鹿児島県鹿児島市平川町",
+   "access": "平川駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15029/"
   },
   {
    "name": "『弘法大師像』",
@@ -111366,6 +113988,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00984/"
+  },
+  {
+   "name": "『彫塑家安藤照誕生地』",
+   "lat": 31.5852663,
+   "lng": 130.5531288,
+   "address": "鹿児島県鹿児島市加治屋町２０",
+   "access": "鹿児島中央駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14883/"
   },
   {
    "name": "『彰功碑』",
@@ -111931,6 +114570,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07274/"
+  },
+  {
+   "name": "『後醍院真柱翁出廬之地碑』",
+   "lat": 31.5879694,
+   "lng": 130.5567342,
+   "address": "鹿児島県鹿児島市千日町１２",
+   "access": "鹿児島中央駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14884/"
   },
   {
    "name": "『後陽成天皇勅願所』",
@@ -114301,6 +116958,24 @@
    "url": "https://www.memorial-object.jp/07709/"
   },
   {
+   "name": "『御船手跡』",
+   "lat": 31.5757951,
+   "lng": 130.5582128,
+   "address": "鹿児島県鹿児島市下荒田１丁目４１",
+   "access": "鹿児島中央駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14885/"
+  },
+  {
    "name": "『御茶ノ水』",
    "lat": 33.0208634,
    "lng": 129.7634913,
@@ -114657,6 +117332,23 @@
    "url": "https://www.memorial-object.jp/08248/"
   },
   {
+   "name": "『御野立所址』",
+   "lat": 33.4712831,
+   "lng": 135.8613601,
+   "address": "和歌山県東牟婁郡串本町樫野",
+   "access": "古座駅から約6.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14737/"
+  },
+  {
    "name": "『御鎮座五十年記念玉垣門』",
    "lat": 43.0544445,
    "lng": 141.3100227,
@@ -114777,8 +117469,21 @@
     "駅前"
    ],
    "tags": [
+    "1990年代前半",
+    "人物",
+    "仏教",
     "伊丹市",
+    "伝承",
     "兵庫県",
+    "古墳",
+    "地名の由来",
+    "文化",
+    "歌",
+    "歴史",
+    "考古学",
+    "行基",
+    "詩歌",
+    "農業",
     "阪急伊丹線",
     "阪急電鉄"
    ],
@@ -116929,6 +119634,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12061/"
+  },
+  {
+   "name": "『忠芬義芳の碑』",
+   "lat": 31.5986353,
+   "lng": 130.5530128,
+   "address": "鹿児島県鹿児島市城山町",
+   "access": "鹿児島駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15030/"
   },
   {
    "name": "『忠霊之碑』",
@@ -119815,11 +122537,21 @@
     "学校"
    ],
    "tags": [
+    "1950年代後半",
     "北海道",
     "南北線",
+    "学校",
+    "教育",
+    "文化",
+    "文学",
     "札幌市",
+    "歌",
     "歌碑",
-    "碑文"
+    "歴史",
+    "碑文",
+    "詩",
+    "詩歌",
+    "音楽"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14338/"
@@ -120625,6 +123357,22 @@
    "url": "https://www.memorial-object.jp/01375/"
   },
   {
+   "name": "『慈愛観世音』",
+   "lat": 31.6242458,
+   "lng": 130.5365801,
+   "address": "鹿児島県鹿児島市伊敷台１丁目２９",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14886/"
+  },
+  {
    "name": "『慈愛観音尊』",
    "lat": 35.7097455,
    "lng": 135.0662418,
@@ -121072,6 +123820,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06013/"
+  },
+  {
+   "name": "『慰霊碑』",
+   "lat": 33.994972,
+   "lng": 135.5607507,
+   "address": "和歌山県田辺市龍神村龍神",
+   "access": "高野山駅から約25.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14699/"
   },
   {
    "name": "『慰霊碑』",
@@ -121862,6 +124627,24 @@
    "url": "https://www.memorial-object.jp/08031/"
   },
   {
+   "name": "『戊辰之役戦士顕彰碑』",
+   "lat": 31.5950205,
+   "lng": 130.5505653,
+   "address": "鹿児島県鹿児島市照国町１９",
+   "access": "鹿児島駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "顕彰碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14887/"
+  },
+  {
    "name": "『戊辰史跡 長岡藩本陣』",
    "lat": 37.4141613,
    "lng": 138.8443619,
@@ -122172,6 +124955,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05014/"
+  },
+  {
+   "name": "『我は海の子歌碑』",
+   "lat": 31.6034864,
+   "lng": 130.572497,
+   "address": "鹿児島県鹿児島市祇園之洲町",
+   "access": "鹿児島駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歌碑",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15031/"
   },
   {
    "name": "『我らここに学ぶ』",
@@ -122855,6 +125656,26 @@
   },
   {
    "name": "『戦没者慰霊碑』",
+   "lat": 31.6048871,
+   "lng": 130.5697074,
+   "address": "鹿児島県鹿児島市清水町２６",
+   "access": "鹿児島駅から北東へ約610m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14792/"
+  },
+  {
+   "name": "『戦没者慰霊碑』",
    "lat": 32.7534536,
    "lng": 128.9692865,
    "address": "長崎県五島市伊福貴町",
@@ -123124,6 +125945,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13929/"
+  },
+  {
+   "name": "『戦災復興記念碑』",
+   "lat": 31.585648,
+   "lng": 130.5467341,
+   "address": "鹿児島県鹿児島市加治屋町２３",
+   "access": "鹿児島中央駅から北東へ約510m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14793/"
   },
   {
    "name": "『戦災慰霊碑』",
@@ -123796,6 +126636,23 @@
    "url": "https://www.memorial-object.jp/01764/"
   },
   {
+   "name": "『扇立祭舞台』",
+   "lat": 33.7317033,
+   "lng": 135.98433,
+   "address": "和歌山県新宮市新宮",
+   "access": "新宮駅から約1.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "新宮市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14724/"
+  },
+  {
    "name": "『手づくり郷土大賞』",
    "lat": 35.6141698,
    "lng": 139.581277,
@@ -124215,6 +127072,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10996/"
+  },
+  {
+   "name": "『折田兼至君記念碑』",
+   "lat": 31.5942466,
+   "lng": 130.5518219,
+   "address": "鹿児島県鹿児島市城山町",
+   "access": "鹿児島駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15032/"
   },
   {
    "name": "『折鶴の塔』",
@@ -124757,6 +127632,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00745/"
+  },
+  {
+   "name": "『持明院様』",
+   "lat": 31.5953695,
+   "lng": 130.553403,
+   "address": "鹿児島県鹿児島市城山町４",
+   "access": "鹿児島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14888/"
   },
   {
    "name": "『指定史跡今治城跡』",
@@ -125680,6 +128571,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09075/"
+  },
+  {
+   "name": "『改築記念』",
+   "lat": 31.6758411,
+   "lng": 130.5491214,
+   "address": "鹿児島県鹿児島市岡之原町１０６６",
+   "access": "竜ヶ水駅から約6.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14889/"
   },
   {
    "name": "『改築記念』",
@@ -128963,6 +131871,23 @@
    "url": "https://www.memorial-object.jp/08032/"
   },
   {
+   "name": "『日中物故者合同慰霊供養塔』",
+   "lat": 31.4407138,
+   "lng": 130.5102892,
+   "address": "鹿児島県鹿児島市平川町",
+   "access": "平川駅から約1.1km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15033/"
+  },
+  {
    "name": "『日中韓三国平和友好観世音菩薩像』",
    "lat": 35.7614692,
    "lng": 139.3002972,
@@ -129724,12 +132649,17 @@
     "駅前"
    ],
    "tags": [
+    "1980年代後半",
+    "交通",
     "北海道",
     "南北線",
+    "地理・風土",
     "札幌市",
     "東西線",
     "東豊線",
-    "碑文"
+    "歴史",
+    "碑文",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14328/"
@@ -130666,6 +133596,23 @@
    "url": "https://www.memorial-object.jp/07459/"
   },
   {
+   "name": "『日本第一 熊野本宮』",
+   "lat": 33.8345644,
+   "lng": 135.7728256,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14700/"
+  },
+  {
    "name": "『日本第一女人守護』",
    "lat": 34.7391125,
    "lng": 135.2045054,
@@ -130758,6 +133705,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03236/"
+  },
+  {
+   "name": "『日本赤十字社「平時国際活動発祥の地」』",
+   "lat": 33.4691775,
+   "lng": 135.8584236,
+   "address": "和歌山県東牟婁郡串本町樫野",
+   "access": "古座駅から約6.6km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県",
+    "歴史",
+    "発祥の地",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14738/"
   },
   {
    "name": "『日本近代洋服発祥の地記念彫刻』",
@@ -131021,6 +133987,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03685/"
+  },
+  {
+   "name": "『日置裏門通』",
+   "lat": 31.5884072,
+   "lng": 130.555292,
+   "address": "鹿児島県鹿児島市千日町８",
+   "access": "鹿児島中央駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14890/"
   },
   {
    "name": "『日航機遭難者慰霊碑』",
@@ -132195,6 +135178,40 @@
    "url": "https://www.memorial-object.jp/08617/"
   },
   {
+   "name": "『旧五大石橋：新上橋』",
+   "lat": 31.5922932,
+   "lng": 130.5432023,
+   "address": "鹿児島県鹿児島市鷹師２丁目８",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14891/"
+  },
+  {
+   "name": "『旧五大石橋：西田橋』",
+   "lat": 31.5885808,
+   "lng": 130.5454302,
+   "address": "鹿児島県鹿児島市西田１丁目１４",
+   "access": "鹿児島中央駅から北東へ約640m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14794/"
+  },
+  {
    "name": "『旧五日市鐵道 武蔵田中駅跡』",
    "lat": 35.7035175,
    "lng": 139.3551509,
@@ -132499,6 +135516,23 @@
    "url": "https://www.memorial-object.jp/00994/"
   },
   {
+   "name": "『旧四方限出身名士誕生地案内碑』",
+   "lat": 31.5880675,
+   "lng": 130.5566549,
+   "address": "鹿児島県鹿児島市千日町１２",
+   "access": "鹿児島中央駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14892/"
+  },
+  {
    "name": "『旧国鉄 石部隧道南口跡』",
    "lat": 34.9039744,
    "lng": 138.3504078,
@@ -132656,13 +135690,40 @@
     "公共施設"
    ],
    "tags": [
+    "1980年代前半",
+    "人物",
     "千葉県",
+    "宇田川家",
+    "文化",
     "東京メトロ",
     "東京メトロ東西線",
-    "浦安市"
+    "梅原彦兵衛徳寧",
+    "歴史",
+    "浦安市",
+    "産業",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08594/"
+  },
+  {
+   "name": "『旧安房小学校プール跡』",
+   "lat": 30.3149643,
+   "lng": 130.6551608,
+   "address": "鹿児島県熊毛郡屋久島町安房６８",
+   "access": "西大山駅から直線で約97.5km（最寄りのバス停：安房 約30m）",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "学校",
+    "屋久島町",
+    "歴史",
+    "碑文",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14949/"
   },
   {
    "name": "『旧官修墳墓（新政府軍の墓）』",
@@ -133211,13 +136272,19 @@
     "道路沿い"
    ],
    "tags": [
+    "2000年代後半",
     "JR東日本",
+    "ロータリークラブ",
+    "交通",
+    "伝承",
     "千葉県",
     "常磐線",
+    "文化",
     "新京成線",
     "新京成電鉄",
     "松戸市",
-    "歴史"
+    "歴史",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08576/"
@@ -134331,9 +137398,13 @@
     "公園"
    ],
    "tags": [
+    "伝承",
     "千葉県",
+    "古墳",
     "市川市",
-    "歴史"
+    "文化",
+    "歴史",
+    "考古学"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08833/"
@@ -135690,6 +138761,26 @@
    "url": "https://www.memorial-object.jp/01906/"
   },
   {
+   "name": "『明治天皇行幸所船形臺場』",
+   "lat": 31.5964859,
+   "lng": 130.5642545,
+   "address": "鹿児島県鹿児島市本港新町",
+   "access": "鹿児島駅から南へ約630m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14974/"
+  },
+  {
    "name": "『明治天皇行幸所蒲田梅屋敷』",
    "lat": 35.5648119,
    "lng": 139.7271574,
@@ -136852,6 +139943,9 @@
    ],
    "tags": [
     "1980年代前半",
+    "仏教",
+    "平和",
+    "戦争",
     "青森市",
     "青森県"
    ],
@@ -137213,6 +140307,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00772/"
+  },
+  {
+   "name": "『是日本第一本宮大齋原』",
+   "lat": 33.838353,
+   "lng": 135.7747997,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14701/"
   },
   {
    "name": "『昼さがり』",
@@ -137801,6 +140912,23 @@
    "url": "https://www.memorial-object.jp/02956/"
   },
   {
+   "name": "『曹洞宗 新豊山 祐川寺』",
+   "lat": 33.8209947,
+   "lng": 135.7885356,
+   "address": "和歌山県田辺市本宮町請川",
+   "access": "湯ノ口温泉駅から約10.5km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14702/"
+  },
+  {
    "name": "『曹洞宗柏岩山宝泉寺平成の大改修記念碑』",
    "lat": 33.3726449,
    "lng": 132.6877759,
@@ -138232,6 +141360,40 @@
    "url": "https://www.memorial-object.jp/09947/"
   },
   {
+   "name": "『月照上人遷化之地』",
+   "lat": 31.6243495,
+   "lng": 130.5903207,
+   "address": "鹿児島県鹿児島市吉野町９７８２",
+   "access": "仙巌園駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14894/"
+  },
+  {
+   "name": "『月照上人遺跡之碑』",
+   "lat": 31.5929786,
+   "lng": 130.5580332,
+   "address": "鹿児島県鹿児島市金生町６",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14895/"
+  },
+  {
    "name": "『月窟廟』",
    "lat": 34.7133772,
    "lng": 137.7159029,
@@ -138384,6 +141546,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05616/"
+  },
+  {
+   "name": "『有村勇助・有村次左衛門誕生之地』",
+   "lat": 31.5816996,
+   "lng": 130.5515899,
+   "address": "鹿児島県鹿児島市高麗町１３",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14896/"
   },
   {
    "name": "『有東木沢災害復興之碑』",
@@ -139143,6 +142322,43 @@
    "url": "https://www.memorial-object.jp/02002/"
   },
   {
+   "name": "『木屋町通』",
+   "lat": 31.5938999,
+   "lng": 130.556729,
+   "address": "鹿児島県鹿児島市金生町４",
+   "access": "鹿児島駅から約1.1km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14897/"
+  },
+  {
+   "name": "『木島冷明歌碑』",
+   "lat": 31.5842333,
+   "lng": 130.5490049,
+   "address": "鹿児島県鹿児島市加治屋町２２",
+   "access": "鹿児島中央駅から東へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "歌碑",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14795/"
+  },
+  {
    "name": "『木市呉服店跡』",
    "lat": 34.7199539,
    "lng": 135.4132879,
@@ -139780,6 +142996,23 @@
    "url": "https://www.memorial-object.jp/12860/"
   },
   {
+   "name": "『本宮村道路元標』",
+   "lat": 33.8345687,
+   "lng": 135.7728271,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14703/"
+  },
+  {
    "name": "『本尊大辯才天』",
    "lat": 35.4208713,
    "lng": 136.1430851,
@@ -139848,6 +143081,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07333/"
+  },
+  {
+   "name": "『本州最南端』",
+   "lat": 33.4362491,
+   "lng": 135.7621437,
+   "address": "和歌山県東牟婁郡串本町潮岬",
+   "access": "串本駅から約4.7km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14739/"
   },
   {
    "name": "『本州最西端の地』",
@@ -142311,6 +145561,25 @@
    "url": "https://www.memorial-object.jp/00791/"
   },
   {
+   "name": "『村田新八誕生之地』",
+   "lat": 31.585362,
+   "lng": 130.5495102,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から東へ約750m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14975/"
+  },
+  {
    "name": "『村田春海の墓』",
    "lat": 35.6812567,
    "lng": 139.7978711,
@@ -144222,9 +147491,19 @@
     "道路沿い"
    ],
    "tags": [
+    "交通",
+    "交通安全",
+    "仏教",
     "南海電気鉄道高野線",
     "和歌山県",
-    "橋本市"
+    "地名の由来",
+    "地理・風土",
+    "安全",
+    "文化",
+    "橋本市",
+    "歴史",
+    "江戸時代",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14555/"
@@ -144703,6 +147982,24 @@
    "url": "https://www.memorial-object.jp/08620/"
   },
   {
+   "name": "『東郷久義歌碑』",
+   "lat": 31.5844083,
+   "lng": 130.5510581,
+   "address": "鹿児島県鹿児島市加治屋町２１",
+   "access": "鹿児島中央駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歌碑",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14898/"
+  },
+  {
    "name": "『東郷井』",
    "lat": 34.6879685,
    "lng": 135.1826939,
@@ -144723,6 +148020,25 @@
   },
   {
    "name": "『東郷平八郎像』",
+   "lat": 31.6061148,
+   "lng": 130.569345,
+   "address": "鹿児島県鹿児島市清水町２５",
+   "access": "鹿児島駅から北東へ約660m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14797/"
+  },
+  {
+   "name": "『東郷平八郎像』",
    "lat": 35.2846202,
    "lng": 139.6738289,
    "address": "神奈川県横須賀市稲岡町",
@@ -144739,6 +148055,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04301/"
+  },
+  {
+   "name": "『東郷平八郎誕生地』",
+   "lat": 31.5866051,
+   "lng": 130.5493515,
+   "address": "鹿児島県鹿児島市加治屋町１１",
+   "access": "鹿児島中央駅から北東へ約780m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14798/"
   },
   {
    "name": "『東雲不動尊』",
@@ -144884,6 +148219,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00585/"
+  },
+  {
+   "name": "『松原小学校跡』",
+   "lat": 31.5877911,
+   "lng": 130.5566217,
+   "address": "鹿児島県鹿児島市千日町",
+   "access": "鹿児島中央駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14976/"
   },
   {
    "name": "『松原市民館建設記念碑』",
@@ -145341,6 +148695,23 @@
    "url": "https://www.memorial-object.jp/08577/"
   },
   {
+   "name": "『松方正義誕生地』",
+   "lat": 31.5786808,
+   "lng": 130.5552886,
+   "address": "鹿児島県鹿児島市下荒田１丁目１６",
+   "access": "鹿児島中央駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14899/"
+  },
+  {
    "name": "『松本医学専門学校開校時の学者並に寄宿舎提供の町』",
    "lat": 36.2362386,
    "lng": 137.9750875,
@@ -145550,6 +148921,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10835/"
+  },
+  {
+   "name": "『松林小學校跡』",
+   "lat": 31.5872804,
+   "lng": 130.5584543,
+   "address": "鹿児島県鹿児島市松原町６",
+   "access": "鹿児島中央駅から約1.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14900/"
+  },
+  {
+   "name": "『松永清之丞誕生地』",
+   "lat": 31.5826389,
+   "lng": 130.5462006,
+   "address": "鹿児島県鹿児島市中央町１４",
+   "access": "鹿児島中央駅から東へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14799/"
   },
   {
    "name": "『松澤重太郎先生碑』",
@@ -149417,6 +152826,25 @@
    "url": "https://www.memorial-object.jp/08497/"
   },
   {
+   "name": "『樟南高等学校跡地』",
+   "lat": 31.5772998,
+   "lng": 130.5491256,
+   "address": "鹿児島県鹿児島市荒田１丁目４",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14901/"
+  },
+  {
    "name": "『権作栄吉大明神碑』",
    "lat": 38.2601442,
    "lng": 140.338834,
@@ -150057,6 +153485,23 @@
    "url": "https://www.memorial-object.jp/03075/"
   },
   {
+   "name": "『樺山家邸址』",
+   "lat": 31.5707254,
+   "lng": 130.5536082,
+   "address": "鹿児島県鹿児島市下荒田３丁目２６",
+   "access": "郡元駅から約1.2km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14902/"
+  },
+  {
    "name": "『樽廻船』",
    "lat": 34.7197228,
    "lng": 135.3451718,
@@ -150072,6 +153517,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07427/"
+  },
+  {
+   "name": "『橋口殿小路』",
+   "lat": 31.5864676,
+   "lng": 130.5562576,
+   "address": "鹿児島県鹿児島市樋之口町１２",
+   "access": "鹿児島中央駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14903/"
   },
   {
    "name": "『橋場の石像物』",
@@ -150476,6 +153938,96 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00954/"
+  },
+  {
+   "name": "『櫻島爆發紀念』",
+   "lat": 31.55351,
+   "lng": 130.664347,
+   "address": "鹿児島県鹿児島市有村町１",
+   "access": "仙巌園駅から約10.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "1910年代",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14800/"
+  },
+  {
+   "name": "『櫻島爆發紀念碑』",
+   "lat": 31.5941791,
+   "lng": 130.5519849,
+   "address": "鹿児島県鹿児島市城山町１−１",
+   "access": "鹿児島駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1910年代",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14803/"
+  },
+  {
+   "name": "『櫻島爆發紀念碑』",
+   "lat": 31.62058,
+   "lng": 130.643159,
+   "address": "鹿児島県鹿児島市桜島西道町３５５",
+   "access": "竜ヶ水駅から約4.7km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "1910年代",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14802/"
+  },
+  {
+   "name": "『櫻島爆發紀念碑』",
+   "lat": 31.597865,
+   "lng": 130.608044,
+   "address": "鹿児島県鹿児島市桜島小池町５５",
+   "access": "仙巌園駅から約3.6km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "1920年代",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14801/"
+  },
+  {
+   "name": "『櫻島爆發記念碑』",
+   "lat": 31.556862,
+   "lng": 130.630252,
+   "address": "鹿児島県鹿児島市東桜島町１７",
+   "access": "鹿児島駅から約8.0km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "1920年代",
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14763/"
   },
   {
    "name": "『櫻梅壱千五百本』",
@@ -151147,6 +154699,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03314/"
+  },
+  {
+   "name": "『正建寺八幡小学址』",
+   "lat": 31.5766731,
+   "lng": 130.5558579,
+   "address": "鹿児島県鹿児島市下荒田１丁目９",
+   "access": "鹿児島中央駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "学校",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14904/"
   },
   {
    "name": "『正木櫟蔭事績碑』",
@@ -152350,6 +155920,23 @@
    "url": "https://www.memorial-object.jp/07599/"
   },
   {
+   "name": "『歴史館碑』",
+   "lat": 31.5954266,
+   "lng": 130.5533414,
+   "address": "鹿児島県鹿児島市城山町４",
+   "access": "鹿児島駅から約1.3km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14905/"
+  },
+  {
    "name": "『殃死者供養塔』",
    "lat": 35.5917174,
    "lng": 139.7364753,
@@ -152843,6 +156430,42 @@
    "url": "https://www.memorial-object.jp/10928/"
   },
   {
+   "name": "『母と子供の群像』",
+   "lat": 31.5863785,
+   "lng": 130.5458546,
+   "address": "鹿児島県鹿児島市西田１丁目",
+   "access": "鹿児島中央駅から北東へ約480m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14978/"
+  },
+  {
+   "name": "『母と子供の群像』",
+   "lat": 31.5861232,
+   "lng": 130.5461192,
+   "address": "鹿児島県鹿児島市中央町",
+   "access": "鹿児島中央駅から北東へ約490m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14977/"
+  },
+  {
    "name": "『母なる丹波』",
    "lat": 35.0559566,
    "lng": 135.1780292,
@@ -153017,6 +156640,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09134/"
+  },
+  {
+   "name": "『母子観世音』",
+   "lat": 31.6242789,
+   "lng": 130.53665,
+   "address": "鹿児島県鹿児島市伊敷台１丁目２９",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14906/"
   },
   {
    "name": "『母念』",
@@ -153305,6 +156944,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08522/"
+  },
+  {
+   "name": "『毛利正直 兵六夢物語の碑』",
+   "lat": 31.5861776,
+   "lng": 130.5486897,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から北東へ約710m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14979/"
   },
   {
    "name": "『毛利重就公像』",
@@ -153744,6 +157402,26 @@
    "url": "https://www.memorial-object.jp/01797/"
   },
   {
+   "name": "『水原秋桜子句碑』",
+   "lat": 31.5468309,
+   "lng": 130.5293148,
+   "address": "鹿児島県鹿児島市桜ヶ丘８丁目",
+   "access": "宇宿駅から北西へ約730m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR九州",
+    "句碑",
+    "歌碑",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14980/"
+  },
+  {
    "name": "『水向六地蔵尊』",
    "lat": 35.4032149,
    "lng": 139.5912032,
@@ -153761,6 +157439,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03856/"
+  },
+  {
+   "name": "『水呑王子跡 Mizunomi-oji』",
+   "lat": 33.8584282,
+   "lng": 135.7369837,
+   "address": "和歌山県田辺市本宮町三越",
+   "access": "湯ノ口温泉駅から約14.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14704/"
   },
   {
    "name": "『水地蔵』",
@@ -154848,6 +158542,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01022/"
+  },
+  {
+   "name": "『水神』",
+   "lat": 31.6200073,
+   "lng": 130.5800071,
+   "address": "鹿児島県鹿児島市吉野町",
+   "access": "仙巌園駅から北東へ約490m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14981/"
   },
   {
    "name": "『水神』",
@@ -156769,12 +160480,15 @@
     "駅前"
    ],
    "tags": [
+    "1950年代前半",
     "2000年代前半",
+    "出井 菊太郎",
     "加須市",
     "埼玉県",
     "東武日光線",
     "東武鉄道",
-    "歴史"
+    "歴史",
+    "防災"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09574/"
@@ -156834,6 +160548,24 @@
    "url": "https://www.memorial-object.jp/03108/"
   },
   {
+   "name": "『沖之村跡』",
+   "lat": 31.5809544,
+   "lng": 130.5597683,
+   "address": "鹿児島県鹿児島市甲突町１５",
+   "access": "鹿児島中央駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14907/"
+  },
+  {
    "name": "『沖縄戦戦没者慰霊碑』",
    "lat": 43.0410684,
    "lng": 141.3528517,
@@ -156850,6 +160582,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14254/"
+  },
+  {
+   "name": "『沖縄軍司令官牛島満大将生い立ちの碑』",
+   "lat": 31.5845026,
+   "lng": 130.5511788,
+   "address": "鹿児島県鹿児島市加治屋町７",
+   "access": "鹿児島中央駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14908/"
   },
   {
    "name": "『沖野忠雄先生』",
@@ -157282,6 +161031,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02402/"
+  },
+  {
+   "name": "『河野主一郎誕生地』",
+   "lat": 31.5812095,
+   "lng": 130.5496164,
+   "address": "鹿児島県鹿児島市高麗町１０",
+   "access": "鹿児島中央駅から東へ約790m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14804/"
   },
   {
    "name": "『河野寅吉氏彰徳碑』",
@@ -158192,6 +161960,23 @@
    "url": "https://www.memorial-object.jp/11314/"
   },
   {
+   "name": "『波之平刀匠遺跡』",
+   "lat": 31.5345645,
+   "lng": 130.5244066,
+   "address": "鹿児島県鹿児島市東谷山４丁目２",
+   "access": "谷山駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14909/"
+  },
+  {
    "name": "『波乗り不動明王』",
    "lat": 35.5815286,
    "lng": 140.4683865,
@@ -158830,6 +162615,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13192/"
+  },
+  {
+   "name": "『洋画家黒田清輝誕生の地』",
+   "lat": 31.5898215,
+   "lng": 130.5529955,
+   "address": "鹿児島県鹿児島市東千石町１",
+   "access": "鹿児島中央駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14910/"
   },
   {
    "name": "『洗い場』",
@@ -160967,6 +164769,23 @@
    "url": "https://www.memorial-object.jp/04364/"
   },
   {
+   "name": "『海ゆかば十一勇士鎮魂之碑』",
+   "lat": 31.5729638,
+   "lng": 130.565585,
+   "address": "鹿児島県鹿児島市天保山町２３",
+   "access": "郡元駅から約2.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14911/"
+  },
+  {
    "name": "『海を前にして』",
    "lat": 35.7300725,
    "lng": 140.8274462,
@@ -161904,6 +165723,25 @@
    "url": "https://www.memorial-object.jp/03004/"
   },
   {
+   "name": "『海軍大将大勲位伯爵樺山資紀邸趾』",
+   "lat": 31.5861334,
+   "lng": 130.5449816,
+   "address": "鹿児島県鹿児島市中央町４",
+   "access": "鹿児島中央駅から北東へ約400m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14805/"
+  },
+  {
    "name": "『海軍少将加来止男君之碑』",
    "lat": 32.5075312,
    "lng": 130.5992574,
@@ -162427,6 +166265,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06886/"
+  },
+  {
+   "name": "『涙橋血戦の碑』",
+   "lat": 31.5592172,
+   "lng": 130.5461245,
+   "address": "鹿児島県鹿児島市南郡元町２",
+   "access": "南鹿児島駅から北東へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14806/"
   },
   {
    "name": "『涙痕之碑』",
@@ -164345,8 +168201,16 @@
     "山林・山道"
    ],
    "tags": [
+    "仏教",
+    "伝承",
     "和歌山県",
-    "田辺市"
+    "文化",
+    "明治時代",
+    "歴史",
+    "民話",
+    "田辺市",
+    "自然",
+    "詩歌"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14604/"
@@ -164494,6 +168358,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12731/"
+  },
+  {
+   "name": "『満山社』",
+   "lat": 33.7224936,
+   "lng": 135.9823681,
+   "address": "和歌山県新宮市新宮",
+   "access": "新宮駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "新宮市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14725/"
   },
   {
    "name": "『満穂戰没者の碑』",
@@ -165045,8 +168926,17 @@
     "山林・山道"
    ],
    "tags": [
+    "人物",
+    "仏教",
     "和歌山県",
-    "田辺市"
+    "後鳥羽院",
+    "文化",
+    "文学",
+    "歌",
+    "歌人",
+    "歴史",
+    "田辺市",
+    "詩歌"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14605/"
@@ -165473,6 +169363,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13289/"
+  },
+  {
+   "name": "『潮見橋』",
+   "lat": 31.5146865,
+   "lng": 130.51676,
+   "address": "鹿児島県鹿児島市和田３丁目６",
+   "access": "慈眼寺駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14807/"
   },
   {
    "name": "『潮騒』",
@@ -165908,9 +169814,15 @@
     "寺社境内"
    ],
    "tags": [
+    "1910年代",
+    "丸瀧講瀬崎講社",
+    "伝承",
+    "地理・風土",
     "埼玉県",
+    "文化",
     "東武スカイツリーライン",
     "東武鉄道",
+    "歴史",
     "草加市"
    ],
    "image": "",
@@ -166101,10 +170013,14 @@
     "水辺"
    ],
    "tags": [
+    "仏教",
+    "伝承",
     "地蔵",
     "埼玉県",
     "東武スカイツリーライン",
     "東武鉄道",
+    "歴史",
+    "民話",
     "草加市"
    ],
    "image": "",
@@ -166258,6 +170174,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14110/"
+  },
+  {
+   "name": "『火神社』",
+   "lat": 33.7238063,
+   "lng": 135.983181,
+   "address": "和歌山県新宮市新宮",
+   "access": "新宮駅から約1.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "新宮市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14726/"
   },
   {
    "name": "『火防地蔵』",
@@ -167081,6 +171014,23 @@
    "url": "https://www.memorial-object.jp/02303/"
   },
   {
+   "name": "『烏島この下に』",
+   "lat": 31.58173,
+   "lng": 130.601119,
+   "address": "鹿児島県鹿児島市",
+   "access": "鹿児島駅から約4.2km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1950年代前半",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14982/"
+  },
+  {
    "name": "『烏帽子岩』",
    "lat": 35.833419,
    "lng": 139.5819662,
@@ -167724,6 +171674,22 @@
    "url": "https://www.memorial-object.jp/09590/"
   },
   {
+   "name": "『熊野大權現』",
+   "lat": 33.7313425,
+   "lng": 135.9848314,
+   "address": "和歌山県新宮市新宮",
+   "access": "新宮駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "新宮市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14727/"
+  },
+  {
    "name": "『熊野宮』",
    "lat": 40.5724398,
    "lng": 140.5212776,
@@ -167772,6 +171738,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14571/"
+  },
+  {
+   "name": "『熊野本宮大社』",
+   "lat": 33.8387974,
+   "lng": 135.7746166,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14705/"
   },
   {
    "name": "『熊野権現社』",
@@ -167875,6 +171857,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14572/"
+  },
+  {
+   "name": "『熊野速玉大社』",
+   "lat": 33.731376,
+   "lng": 135.9848917,
+   "address": "和歌山県新宮市新宮",
+   "access": "新宮駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "新宮市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14728/"
+  },
+  {
+   "name": "『熊野道』",
+   "lat": 33.8391467,
+   "lng": 135.7742478,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14706/"
   },
   {
    "name": "『熱海四等郵便取扱所開設』",
@@ -168073,7 +172089,14 @@
     "公園"
    ],
    "tags": [
+    "1950年代後半",
+    "平和",
+    "平和都市",
+    "戦争",
+    "松雪好修",
+    "歴史",
     "碑文",
+    "行政",
     "長崎市",
     "長崎県"
    ],
@@ -168347,6 +172370,22 @@
    "url": "https://www.memorial-object.jp/01920/"
   },
   {
+   "name": "『牛床詣所』",
+   "lat": 30.409145,
+   "lng": 130.5651975,
+   "address": "鹿児島県熊毛郡屋久島町宮之浦",
+   "access": "西大山駅から直線で約86.7km（最寄りのバス停：牛床公園 約200m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "屋久島町",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14996/"
+  },
+  {
    "name": "『牛浜橋』",
    "lat": 35.7326719,
    "lng": 139.3299289,
@@ -168563,6 +172602,22 @@
    "url": "https://www.memorial-object.jp/10838/"
   },
   {
+   "name": "『牛馬童子』",
+   "lat": 33.8109584,
+   "lng": 135.6013021,
+   "address": "和歌山県田辺市中辺路町近露",
+   "access": "紀伊新庄駅から約20.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14707/"
+  },
+  {
    "name": "『牛魂碑』",
    "lat": 33.194303,
    "lng": 129.0708524,
@@ -168689,6 +172744,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07685/"
+  },
+  {
+   "name": "『牧野伸顕誕生之地』",
+   "lat": 31.5847717,
+   "lng": 130.5474184,
+   "address": "鹿児島県鹿児島市加治屋町２３",
+   "access": "鹿児島中央駅から東へ約540m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14808/"
   },
   {
    "name": "『物語の松』",
@@ -170268,6 +174342,58 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02774/"
+  },
+  {
+   "name": "『猪鼻王子 Inohana-oji』",
+   "lat": 33.8572134,
+   "lng": 135.7214344,
+   "address": "和歌山県田辺市本宮町三越",
+   "access": "湯ノ口温泉駅から約15.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14708/"
+  },
+  {
+   "name": "『猫の薬師小路』",
+   "lat": 31.5872236,
+   "lng": 130.5517899,
+   "address": "鹿児島県鹿児島市加治屋町１５",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14913/"
+  },
+  {
+   "name": "『猫の薬師小路』",
+   "lat": 31.5849913,
+   "lng": 130.547493,
+   "address": "鹿児島県鹿児島市加治屋町２３",
+   "access": "鹿児島中央駅から東へ約560m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14809/"
   },
   {
    "name": "『猫又橋 親柱の袖石』",
@@ -172863,6 +176989,23 @@
    "url": "https://www.memorial-object.jp/04682/"
   },
   {
+   "name": "『産田社』",
+   "lat": 33.8379339,
+   "lng": 135.776175,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約10.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14709/"
+  },
+  {
    "name": "『田の中地蔵尊』",
    "lat": 35.381879,
    "lng": 136.2749805,
@@ -173102,6 +177245,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06190/"
+  },
+  {
+   "name": "『田代安定誕生之地』",
+   "lat": 31.5855571,
+   "lng": 130.5515527,
+   "address": "鹿児島県鹿児島市加治屋町１７",
+   "access": "鹿児島中央駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1960年代後半",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14810/"
   },
   {
    "name": "『田代山』",
@@ -174273,6 +178434,24 @@
    "url": "https://www.memorial-object.jp/11495/"
   },
   {
+   "name": "『町田實一翁寄付地紀念碑』",
+   "lat": 31.5741412,
+   "lng": 130.5484591,
+   "address": "鹿児島県鹿児島市荒田１丁目５２",
+   "access": "郡元駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14914/"
+  },
+  {
    "name": "『町田市戦没者合同慰霊塔』",
    "lat": 35.5792745,
    "lng": 139.4146568,
@@ -174328,6 +178507,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00480/"
+  },
+  {
+   "name": "『町立常盤小学校』",
+   "lat": 31.6966277,
+   "lng": 130.4600735,
+   "address": "鹿児島県鹿児島市郡山町２９２８",
+   "access": "伊集院駅から直線で約9.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "学校",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14915/"
   },
   {
    "name": "『画家　高畠華宵の碑』",
@@ -174725,6 +178921,24 @@
    "url": "https://www.memorial-object.jp/10907/"
   },
   {
+   "name": "『異人館・八幡小學校址』",
+   "lat": 31.5667627,
+   "lng": 130.555631,
+   "address": "鹿児島県鹿児島市下荒田４丁目４１",
+   "access": "郡元駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "学校",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14916/"
+  },
+  {
    "name": "『當所干鰯屋址』",
    "lat": 34.7345769,
    "lng": 135.3359038,
@@ -174885,15 +179099,23 @@
     "公園"
    ],
    "tags": [
+    "人物",
+    "動物",
+    "徳川斉脩",
+    "徳川治紀",
     "東京メトロ",
     "東京メトロ丸ノ内線",
     "東京メトロ南北線",
     "東京都",
     "東京都文京区",
+    "武将",
+    "歴史",
+    "江戸時代",
     "碑文",
     "都営三田線",
     "都営地下鉄",
-    "都営大江戸線"
+    "都営大江戸線",
+    "鳥"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02768/"
@@ -174908,8 +179130,18 @@
     "山林・山道"
    ],
    "tags": [
+    "1990年代前半",
+    "仏教",
     "和歌山県",
-    "田辺市"
+    "地名の由来",
+    "復元",
+    "文化",
+    "文学",
+    "歌",
+    "歌人",
+    "歴史",
+    "田辺市",
+    "詩歌"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14606/"
@@ -175187,6 +179419,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08824/"
+  },
+  {
+   "name": "『白地蔵通』",
+   "lat": 31.5883903,
+   "lng": 130.5589006,
+   "address": "鹿児島県鹿児島市新町２",
+   "access": "鹿児島駅から約1.6km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14917/"
   },
   {
    "name": "『白坂地蔵尊』",
@@ -175859,6 +180108,23 @@
    "url": "https://www.memorial-object.jp/09560/"
   },
   {
+   "name": "『百年の碑』",
+   "lat": 31.555309,
+   "lng": 130.6339444,
+   "address": "鹿児島県鹿児島市東桜島町２５２",
+   "access": "鹿児島駅から約8.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14918/"
+  },
+  {
    "name": "『百年の輪』",
    "lat": 34.7507801,
    "lng": 135.4023374,
@@ -176037,6 +180303,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06119/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 33.8403079,
+   "lng": 135.7739031,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14710/"
   },
   {
    "name": "『百度石』",
@@ -178018,6 +182301,23 @@
    "url": "https://www.memorial-object.jp/07283/"
   },
   {
+   "name": "『皇徳寺跡』",
+   "lat": 31.555331,
+   "lng": 130.4988468,
+   "address": "鹿児島県鹿児島市山田町",
+   "access": "広木駅から直線で約2.4km（最寄りのバス停：皇徳寺公民館前 約330m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歴史",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14983/"
+  },
+  {
    "name": "『皇族下乘』",
    "lat": 35.0880555,
    "lng": 134.5863403,
@@ -178181,6 +182481,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08544/"
+  },
+  {
+   "name": "『益満行靖誕生之地』",
+   "lat": 31.5799871,
+   "lng": 130.5483323,
+   "address": "鹿児島県鹿児島市高麗町２８",
+   "access": "鹿児島中央駅から南東へ約740m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14811/"
   },
   {
    "name": "『益谷秀次先生』",
@@ -179105,8 +183424,16 @@
     "公園"
    ],
    "tags": [
+    "交通",
+    "仏教",
+    "復元",
+    "技術",
+    "歴史",
+    "江戸時代",
+    "発祥の地",
     "長崎市",
-    "長崎県"
+    "長崎県",
+    "防災"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13891/"
@@ -180822,6 +185149,93 @@
    "url": "https://www.memorial-object.jp/01030/"
   },
   {
+   "name": "『石幢六角地蔵尊』",
+   "lat": 35.7364239,
+   "lng": 139.5363673,
+   "address": "東京都西東京市西原町２丁目",
+   "access": "田無駅から約1.0km",
+   "categories": [
+    "田園・農地"
+   ],
+   "tags": [
+    "地蔵",
+    "東京都",
+    "西東京市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/01030/"
+  },
+  {
+   "name": "『石敢當』",
+   "lat": 31.5813014,
+   "lng": 130.5572581,
+   "address": "鹿児島県鹿児島市新屋敷町９",
+   "access": "鹿児島中央駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14921/"
+  },
+  {
+   "name": "『石敢當』",
+   "lat": 31.5700576,
+   "lng": 130.5599463,
+   "address": "鹿児島県鹿児島市与次郎１丁目２",
+   "access": "郡元駅から約1.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14920/"
+  },
+  {
+   "name": "『石敢當』",
+   "lat": 31.5791081,
+   "lng": 130.5567887,
+   "address": "鹿児島県鹿児島市下荒田１丁目４６",
+   "access": "鹿児島中央駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14919/"
+  },
+  {
+   "name": "『石敢當』",
+   "lat": 31.5807422,
+   "lng": 130.5492543,
+   "address": "鹿児島県鹿児島市高麗町２５",
+   "access": "鹿児島中央駅から南東へ約780m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14812/"
+  },
+  {
    "name": "『石敢當』",
    "lat": 39.7082733,
    "lng": 140.1159619,
@@ -181411,6 +185825,38 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00884/"
+  },
+  {
+   "name": "『石灯籠』",
+   "lat": 31.5914842,
+   "lng": 130.5577388,
+   "address": "鹿児島県鹿児島市大黒町１",
+   "access": "鹿児島駅から約1.3km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14923/"
+  },
+  {
+   "name": "『石灯籠』",
+   "lat": 31.5919163,
+   "lng": 130.5581438,
+   "address": "鹿児島県鹿児島市金生町７",
+   "access": "鹿児島駅から約1.3km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14922/"
   },
   {
    "name": "『石灯籠』",
@@ -182579,6 +187025,13 @@
    "tags": [
     "函館市",
     "北海道",
+    "大鳥圭介",
+    "平和",
+    "戦争",
+    "明治時代",
+    "武将",
+    "歴史",
+    "石碑",
     "碑文"
    ],
    "image": "",
@@ -182678,8 +187131,15 @@
     "道路沿い"
    ],
    "tags": [
+    "伝承",
+    "地名の由来",
+    "文学",
+    "明治時代",
     "東京都",
-    "東京都大田区"
+    "東京都大田区",
+    "武将",
+    "歴史",
+    "民話"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02166/"
@@ -183104,6 +187564,27 @@
    "url": "https://www.memorial-object.jp/06738/"
   },
   {
+   "name": "『祇園之洲砲台跡』",
+   "lat": 31.6048056,
+   "lng": 130.5701984,
+   "address": "鹿児島県鹿児島市清水町",
+   "access": "鹿児島駅から北東へ約650m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14984/"
+  },
+  {
    "name": "『祇園様』",
    "lat": 33.307694,
    "lng": 132.5861072,
@@ -183300,6 +187781,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04412/"
+  },
+  {
+   "name": "『祓戸大神』",
+   "lat": 33.8395432,
+   "lng": 135.7741224,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14711/"
   },
   {
    "name": "『祓門』",
@@ -183905,6 +188403,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00957/"
+  },
+  {
+   "name": "『神島歌碑（南方熊楠自筆自詠）』",
+   "lat": 33.7033037,
+   "lng": 135.3757951,
+   "address": "和歌山県田辺市新庄町",
+   "access": "紀伊新庄駅から約3.1km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "和歌山県",
+    "木",
+    "植物",
+    "歌碑",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14712/"
   },
   {
    "name": "『神崎 一心の戦 由来碑』",
@@ -186180,6 +190697,23 @@
    "url": "https://www.memorial-object.jp/06601/"
   },
   {
+   "name": "『秋晴れよ 丹鶴城址 児に見せむ』",
+   "lat": 33.7313626,
+   "lng": 135.9847737,
+   "address": "和歌山県新宮市新宮",
+   "access": "新宮駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "新宮市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14729/"
+  },
+  {
    "name": "『秋田わか杉国体 御製碑』",
    "lat": 39.6239832,
    "lng": 140.2045433,
@@ -187711,6 +192245,23 @@
    "url": "https://www.memorial-object.jp/06987/"
   },
   {
+   "name": "『稲荷馬場』",
+   "lat": 31.6116052,
+   "lng": 130.5657563,
+   "address": "鹿児島県鹿児島市稲荷町４",
+   "access": "鹿児島駅から約1.1km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14924/"
+  },
+  {
    "name": "『稲蒼魂神』",
    "lat": 34.8598248,
    "lng": 137.9069875,
@@ -188361,9 +192912,19 @@
     "公園"
    ],
    "tags": [
+    "交通",
     "京成電鉄",
+    "伝承",
+    "古墳",
+    "地名の由来",
+    "地理",
+    "地理・風土",
     "東京都",
-    "東京都葛飾区"
+    "東京都葛飾区",
+    "歴史",
+    "民話",
+    "江戸時代",
+    "考古学"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01246/"
@@ -188406,6 +192967,26 @@
    "url": "https://www.memorial-object.jp/08722/"
   },
   {
+   "name": "『竜ヶ水災害復旧記念碑』",
+   "lat": 31.6471619,
+   "lng": 130.6041279,
+   "address": "鹿児島県鹿児島市吉野町",
+   "access": "竜ヶ水駅から南へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1990年代前半",
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14925/"
+  },
+  {
    "name": "『竜石』",
    "lat": 36.5615924,
    "lng": 136.6638484,
@@ -188421,6 +193002,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13550/"
+  },
+  {
+   "name": "『竜馬、お龍と薩摩でひと休み』",
+   "lat": 31.5915288,
+   "lng": 130.5576604,
+   "address": "鹿児島県鹿児島市大黒町１",
+   "access": "鹿児島駅から約1.3km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14926/"
   },
   {
    "name": "『竣功記念』",
@@ -190477,6 +195074,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04721/"
+  },
+  {
+   "name": "『第46代横綱朝潮太郎』",
+   "lat": 27.7765056,
+   "lng": 129.0199182,
+   "address": "鹿児島県大島郡徳之島町井之川",
+   "access": "薩摩板敷駅から直線で約407.8km（徳之島にあり、島内に鉄道はありません。平土野・平土野港待合所への船などでの移動が必要です）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "徳之島町",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14997/"
   },
   {
    "name": "『第46番札所(爺神山ミニ四国八十八ヶ所)』",
@@ -194454,6 +199067,25 @@
   },
   {
    "name": "『筆塚』",
+   "lat": 31.6194515,
+   "lng": 130.5797888,
+   "address": "鹿児島県鹿児島市吉野町",
+   "access": "仙巌園駅から北東へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "筆塚",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14985/"
+  },
+  {
+   "name": "『筆塚』",
    "lat": 34.1915502,
    "lng": 135.1640929,
    "address": "和歌山県和歌山市和歌浦西２丁目",
@@ -195361,6 +199993,24 @@
    "url": "https://www.memorial-object.jp/05689/"
   },
   {
+   "name": "『篠原國幹誕生之地』",
+   "lat": 31.5858555,
+   "lng": 130.5505076,
+   "address": "鹿児島県鹿児島市加治屋町９",
+   "access": "鹿児島中央駅から約0.9km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "1960年代後半",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14813/"
+  },
+  {
    "name": "『篠原村役場跡』",
    "lat": 34.6845395,
    "lng": 137.6605961,
@@ -195606,6 +200256,22 @@
    "url": "https://www.memorial-object.jp/04983/"
   },
   {
+   "name": "『米盛庄司』",
+   "lat": 31.6242007,
+   "lng": 130.5365688,
+   "address": "鹿児島県鹿児島市伊敷台１丁目２９",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14927/"
+  },
+  {
    "name": "『粕屋延命地蔵尊』",
    "lat": 35.6627154,
    "lng": 139.6070678,
@@ -195615,9 +200281,15 @@
     "広場・通り"
    ],
    "tags": [
+    "1980年代前半",
+    "交通",
+    "交通安全",
+    "仏教",
     "地蔵",
+    "安全",
     "東京都",
-    "東京都世田谷区"
+    "東京都世田谷区",
+    "歴史"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02321/"
@@ -196306,6 +200978,23 @@
    "url": "https://www.memorial-object.jp/10808/"
   },
   {
+   "name": "『純華院釋尼静院圓 浜平勇吉の長女 米盛磯子』",
+   "lat": 31.6242484,
+   "lng": 130.5366743,
+   "address": "鹿児島県鹿児島市伊敷台１丁目",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2010年代前半",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14986/"
+  },
+  {
    "name": "『紙すき碑』",
    "lat": 35.7572811,
    "lng": 139.7992946,
@@ -196354,6 +201043,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04417/"
+  },
+  {
+   "name": "『紡績所址』",
+   "lat": 31.6160784,
+   "lng": 130.5757727,
+   "address": "鹿児島県鹿児島市吉野町９６８８",
+   "access": "仙巌園駅から南西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14814/"
+  },
+  {
+   "name": "『紡績百年の碑』",
+   "lat": 31.616091,
+   "lng": 130.5758196,
+   "address": "鹿児島県鹿児島市吉野町９６８８",
+   "access": "仙巌園駅から南西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14815/"
   },
   {
    "name": "『紫峡と智壽子の句碑』",
@@ -196433,6 +201158,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08761/"
+  },
+  {
+   "name": "『紫雲地蔵尊』",
+   "lat": 31.5890715,
+   "lng": 130.5560884,
+   "address": "鹿児島県鹿児島市千日町５",
+   "access": "鹿児島中央駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14928/"
   },
   {
    "name": "『紫雲石』",
@@ -196637,6 +201379,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13606/"
+  },
+  {
+   "name": "『絆』",
+   "lat": 31.5728872,
+   "lng": 130.5411839,
+   "address": "鹿児島県鹿児島市上荒田町４５",
+   "access": "郡元駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14929/"
   },
   {
    "name": "『絆』",
@@ -197073,7 +201832,12 @@
     "山林・山道"
    ],
    "tags": [
+    "伝承",
     "和歌山県",
+    "地名の由来",
+    "地理・風土",
+    "歴史",
+    "江戸時代",
     "田辺市"
    ],
    "image": "",
@@ -199198,6 +203962,23 @@
    "url": "https://www.memorial-object.jp/12659/"
   },
   {
+   "name": "『聖フランシスコ・ザビエル像』",
+   "lat": 31.59164,
+   "lng": 130.5510702,
+   "address": "鹿児島県鹿児島市照国町１３",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "2000年代後半",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14816/"
+  },
+  {
    "name": "『聖フランシスコ・ザベリオ堂の碑』",
    "lat": 32.7781537,
    "lng": 129.8647386,
@@ -199468,6 +204249,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05947/"
+  },
+  {
+   "name": "『聖德太子御二歳尊像』",
+   "lat": 34.8369489,
+   "lng": 134.5756576,
+   "address": "兵庫県揖保郡太子町鵤６７８",
+   "access": "網干駅から直線で約2.6km（最寄りのバス停：鵤 約310m）",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "兵庫県",
+    "太子町(兵庫)"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/06673/"
   },
   {
    "name": "『聖德太子御二歳尊像』",
@@ -199916,6 +204713,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00355/"
+  },
+  {
+   "name": "『肥田殿河原』",
+   "lat": 31.5842273,
+   "lng": 130.5469456,
+   "address": "鹿児島県鹿児島市上之園町１",
+   "access": "鹿児島中央駅から東へ約490m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14817/"
   },
   {
    "name": "『肩車』",
@@ -200833,6 +205649,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03118/"
+  },
+  {
+   "name": "『般若院小路』",
+   "lat": 31.6053225,
+   "lng": 130.5597981,
+   "address": "鹿児島県鹿児島市上竜尾町",
+   "access": "鹿児島駅から北西へ約540m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14987/"
   },
   {
    "name": "『船つなぎ石』",
@@ -202473,6 +207309,24 @@
    "url": "https://www.memorial-object.jp/13955/"
   },
   {
+   "name": "『若き薩摩の群像』",
+   "lat": 31.5841929,
+   "lng": 130.5436813,
+   "address": "鹿児島県鹿児島市中央町３７",
+   "access": "鹿児島中央駅から東へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14818/"
+  },
+  {
    "name": "『若カエルさま』",
    "lat": 34.7388431,
    "lng": 135.204509,
@@ -202810,7 +207664,13 @@
     "道路沿い"
    ],
    "tags": [
+    "1960年代後半",
+    "ロータリークラブ",
+    "交通",
+    "交通安全",
+    "安全",
     "御殿場市",
+    "歴史",
     "碑文",
     "静岡県"
    ],
@@ -204370,6 +209230,25 @@
    "url": "https://www.memorial-object.jp/04593/"
   },
   {
+   "name": "『萩原小路』",
+   "lat": 31.5859121,
+   "lng": 130.546659,
+   "address": "鹿児島県鹿児島市加治屋町２３",
+   "access": "鹿児島中央駅から北東へ約520m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14819/"
+  },
+  {
    "name": "『萩原朔太郎・「帰郷」の詩碑』",
    "lat": 36.4191371,
    "lng": 139.0500538,
@@ -204581,6 +209460,23 @@
    "url": "https://www.memorial-object.jp/02173/"
   },
   {
+   "name": "『葛の花　折りて滝見に　上がりけり』",
+   "lat": 33.7812953,
+   "lng": 135.4125908,
+   "address": "和歌山県田辺市上秋津",
+   "access": "紀伊田辺駅から約6.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14713/"
+  },
+  {
    "name": "『葛嶺翁之碑』",
    "lat": 34.7772972,
    "lng": 138.0172853,
@@ -204755,10 +209651,19 @@
     "道路沿い"
    ],
    "tags": [
+    "1960年代後半",
+    "人物",
+    "伝承",
+    "北条左近太郎",
+    "土地区画整理事業",
+    "地名の由来",
     "東京都",
     "東京都目黒区",
     "東急東横線",
-    "東急電鉄"
+    "東急電鉄",
+    "武将",
+    "歴史",
+    "源頼朝"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01209/"
@@ -205499,6 +210404,24 @@
    "url": "https://www.memorial-object.jp/02325/"
   },
   {
+   "name": "『薩摩と世界の関わり』",
+   "lat": 31.5859478,
+   "lng": 130.5465245,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から北東へ約510m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14988/"
+  },
+  {
    "name": "『薩摩屋敷跡』",
    "lat": 35.6500524,
    "lng": 139.7481312,
@@ -205519,6 +210442,45 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03046/"
+  },
+  {
+   "name": "『薩摩暦と明時館（天文館）』",
+   "lat": 31.5851074,
+   "lng": 130.5472056,
+   "address": "鹿児島県鹿児島市加治屋町２３",
+   "access": "鹿児島中央駅から東へ約530m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14820/"
+  },
+  {
+   "name": "『薩英戦争記念碑』",
+   "lat": 31.6055144,
+   "lng": 130.5707315,
+   "address": "鹿児島県鹿児島市清水町",
+   "access": "鹿児島駅から北東へ約730m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14989/"
   },
   {
    "name": "『薪棚』",
@@ -206527,6 +211489,23 @@
    "url": "https://www.memorial-object.jp/02092/"
   },
   {
+   "name": "『蛇形地蔵』",
+   "lat": 33.8432852,
+   "lng": 135.6877438,
+   "address": "和歌山県田辺市中辺路町道湯川",
+   "access": "湯ノ口温泉駅から約18.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "地蔵",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14714/"
+  },
+  {
    "name": "『蛇滝林道』",
    "lat": 35.634386,
    "lng": 139.2541384,
@@ -207079,6 +212058,63 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08129/"
+  },
+  {
+   "name": "『行幸記念碑』",
+   "lat": 31.5987844,
+   "lng": 130.5569483,
+   "address": "鹿児島県鹿児島市山下町",
+   "access": "鹿児島駅から南西へ約770m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14990/"
+  },
+  {
+   "name": "『行幸記念碑』",
+   "lat": 33.4716161,
+   "lng": 135.8617469,
+   "address": "和歌山県東牟婁郡串本町樫野",
+   "access": "古座駅から約6.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14741/"
+  },
+  {
+   "name": "『行幸記念碑』",
+   "lat": 33.4367927,
+   "lng": 135.7600499,
+   "address": "和歌山県東牟婁郡串本町潮岬",
+   "access": "串本駅から約4.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "串本町",
+    "和歌山県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14740/"
   },
   {
    "name": "『行幸記念碑』",
@@ -207752,6 +212788,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13253/"
+  },
+  {
+   "name": "『西南戦争官軍本営跡』",
+   "lat": 31.5966803,
+   "lng": 130.5568215,
+   "address": "鹿児島県鹿児島市山下町１１",
+   "access": "鹿児島駅から約0.9km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14930/"
   },
   {
    "name": "『西南戦争籠城将校家族避難跡』",
@@ -209502,6 +214556,101 @@
    "url": "https://www.memorial-object.jp/07273/"
   },
   {
+   "name": "『西郷南洲翁宅地跡』",
+   "lat": 31.5835951,
+   "lng": 130.5461566,
+   "address": "鹿児島県鹿児島市中央町１４",
+   "access": "鹿児島中央駅から東へ約410m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14821/"
+  },
+  {
+   "name": "『西郷南洲翁終焉百年之碑』",
+   "lat": 31.5950179,
+   "lng": 130.5539747,
+   "address": "鹿児島県鹿児島市山下町５",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14931/"
+  },
+  {
+   "name": "『西郷屋敷跡』",
+   "lat": 31.5838439,
+   "lng": 130.5366652,
+   "address": "鹿児島県鹿児島市武２丁目２８",
+   "access": "鹿児島中央駅から西へ約480m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "歴史",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14822/"
+  },
+  {
+   "name": "『西郷従道誕生之地』",
+   "lat": 31.5845797,
+   "lng": 130.54891,
+   "address": "鹿児島県鹿児島市加治屋町５",
+   "access": "鹿児島中央駅から東へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14823/"
+  },
+  {
+   "name": "『西郷従道邸庭園跡庭石』",
+   "lat": 31.5844678,
+   "lng": 130.5489962,
+   "address": "鹿児島県鹿児島市加治屋町５",
+   "access": "鹿児島中央駅から東へ約690m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14824/"
+  },
+  {
    "name": "『西郷町道路元標』",
    "lat": 34.7053071,
    "lng": 135.2326347,
@@ -209519,6 +214668,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05787/"
+  },
+  {
+   "name": "『西郷隆盛 南洲翁 洞窟』",
+   "lat": 31.5999149,
+   "lng": 130.5503153,
+   "address": "鹿児島県鹿児島市城山町１９",
+   "access": "鹿児島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "歴史",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14932/"
   },
   {
    "name": "『西郷隆盛(南洲)留魂詩碑』",
@@ -209540,6 +214706,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02175/"
+  },
+  {
+   "name": "『西郷隆盛の墓』",
+   "lat": 31.6060765,
+   "lng": 130.5588088,
+   "address": "鹿児島県鹿児島市上竜尾町３",
+   "access": "鹿児島駅から北西へ約660m",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14825/"
+  },
+  {
+   "name": "『西郷隆盛像』",
+   "lat": 31.5952442,
+   "lng": 130.5536284,
+   "address": "鹿児島県鹿児島市城山町４",
+   "access": "鹿児島駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14826/"
   },
   {
    "name": "『西郷隆盛像』",
@@ -209566,6 +214767,61 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02775/"
+  },
+  {
+   "name": "『西郷隆盛蘇生の家』",
+   "lat": 31.6242548,
+   "lng": 130.590035,
+   "address": "鹿児島県鹿児島市吉野町９７８２",
+   "access": "仙巌園駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14933/"
+  },
+  {
+   "name": "『西郷隆盛誕生之地』",
+   "lat": 31.5845685,
+   "lng": 130.5489161,
+   "address": "鹿児島県鹿児島市加治屋町５",
+   "access": "鹿児島中央駅から東へ約680m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14827/"
+  },
+  {
+   "name": "『西郷隆盛誕生地・大久保利通生い立ちの地記念碑』",
+   "lat": 31.5847528,
+   "lng": 130.5475102,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から東へ約550m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14991/"
   },
   {
    "name": "『西都土地区画整理事業竣工記念』",
@@ -210185,6 +215441,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12266/"
+  },
+  {
+   "name": "『親鸞聖人銅像』",
+   "lat": 31.5726558,
+   "lng": 130.5509019,
+   "address": "鹿児島県鹿児島市荒田２丁目８",
+   "access": "郡元駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14934/"
   },
   {
    "name": "『観世音』",
@@ -210897,6 +216169,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02093/"
+  },
+  {
+   "name": "『観音菩薩像』",
+   "lat": 31.4844679,
+   "lng": 130.5053499,
+   "address": "鹿児島県鹿児島市下福元町６８２９",
+   "access": "五位野駅から約1.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14935/"
   },
   {
    "name": "『観音菩薩像』",
@@ -214214,6 +219502,25 @@
   },
   {
    "name": "『語らい』",
+   "lat": 31.59783,
+   "lng": 130.5582055,
+   "address": "鹿児島県鹿児島市山下町１２",
+   "access": "鹿児島駅から南西へ約730m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14828/"
+  },
+  {
+   "name": "『語らい』",
    "lat": 43.0412221,
    "lng": 141.3445383,
    "address": "北海道札幌市中央区南十四条西１０丁目１",
@@ -214300,6 +219607,22 @@
    "url": "https://www.memorial-object.jp/12139/"
   },
   {
+   "name": "『調所広郷の像』",
+   "lat": 31.5735819,
+   "lng": 130.5634204,
+   "address": "鹿児島県鹿児島市天保山町１８",
+   "access": "郡元駅から約2.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14936/"
+  },
+  {
    "name": "『談古嶺』",
    "lat": 34.3603508,
    "lng": 134.104462,
@@ -214332,6 +219655,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13775/"
+  },
+  {
+   "name": "『請川村道路元標』",
+   "lat": 33.8209938,
+   "lng": 135.7885225,
+   "address": "和歌山県田辺市本宮町請川",
+   "access": "湯ノ口温泉駅から約10.5km",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14715/"
   },
   {
    "name": "『諏訪の湯道』",
@@ -214537,6 +219877,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11014/"
+  },
+  {
+   "name": "『諏訪小路』",
+   "lat": 31.5906562,
+   "lng": 130.5534835,
+   "address": "鹿児島県鹿児島市東千石町１０",
+   "access": "鹿児島中央駅から約1.3km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14937/"
   },
   {
    "name": "『諏訪山橋』",
@@ -214848,13 +220205,22 @@
     "駅前"
    ],
    "tags": [
+    "1920年代",
     "JR東日本",
     "JR東海",
     "中央線",
+    "人物",
     "山梨県",
+    "山縣有朋",
+    "明治天皇",
+    "歴史",
+    "環境",
     "甲府市",
     "碑文",
-    "身延線"
+    "自然",
+    "行政",
+    "身延線",
+    "防災"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10228/"
@@ -215547,8 +220913,13 @@
     "JR西日本",
     "兵庫県",
     "加古川市",
+    "文化",
+    "歴史",
+    "発祥の地",
     "碑文",
-    "神戸線"
+    "神戸線",
+    "芸能",
+    "音楽"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05582/"
@@ -216279,6 +221650,27 @@
    "url": "https://www.memorial-object.jp/06909/"
   },
   {
+   "name": "『赤倉の跡』",
+   "lat": 31.5997294,
+   "lng": 130.5608014,
+   "address": "鹿児島県鹿児島市小川町１２",
+   "access": "鹿児島駅から南西へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14829/"
+  },
+  {
    "name": "『赤地蔵』",
    "lat": 36.3316139,
    "lng": 138.4599788,
@@ -216692,6 +222084,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02330/"
+  },
+  {
+   "name": "『赤﨑勇ノーベル物理学賞受賞記念碑』",
+   "lat": 31.5948112,
+   "lng": 130.5544684,
+   "address": "鹿児島県鹿児島市山下町５",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "ノーベル賞",
+    "人物",
+    "碑文",
+    "科学",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14938/"
   },
   {
    "name": "『超サイヤ人 孫悟空』",
@@ -218142,6 +223555,12 @@
     "道路沿い"
    ],
    "tags": [
+    "グルメ",
+    "地理・風土",
+    "文化",
+    "歴史",
+    "海の幸",
+    "産業",
     "石川県",
     "輪島市"
    ],
@@ -218595,6 +224014,25 @@
    "url": "https://www.memorial-object.jp/03658/"
   },
   {
+   "name": "『近代薩摩焼発祥の地』",
+   "lat": 31.6179248,
+   "lng": 130.5788376,
+   "address": "鹿児島県鹿児島市吉野町",
+   "access": "仙巌園駅から北東へ約250m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "歴史",
+    "発祥の地",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14992/"
+  },
+  {
    "name": "『近松門左衛門の歌』",
    "lat": 34.7461055,
    "lng": 135.4342047,
@@ -218794,7 +224232,12 @@
     "道路沿い"
    ],
    "tags": [
+    "1930年代",
+    "出口王仁三郎",
     "和歌山県",
+    "地理・風土",
+    "文化",
+    "歴史",
     "田辺市"
    ],
    "image": "",
@@ -219180,6 +224623,22 @@
    "url": "https://www.memorial-object.jp/13609/"
   },
   {
+   "name": "『速玉大神』",
+   "lat": 33.8405513,
+   "lng": 135.7735692,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14716/"
+  },
+  {
    "name": "『造化燗』",
    "lat": 35.7216899,
    "lng": 139.6738835,
@@ -219197,6 +224656,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02473/"
+  },
+  {
+   "name": "『造士館演武館趾』",
+   "lat": 31.5943614,
+   "lng": 130.5534399,
+   "address": "鹿児島県鹿児島市山下町４",
+   "access": "鹿児島駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14939/"
   },
   {
    "name": "『造林記念碑』",
@@ -219233,6 +224709,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03427/"
+  },
+  {
+   "name": "『連合軍　戦歿アメリカ将士之碑』",
+   "lat": 33.9007449,
+   "lng": 135.5335674,
+   "address": "和歌山県田辺市龍神村殿原",
+   "access": "紀伊田辺駅から約23.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "和歌山県",
+    "田辺市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14717/"
   },
   {
    "name": "『連山夢想ー旭川』",
@@ -219298,8 +224791,19 @@
     "公園"
    ],
    "tags": [
+    "人物",
+    "仏教",
+    "伝承",
     "兵庫県",
-    "尼崎市"
+    "女性",
+    "尼崎市",
+    "歌",
+    "歌碑",
+    "歴史",
+    "江戸時代",
+    "石碑",
+    "碑文",
+    "詩歌"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06611/"
@@ -221870,6 +227374,23 @@
    "url": "https://www.memorial-object.jp/02688/"
   },
   {
+   "name": "『郷土鹿児島フロンティア魂の先覚者 米盛庄太郎』",
+   "lat": 31.6242424,
+   "lng": 130.5366389,
+   "address": "鹿児島県鹿児島市伊敷台１丁目２９",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2000年代後半",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14830/"
+  },
+  {
    "name": "『郷社 上田八幡神社』",
    "lat": 34.2781564,
    "lng": 134.7970916,
@@ -222944,6 +228465,22 @@
    "url": "https://www.memorial-object.jp/07450/"
   },
   {
+   "name": "『重豪、薩摩の科学技術の礎を築く』",
+   "lat": 31.5917549,
+   "lng": 130.5544673,
+   "address": "鹿児島県鹿児島市東千石町１５",
+   "access": "鹿児島駅から約1.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14940/"
+  },
+  {
    "name": "『重里』",
    "lat": 34.2977123,
    "lng": 134.232882,
@@ -223469,11 +229006,23 @@
     "寺社境内"
    ],
    "tags": [
+    "1960年代後半",
+    "人物",
+    "仏教",
+    "伊藤左千夫",
     "北総鉄道",
     "千葉県",
+    "土屋文明",
+    "地理・風土",
+    "寺院",
+    "文化",
+    "文学",
     "松戸市",
+    "歌",
+    "歌人",
     "歌碑",
-    "碑文"
+    "碑文",
+    "詩歌"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08789/"
@@ -223598,8 +229147,13 @@
     "山林・山道"
    ],
    "tags": [
+    "仏教",
+    "地名の由来",
+    "文化",
+    "歴史",
     "碑文",
     "群馬県",
+    "考古学",
     "高崎市"
    ],
    "image": "",
@@ -225823,6 +231377,23 @@
    "url": "https://www.memorial-object.jp/12535/"
   },
   {
+   "name": "『錦江湾横断遠泳碑』",
+   "lat": 31.5858458,
+   "lng": 130.5596003,
+   "address": "鹿児島県鹿児島市南林寺町２４",
+   "access": "鹿児島中央駅から約1.7km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14941/"
+  },
+  {
    "name": "『錦絵開祖鈴木春信』",
    "lat": 35.724471,
    "lng": 139.7656929,
@@ -226321,6 +231892,23 @@
   },
   {
    "name": "『鎮魂の碑』",
+   "lat": 31.5892095,
+   "lng": 130.5593343,
+   "address": "鹿児島県鹿児島市新町４",
+   "access": "鹿児島駅から約1.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14942/"
+  },
+  {
+   "name": "『鎮魂の碑』",
    "lat": 32.6293235,
    "lng": 130.605664,
    "address": "熊本県宇城市不知火町松合",
@@ -226536,6 +232124,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01939/"
+  },
+  {
+   "name": "『鑰宮 手力男神社』",
+   "lat": 33.7315242,
+   "lng": 135.9844734,
+   "address": "和歌山県新宮市新宮",
+   "access": "新宮駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "新宮市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14730/"
   },
   {
    "name": "『鑽仰軒』",
@@ -227269,6 +232874,26 @@
    "url": "https://www.memorial-object.jp/12239/"
   },
   {
+   "name": "『長浜城本丸跡』",
+   "lat": 35.3773751,
+   "lng": 136.2618017,
+   "address": "滋賀県長浜市公園町１０",
+   "access": "長浜駅から西へ約330m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "歴史",
+    "滋賀県",
+    "琵琶湖線",
+    "長浜市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12239/"
+  },
+  {
    "name": "『長浜城石垣出土地』",
    "lat": 35.3768588,
    "lng": 136.2611294,
@@ -227324,6 +232949,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04235/"
+  },
+  {
+   "name": "『長澤鼎誕生地』",
+   "lat": 31.5805016,
+   "lng": 130.5472125,
+   "address": "鹿児島県鹿児島市上之園町１７",
+   "access": "鹿児島中央駅から南東へ約620m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14831/"
   },
   {
    "name": "『長濱小間物商組合記念』",
@@ -228327,6 +233971,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04908/"
+  },
+  {
+   "name": "『関勇助誕生之地』",
+   "lat": 31.5831585,
+   "lng": 130.5521793,
+   "address": "鹿児島県鹿児島市高麗町４",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14943/"
   },
   {
    "name": "『関口専司翁之碑』",
@@ -230141,6 +235802,23 @@
    "url": "https://www.memorial-object.jp/02478/"
   },
   {
+   "name": "『阿弥陀如来座像』",
+   "lat": 31.5792729,
+   "lng": 130.552237,
+   "address": "鹿児島県鹿児島市高麗町１９",
+   "access": "鹿児島中央駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "江戸時代",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14832/"
+  },
+  {
    "name": "『阿形』",
    "lat": 35.907103,
    "lng": 139.1893579,
@@ -230897,10 +236575,15 @@
    ],
    "tags": [
     "JR東日本",
+    "仏教",
+    "伝承",
+    "地理・風土",
     "地蔵",
     "常磐緩行線",
     "東京都",
-    "東京都足立区"
+    "東京都足立区",
+    "歴史",
+    "江戸時代"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01233/"
@@ -231348,6 +237031,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00631/"
+  },
+  {
+   "name": "『雪に耐えて梅花麗し』",
+   "lat": 31.5835361,
+   "lng": 130.5458634,
+   "address": "鹿児島県鹿児島市中央町１４",
+   "access": "鹿児島中央駅から東へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14833/"
   },
   {
    "name": "『雪中庵梅年句碑』",
@@ -232246,6 +237947,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04351/"
+  },
+  {
+   "name": "『霧島丸の碑』",
+   "lat": 31.5672818,
+   "lng": 130.5560861,
+   "address": "鹿児島県鹿児島市下荒田４丁目４０",
+   "access": "郡元駅から約1.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14944/"
   },
   {
    "name": "『霧鐘塔』",
@@ -233389,9 +239107,13 @@
    ],
    "tags": [
     "JR東日本",
+    "仏教",
     "千葉県",
+    "安全",
+    "文化",
     "松戸市",
     "武蔵野線",
+    "歴史",
     "江戸時代",
     "碑文"
    ],
@@ -236546,7 +242268,10 @@
     "霊園・墓地"
    ],
    "tags": [
+    "2010年代後半",
+    "仏教",
     "北海道",
+    "安藤忠雄",
     "札幌市"
    ],
    "image": "",
@@ -238821,6 +244546,23 @@
    "url": "https://www.memorial-object.jp/10931/"
   },
   {
+   "name": "『馬乗馬場』",
+   "lat": 31.5851532,
+   "lng": 130.550866,
+   "address": "鹿児島県鹿児島市加治屋町９",
+   "access": "鹿児島中央駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14945/"
+  },
+  {
    "name": "『馬像』",
    "lat": 34.911961,
    "lng": 137.9375616,
@@ -240421,6 +246163,9 @@
    "tags": [
     "JR東日本",
     "つくばエクスプレス",
+    "交通",
+    "仏教",
+    "伝承",
     "常磐線",
     "東京メトロ千代田線",
     "東京メトロ日比谷線",
@@ -240428,6 +246173,7 @@
     "東京都足立区",
     "東武伊勢崎線",
     "東武鉄道",
+    "歴史",
     "馬頭観音"
    ],
    "image": "",
@@ -243226,11 +248972,17 @@
     "駅前"
    ],
    "tags": [
+    "交通",
+    "土地区画整理事業",
+    "戦争",
+    "明治時代",
     "東京メトロ",
     "東京メトロ半蔵門線",
     "東京メトロ東西線",
     "東京都",
     "東京都千代田区",
+    "歴史",
+    "神社",
     "都営地下鉄",
     "都営新宿線"
    ],
@@ -245968,6 +251720,25 @@
    "url": "https://www.memorial-object.jp/01422/"
   },
   {
+   "name": "『鳥〇藤吉氏献納地』",
+   "lat": 33.8394842,
+   "lng": 135.7740741,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約11.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "動物",
+    "和歌山県",
+    "田辺市",
+    "碑文",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14718/"
+  },
+  {
    "name": "『鳥のモニュメント』",
    "lat": 35.75901266634359,
    "lng": 139.6895364338244,
@@ -247148,6 +252919,80 @@
    "url": "https://www.memorial-object.jp/06896/"
   },
   {
+   "name": "『鹿児島名誉市民 浜平勇吉』",
+   "lat": 31.6242412,
+   "lng": 130.5366278,
+   "address": "鹿児島県鹿児島市伊敷台１丁目２９",
+   "access": "鹿児島駅から約3.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2000年代後半",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14834/"
+  },
+  {
+   "name": "『鹿児島商船学校跡』",
+   "lat": 31.5668067,
+   "lng": 130.555752,
+   "address": "鹿児島県鹿児島市下荒田４丁目４１",
+   "access": "郡元駅から約1.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "学校",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14946/"
+  },
+  {
+   "name": "『鹿児島市立女子興業学校の跡』",
+   "lat": 31.5835382,
+   "lng": 130.5458907,
+   "address": "鹿児島県鹿児島市中央町１４",
+   "access": "鹿児島中央駅から東へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "学校",
+    "歴史",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14835/"
+  },
+  {
+   "name": "『鹿児島市議会100周年記念碑』",
+   "lat": 31.5954152,
+   "lng": 130.5535844,
+   "address": "鹿児島県鹿児島市城山町４",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "記念碑",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14947/"
+  },
+  {
    "name": "『鹿島安太郎翁顕彰碑』",
    "lat": 35.7521497,
    "lng": 139.6398654,
@@ -247546,6 +253391,26 @@
    "url": "https://www.memorial-object.jp/12242/"
   },
   {
+   "name": "『黒木為禎誕生之地』",
+   "lat": 31.5860186,
+   "lng": 130.5480544,
+   "address": "鹿児島県鹿児島市加治屋町２",
+   "access": "鹿児島中央駅から北東へ約650m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1960年代後半",
+    "JR九州",
+    "碑文",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14766/"
+  },
+  {
    "name": "『黒沼笠原沼用水路竣功記念碑』",
    "lat": 36.0318319,
    "lng": 139.6574936,
@@ -247599,6 +253464,22 @@
    "url": "https://www.memorial-object.jp/07357/"
   },
   {
+   "name": "『黒田清輝、桜島の噴火を描く』",
+   "lat": 31.589772,
+   "lng": 130.5528927,
+   "address": "鹿児島県鹿児島市東千石町１",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14948/"
+  },
+  {
    "name": "『黒田職隆廟所』",
    "lat": 34.79155,
    "lng": 134.696376,
@@ -247638,6 +253519,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/02/00054_makigari1.png",
    "url": "https://www.memorial-object.jp/00054_makigari/"
+  },
+  {
+   "name": "『黒神埋没鳥居』",
+   "lat": 31.5845539,
+   "lng": 130.7062136,
+   "address": "鹿児島県鹿児島市黒神町６４７",
+   "access": "竜ヶ水駅から約11.9km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "動物",
+    "鳥",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14837/"
   },
   {
    "name": "『黒船見物の丘』",
@@ -247800,6 +253699,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08814/"
+  },
+  {
+   "name": "『鼻欠地蔵』",
+   "lat": 33.8312945,
+   "lng": 135.763467,
+   "address": "和歌山県田辺市本宮町本宮",
+   "access": "湯ノ口温泉駅から約12.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "和歌山県",
+    "地蔵",
+    "田辺市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14720/"
   },
   {
    "name": "『鼻欠地蔵』",
@@ -248945,6 +254861,24 @@
    "url": "https://www.memorial-object.jp/00160/"
   },
   {
+   "name": "エミール＝アントワーヌ・ブールデル『サッフォー』",
+   "lat": 31.5954606,
+   "lng": 130.5536062,
+   "address": "鹿児島県鹿児島市城山町４",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1920年代",
+    "エミール=アントワーヌ・ブールデル",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14746/"
+  },
+  {
    "name": "エリック・オア『AXC』",
    "lat": 35.532311998289764,
    "lng": 139.43621526959288,
@@ -248965,6 +254899,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00235_1.jpg",
    "url": "https://www.memorial-object.jp/00235/"
+  },
+  {
+   "name": "オシップ・ザッキン『オルフェ』",
+   "lat": 31.5956505,
+   "lng": 130.5537802,
+   "address": "鹿児島県鹿児島市城山町４",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1950年代後半",
+    "オシップ・ザッキン",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14745/"
   },
   {
    "name": "オシップ・ザッキン『住み処』",
@@ -249002,6 +254954,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13497/"
+  },
+  {
+   "name": "オーギュスト・ロダン『ユスタッシュ・ド・サン=ピエール』",
+   "lat": 31.5956591,
+   "lng": 130.5536364,
+   "address": "鹿児島県鹿児島市城山町４",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "オーギュスト・ロダン",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14757/"
   },
   {
    "name": "クワルシゥス（ショーン・ピーターソン）『絆を讃えて』",
@@ -251588,6 +257557,23 @@
    "url": "https://www.memorial-object.jp/14235/"
   },
   {
+   "name": "佐藤忠良『帽子の像』",
+   "lat": 31.5842438,
+   "lng": 130.5521565,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "佐藤忠良",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14881/"
+  },
+  {
    "name": "佐藤忠良『帽子・裸婦』",
    "lat": 34.6906584,
    "lng": 135.1959769,
@@ -251873,26 +257859,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14221/"
-  },
-  {
-   "name": "内堀功『島崎藤村像』",
-   "lat": 36.3272947,
-   "lng": 138.4176608,
-   "address": "長野県小諸市丁",
-   "access": "小諸駅から西へ約360m",
-   "categories": [
-    "公園"
-   ],
-   "tags": [
-    "JR東日本",
-    "しなの鉄道線",
-    "内堀功",
-    "小海線",
-    "小諸市",
-    "長野県"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/10693/"
   },
   {
    "name": "内堀功『島崎藤村像』",
@@ -254125,6 +260091,24 @@
    "url": "https://www.memorial-object.jp/12636/"
   },
   {
+   "name": "増山俊春『はばたき』",
+   "lat": 31.5800778,
+   "lng": 130.5535734,
+   "address": "鹿児島県鹿児島市高麗町４４",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1980年代前半",
+    "増山俊春",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14744/"
+  },
+  {
    "name": "増田セバスチャン『ぽっかりあいた穴の秘密』",
    "lat": 35.3258709,
    "lng": 139.9824585,
@@ -255346,6 +261330,24 @@
    "url": "https://www.memorial-object.jp/10582/"
   },
   {
+   "name": "富永直樹『慈愛』",
+   "lat": 31.5748319,
+   "lng": 130.5420997,
+   "address": "鹿児島県鹿児島市上荒田町３７",
+   "access": "鹿児島中央駅から約1.0km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "1980年代前半",
+    "富永直樹",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14749/"
+  },
+  {
    "name": "富永直樹『新田義貞公之像』",
    "lat": 35.6680912,
    "lng": 139.4695634,
@@ -256043,6 +262045,24 @@
    "url": "https://www.memorial-object.jp/01092/"
   },
   {
+   "name": "山下賢治『発展』",
+   "lat": 31.5133274,
+   "lng": 130.5061573,
+   "address": "鹿児島県鹿児島市慈眼寺町１６",
+   "access": "慈眼寺駅から南へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1990年代前半",
+    "山下賢治",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14742/"
+  },
+  {
    "name": "山中 幹久『Encounter’85』",
    "lat": 36.228788,
    "lng": 138.1422118,
@@ -256402,6 +262422,25 @@
    "url": "https://www.memorial-object.jp/09656/"
   },
   {
+   "name": "山本正道『こだま』",
+   "lat": 31.5903026,
+   "lng": 130.5450049,
+   "address": "鹿児島県鹿児島市鷹師１丁目",
+   "access": "鹿児島中央駅から北東へ約790m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR九州",
+    "山本正道",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14770/"
+  },
+  {
    "name": "山本正道『たまがわ』",
    "lat": 35.63264398346485,
    "lng": 139.5771130960017,
@@ -256425,6 +262464,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00222_1.jpg",
    "url": "https://www.memorial-object.jp/00222/"
+  },
+  {
+   "name": "山本正道『思い出』",
+   "lat": 31.5900659,
+   "lng": 130.5450074,
+   "address": "鹿児島県鹿児島市鷹師１丁目",
+   "access": "鹿児島中央駅から北東へ約770m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR九州",
+    "山本正道",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14791/"
   },
   {
    "name": "山本正道『春に寄せて』",
@@ -256752,10 +262810,15 @@
     "水辺"
    ],
    "tags": [
+    "2010年代後半",
     "上毛電気鉄道上毛線",
     "前橋市",
     "岡本太郎",
-    "群馬県"
+    "工芸",
+    "文化",
+    "群馬県",
+    "自然",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11479/"
@@ -257147,6 +263210,23 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2025/08/akabane-miraihenosanka2-1024x683.jpg",
    "url": "https://www.memorial-object.jp/miraihenosanka_00001/"
+  },
+  {
+   "name": "川村秀彦『支え合うかたち』",
+   "lat": 31.589082,
+   "lng": 130.552237,
+   "address": "鹿児島県鹿児島市山之口町１",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "川村秀彦",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14762/"
   },
   {
    "name": "川棚町『犬の墓』",
@@ -257617,6 +263697,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/02/00059_basyo1.png",
    "url": "https://www.memorial-object.jp/00059_basyo/"
+  },
+  {
+   "name": "広馬場通り戦災鎮魂慰霊の会『広馬場通り戦火鎮魂慰霊の碑』",
+   "lat": 31.5919195,
+   "lng": 130.5586844,
+   "address": "鹿児島県鹿児島市堀江町１",
+   "access": "鹿児島駅から約1.2km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "2000年代前半",
+    "広馬場通り戦災鎮魂慰霊の会",
+    "碑文",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14748/"
   },
   {
    "name": "建畠 覚造『Manji2』",
@@ -258879,9 +264978,14 @@
     "広場・通り"
    ],
    "tags": [
+    "1970年代前半",
+    "交通",
     "北海道",
+    "平和",
+    "日展",
     "旭川市",
-    "木内禮智"
+    "木内禮智",
+    "行政"
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14145/"
@@ -259278,7 +265382,13 @@
     "公園"
    ],
    "tags": [
+    "1980年代前半",
     "北海道",
+    "学校",
+    "平和",
+    "戦争",
+    "教育",
+    "文学",
     "本郷新",
     "札幌市"
    ],
@@ -260027,6 +266137,23 @@
    "url": "https://www.memorial-object.jp/00116/"
   },
   {
+   "name": "板橋一歩『陽光を浴びて』",
+   "lat": 31.5813346,
+   "lng": 130.5533856,
+   "address": "鹿児島県鹿児島市新屋敷町２",
+   "access": "鹿児島中央駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "板橋一歩",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14765/"
+  },
+  {
    "name": "林 宏『やさしさについて』",
    "lat": 35.7375541,
    "lng": 139.5992758,
@@ -260326,6 +266453,23 @@
    "url": "https://www.memorial-object.jp/01203/"
   },
   {
+   "name": "桑原巨守『春のよろこび』",
+   "lat": 31.5785303,
+   "lng": 130.5598786,
+   "address": "鹿児島県鹿児島市甲突町",
+   "access": "鹿児島中央駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "桑原巨守",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14893/"
+  },
+  {
    "name": "桑原巨守『花の少女』",
    "lat": 34.6911797,
    "lng": 135.1918579,
@@ -260570,6 +266714,44 @@
    "url": "https://www.memorial-object.jp/14273/"
   },
   {
+   "name": "楠本香代子『四季の唄』",
+   "lat": 31.5825416,
+   "lng": 130.5532046,
+   "address": "鹿児島県鹿児島市新屋敷町１",
+   "access": "鹿児島中央駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "楠本香代子",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14759/"
+  },
+  {
+   "name": "楠本香代子『夏の思い出』",
+   "lat": 31.5973371,
+   "lng": 130.5667759,
+   "address": "鹿児島県鹿児島市本港新町",
+   "access": "鹿児島駅から南東へ約590m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "1990年代前半",
+    "JR九州",
+    "日豊本線",
+    "楠本香代子",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14760/"
+  },
+  {
    "name": "楠田信吾『COSMIC　IN　HADANO-contour』",
    "lat": 35.3698301,
    "lng": 139.22557519999998,
@@ -260593,6 +266775,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00247_1.jpg",
    "url": "https://www.memorial-object.jp/00247/"
+  },
+  {
+   "name": "楠畑裕也『然』",
+   "lat": 31.5829783,
+   "lng": 130.5614688,
+   "address": "鹿児島県鹿児島市南林寺町１２",
+   "access": "鹿児島中央駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代前半",
+    "楠畑裕也",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14751/"
   },
   {
    "name": "榎忠『AMAMAMA』",
@@ -261244,6 +267444,25 @@
    "url": "https://www.memorial-object.jp/10601/"
   },
   {
+   "name": "池川直『時の旅人』",
+   "lat": 31.5830437,
+   "lng": 130.5436961,
+   "address": "鹿児島県鹿児島市中央町１８",
+   "access": "鹿児島中央駅から東へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR九州",
+    "池川直",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14750/"
+  },
+  {
    "name": "池田 満寿夫『犀』",
    "lat": 36.227767,
    "lng": 138.1428909,
@@ -261436,6 +267655,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04373/"
+  },
+  {
+   "name": "流政之『OH UDO』",
+   "lat": 31.5606687,
+   "lng": 130.557645,
+   "address": "鹿児島県鹿児島市鴨池新町",
+   "access": "南鹿児島駅から約1.4km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1990年代後半",
+    "流政之",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14768/"
   },
   {
    "name": "流政之『TERMINUS』",
@@ -262099,6 +268336,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04446/"
+  },
+  {
+   "name": "澄川喜一『風』",
+   "lat": 31.5965729,
+   "lng": 130.564722,
+   "address": "鹿児島県鹿児島市本港新町３",
+   "access": "鹿児島駅から南へ約620m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "JR九州",
+    "日豊本線",
+    "澄川喜一",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14754/"
   },
   {
    "name": "澤田政廣『海の讃歌』",
@@ -263091,6 +269348,46 @@
    "url": "https://www.memorial-object.jp/10614/"
   },
   {
+   "name": "社団法人 鹿児島青年会議所『JC千本桜』",
+   "lat": 31.5808247,
+   "lng": 130.5537806,
+   "address": "鹿児島県鹿児島市新屋敷町",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1980年代前半",
+    "碑文",
+    "社団法人鹿児島青年会議所",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14767/"
+  },
+  {
+   "name": "社団法人 鹿児島青年会議所『JC千本桜』",
+   "lat": 31.5861977,
+   "lng": 130.5462926,
+   "address": "鹿児島県鹿児島市加治屋町",
+   "access": "鹿児島中央駅から北東へ約510m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1980年代前半",
+    "JR九州",
+    "碑文",
+    "社団法人鹿児島青年会議所",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14755/"
+  },
+  {
    "name": "祐成勝枝『タイムトラベラー』",
    "lat": 43.0681574,
    "lng": 141.351367,
@@ -263568,6 +269865,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01394/"
+  },
+  {
+   "name": "竹道久『緑の翼』",
+   "lat": 31.5886913,
+   "lng": 130.5457277,
+   "address": "鹿児島県鹿児島市西千石町５",
+   "access": "鹿児島中央駅から北東へ約670m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR九州",
+    "竹道久",
+    "鹿児島市",
+    "鹿児島本線",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14753/"
+  },
+  {
+   "name": "竹道久『耳を澄ませば』",
+   "lat": 31.5864182,
+   "lng": 130.5529552,
+   "address": "鹿児島県鹿児島市山之口町５",
+   "access": "鹿児島中央駅から約1.1km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "竹道久",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14764/"
   },
   {
    "name": "笹山　幸徳『小村寿太郎』",
@@ -264063,6 +270396,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01134/"
+  },
+  {
+   "name": "舟越安武『渚』",
+   "lat": 31.5805679,
+   "lng": 130.5564004,
+   "address": "鹿児島県鹿児島市新屋敷町",
+   "access": "鹿児島中央駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "舟越安武",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14912/"
   },
   {
    "name": "舟越桂『空を見上げる青年』",
@@ -265320,6 +271670,41 @@
    "url": "https://www.memorial-object.jp/03571/"
   },
   {
+   "name": "速水史朗『悠雄』",
+   "lat": 31.596138,
+   "lng": 130.5585534,
+   "address": "鹿児島県鹿児島市名山町４",
+   "access": "鹿児島駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "速水史朗",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14761/"
+  },
+  {
+   "name": "速水史朗『未来へ』",
+   "lat": 31.5650385,
+   "lng": 130.5564862,
+   "address": "鹿児島県鹿児島市与次郎２丁目",
+   "access": "郡元駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1990年代後半",
+    "速水史朗",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14796/"
+  },
+  {
    "name": "速水史朗『魂・蔵・祖』",
    "lat": 35.6563791,
    "lng": 139.4727582,
@@ -266129,6 +272514,24 @@
    "url": "https://www.memorial-object.jp/09641/"
   },
   {
+   "name": "関根伸夫『神話のはじまり』",
+   "lat": 31.5600614,
+   "lng": 130.5585495,
+   "address": "鹿児島県鹿児島市鴨池新町１０",
+   "access": "南鹿児島駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1990年代後半",
+    "関根伸夫",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14752/"
+  },
+  {
    "name": "関根伸夫『空相 – 虹』",
    "lat": 35.6695247,
    "lng": 139.7329818,
@@ -266148,6 +272551,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01069/"
+  },
+  {
+   "name": "関谷光生『QUAETRT』",
+   "lat": 31.5798247,
+   "lng": 130.5549151,
+   "address": "鹿児島県鹿児島市下荒田１丁目１８",
+   "access": "鹿児島中央駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "関谷光生",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14756/"
   },
   {
    "name": "関谷光生『脱ぐ』",
@@ -266578,6 +272998,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09675/"
+  },
+  {
+   "name": "高崎正治『コーリング2・飛翔』",
+   "lat": 31.5920347,
+   "lng": 130.5638155,
+   "address": "鹿児島県鹿児島市本港新町",
+   "access": "鹿児島駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1990年代後半",
+    "高崎正治",
+    "鹿児島市",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14772/"
   },
   {
    "name": "高柳恵里『Traveler』",
@@ -267497,6 +273935,47 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10477/"
+  },
+  {
+   "name": "鹿児島市交通局『鹿児島市路面電車発祥の地 高麗町交通局跡地』",
+   "lat": 31.5796634,
+   "lng": 130.55381,
+   "address": "鹿児島県鹿児島市高麗町",
+   "access": "鹿児島中央駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "2010年代後半",
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "鹿児島市",
+    "鹿児島市交通局",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14836/"
+  },
+  {
+   "name": "鹿児島市観光協会天文館二丁目通会『天文館跡の碑』",
+   "lat": 31.591646,
+   "lng": 130.5544999,
+   "address": "鹿児島県鹿児島市東千石町１５",
+   "access": "鹿児島駅から約1.5km",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "1950年代後半",
+    "歴史",
+    "碑文",
+    "鹿児島市",
+    "鹿児島市観光協会天文館二丁目通会",
+    "鹿児島県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14747/"
   },
   {
    "name": "鹿田 淳史『Assemble – アマリ―ジョ』",
