@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-20",
- "count": 15316,
+ "count": 15342,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -14209,6 +14209,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08728/"
+  },
+  {
+   "name": "『どんど晴れロケ地　中津川橋』",
+   "lat": 39.714099,
+   "lng": 141.1715249,
+   "address": "岩手県盛岡市浅岸２丁目",
+   "access": "山岸駅から南へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15384/"
   },
   {
    "name": "『なかだ蔵』",
@@ -31846,6 +31862,24 @@
    "url": "https://www.memorial-object.jp/06101/"
   },
   {
+   "name": "『三陸大海嘯記念碑』",
+   "lat": 39.6336478,
+   "lng": 141.962795,
+   "address": "岩手県宮古市磯鶏石崎",
+   "access": "磯鶏駅から北へ約440m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "宮古市",
+    "岩手県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15388/"
+  },
+  {
    "name": "『三隈いこいヶ丘』",
    "lat": 34.3381585,
    "lng": 134.9067231,
@@ -36437,6 +36471,24 @@
    "url": "https://www.memorial-object.jp/07644/"
   },
   {
+   "name": "『中西一里塚』",
+   "lat": 38.9165501,
+   "lng": 141.4820275,
+   "address": "岩手県一関市室根町折壁",
+   "access": "新月駅から西へ約640m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一里塚",
+    "一関市",
+    "岩手県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15394/"
+  },
+  {
    "name": "『中西悟堂像』",
    "lat": 35.6679262,
    "lng": 139.5505047,
@@ -37760,6 +37812,42 @@
    "url": "https://www.memorial-object.jp/13739/"
   },
   {
+   "name": "『九戸城二ノ丸跡』",
+   "lat": 40.2673903,
+   "lng": 141.3027486,
+   "address": "岩手県二戸市福岡９４",
+   "access": "二戸駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15378/"
+  },
+  {
+   "name": "『九戸城本丸跡』",
+   "lat": 40.2671733,
+   "lng": 141.3035204,
+   "address": "岩手県二戸市福岡９４",
+   "access": "二戸駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15379/"
+  },
+  {
    "name": "『九条武子歌碑』",
    "lat": 43.7327804,
    "lng": 142.2015275,
@@ -37997,6 +38085,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04582/"
+  },
+  {
+   "name": "『亀山公園』",
+   "lat": 34.2879219,
+   "lng": 133.7993522,
+   "address": "香川県丸亀市一番丁",
+   "access": "丸亀駅から南東へ約740m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR四国",
+    "丸亀市",
+    "予讃線",
+    "碑文",
+    "香川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/04503/"
   },
   {
    "name": "『亀山公園』",
@@ -58381,6 +58488,25 @@
    "url": "https://www.memorial-object.jp/09300/"
   },
   {
+   "name": "『千葉胤秀』",
+   "lat": 38.9269495,
+   "lng": 141.13501,
+   "address": "岩手県一関市新大町",
+   "access": "一ノ関駅から西へ約340m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "一関市",
+    "岩手県",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15395/"
+  },
+  {
    "name": "『千葉駅前交番』",
    "lat": 35.612906,
    "lng": 140.1157961,
@@ -62388,6 +62514,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04505/"
+  },
+  {
+   "name": "『史跡 九戸城跡』",
+   "lat": 40.268389,
+   "lng": 141.3023409,
+   "address": "岩手県二戸市福岡１",
+   "access": "二戸駅から約1.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15380/"
   },
   {
    "name": "『史跡 五斗長垣内遺跡』",
@@ -70328,6 +70472,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15186/"
+  },
+  {
+   "name": "『国鉄バス 鬼死骸停留所』",
+   "lat": 38.8914725,
+   "lng": 141.1209276,
+   "address": "岩手県一関市真柴",
+   "access": "有壁駅から約2.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15396/"
   },
   {
    "name": "『国鉄蒸気機関車 D51 296号機』",
@@ -81866,6 +82026,25 @@
    "url": "https://www.memorial-object.jp/05604/"
   },
   {
+   "name": "『大津浪記念碑』",
+   "lat": 39.5342427,
+   "lng": 142.045341,
+   "address": "岩手県宮古市重茂",
+   "access": "払川駅から約10.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1930年代",
+    "宮古市",
+    "岩手県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15389/"
+  },
+  {
    "name": "『大津町道路元標』",
    "lat": 32.8791566,
    "lng": 130.8682565,
@@ -81935,6 +82114,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13984/"
+  },
+  {
+   "name": "『大海嘯記念』",
+   "lat": 39.6526316,
+   "lng": 141.9783461,
+   "address": "岩手県宮古市日立浜町",
+   "access": "磯鶏駅から約2.9km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "1930年代",
+    "宮古市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15390/"
   },
   {
    "name": "『大海嘯記念』",
@@ -93003,6 +93199,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14970/"
+  },
+  {
+   "name": "『室根古道大日如来坐像(金剛界大日如来坐像)』",
+   "lat": 38.9715549,
+   "lng": 141.441035,
+   "address": "岩手県一関市千厩町奥玉",
+   "access": "折壁駅から約3.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県",
+    "江戸時代"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15397/"
   },
   {
    "name": "『室津村道路元標』",
@@ -129432,6 +129645,24 @@
    "url": "https://www.memorial-object.jp/02271/"
   },
   {
+   "name": "『手づくり郷土賞受賞記念碑』",
+   "lat": 39.7130485,
+   "lng": 141.1686513,
+   "address": "岩手県盛岡市山岸２丁目",
+   "access": "山岸駅から南西へ約400m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15385/"
+  },
+  {
    "name": "『手を顔にのせたコスチューム1974』",
    "lat": 34.8327076,
    "lng": 134.6917453,
@@ -129856,28 +130087,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01767/"
-  },
-  {
-   "name": "『招き猫像』",
-   "lat": 35.6537092,
-   "lng": 139.6470807,
-   "address": "東京都世田谷区豪徳寺１丁目４３",
-   "access": "豪徳寺駅付近",
-   "categories": [
-    "駅前"
-   ],
-   "tags": [
-    "2010年代前半",
-    "動物",
-    "小田急小田原線",
-    "小田急電鉄",
-    "文化",
-    "東京都",
-    "東京都世田谷区",
-    "猫"
-   ],
-   "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00218_1.jpg",
-   "url": "https://www.memorial-object.jp/00218/"
   },
   {
    "name": "『招き猫像』",
@@ -135496,6 +135705,25 @@
    "url": "https://www.memorial-object.jp/13772/"
   },
   {
+   "name": "『日本の道百選　”おくのほそ道”』",
+   "lat": 38.9266537,
+   "lng": 141.1360165,
+   "address": "岩手県一関市新大町",
+   "access": "一ノ関駅から西へ約250m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "一関市",
+    "岩手県",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15398/"
+  },
+  {
    "name": "『日本の道百選　新宿副都心街路』",
    "lat": 35.6908478,
    "lng": 139.6936874,
@@ -138884,6 +139112,25 @@
    "url": "https://www.memorial-object.jp/09797/"
   },
   {
+   "name": "『旧折壁小学校 歌碑』",
+   "lat": 38.9417275,
+   "lng": 141.4543586,
+   "address": "岩手県一関市室根町折壁",
+   "access": "折壁駅から北東へ約300m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "一関市",
+    "学校",
+    "岩手県",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15399/"
+  },
+  {
    "name": "『旧新井宿出土橋跡』",
    "lat": 35.5800455,
    "lng": 139.7181635,
@@ -139528,6 +139775,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13505/"
+  },
+  {
+   "name": "『旧真柴小学校跡地』",
+   "lat": 38.9023565,
+   "lng": 141.1292151,
+   "address": "岩手県一関市真柴３４",
+   "access": "一ノ関駅から約2.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一関市",
+    "学校",
+    "岩手県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15383/"
   },
   {
    "name": "『旧石材埋設箇所』",
@@ -143186,6 +143451,23 @@
   },
   {
    "name": "『昭和２２年９月　カスリン台風洪水水位　昭和２３年９月　アイオン台風洪水水位』",
+   "lat": 38.8987323,
+   "lng": 141.2719394,
+   "address": "岩手県一関市川崎町薄衣",
+   "access": "陸中門崎駅から約2.7km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "2000年代後半",
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15400/"
+  },
+  {
+   "name": "『昭和２２年９月　カスリン台風洪水水位　昭和２３年９月　アイオン台風洪水水位』",
    "lat": 38.9266761,
    "lng": 141.1401491,
    "address": "岩手県一関市字柳町２",
@@ -145975,6 +146257,24 @@
    "url": "https://www.memorial-object.jp/13242/"
   },
   {
+   "name": "『本丸虎口跡』",
+   "lat": 40.2671974,
+   "lng": 141.302929,
+   "address": "岩手県二戸市福岡９４",
+   "access": "二戸駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15381/"
+  },
+  {
    "name": "『本丸跡』",
    "lat": 36.3266367,
    "lng": 138.4177559,
@@ -146030,6 +146330,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07769/"
+  },
+  {
+   "name": "『本丸追手門跡』",
+   "lat": 40.2675612,
+   "lng": 141.3038953,
+   "address": "岩手県二戸市福岡９４",
+   "access": "二戸駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15382/"
   },
   {
    "name": "『本住吉神社』",
@@ -146741,6 +147059,25 @@
    "url": "https://www.memorial-object.jp/08145/"
   },
   {
+   "name": "『本間百里』",
+   "lat": 38.9271858,
+   "lng": 141.1345741,
+   "address": "岩手県一関市大手町",
+   "access": "一ノ関駅から西へ約380m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "一関市",
+    "岩手県",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15401/"
+  },
+  {
    "name": "『本陣跡』",
    "lat": 35.6054895,
    "lng": 138.9281434,
@@ -147078,6 +147415,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03073/"
+  },
+  {
+   "name": "『杉原団地竣工之碑』",
+   "lat": 39.7086313,
+   "lng": 141.1038892,
+   "address": "岩手県盛岡市上厨川",
+   "access": "前潟駅から南東へ約540m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15386/"
   },
   {
    "name": "『杉大門橋』",
@@ -168566,6 +168920,23 @@
    "url": "https://www.memorial-object.jp/12643/"
   },
   {
+   "name": "『海嘯紀念碑』",
+   "lat": 39.6336612,
+   "lng": 141.9627923,
+   "address": "岩手県宮古市磯鶏石崎",
+   "access": "磯鶏駅から北へ約440m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "宮古市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15391/"
+  },
+  {
    "name": "『海峡』",
    "lat": 36.3942412,
    "lng": 139.0721818,
@@ -171979,6 +172350,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11413/"
+  },
+  {
+   "name": "『湯殿山』",
+   "lat": 39.7089556,
+   "lng": 141.1031921,
+   "address": "岩手県盛岡市上厨川",
+   "access": "前潟駅から南東へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15387/"
   },
   {
    "name": "『湯殿山』",
@@ -176464,6 +176851,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01921/"
+  },
+  {
+   "name": "『牧庵鞭牛和尚生誕の地』",
+   "lat": 39.6194546,
+   "lng": 141.8009755,
+   "address": "岩手県宮古市茂市",
+   "access": "茂市駅から南東へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "宮古市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15392/"
   },
   {
    "name": "『牧水』",
@@ -193966,6 +194369,23 @@
    "url": "https://www.memorial-object.jp/06465/"
   },
   {
+   "name": "『祭畤被災地展望の丘』",
+   "lat": 39.0158389,
+   "lng": 140.8788617,
+   "address": "岩手県一関市厳美町",
+   "access": "平泉駅から約20.8km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "2010年代前半",
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15402/"
+  },
+  {
    "name": "『禁牌石』",
    "lat": 36.3306134,
    "lng": 138.9570503,
@@ -210971,6 +211391,25 @@
    "url": "https://www.memorial-object.jp/03200/"
   },
   {
+   "name": "『芭蕉の辻』",
+   "lat": 38.9266605,
+   "lng": 141.136001,
+   "address": "岩手県一関市新大町",
+   "access": "一ノ関駅から西へ約250m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "一関市",
+    "岩手県",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15403/"
+  },
+  {
    "name": "『芭蕉句碑』",
    "lat": 34.8104293,
    "lng": 138.0903196,
@@ -216399,6 +216838,23 @@
   },
   {
    "name": "『蛭子神社』",
+   "lat": 34.3049715,
+   "lng": 135.5574356,
+   "address": "和歌山県橋本市高野口町名倉５３３",
+   "access": "高野口駅から南へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "和歌山県",
+    "橋本市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/14502/"
+  },
+  {
+   "name": "『蛭子神社』",
    "lat": 34.6694043,
    "lng": 135.1679636,
    "address": "兵庫県神戸市兵庫区西柳原町５",
@@ -217674,22 +218130,6 @@
    "url": "https://www.memorial-object.jp/08345/"
   },
   {
-   "name": "『西参道』",
-   "lat": 36.754449,
-   "lng": 139.5966366,
-   "address": "栃木県日光市安川町４",
-   "access": "東武日光駅から直線で約2.2km（最寄りのバス停：西参道茶屋 約40m）",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "日光市",
-    "栃木県"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/08345/"
-  },
-  {
    "name": "『西国三十一番札所 長命寺』",
    "lat": 35.1591235,
    "lng": 136.0628273,
@@ -218696,6 +219136,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06236/"
+  },
+  {
+   "name": "『西國順禮塔』",
+   "lat": 39.6336876,
+   "lng": 141.9627876,
+   "address": "岩手県宮古市磯鶏石崎",
+   "access": "磯鶏駅から北へ約450m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "宮古市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15393/"
   },
   {
    "name": "『西國順禮塔』",
