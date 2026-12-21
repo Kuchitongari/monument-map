@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-20",
- "count": 15342,
+ "generated": "2026-12-21",
+ "count": 15679,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -3511,6 +3511,25 @@
    "url": "https://www.memorial-object.jp/12918/"
   },
   {
+   "name": "『003/フランソワーズ・アルヌール』",
+   "lat": 38.43509,
+   "lng": 141.303841,
+   "address": "宮城県石巻市鋳銭場",
+   "access": "石巻駅から南へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15651/"
+  },
+  {
    "name": "『1.17希望の灯り』",
    "lat": 34.687535,
    "lng": 135.1967239,
@@ -5790,6 +5809,25 @@
    "url": "https://www.memorial-object.jp/03083/"
   },
   {
+   "name": "『Kenイラスト塾』",
+   "lat": 38.4329742,
+   "lng": 141.3102861,
+   "address": "宮城県石巻市中央３丁目７",
+   "access": "石巻駅から南東へ約620m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15469/"
+  },
+  {
    "name": "『King Kong』",
    "lat": 35.6951227,
    "lng": 139.7033467,
@@ -6194,6 +6232,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06801/"
+  },
+  {
+   "name": "『My home』",
+   "lat": 38.2570895,
+   "lng": 140.8741316,
+   "address": "宮城県仙台市青葉区一番町１丁目６",
+   "access": "青葉通一番町駅から南東へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15505/"
   },
   {
    "name": "『Nabeware Jizo』",
@@ -6715,6 +6769,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09583/"
+  },
+  {
+   "name": "『SKK校歌碑』",
+   "lat": 38.2504511,
+   "lng": 140.8752961,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約530m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15667/"
+  },
+  {
+   "name": "『SKK設立70周年記念碑』",
+   "lat": 38.2504879,
+   "lng": 140.8752693,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約530m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15668/"
   },
   {
    "name": "『SL』",
@@ -8568,6 +8660,22 @@
    "url": "https://www.memorial-object.jp/03055/"
   },
   {
+   "name": "『「杜に聴く」』",
+   "lat": 38.2619482,
+   "lng": 140.8613485,
+   "address": "宮城県仙台市青葉区桜ケ岡公園３",
+   "access": "大町西公園駅から北西へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15506/"
+  },
+  {
    "name": "『「東郷井」石碑跡』",
    "lat": 34.689373,
    "lng": 135.1821031,
@@ -8642,6 +8750,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08599/"
+  },
+  {
+   "name": "『「牧神の午後」』",
+   "lat": 38.2615706,
+   "lng": 140.862602,
+   "address": "宮城県仙台市青葉区桜ケ岡公園",
+   "access": "大町西公園駅から北西へ約330m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15669/"
   },
   {
    "name": "『「礎」』",
@@ -11994,6 +12118,44 @@
    "url": "https://www.memorial-object.jp/14769/"
   },
   {
+   "name": "『がんばれロボコン』",
+   "lat": 38.431389,
+   "lng": 141.308394,
+   "address": "宮城県石巻市中央２丁目３",
+   "access": "石巻駅から南東へ約580m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15471/"
+  },
+  {
+   "name": "『がんばれロボコン』",
+   "lat": 38.43183,
+   "lng": 141.308141,
+   "address": "宮城県石巻市中央２丁目４",
+   "access": "石巻駅から南東へ約530m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15470/"
+  },
+  {
    "name": "『きかざる』",
    "lat": 34.6489984,
    "lng": 135.1111672,
@@ -12382,6 +12544,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00541/"
+  },
+  {
+   "name": "『こけし』",
+   "lat": 38.2217347,
+   "lng": 140.7388258,
+   "address": "宮城県仙台市太白区茂庭１３",
+   "access": "愛子駅から約6.0km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15643/"
   },
   {
    "name": "『ここぞ、常盤小学校』",
@@ -13015,6 +13193,44 @@
    "url": "https://www.memorial-object.jp/13457/"
   },
   {
+   "name": "『さるとびエッちゃん』",
+   "lat": 38.4324779,
+   "lng": 141.3072671,
+   "address": "宮城県石巻市立町１丁目４",
+   "access": "石巻駅から南東へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15473/"
+  },
+  {
+   "name": "『さるとびエッちゃん』",
+   "lat": 38.431029,
+   "lng": 141.309229,
+   "address": "宮城県石巻市中央２丁目９",
+   "access": "石巻駅から南東へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15472/"
+  },
+  {
    "name": "『さわやかまちかど　三ッ沢せせらぎ緑道』",
    "lat": 35.4757954,
    "lng": 139.6073337,
@@ -13263,6 +13479,67 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03364/"
+  },
+  {
+   "name": "『しょくぱんまん像』",
+   "lat": 38.2603564,
+   "lng": 140.8863874,
+   "address": "宮城県仙台市宮城野区榴岡２丁目",
+   "access": "宮城野通駅から北へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15730/"
+  },
+  {
+   "name": "『しょくぱんまん像』",
+   "lat": 38.2615051,
+   "lng": 140.8863456,
+   "address": "宮城県仙台市宮城野区榴岡２丁目４",
+   "access": "仙台駅から東へ約370m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "2020年代後半",
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15464/"
+  },
+  {
+   "name": "『しょんべん小僧』",
+   "lat": 38.2781124,
+   "lng": 140.8760903,
+   "address": "宮城県仙台市青葉区上杉６丁目４",
+   "access": "北仙台駅から南東へ約690m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15507/"
   },
   {
    "name": "『しんおおはし』",
@@ -14161,6 +14438,25 @@
    "url": "https://www.memorial-object.jp/08612/"
   },
   {
+   "name": "『とんまくん』",
+   "lat": 38.432432,
+   "lng": 141.307119,
+   "address": "宮城県石巻市立町１丁目４",
+   "access": "石巻駅から南東へ約420m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15474/"
+  },
+  {
    "name": "『どこでもドア』",
    "lat": 35.6093964,
    "lng": 139.5736029,
@@ -14897,6 +15193,48 @@
    "url": "https://www.memorial-object.jp/01873/"
   },
   {
+   "name": "『ばいきんまん像』",
+   "lat": 38.2600309,
+   "lng": 140.8849367,
+   "address": "宮城県仙台市宮城野区榴岡１丁目",
+   "access": "仙台駅から東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2020年代後半",
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15636/"
+  },
+  {
+   "name": "『ばいきんまん像』",
+   "lat": 38.259298,
+   "lng": 140.8861951,
+   "address": "宮城県仙台市宮城野区榴岡４丁目１",
+   "access": "宮城野通駅から北へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15563/"
+  },
+  {
    "name": "『ひいらぎ庚申塔』",
    "lat": 35.6365381,
    "lng": 139.7075721,
@@ -15386,6 +15724,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02611/"
+  },
+  {
+   "name": "『ふたり』",
+   "lat": 38.2599907,
+   "lng": 140.861648,
+   "address": "宮城県仙台市青葉区桜ケ岡公園",
+   "access": "大町西公園駅から北西へ約270m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15670/"
   },
   {
    "name": "『ふどうそんあと』",
@@ -16593,6 +16947,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09933/"
+  },
+  {
+   "name": "『みやぎ六地蔵尊』",
+   "lat": 38.2566518,
+   "lng": 140.8122402,
+   "address": "宮城県仙台市青葉区郷六４",
+   "access": "葛岡駅から約1.5km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "仙台市",
+    "地蔵",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15622/"
   },
   {
    "name": "『みやしたはし』",
@@ -18182,6 +18553,89 @@
    "url": "https://www.memorial-object.jp/04058/"
   },
   {
+   "name": "『アンパンマン像』",
+   "lat": 38.2597431,
+   "lng": 140.8848985,
+   "address": "宮城県仙台市宮城野区榴岡１丁目",
+   "access": "宮城野通駅から北西へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15731/"
+  },
+  {
+   "name": "『アンパンマン像』",
+   "lat": 38.2633139,
+   "lng": 140.8868523,
+   "address": "宮城県仙台市宮城野区鉄砲町西９４",
+   "access": "仙台駅から北東へ約510m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15565/"
+  },
+  {
+   "name": "『アンパンマン像』",
+   "lat": 38.2596458,
+   "lng": 140.883571,
+   "address": "宮城県仙台市宮城野区榴岡１丁目３",
+   "access": "仙台駅から南東へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15564/"
+  },
+  {
+   "name": "『アンパンマン像』",
+   "lat": 38.2599169,
+   "lng": 140.8858371,
+   "address": "宮城県仙台市宮城野区榴岡１丁目２",
+   "access": "宮城野通駅から北へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2020年代後半",
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15465/"
+  },
+  {
    "name": "『アンパン道路の碑』",
    "lat": 43.0300554,
    "lng": 141.3868918,
@@ -18994,6 +19448,22 @@
    "url": "https://www.memorial-object.jp/15070/"
   },
   {
+   "name": "『オトメちゃん』",
+   "lat": 38.6910393,
+   "lng": 141.1894504,
+   "address": "宮城県登米市迫町佐沼５",
+   "access": "新田駅から約6.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "宮城県",
+    "登米市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15614/"
+  },
+  {
    "name": "『オバマ大統領』",
    "lat": 32.7293396,
    "lng": 130.2068154,
@@ -19431,6 +19901,48 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09720/"
+  },
+  {
+   "name": "『カレーパンマン像』",
+   "lat": 38.2596467,
+   "lng": 140.8857994,
+   "address": "宮城県仙台市宮城野区榴岡１丁目２",
+   "access": "宮城野通駅から北へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15566/"
+  },
+  {
+   "name": "『カレーパンマン像』",
+   "lat": 38.2625466,
+   "lng": 140.8865207,
+   "address": "宮城県仙台市宮城野区名掛丁９２",
+   "access": "仙台駅から北東へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "2020年代後半",
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15466/"
   },
   {
    "name": "『カンカン地蔵』",
@@ -19901,6 +20413,25 @@
    "url": "https://www.memorial-object.jp/07632/"
   },
   {
+   "name": "『ギルモア博士』",
+   "lat": 38.4334383,
+   "lng": 141.3038031,
+   "address": "宮城県石巻市立町２丁目",
+   "access": "石巻駅から南へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15652/"
+  },
+  {
    "name": "『クジラ岬』",
    "lat": 27.7664706,
    "lng": 129.0364723,
@@ -20167,6 +20698,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10197/"
+  },
+  {
+   "name": "『ケヤッキー』",
+   "lat": 38.7155319,
+   "lng": 141.2452785,
+   "address": "宮城県登米市中田町上沼１１６",
+   "access": "石越駅から約9.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "宮城県",
+    "登米市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15615/"
   },
   {
    "name": "『コアラの親子』",
@@ -20550,6 +21097,139 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05001/"
+  },
+  {
+   "name": "『サイボーグ002』",
+   "lat": 38.435117,
+   "lng": 141.303735,
+   "address": "宮城県石巻市鋳銭場",
+   "access": "石巻駅から南西へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15653/"
+  },
+  {
+   "name": "『サイボーグ004』",
+   "lat": 38.4330396,
+   "lng": 141.3045089,
+   "address": "宮城県石巻市立町２丁目７",
+   "access": "石巻駅から南へ約250m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15475/"
+  },
+  {
+   "name": "『サイボーグ005+001』",
+   "lat": 38.434238,
+   "lng": 141.303827,
+   "address": "宮城県石巻市穀町１２",
+   "access": "石巻駅から南へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15476/"
+  },
+  {
+   "name": "『サイボーグ006』",
+   "lat": 38.432612,
+   "lng": 141.307444,
+   "address": "宮城県石巻市立町１丁目６",
+   "access": "石巻駅から南東へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15477/"
+  },
+  {
+   "name": "『サイボーグ007』",
+   "lat": 38.4327892,
+   "lng": 141.3053175,
+   "address": "宮城県石巻市立町２丁目４",
+   "access": "石巻駅から南東へ約300m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15478/"
+  },
+  {
+   "name": "『サイボーグ008』",
+   "lat": 38.433959,
+   "lng": 141.303924,
+   "address": "宮城県石巻市鋳銭場３",
+   "access": "石巻駅から南へ約140m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15479/"
+  },
+  {
+   "name": "『サイボーグ009』",
+   "lat": 38.433507,
+   "lng": 141.303857,
+   "address": "宮城県石巻市立町２丁目",
+   "access": "石巻駅から南へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15654/"
   },
   {
    "name": "『サイン石』",
@@ -21330,6 +22010,25 @@
    "url": "https://www.memorial-object.jp/01126/"
   },
   {
+   "name": "『ジュン』",
+   "lat": 38.4301319,
+   "lng": 141.3098759,
+   "address": "宮城県石巻市中央２丁目１１",
+   "access": "石巻駅から南東へ約770m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15480/"
+  },
+  {
    "name": "『ジョサイア・コンドル像』",
    "lat": 35.7136945,
    "lng": 139.759836,
@@ -21540,6 +22239,82 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02365/"
+  },
+  {
+   "name": "『スタンプ台11番』",
+   "lat": 38.430467,
+   "lng": 141.307886,
+   "address": "宮城県石巻市中央２丁目７",
+   "access": "石巻駅から南東へ約640m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15481/"
+  },
+  {
+   "name": "『スタンプ台12番』",
+   "lat": 38.428993,
+   "lng": 141.306503,
+   "address": "宮城県石巻市中央１丁目９",
+   "access": "石巻駅から南へ約730m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15482/"
+  },
+  {
+   "name": "『スタンプ台13番』",
+   "lat": 38.431326,
+   "lng": 141.308231,
+   "address": "宮城県石巻市中央２丁目３",
+   "access": "石巻駅から南東へ約580m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15483/"
+  },
+  {
+   "name": "『スタンプ台14番』",
+   "lat": 38.431004,
+   "lng": 141.309272,
+   "address": "宮城県石巻市中央２丁目９",
+   "access": "石巻駅から南東へ約670m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15484/"
   },
   {
    "name": "『スッポン感謝之塔』",
@@ -22098,6 +22873,22 @@
    "url": "https://www.memorial-object.jp/08388/"
   },
   {
+   "name": "『ターンアラウンド』",
+   "lat": 38.2573485,
+   "lng": 140.8627121,
+   "address": "宮城県仙台市青葉区大手町６",
+   "access": "大町西公園駅から南西へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15509/"
+  },
+  {
    "name": "『ダイダラボウ』",
    "lat": 36.3346583,
    "lng": 140.5471061,
@@ -22204,6 +22995,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06990/"
+  },
+  {
+   "name": "『ダラスの友好の歌』",
+   "lat": 38.2594815,
+   "lng": 140.8566939,
+   "address": "宮城県仙台市青葉区青葉山",
+   "access": "国際センター駅から南へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15671/"
   },
   {
    "name": "『ダレイマッコーレイ』",
@@ -22576,6 +23383,22 @@
    "url": "https://www.memorial-object.jp/00713/"
   },
   {
+   "name": "『トメルくん』",
+   "lat": 38.6909771,
+   "lng": 141.1893977,
+   "address": "宮城県登米市迫町佐沼５",
+   "access": "新田駅から約6.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "宮城県",
+    "登米市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15616/"
+  },
+  {
    "name": "『トーテムポール』",
    "lat": 35.6456242,
    "lng": 140.1267408,
@@ -22627,6 +23450,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06814/"
+  },
+  {
+   "name": "『ドキンちゃん像』",
+   "lat": 38.2609817,
+   "lng": 140.8864881,
+   "address": "宮城県仙台市宮城野区榴岡２丁目４",
+   "access": "宮城野通駅から北へ約340m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15567/"
   },
   {
    "name": "『ドッキーくん』",
@@ -23970,6 +24809,22 @@
    "url": "https://www.memorial-object.jp/03665/"
   },
   {
+   "name": "『フィギュアスケートモニュメント』",
+   "lat": 38.2600642,
+   "lng": 140.8569834,
+   "address": "宮城県仙台市青葉区青葉山",
+   "access": "国際センター駅から南東へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15672/"
+  },
+  {
    "name": "『フィッシュ・ダンス』",
    "lat": 34.6848116,
    "lng": 135.1896284,
@@ -24554,6 +25409,24 @@
    "url": "https://www.memorial-object.jp/08597/"
   },
   {
+   "name": "『ベガッ太石像』",
+   "lat": 38.320365,
+   "lng": 140.8818513,
+   "address": "宮城県仙台市泉区七北田",
+   "access": "泉中央駅から南へ約330m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2000年代前半",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15647/"
+  },
+  {
    "name": "『ベルベデーレ宮殿』",
    "lat": 36.8065943,
    "lng": 139.7122085,
@@ -25019,6 +25892,25 @@
    "url": "https://www.memorial-object.jp/08397/"
   },
   {
+   "name": "『ボンボン』",
+   "lat": 38.435108,
+   "lng": 141.303876,
+   "address": "宮城県石巻市鋳銭場",
+   "access": "石巻駅から南東へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15655/"
+  },
+  {
    "name": "『ボードワン博士像』",
    "lat": 35.7166681,
    "lng": 139.7741068,
@@ -25071,6 +25963,58 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06819/"
+  },
+  {
+   "name": "『ポケふた（ラプラス・ジラーチ）』",
+   "lat": 38.2585015,
+   "lng": 140.8726767,
+   "address": "宮城県仙台市青葉区一番町２丁目",
+   "access": "青葉通一番町駅から南東へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15673/"
+  },
+  {
+   "name": "『ポケふた（ラプラス・チョンチー・ホエルコ・ウミディグダ）』",
+   "lat": 38.1827303,
+   "lng": 140.9565496,
+   "address": "宮城県仙台市若林区藤塚１８",
+   "access": "美田園駅から約4.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2020年代後半",
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15584/"
+  },
+  {
+   "name": "『ポケふた（ラプラス・ニャース・ニャビー・エネコ・ニャルマー）』",
+   "lat": 38.4338341,
+   "lng": 141.3030548,
+   "address": "宮城県石巻市穀町３",
+   "access": "石巻駅から南西へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15485/"
   },
   {
    "name": "『マイバウム』",
@@ -25489,6 +26433,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02524/"
+  },
+  {
+   "name": "『マンガ家ぎゃらりい』",
+   "lat": 38.431408,
+   "lng": 141.308421,
+   "address": "宮城県石巻市中央２丁目４",
+   "access": "石巻駅から南東へ約580m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15486/"
   },
   {
    "name": "『マーキュリー像』",
@@ -25947,6 +26910,31 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14364/"
+  },
+  {
+   "name": "『メロンパンナちゃんの像』",
+   "lat": 38.2625131,
+   "lng": 140.8867636,
+   "address": "宮城県仙台市宮城野区名掛丁９２",
+   "access": "仙台駅から北東へ約450m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15569/"
   },
   {
    "name": "『メンカウラー王のピラミッド』",
@@ -26560,6 +27548,22 @@
    "url": "https://www.memorial-object.jp/00506/"
   },
   {
+   "name": "『リバサイドの友好の鐘』",
+   "lat": 38.2596457,
+   "lng": 140.8563267,
+   "address": "宮城県仙台市青葉区青葉山",
+   "access": "国際センター駅から南西へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15674/"
+  },
+  {
    "name": "『リヒャルト・ゾルゲ』",
    "lat": 35.6843039,
    "lng": 139.516957,
@@ -26743,6 +27747,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01243/"
+  },
+  {
+   "name": "『ロボット刑事』",
+   "lat": 38.434836,
+   "lng": 141.3032378,
+   "address": "宮城県石巻市穀町５６",
+   "access": "石巻駅から南西へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15487/"
   },
   {
    "name": "『ロン・ヤス会談記念碑』",
@@ -27400,6 +28423,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13635/"
+  },
+  {
+   "name": "『一本杉 保春院前丁 辻標78番』",
+   "lat": 38.2449574,
+   "lng": 140.901025,
+   "address": "宮城県仙台市若林区保春院前丁３６",
+   "access": "薬師堂駅から南西へ約670m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15585/"
   },
   {
    "name": "『一本杉』",
@@ -28303,6 +29343,26 @@
    "url": "https://www.memorial-object.jp/13340/"
   },
   {
+   "name": "『七十七銀行』",
+   "lat": 38.2599717,
+   "lng": 140.8755742,
+   "address": "宮城県仙台市青葉区一番町２丁目１",
+   "access": "あおば通駅から西へ約280m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙石線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15510/"
+  },
+  {
    "name": "『七十二峰庵十湖句碑』",
    "lat": 35.7238942,
    "lng": 139.8160116,
@@ -28852,6 +29912,23 @@
    "url": "https://www.memorial-object.jp/03989/"
   },
   {
+   "name": "『七軒丁 桜小路 辻標75番』",
+   "lat": 38.2520893,
+   "lng": 140.8758617,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約460m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15675/"
+  },
+  {
    "name": "『七辻』",
    "lat": 35.5520264,
    "lng": 139.7226235,
@@ -28868,6 +29945,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02102/"
+  },
+  {
+   "name": "『七郷堰・御仮屋跡・戦没記念碑』",
+   "lat": 38.2541579,
+   "lng": 140.9078466,
+   "address": "宮城県仙台市宮城野区宮千代１丁目２５",
+   "access": "薬師堂駅から北へ約520m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15570/"
   },
   {
    "name": "『七鈴観音』",
@@ -29285,6 +30380,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11171/"
+  },
+  {
+   "name": "『三ノ丸』",
+   "lat": 39.7012962,
+   "lng": 141.1510147,
+   "address": "岩手県盛岡市内丸",
+   "access": "上盛岡駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15406/"
   },
   {
    "name": "『三ノ丸跡』",
@@ -31401,6 +32513,22 @@
    "url": "https://www.memorial-object.jp/05021/"
   },
   {
+   "name": "『三百人町 南鍛冶町 辻標73番』",
+   "lat": 38.2473857,
+   "lng": 140.8898685,
+   "address": "宮城県仙台市若林区南鍛冶町３４",
+   "access": "連坊駅から南西へ約510m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15586/"
+  },
+  {
    "name": "『三皌王菩薩』",
    "lat": 34.9373514,
    "lng": 134.829058,
@@ -32286,6 +33414,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02209/"
+  },
+  {
+   "name": "『上杉山通 北四番丁 辻標5番』",
+   "lat": 38.2732179,
+   "lng": 140.8737414,
+   "address": "宮城県仙台市青葉区上杉２丁目",
+   "access": "北四番丁駅から東へ約420m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15676/"
   },
   {
    "name": "『上杉謙信公銅像』",
@@ -33825,6 +34970,23 @@
   },
   {
    "name": "『不動明王』",
+   "lat": 38.2462999,
+   "lng": 140.9068311,
+   "address": "宮城県仙台市若林区一本杉町３８",
+   "access": "薬師堂駅から南へ約390m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15587/"
+  },
+  {
+   "name": "『不動明王』",
    "lat": 31.5453674,
    "lng": 130.5343057,
    "address": "鹿児島県鹿児島市宇宿５丁目３",
@@ -34261,6 +35423,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10887/"
+  },
+  {
+   "name": "『不来方のお城の草に寝ころいて　空に吸はれし　十五の心　啄木』",
+   "lat": 39.701112,
+   "lng": 141.1504602,
+   "address": "岩手県盛岡市内丸",
+   "access": "上盛岡駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15407/"
   },
   {
    "name": "『不知火干拓入植記念碑』",
@@ -35891,6 +37070,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14580/"
+  },
+  {
+   "name": "『中曽根元総理書慰霊碑』",
+   "lat": 38.2566726,
+   "lng": 140.8122926,
+   "address": "宮城県仙台市青葉区郷六４",
+   "access": "葛岡駅から約1.5km",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15623/"
   },
   {
    "name": "『中本町』",
@@ -37830,6 +39026,23 @@
    "url": "https://www.memorial-object.jp/15378/"
   },
   {
+   "name": "『九戸城懐古詩』",
+   "lat": 40.2672399,
+   "lng": 141.3047563,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15414/"
+  },
+  {
    "name": "『九戸城本丸跡』",
    "lat": 40.2671733,
    "lng": 141.3035204,
@@ -37883,6 +39096,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03465/"
+  },
+  {
+   "name": "『九番丁川（四ツ谷用水支流）』",
+   "lat": 38.2793901,
+   "lng": 140.8745934,
+   "address": "宮城県仙台市青葉区上杉６丁目９",
+   "access": "北仙台駅から南東へ約500m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15512/"
   },
   {
    "name": "『九重の塔』",
@@ -38106,23 +39338,20 @@
    "url": "https://www.memorial-object.jp/04503/"
   },
   {
-   "name": "『亀山公園』",
-   "lat": 34.2879219,
-   "lng": 133.7993522,
-   "address": "香川県丸亀市一番丁",
-   "access": "丸亀駅から南東へ約740m",
+   "name": "『亀岡町・山屋敷 辻標65番』",
+   "lat": 38.2595524,
+   "lng": 140.8474382,
+   "address": "宮城県仙台市青葉区川内亀岡町６６",
+   "access": "川内駅から南西へ約290m",
    "categories": [
-    "公園"
+    "道路沿い"
    ],
    "tags": [
-    "JR四国",
-    "丸亀市",
-    "予讃線",
-    "碑文",
-    "香川県"
+    "仙台市",
+    "宮城県"
    ],
    "image": "",
-   "url": "https://www.memorial-object.jp/04503/"
+   "url": "https://www.memorial-object.jp/15513/"
   },
   {
    "name": "『亀岩』",
@@ -38503,6 +39732,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08769/"
+  },
+  {
+   "name": "『二ノ丸』",
+   "lat": 39.700591,
+   "lng": 141.1500786,
+   "address": "岩手県盛岡市内丸",
+   "access": "盛岡駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15408/"
+  },
+  {
+   "name": "『二ノ丸搦手門跡』",
+   "lat": 40.2671565,
+   "lng": 141.3046879,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15415/"
   },
   {
    "name": "『二ヶ領用水』",
@@ -40256,6 +41520,24 @@
    "url": "https://www.memorial-object.jp/02577/"
   },
   {
+   "name": "『二高雄大剛健碑』",
+   "lat": 38.275605,
+   "lng": 140.8715179,
+   "address": "宮城県仙台市青葉区堤通雨宮町",
+   "access": "北四番丁駅から北東へ約450m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15677/"
+  },
+  {
    "name": "『五丁』",
    "lat": 35.1619742,
    "lng": 136.0638338,
@@ -40578,6 +41860,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02371/"
+  },
+  {
+   "name": "『五橋通 上染師町 辻標15番』",
+   "lat": 38.2526736,
+   "lng": 140.8782064,
+   "address": "宮城県仙台市青葉区五橋２丁目４",
+   "access": "五橋駅から西へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15514/"
   },
   {
    "name": "『五歳の菅公』",
@@ -41356,6 +42655,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04896/"
+  },
+  {
+   "name": "『交流電化発祥地』",
+   "lat": 38.3178033,
+   "lng": 140.6325379,
+   "address": "宮城県仙台市青葉区作並",
+   "access": "作並駅から南東へ約10m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙山線",
+    "宮城県",
+    "歴史",
+    "発祥の地",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15678/"
   },
   {
    "name": "『交通事故横死者霊供養塔』",
@@ -43213,6 +44533,153 @@
    "url": "https://www.memorial-object.jp/02107/"
   },
   {
+   "name": "『仙台みそ発祥の地』",
+   "lat": 38.2628607,
+   "lng": 140.8579178,
+   "address": "宮城県仙台市青葉区川内元支倉１１",
+   "access": "国際センター駅から北へ約310m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "歴史",
+    "発祥の地"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15515/"
+  },
+  {
+   "name": "『仙台医学専門学校跡』",
+   "lat": 38.2538928,
+   "lng": 140.873806,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "青葉通一番町駅から南へ約670m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "学校",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15679/"
+  },
+  {
+   "name": "『仙台城石垣修復工事ここに完成す』",
+   "lat": 38.2535802,
+   "lng": 140.8558276,
+   "address": "宮城県仙台市青葉区川内１",
+   "access": "国際センター駅から南へ約750m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15516/"
+  },
+  {
+   "name": "『仙台大観音』",
+   "lat": 38.300502,
+   "lng": 140.8236337,
+   "address": "宮城県仙台市泉区実沢３１",
+   "access": "東北福祉大前駅から約2.8km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1990年代前半",
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15467/"
+  },
+  {
+   "name": "『仙台工業高等学校 発祥の地』",
+   "lat": 38.2709011,
+   "lng": 140.8741793,
+   "address": "宮城県仙台市青葉区上杉１丁目",
+   "access": "北四番丁駅から東へ約460m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "学校",
+    "宮城県",
+    "歴史",
+    "発祥の地"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15680/"
+  },
+  {
+   "name": "『仙台市公園愛護協力会 設立50周年記念碑』",
+   "lat": 38.2679728,
+   "lng": 140.8725618,
+   "address": "宮城県仙台市青葉区本町３丁目",
+   "access": "勾当台公園駅から北東へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15681/"
+  },
+  {
+   "name": "『仙台市道路元標』",
+   "lat": 38.26633,
+   "lng": 140.8716854,
+   "address": "宮城県仙台市青葉区本町３丁目",
+   "access": "勾当台公園駅から南東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15682/"
+  },
+  {
+   "name": "『仙台白百合学園発祥の地』",
+   "lat": 38.2649591,
+   "lng": 140.8791746,
+   "address": "宮城県仙台市青葉区本町１丁目４",
+   "access": "広瀬通駅から北東へ約400m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "学校",
+    "宮城県",
+    "歴史",
+    "発祥の地"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15517/"
+  },
+  {
    "name": "『仙台藩殉難碑』",
    "lat": 39.7333931,
    "lng": 140.083786,
@@ -43228,6 +44695,78 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11678/"
+  },
+  {
+   "name": "『仙台陸軍地方幼年学校跡』",
+   "lat": 38.2618769,
+   "lng": 140.8995298,
+   "address": "宮城県仙台市宮城野区五輪１丁目４",
+   "access": "宮城野原駅から西へ約480m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙石線",
+    "学校",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15571/"
+  },
+  {
+   "name": "『仙台駅東第二土地区画整理事業 竣工記念』",
+   "lat": 38.2637969,
+   "lng": 140.8879839,
+   "address": "宮城県仙台市宮城野区小田原山本丁",
+   "access": "仙台駅から北東へ約620m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "土地区画整理事業",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15732/"
+  },
+  {
+   "name": "『仙石線・東七番丁踏切跡』",
+   "lat": 38.262396,
+   "lng": 140.8850805,
+   "address": "宮城県仙台市宮城野区名掛丁１２７",
+   "access": "仙台駅から北東へ約330m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15572/"
   },
   {
    "name": "『仙芳仙人塚』",
@@ -43263,6 +44802,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02372/"
+  },
+  {
+   "name": "『代作神社』",
+   "lat": 40.266282,
+   "lng": 141.2994495,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15416/"
   },
   {
    "name": "『代右衛門橋』",
@@ -43364,6 +44920,63 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08168/"
+  },
+  {
+   "name": "『仮面ライダー1号』",
+   "lat": 38.4325383,
+   "lng": 141.3083061,
+   "address": "宮城県石巻市立町１丁目５",
+   "access": "石巻駅から南東へ約490m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15488/"
+  },
+  {
+   "name": "『仮面ライダーBLACK』",
+   "lat": 38.4321144,
+   "lng": 141.3090901,
+   "address": "宮城県石巻市中央２丁目５",
+   "access": "石巻駅から南東へ約580m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15489/"
+  },
+  {
+   "name": "『仮面ライダーV3』",
+   "lat": 38.434611,
+   "lng": 141.3033347,
+   "address": "宮城県石巻市穀町５６",
+   "access": "石巻駅から南西へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15490/"
   },
   {
    "name": "『仰げ大宮』",
@@ -43607,6 +45220,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10013/"
+  },
+  {
+   "name": "『伊勢堂下 半子町 辻標85番』",
+   "lat": 38.2764345,
+   "lng": 140.8469895,
+   "address": "宮城県仙台市青葉区国見１丁目２",
+   "access": "東北福祉大前駅から南東へ約590m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙山線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15518/"
   },
   {
    "name": "『伊勢大々御神楽』",
@@ -44069,6 +45700,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07994/"
+  },
+  {
+   "name": "『伊澤翁壽像』",
+   "lat": 38.2734973,
+   "lng": 140.8731162,
+   "address": "宮城県仙台市青葉区上杉２丁目１",
+   "access": "北四番丁駅から北東へ約380m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15519/"
   },
   {
    "name": "『伊王野氏居館跡碑』",
@@ -44556,6 +46205,39 @@
    "url": "https://www.memorial-object.jp/08287/"
   },
   {
+   "name": "『伊達政宗公騎馬像』",
+   "lat": 38.2532756,
+   "lng": 140.8567851,
+   "address": "宮城県仙台市青葉区川内",
+   "access": "国際センター駅から南へ約770m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15683/"
+  },
+  {
+   "name": "『伊達政宗陣地跡』",
+   "lat": 38.6960382,
+   "lng": 141.1921281,
+   "address": "宮城県登米市迫町佐沼３６",
+   "access": "新田駅から約6.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "宮城県",
+    "歴史",
+    "登米市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15617/"
+  },
+  {
    "name": "『伊達方一里塚』",
    "lat": 34.7861191,
    "lng": 138.0673645,
@@ -44600,6 +46282,42 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00174_1.jpg",
    "url": "https://www.memorial-object.jp/00174/"
+  },
+  {
+   "name": "『伊達藤五郎成実陣地跡』",
+   "lat": 38.6946305,
+   "lng": 141.191232,
+   "address": "宮城県登米市迫町佐沼１",
+   "access": "新田駅から約6.5km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "宮城県",
+    "歴史",
+    "登米市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15618/"
+  },
+  {
+   "name": "『伊達藩火薬製造跡地の碑』",
+   "lat": 38.2828152,
+   "lng": 140.8417765,
+   "address": "宮城県仙台市青葉区貝ケ森１丁目１８",
+   "access": "東北福祉大前駅から北へ約280m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙山線",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15520/"
   },
   {
    "name": "『伊香郡塩津村道路元標』",
@@ -45419,6 +47137,44 @@
    "url": "https://www.memorial-object.jp/12992/"
   },
   {
+   "name": "『佐武と市捕物控』",
+   "lat": 38.431444,
+   "lng": 141.308609,
+   "address": "宮城県石巻市中央２丁目４",
+   "access": "石巻駅から南東へ約590m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15491/"
+  },
+  {
+   "name": "『佐武と市捕物控〜市〜』",
+   "lat": 38.4315033,
+   "lng": 141.3088317,
+   "address": "宮城県石巻市中央２丁目４",
+   "access": "石巻駅から南東へ約600m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15492/"
+  },
+  {
    "name": "『佐波川関水』",
    "lat": 34.270171,
    "lng": 131.6582626,
@@ -45828,6 +47584,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05181/"
+  },
+  {
+   "name": "『供養塔』",
+   "lat": 38.2368457,
+   "lng": 140.8937732,
+   "address": "宮城県仙台市若林区河原町２丁目",
+   "access": "長町一丁目駅から北東へ約610m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "供養塔",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15735/"
   },
   {
    "name": "『供養塔』",
@@ -47674,6 +49449,23 @@
    "url": "https://www.memorial-object.jp/03274/"
   },
   {
+   "name": "『先彰碑』",
+   "lat": 40.2659617,
+   "lng": 141.2998867,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15417/"
+  },
+  {
    "name": "『先生と少女』",
    "lat": 40.5033294,
    "lng": 141.5115244,
@@ -47931,6 +49723,23 @@
    "url": "https://www.memorial-object.jp/12826/"
   },
   {
+   "name": "『光禅寺通 錦丁 辻標22番』",
+   "lat": 38.2674719,
+   "lng": 140.8792764,
+   "address": "宮城県仙台市青葉区本町１丁目１３",
+   "access": "広瀬通駅から北東へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15521/"
+  },
+  {
    "name": "『光花石碑』",
    "lat": 34.839563,
    "lng": 134.695393,
@@ -47978,6 +49787,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06138/"
+  },
+  {
+   "name": "『光通信発祥の地』",
+   "lat": 38.2509089,
+   "lng": 140.8765684,
+   "address": "宮城県仙台市青葉区片平２丁目１",
+   "access": "五橋駅から西へ約410m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "歴史",
+    "発祥の地",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15522/"
   },
   {
    "name": "『児島惟謙先生』",
@@ -48945,6 +50774,23 @@
    "url": "https://www.memorial-object.jp/03991/"
   },
   {
+   "name": "『八幡宮碑』",
+   "lat": 38.2290434,
+   "lng": 140.8951316,
+   "address": "宮城県仙台市太白区八本松１丁目１２",
+   "access": "長町駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15644/"
+  },
+  {
    "name": "『八幡宮社坊妙觉配』",
    "lat": 35.3818647,
    "lng": 136.2731468,
@@ -49568,6 +51414,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06104/"
+  },
+  {
+   "name": "『八軒小路/新弓ノ町 辻標80番』",
+   "lat": 38.2413437,
+   "lng": 140.8918388,
+   "address": "宮城県仙台市若林区南小泉",
+   "access": "河原町駅から東へ約350m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15736/"
   },
   {
    "name": "『八部兎原両郡界生田』",
@@ -50952,6 +52815,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02432/"
+  },
+  {
+   "name": "『六道の辻 辻標43番』",
+   "lat": 38.2566419,
+   "lng": 140.881882,
+   "address": "宮城県仙台市青葉区五橋１丁目",
+   "access": "宮城野通駅から西へ約380m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15684/"
   },
   {
    "name": "『六道不動明王』",
@@ -53400,6 +55279,23 @@
    "url": "https://www.memorial-object.jp/09011/"
   },
   {
+   "name": "『別宮 浦安宮』",
+   "lat": 38.2520205,
+   "lng": 140.8556307,
+   "address": "宮城県仙台市青葉区川内１",
+   "access": "国際センター駅から約0.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15624/"
+  },
+  {
    "name": "『別府鉄道 キハ２号』",
    "lat": 34.7447333,
    "lng": 134.8429384,
@@ -54341,6 +56237,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05674/"
+  },
+  {
+   "name": "『加古村役場跡』",
+   "lat": 34.7634022,
+   "lng": 134.9097229,
+   "address": "兵庫県加古郡稲美町加古２３１６",
+   "access": "厄神駅から直線で約3.5km（最寄りのバス停：加古学校前 約80m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "兵庫県",
+    "歴史",
+    "稲美町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/06676/"
   },
   {
    "name": "『加古村役場跡』",
@@ -55891,6 +57804,23 @@
    "url": "https://www.memorial-object.jp/15104/"
   },
   {
+   "name": "『北三番丁 細横丁 辻標17番』",
+   "lat": 38.2703389,
+   "lng": 140.8650388,
+   "address": "宮城県仙台市青葉区木町通１丁目",
+   "access": "北四番丁駅から南西へ約400m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15685/"
+  },
+  {
    "name": "『北上尾駅西口駅前広場竣功記念』",
    "lat": 35.98560432763341,
    "lng": 139.5766756335013,
@@ -55950,6 +57880,22 @@
    "url": "https://www.memorial-object.jp/14022/"
   },
   {
+   "name": "『北五十人町 滝前丁 辻標21番』",
+   "lat": 38.2679418,
+   "lng": 140.8440572,
+   "address": "宮城県仙台市青葉区八幡５丁目１",
+   "access": "川内駅から約1.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15625/"
+  },
+  {
    "name": "『北但大震災伝承銅像』",
    "lat": 35.625511,
    "lng": 134.803528,
@@ -55986,6 +57932,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01888/"
+  },
+  {
+   "name": "『北八番丁 神子町 辻標87番』",
+   "lat": 38.2763666,
+   "lng": 140.8625808,
+   "address": "宮城県仙台市青葉区木町",
+   "access": "北四番丁駅から北西へ約750m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15686/"
+  },
+  {
+   "name": "『北六番丁 木町通 辻標31番』",
+   "lat": 38.2737924,
+   "lng": 140.8617893,
+   "address": "宮城県仙台市青葉区星陵町",
+   "access": "北四番丁駅から西へ約670m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15687/"
   },
   {
    "name": "『北千島慰霊之碑』",
@@ -56361,6 +58341,23 @@
    "url": "https://www.memorial-object.jp/13331/"
   },
   {
+   "name": "『北村木町 跡付丁 辻標58番』",
+   "lat": 38.2667794,
+   "lng": 140.8642094,
+   "address": "宮城県仙台市青葉区春日町",
+   "access": "勾当台公園駅から西へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15688/"
+  },
+  {
    "name": "『北条峠地蔵』",
    "lat": 35.1248494,
    "lng": 137.8366722,
@@ -56724,6 +58721,24 @@
    "url": "https://www.memorial-object.jp/01226/"
   },
   {
+   "name": "『北白川宮成久王殿下御参拝記念碑』",
+   "lat": 40.2663384,
+   "lng": 141.2994939,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.3km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15418/"
+  },
+  {
    "name": "『北白川宮能久親王像』",
    "lat": 35.6897359,
    "lng": 139.7510341,
@@ -56743,6 +58758,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02939/"
+  },
+  {
+   "name": "『北目町 北目町通 辻標18番』",
+   "lat": 38.2550871,
+   "lng": 140.8761498,
+   "address": "宮城県仙台市青葉区北目町４",
+   "access": "五橋駅から北西へ約560m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15523/"
   },
   {
    "name": "『北袋町の庚申塔』",
@@ -56857,6 +58889,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13097/"
+  },
+  {
+   "name": "『北鍛冶町 北五番丁 辻標55番』",
+   "lat": 38.2730024,
+   "lng": 140.8665456,
+   "address": "宮城県仙台市青葉区木町通２丁目",
+   "access": "北四番丁駅から北西へ約250m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15689/"
   },
   {
    "name": "『北霊碑』",
@@ -58066,6 +60115,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05003/"
+  },
+  {
+   "name": "『千厩川源流の地』",
+   "lat": 38.9736109,
+   "lng": 141.4383442,
+   "address": "岩手県一関市千厩町奥玉",
+   "access": "折壁駅から約4.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15431/"
   },
   {
    "name": "『千姫ぼたん園石碑』",
@@ -59962,6 +62027,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10766/"
+  },
+  {
+   "name": "『南石切町 南染師町 辻標57番』",
+   "lat": 38.2432138,
+   "lng": 140.8902467,
+   "address": "宮城県仙台市若林区南染師町３２",
+   "access": "河原町駅から北東へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15588/"
   },
   {
    "name": "『南総俳句』",
@@ -62517,6 +64599,24 @@
   },
   {
    "name": "『史跡 九戸城跡』",
+   "lat": 40.2660446,
+   "lng": 141.3035305,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15419/"
+  },
+  {
+   "name": "『史跡 九戸城跡』",
    "lat": 40.268389,
    "lng": 141.3023409,
    "address": "岩手県二戸市福岡１",
@@ -62591,6 +64691,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06785/"
+  },
+  {
+   "name": "『史跡 仙台城跡』",
+   "lat": 38.2532457,
+   "lng": 140.8570701,
+   "address": "宮城県仙台市青葉区川内",
+   "access": "国際センター駅から南へ約780m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15690/"
   },
   {
    "name": "『史跡 八王子城千疊敷』",
@@ -63215,6 +65333,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07886/"
+  },
+  {
+   "name": "『史跡 陸奥国分寺跡』",
+   "lat": 38.2497484,
+   "lng": 140.9029999,
+   "address": "宮城県仙台市若林区木ノ下３丁目１３",
+   "access": "薬師堂駅から西へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15589/"
   },
   {
    "name": "『史跡 高島城本丸』",
@@ -65793,6 +67929,26 @@
    "url": "https://www.memorial-object.jp/05802/"
   },
   {
+   "name": "『名掛丁 日吉丁 辻標53番』",
+   "lat": 38.2618821,
+   "lng": 140.8789071,
+   "address": "宮城県仙台市青葉区中央２丁目",
+   "access": "あおば通駅から北へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙石線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15691/"
+  },
+  {
    "name": "『名木時雨桜之趾』",
    "lat": 35.8044644,
    "lng": 139.2883011,
@@ -68183,6 +70339,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09686/"
+  },
+  {
+   "name": "『唸坂 山上清水 辻標40番』",
+   "lat": 38.2703259,
+   "lng": 140.8428201,
+   "address": "宮城県仙台市青葉区八幡５丁目６",
+   "access": "国見駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15626/"
   },
   {
    "name": "『啄木歌碑』",
@@ -71129,6 +73301,24 @@
    "url": "https://www.memorial-object.jp/13700/"
   },
   {
+   "name": "『土井晩翠先生菩提所』",
+   "lat": 38.255296,
+   "lng": 140.8933276,
+   "address": "宮城県仙台市若林区新寺４丁目７",
+   "access": "榴ヶ岡駅から南へ約390m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙石線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15590/"
+  },
+  {
    "name": "『土合村役場跡』",
    "lat": 35.8571991,
    "lng": 139.6264752,
@@ -71818,6 +74008,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01365/"
+  },
+  {
+   "name": "『土木学会選奨土木遺産　聖徳記念絵画館前通り』",
+   "lat": 35.6778993,
+   "lng": 139.7186373,
+   "address": "東京都新宿区霞ヶ丘町",
+   "access": "信濃町駅から南西へ約290m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "中央総武線",
+    "東京都",
+    "東京都新宿区"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/03065/"
   },
   {
    "name": "『土木学会選奨土木遺産　聖徳記念絵画館前通り』",
@@ -72565,6 +74773,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02384/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 38.98628,
+   "lng": 141.4014258,
+   "address": "岩手県一関市大東町曽慶",
+   "access": "小梨駅から約6.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一関市",
+    "地蔵",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15432/"
   },
   {
    "name": "『地蔵』",
@@ -75662,6 +77887,24 @@
    "url": "https://www.memorial-object.jp/08972/"
   },
   {
+   "name": "『堀跡』",
+   "lat": 40.2671365,
+   "lng": 141.3018662,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15420/"
+  },
+  {
    "name": "『堀部安兵衛武庸之碑』",
    "lat": 35.6765528,
    "lng": 139.7789307,
@@ -75979,6 +78222,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04152/"
+  },
+  {
+   "name": "『堰場 舟丁 辻標63番』",
+   "lat": 38.2410059,
+   "lng": 140.887121,
+   "address": "宮城県仙台市若林区堰場",
+   "access": "河原町駅から北西へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15737/"
   },
   {
    "name": "『報國六烈士碑』",
@@ -77393,6 +79653,24 @@
    "url": "https://www.memorial-object.jp/11988/"
   },
   {
+   "name": "『外館（石澤館）跡』",
+   "lat": 40.2670874,
+   "lng": 141.3050171,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15421/"
+  },
+  {
    "name": "『夙川公園』",
    "lat": 34.7312264,
    "lng": 135.3291788,
@@ -78421,6 +80699,23 @@
    "url": "https://www.memorial-object.jp/01589/"
   },
   {
+   "name": "『大仏前 同心町中丁 辻標7番』",
+   "lat": 38.2652132,
+   "lng": 140.8753848,
+   "address": "宮城県仙台市青葉区本町２丁目２１",
+   "access": "広瀬通駅から北へ約260m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15524/"
+  },
+  {
    "name": "『大仏大日如来』",
    "lat": 34.7970724,
    "lng": 137.9152261,
@@ -79220,6 +81515,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14470/"
+  },
+  {
+   "name": "『大坂 大町頭 辻標49番』",
+   "lat": 38.2590552,
+   "lng": 140.8635597,
+   "address": "宮城県仙台市青葉区桜ケ岡公園",
+   "access": "大町西公園駅から西へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15692/"
   },
   {
    "name": "『大坪岩次郎邸跡』",
@@ -82211,6 +84522,24 @@
    "url": "https://www.memorial-object.jp/05249/"
   },
   {
+   "name": "『大源横丁 原町 辻標59番』",
+   "lat": 38.264526,
+   "lng": 140.9005532,
+   "address": "宮城県仙台市宮城野区原町１丁目３",
+   "access": "宮城野原駅から北西へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙石線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15573/"
+  },
+  {
    "name": "『大漁地蔵』",
    "lat": 35.4157693,
    "lng": 139.6600016,
@@ -82362,6 +84691,55 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03233/"
+  },
+  {
+   "name": "『大町 国分町 辻標24番』",
+   "lat": 38.2604512,
+   "lng": 140.870711,
+   "address": "宮城県仙台市青葉区大町１丁目４",
+   "access": "青葉通一番町駅から北西へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15525/"
+  },
+  {
+   "name": "『大町三丁目横丁 肴町 辻標4番』",
+   "lat": 38.2609563,
+   "lng": 140.8693305,
+   "address": "宮城県仙台市青葉区国分町１丁目２",
+   "access": "青葉通一番町駅から北西へ約270m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15526/"
+  },
+  {
+   "name": "『大町五丁目新丁 立町通 辻標82番』",
+   "lat": 38.2625088,
+   "lng": 140.8725512,
+   "address": "宮城県仙台市青葉区一番町３丁目",
+   "access": "広瀬通駅から西へ約260m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15693/"
   },
   {
    "name": "『大町道標』",
@@ -85544,6 +87922,23 @@
   },
   {
    "name": "『天皇皇后両陛下行幸啓記念』",
+   "lat": 38.2524575,
+   "lng": 140.8555967,
+   "address": "宮城県仙台市青葉区川内１",
+   "access": "国際センター駅から約0.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15627/"
+  },
+  {
+   "name": "『天皇皇后両陛下行幸啓記念』",
    "lat": 34.7742393,
    "lng": 137.6910746,
    "address": "静岡県浜松市中央区西丘町",
@@ -86254,6 +88649,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09247/"
+  },
+  {
+   "name": "『太夫小路 袋町 辻標72番』",
+   "lat": 38.2558097,
+   "lng": 140.8709514,
+   "address": "宮城県仙台市青葉区一番町１丁目",
+   "access": "青葉通一番町駅から南へ約440m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15694/"
   },
   {
    "name": "『太子堂』",
@@ -88102,6 +90513,22 @@
    "url": "https://www.memorial-object.jp/06879/"
   },
   {
+   "name": "『奥の細道 亀岡八幡』",
+   "lat": 38.2612431,
+   "lng": 140.8463364,
+   "address": "宮城県仙台市青葉区川内亀岡町５２",
+   "access": "川内駅から西へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15527/"
+  },
+  {
    "name": "『奥の院大師道入口』",
    "lat": 34.7170183,
    "lng": 135.1782078,
@@ -88183,6 +90610,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07941/"
+  },
+  {
+   "name": "『奥州街道 堤町 辻標46番』",
+   "lat": 38.2832545,
+   "lng": 140.8681702,
+   "address": "宮城県仙台市青葉区葉山町",
+   "access": "北仙台駅から北西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15695/"
   },
   {
    "name": "『奥本傳吉君顕彰碑』",
@@ -89809,6 +92255,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07032/"
+  },
+  {
+   "name": "『子安観世音』",
+   "lat": 38.3058791,
+   "lng": 140.9140904,
+   "address": "宮城県仙台市泉区松森４１",
+   "access": "黒松駅から約2.4km",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15648/"
   },
   {
    "name": "『子安観音』",
@@ -92131,6 +94593,22 @@
    "url": "https://www.memorial-object.jp/00302/"
   },
   {
+   "name": "『完成記念』",
+   "lat": 38.6909788,
+   "lng": 141.187795,
+   "address": "宮城県登米市迫町佐沼１５",
+   "access": "新田駅から約6.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "宮城県",
+    "登米市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15619/"
+  },
+  {
    "name": "『完成記念碑 公園』",
    "lat": 34.33385,
    "lng": 134.8722136,
@@ -92793,6 +95271,61 @@
    "url": "https://www.memorial-object.jp/14023/"
   },
   {
+   "name": "『定禅寺通 東一番丁 辻標6番』",
+   "lat": 38.2659126,
+   "lng": 140.8700085,
+   "address": "宮城県仙台市青葉区一番町４丁目１０",
+   "access": "勾当台公園駅から南西へ約140m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15529/"
+  },
+  {
+   "name": "『定義道標石』",
+   "lat": 38.2707833,
+   "lng": 140.8001347,
+   "address": "宮城県仙台市青葉区郷六",
+   "access": "陸前落合駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "江戸時代",
+    "碑文",
+    "道標"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15697/"
+  },
+  {
+   "name": "『定義道標石』",
+   "lat": 38.2713332,
+   "lng": 140.7992991,
+   "address": "宮城県仙台市青葉区郷六",
+   "access": "陸前落合駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "江戸時代",
+    "碑文",
+    "道標"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15696/"
+  },
+  {
    "name": "『定自在王菩薩』",
    "lat": 34.9373494,
    "lng": 134.8290799,
@@ -93066,6 +95599,24 @@
    "url": "https://www.memorial-object.jp/06705/"
   },
   {
+   "name": "『宝蔵院 宮町 辻標86番』",
+   "lat": 38.2761917,
+   "lng": 140.8847168,
+   "address": "宮城県仙台市青葉区宮町４丁目",
+   "access": "東照宮駅から南西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙山線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15698/"
+  },
+  {
    "name": "『宝輪観世音』",
    "lat": 35.0035445,
    "lng": 139.0089838,
@@ -93216,6 +95767,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15397/"
+  },
+  {
+   "name": "『室根山頂』",
+   "lat": 38.975162,
+   "lng": 141.4473676,
+   "address": "岩手県一関市室根町折壁",
+   "access": "折壁駅から約4.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15433/"
   },
   {
    "name": "『室津村道路元標』",
@@ -93453,6 +96020,24 @@
    "url": "https://www.memorial-object.jp/02253/"
   },
   {
+   "name": "『宮千代の碑』",
+   "lat": 38.2538883,
+   "lng": 140.9102521,
+   "address": "宮城県仙台市宮城野区宮千代１丁目９",
+   "access": "薬師堂駅から北東へ約600m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15574/"
+  },
+  {
    "name": "『宮原の水害碑』",
    "lat": 35.379754,
    "lng": 140.359988,
@@ -93538,6 +96123,96 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15254/"
+  },
+  {
+   "name": "『宮城県女子専門学校の碑』",
+   "lat": 38.2537824,
+   "lng": 140.8735985,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "青葉通一番町駅から南へ約670m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "学校",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15699/"
+  },
+  {
+   "name": "『宮城県第一女子高等学校跡地』",
+   "lat": 38.2754523,
+   "lng": 140.8715834,
+   "address": "宮城県仙台市青葉区堤通雨宮町",
+   "access": "北四番丁駅から北東へ約440m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "学校",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15700/"
+  },
+  {
+   "name": "『宮城県第一高等女学校跡地』",
+   "lat": 38.2648912,
+   "lng": 140.8791501,
+   "address": "宮城県仙台市青葉区本町１丁目４",
+   "access": "広瀬通駅から北東へ約390m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "学校",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15530/"
+  },
+  {
+   "name": "『宮城縣護國神社』",
+   "lat": 38.251485,
+   "lng": 140.8562668,
+   "address": "宮城県仙台市青葉区川内１",
+   "access": "国際センター駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15628/"
+  },
+  {
+   "name": "『宮城縣護國神社』",
+   "lat": 38.2535342,
+   "lng": 140.8554269,
+   "address": "宮城県仙台市青葉区川内１",
+   "access": "国際センター駅から南へ約750m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15531/"
   },
   {
    "name": "『宮城道雄音楽碑』",
@@ -96647,6 +99322,22 @@
    "url": "https://www.memorial-object.jp/14872/"
   },
   {
+   "name": "『小松柵擬定地』",
+   "lat": 38.9237265,
+   "lng": 141.09848,
+   "address": "岩手県一関市萩荘",
+   "access": "一ノ関駅から約3.5km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15434/"
+  },
+  {
    "name": "『小林一茶像』",
    "lat": 35.7872588,
    "lng": 139.7913888,
@@ -97159,6 +99850,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07270/"
+  },
+  {
+   "name": "『小田原牛小屋丁 小田原弓ノ町 辻標84番』",
+   "lat": 38.2645627,
+   "lng": 140.8939153,
+   "address": "宮城県仙台市宮城野区小田原弓ノ町１",
+   "access": "榴ヶ岡駅から北へ約640m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙石線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15575/"
   },
   {
    "name": "『小田原高等学校発祥之地』",
@@ -97766,6 +100475,23 @@
    "url": "https://www.memorial-object.jp/00846/"
   },
   {
+   "name": "『小鶴城跡』",
+   "lat": 38.2803089,
+   "lng": 140.9297165,
+   "address": "宮城県仙台市宮城野区新田東５丁目３",
+   "access": "小鶴新田駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15637/"
+  },
+  {
    "name": "『少年とボール』",
    "lat": 40.5033599,
    "lng": 141.5116431,
@@ -97948,6 +100674,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15138/"
+  },
+  {
+   "name": "『尚志像』",
+   "lat": 38.2538302,
+   "lng": 140.8738516,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約670m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15701/"
   },
   {
    "name": "『尹奉吉義士 暗葬地』",
@@ -100335,6 +103078,25 @@
    "url": "https://www.memorial-object.jp/15256/"
   },
   {
+   "name": "『岡崎義恵先生歌碑』",
+   "lat": 38.2540438,
+   "lng": 140.8740981,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約650m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15702/"
+  },
+  {
    "name": "『岡方惣會所由緒』",
    "lat": 34.669867,
    "lng": 135.1740566,
@@ -101642,6 +104404,62 @@
    "url": "https://www.memorial-object.jp/15258/"
   },
   {
+   "name": "『島崎藤村『潮音』詩碑』",
+   "lat": 38.2621826,
+   "lng": 140.8838431,
+   "address": "宮城県仙台市宮城野区名掛丁２",
+   "access": "仙台駅から北東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線",
+    "歌碑",
+    "碑文",
+    "詩碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15576/"
+  },
+  {
+   "name": "『島崎藤村『草枕』詩碑』",
+   "lat": 38.2621803,
+   "lng": 140.883933,
+   "address": "宮城県仙台市宮城野区名掛丁２",
+   "access": "仙台駅から北東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線",
+    "歌碑",
+    "碑文",
+    "詩碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15577/"
+  },
+  {
    "name": "『島崎藤村旧居跡』",
    "lat": 35.697947,
    "lng": 139.7067162,
@@ -102024,6 +104842,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13310/"
+  },
+  {
+   "name": "『川内大工町 川内中ノ瀬町 辻標77番』",
+   "lat": 38.2625175,
+   "lng": 140.8584422,
+   "address": "宮城県仙台市青葉区川内大工町５",
+   "access": "国際センター駅から北東へ約290m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15532/"
   },
   {
    "name": "『川原盛行翁頌徳碑』",
@@ -102832,6 +105666,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06564/"
+  },
+  {
+   "name": "『工業教員養成所記念碑』",
+   "lat": 38.2508731,
+   "lng": 140.875975,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約460m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15703/"
   },
   {
    "name": "『工部大学校阯碑』",
@@ -107590,6 +110443,24 @@
    "url": "https://www.memorial-object.jp/00472/"
   },
   {
+   "name": "『広渕沼干拓記念碑』",
+   "lat": 38.4969836,
+   "lng": 141.2396168,
+   "address": "宮城県石巻市須江",
+   "access": "佳景山駅から南へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "宮城県",
+    "石巻市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15656/"
+  },
+  {
    "name": "『広瀬川』",
    "lat": 36.3952403,
    "lng": 139.0692088,
@@ -107757,6 +110628,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06411/"
+  },
+  {
+   "name": "『庚申』",
+   "lat": 40.2671999,
+   "lng": 141.3047656,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "庚申塔",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15422/"
   },
   {
    "name": "『庚申』",
@@ -113818,6 +116707,24 @@
    "url": "https://www.memorial-object.jp/04106/"
   },
   {
+   "name": "『廣瀬村 道路元標』",
+   "lat": 38.2715793,
+   "lng": 140.7671461,
+   "address": "宮城県仙台市青葉区愛子東６丁目４",
+   "access": "愛子駅から東へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙山線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15533/"
+  },
+  {
    "name": "『廣田村道路元標』",
    "lat": 34.3243339,
    "lng": 134.8296988,
@@ -114143,6 +117050,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08514/"
+  },
+  {
+   "name": "『延命地蔵尊』",
+   "lat": 38.2435186,
+   "lng": 140.8789208,
+   "address": "宮城県仙台市太白区向山４丁目２０",
+   "access": "愛宕橋駅から南西へ約500m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "地蔵",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15603/"
   },
   {
    "name": "『延命地蔵尊』",
@@ -115694,6 +118619,23 @@
   },
   {
    "name": "『弔魂碑』",
+   "lat": 38.2503017,
+   "lng": 140.8661086,
+   "address": "宮城県仙台市青葉区霊屋下２３",
+   "access": "大町西公園駅から約1.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15629/"
+  },
+  {
+   "name": "『弔魂碑』",
    "lat": 33.4703773,
    "lng": 135.8599286,
    "address": "和歌山県東牟婁郡串本町樫野",
@@ -116500,6 +119442,22 @@
    "url": "https://www.memorial-object.jp/01461/"
   },
   {
+   "name": "『弾正横丁 道場小路 辻標48番』",
+   "lat": 38.2552966,
+   "lng": 140.8737044,
+   "address": "宮城県仙台市青葉区一番町１丁目１３",
+   "access": "青葉通一番町駅から南へ約510m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15534/"
+  },
+  {
    "name": "『彌冨破摩雄歌碑』",
    "lat": 40.8293869,
    "lng": 140.745668,
@@ -116644,6 +119602,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14883/"
+  },
+  {
+   "name": "『彰功碑』",
+   "lat": 39.7005409,
+   "lng": 141.1505225,
+   "address": "岩手県盛岡市内丸",
+   "access": "盛岡駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15409/"
   },
   {
    "name": "『彰功碑』",
@@ -119755,6 +122730,23 @@
   },
   {
    "name": "『御製』",
+   "lat": 38.2524344,
+   "lng": 140.8556343,
+   "address": "宮城県仙台市青葉区川内１",
+   "access": "国際センター駅から約0.9km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15630/"
+  },
+  {
+   "name": "『御製』",
    "lat": 34.700253,
    "lng": 135.3999361,
    "address": "兵庫県尼崎市西海岸町",
@@ -121001,6 +123993,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07660/"
+  },
+  {
+   "name": "『心ある　人の宴の　夜神楽に　こだまにぎおう　呑香の社』",
+   "lat": 40.2667461,
+   "lng": 141.2992229,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15423/"
   },
   {
    "name": "『心と創造 筆塚』",
@@ -122891,6 +125900,74 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08173/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 38.2180199,
+   "lng": 140.8602377,
+   "address": "宮城県仙台市太白区富沢３丁目１４",
+   "access": "富沢駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15645/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 38.9864235,
+   "lng": 141.3768657,
+   "address": "岩手県一関市大東町曽慶",
+   "access": "摺沢駅から約4.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15436/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 38.9238775,
+   "lng": 141.0763689,
+   "address": "岩手県一関市萩荘",
+   "access": "一ノ関駅から約5.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15435/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 40.2658806,
+   "lng": 141.2997653,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15424/"
   },
   {
    "name": "『忠魂碑』",
@@ -125827,6 +128904,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01468/"
+  },
+  {
+   "name": "『愛宕神社石碑群』",
+   "lat": 38.8961824,
+   "lng": 141.1322051,
+   "address": "岩手県一関市真柴",
+   "access": "有壁駅から約3.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15437/"
   },
   {
    "name": "『愛染地蔵尊』",
@@ -129995,6 +133088,23 @@
    "url": "https://www.memorial-object.jp/13930/"
   },
   {
+   "name": "『抜山平一先生』",
+   "lat": 38.2512043,
+   "lng": 140.8764742,
+   "address": "宮城県仙台市青葉区片平２丁目１",
+   "access": "五橋駅から西へ約410m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15535/"
+  },
+  {
    "name": "『押部谷村道路元標』",
    "lat": 34.7552495,
    "lng": 135.0360402,
@@ -130606,6 +133716,23 @@
    "url": "https://www.memorial-object.jp/08719/"
   },
   {
+   "name": "『据置郵便貯金碑』",
+   "lat": 38.0032269,
+   "lng": 140.6159871,
+   "address": "宮城県白石市益岡町１",
+   "access": "白石駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "宮城県",
+    "白石市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15613/"
+  },
+  {
    "name": "『掃海殉職者顕彰碑』",
    "lat": 34.1846694,
    "lng": 133.8146487,
@@ -130928,6 +134055,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06637/"
+  },
+  {
+   "name": "『揚水機竣功記念碑』",
+   "lat": 38.6966646,
+   "lng": 141.1926121,
+   "address": "宮城県登米市迫町佐沼３５",
+   "access": "新田駅から約6.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "宮城県",
+    "登米市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15620/"
   },
   {
    "name": "『搦手口』",
@@ -131297,6 +134442,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06067/"
+  },
+  {
+   "name": "『支倉常長像』",
+   "lat": 38.2574293,
+   "lng": 140.8553696,
+   "address": "宮城県仙台市青葉区川内",
+   "access": "国際センター駅から南へ約340m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15704/"
   },
   {
    "name": "『支承』",
@@ -131990,6 +135151,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05558/"
+  },
+  {
+   "name": "『教楽院丁 柳町 辻標』",
+   "lat": 38.2567523,
+   "lng": 140.8749624,
+   "address": "宮城県仙台市青葉区一番町１丁目",
+   "access": "青葉通一番町駅から南東へ約420m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15705/"
   },
   {
    "name": "『教皇ヨハネパウロ二世』",
@@ -132963,6 +136140,26 @@
    "url": "https://www.memorial-object.jp/05939/"
   },
   {
+   "name": "『新伝馬町 東五番丁 辻標54番』",
+   "lat": 38.2616284,
+   "lng": 140.8787183,
+   "address": "宮城県仙台市青葉区中央２丁目１",
+   "access": "あおば通駅から北へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙石線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15536/"
+  },
+  {
    "name": "『新修美栄橋碑』",
    "lat": 26.2191295,
    "lng": 127.6850887,
@@ -133368,6 +136565,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00360/"
+  },
+  {
+   "name": "『新寺小路 二軒茶屋 辻標36番』",
+   "lat": 38.2545992,
+   "lng": 140.8964291,
+   "address": "宮城県仙台市若林区二軒茶屋２",
+   "access": "連坊駅から北東へ約470m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15591/"
   },
   {
    "name": "『新居町奉行所跡』",
@@ -133971,6 +137184,28 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07836/"
+  },
+  {
+   "name": "『新田義貞像』",
+   "lat": 35.6681052,
+   "lng": 139.4695452,
+   "address": "東京都府中市片町３丁目３０",
+   "access": "分倍河原駅から南東へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "京王線",
+    "京王電鉄",
+    "南武線",
+    "府中市(東京)",
+    "新田義貞",
+    "東京都",
+    "武将"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/00426/"
   },
   {
    "name": "『新田義貞像』",
@@ -136875,6 +140110,34 @@
    "url": "https://www.memorial-object.jp/06832/"
   },
   {
+   "name": "『日本近代詩発祥の地』",
+   "lat": 38.2621821,
+   "lng": 140.8838769,
+   "address": "宮城県仙台市宮城野区名掛丁２",
+   "access": "仙台駅から北東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線",
+    "歴史",
+    "発祥の地",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15578/"
+  },
+  {
    "name": "『日本通貨発祥の地』",
    "lat": 36.0476925,
    "lng": 139.107222,
@@ -138212,6 +141475,31 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11412/"
+  },
+  {
+   "name": "『旧X橋モニュメント』",
+   "lat": 38.2632745,
+   "lng": 140.8843951,
+   "address": "宮城県仙台市宮城野区元寺小路６",
+   "access": "仙台駅から北東へ約370m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15579/"
   },
   {
    "name": "『旧グラバー邸』",
@@ -139705,6 +142993,26 @@
    "url": "https://www.memorial-object.jp/08144/"
   },
   {
+   "name": "『旧町名 新田町碑』",
+   "lat": 38.4336609,
+   "lng": 141.3078742,
+   "address": "宮城県石巻市千石町",
+   "access": "石巻駅から南東へ約390m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15657/"
+  },
+  {
    "name": "『旧町名 本町』",
    "lat": 36.0829663,
    "lng": 140.2009615,
@@ -140570,6 +143878,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15134/"
+  },
+  {
+   "name": "『明善寮中杉山通碑』",
+   "lat": 38.2756582,
+   "lng": 140.8715147,
+   "address": "宮城県仙台市青葉区堤通雨宮町",
+   "access": "北四番丁駅から北東へ約450m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15706/"
   },
   {
    "name": "『明徳吒枳尼真天』",
@@ -142121,6 +145447,23 @@
    "url": "https://www.memorial-object.jp/13288/"
   },
   {
+   "name": "『明治天皇野立の所跡』",
+   "lat": 38.8972914,
+   "lng": 141.1264484,
+   "address": "岩手県一関市真柴",
+   "access": "有壁駅から約3.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15438/"
+  },
+  {
    "name": "『明治天皇駐蹕之処の碑』",
    "lat": 35.7116781,
    "lng": 140.049201,
@@ -142695,6 +146038,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08486/"
+  },
+  {
+   "name": "『星の子チョビン』",
+   "lat": 38.430941,
+   "lng": 141.309082,
+   "address": "宮城県石巻市中央２丁目８",
+   "access": "石巻駅から南東へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15494/"
+  },
+  {
+   "name": "『星の子チョビン』",
+   "lat": 38.430476,
+   "lng": 141.307661,
+   "address": "宮城県石巻市中央２丁目１",
+   "access": "石巻駅から南東へ約630m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15493/"
   },
   {
    "name": "『星界洲』",
@@ -143507,6 +146888,63 @@
    "url": "https://www.memorial-object.jp/15329/"
   },
   {
+   "name": "『昭和８年３月３日　大震嘯災記念碑』",
+   "lat": 38.581639,
+   "lng": 141.463126,
+   "address": "宮城県石巻市北上町十三浜",
+   "access": "陸前戸倉駅から約7.8km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "1930年代",
+    "宮城県",
+    "石巻市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15661/"
+  },
+  {
+   "name": "『昭和８年３月３日　大震嘯災記念碑』",
+   "lat": 38.60095,
+   "lng": 141.501444,
+   "address": "宮城県石巻市北上町十三浜",
+   "access": "陸前戸倉駅から約7.9km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "1930年代",
+    "宮城県",
+    "石巻市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15660/"
+  },
+  {
+   "name": "『昭和８年３月３日　大震嘯災記念碑』",
+   "lat": 38.605048,
+   "lng": 141.508439,
+   "address": "宮城県石巻市北上町十三浜",
+   "access": "陸前戸倉駅から約8.1km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "1930年代",
+    "宮城県",
+    "石巻市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15659/"
+  },
+  {
    "name": "『昭憲皇太后大喪儀葬場殿趾碑』",
    "lat": 35.6699504,
    "lng": 139.6986313,
@@ -143685,6 +147123,23 @@
    "url": "https://www.memorial-object.jp/00263/"
   },
   {
+   "name": "『時の広場』",
+   "lat": 38.2665106,
+   "lng": 140.8708023,
+   "address": "宮城県仙台市青葉区国分町３丁目１",
+   "access": "勾当台公園駅から南西へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15537/"
+  },
+  {
    "name": "『時の石』",
    "lat": 34.7482719,
    "lng": 134.8726405,
@@ -143762,6 +147217,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12579/"
+  },
+  {
+   "name": "『時空孔』",
+   "lat": 38.3513174,
+   "lng": 140.8431592,
+   "address": "宮城県仙台市泉区明通２丁目２",
+   "access": "泉中央駅から約4.5km",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15649/"
   },
   {
    "name": "『時空岡』",
@@ -144329,6 +147800,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12761/"
+  },
+  {
+   "name": "『曾我祐準石碑』",
+   "lat": 38.2601989,
+   "lng": 140.8951033,
+   "address": "宮城県仙台市宮城野区榴ケ岡",
+   "access": "榴ヶ岡駅から北東へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙石線",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15733/"
   },
   {
    "name": "『最上義光之像』",
@@ -146183,6 +149673,23 @@
    "url": "https://www.memorial-object.jp/00972/"
   },
   {
+   "name": "『末の松山浪打峠』",
+   "lat": 40.2663746,
+   "lng": 141.2980132,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.2km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15425/"
+  },
+  {
    "name": "『末法下種』",
    "lat": 34.7173059,
    "lng": 135.4142732,
@@ -146447,6 +149954,22 @@
    "url": "https://www.memorial-object.jp/08782/"
   },
   {
+   "name": "『本多光太郎先生像』",
+   "lat": 38.2549249,
+   "lng": 140.8725533,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "青葉通一番町駅から南へ約530m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15707/"
+  },
+  {
    "name": "『本多肥後守 忠真の碑』",
    "lat": 34.7194001,
    "lng": 137.7188869,
@@ -146583,6 +150106,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14739/"
+  },
+  {
+   "name": "『本州最東端の碑』",
+   "lat": 39.5455268,
+   "lng": 142.0711591,
+   "address": "岩手県宮古市重茂",
+   "access": "払川駅から約12.0km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "宮古市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15413/"
   },
   {
    "name": "『本州最西端の地』",
@@ -146741,6 +150281,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06577/"
+  },
+  {
+   "name": "『本材木町 本櫓町 辻標50番』",
+   "lat": 38.2625518,
+   "lng": 140.8656866,
+   "address": "宮城県仙台市青葉区立町１２",
+   "access": "大町西公園駅から北へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15538/"
   },
   {
    "name": "『本校の位置』",
@@ -146928,6 +150484,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06254/"
+  },
+  {
+   "name": "『本荒町 良覚院丁 辻標19番』",
+   "lat": 38.2592642,
+   "lng": 140.8696864,
+   "address": "宮城県仙台市青葉区一番町２丁目",
+   "access": "青葉通一番町駅から西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15708/"
+  },
+  {
+   "name": "『本荘西地区耕地整理記念』",
+   "lat": 34.7212489,
+   "lng": 134.8590656,
+   "address": "兵庫県加古郡播磨町北本荘３丁目８",
+   "access": "播磨町駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "兵庫県",
+    "播磨町",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/06677/"
   },
   {
    "name": "『本荘西地区耕地整理記念』",
@@ -149962,6 +153551,39 @@
    "url": "https://www.memorial-object.jp/15118/"
   },
   {
+   "name": "『東一番丁 始源地の碑』",
+   "lat": 38.2569472,
+   "lng": 140.8732797,
+   "address": "宮城県仙台市青葉区一番町１丁目５",
+   "access": "青葉通一番町駅から南へ約330m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15539/"
+  },
+  {
+   "name": "『東七番丁 柳町通 辻標52番』",
+   "lat": 38.2586327,
+   "lng": 140.8843972,
+   "address": "宮城県仙台市宮城野区榴岡１丁目",
+   "access": "宮城野通駅から北西へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15734/"
+  },
+  {
    "name": "『東中地区圃場整備記念碑』",
    "lat": 35.408953,
    "lng": 135.0027379,
@@ -150838,6 +154460,63 @@
    "url": "https://www.memorial-object.jp/01784/"
   },
   {
+   "name": "『東北大学病院 救命救急の碑』",
+   "lat": 38.2711051,
+   "lng": 140.8614005,
+   "address": "宮城県仙台市青葉区星陵町",
+   "access": "北四番丁駅から西へ約680m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "学校",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15709/"
+  },
+  {
+   "name": "『東北帝国大学理科大学創設の地記念碑』",
+   "lat": 38.253377,
+   "lng": 140.8724614,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "青葉通一番町駅から南へ約700m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "学校",
+    "宮城県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15710/"
+  },
+  {
+   "name": "『東北福祉大学』",
+   "lat": 38.2796843,
+   "lng": 140.8486487,
+   "address": "宮城県仙台市青葉区国見１丁目",
+   "access": "東北福祉大前駅から東へ約540m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙山線",
+    "学校",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15711/"
+  },
+  {
    "name": "『東南口』",
    "lat": 35.6896145,
    "lng": 139.7015889,
@@ -151137,6 +154816,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04131/"
+  },
+  {
+   "name": "『東日本大震災 慰霊碑』",
+   "lat": 38.2184373,
+   "lng": 140.9850396,
+   "address": "宮城県仙台市若林区荒浜３６",
+   "access": "荒井駅から約4.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15640/"
   },
   {
    "name": "『東日本大震災 旭市飯岡津波被災の碑』",
@@ -151734,6 +155430,41 @@
    "url": "https://www.memorial-object.jp/07819/"
   },
   {
+   "name": "『松ノ丸梅園』",
+   "lat": 40.2666402,
+   "lng": 141.3010602,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.5km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15426/"
+  },
+  {
+   "name": "『松ノ丸跡』",
+   "lat": 40.2660866,
+   "lng": 141.3000195,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.4km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15427/"
+  },
+  {
    "name": "『松之大廊下跡』",
    "lat": 35.6853395,
    "lng": 139.7555593,
@@ -151752,6 +155483,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02959/"
+  },
+  {
+   "name": "『松井元哉 第113回医師国家試験 不合格発表閲覧之地 石碑』",
+   "lat": 38.9064074,
+   "lng": 141.2481346,
+   "address": "岩手県一関市川崎町門崎",
+   "access": "陸中門崎駅から約1.2km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15439/"
   },
   {
    "name": "『松井巡査の碑』",
@@ -152009,6 +155757,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02006/"
+  },
+  {
+   "name": "『松尾芭蕉句碑』",
+   "lat": 38.2510451,
+   "lng": 140.9020666,
+   "address": "宮城県仙台市若林区木ノ下２丁目４",
+   "access": "薬師堂駅から北西へ約350m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "句碑",
+    "宮城県",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15592/"
   },
   {
    "name": "『松尾芭蕉句碑』",
@@ -152954,6 +156722,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02585/"
+  },
+  {
+   "name": "『林子平ゆかりの地』",
+   "lat": 38.2489127,
+   "lng": 140.8921794,
+   "address": "宮城県仙台市若林区表柴田町３１",
+   "access": "連坊駅から南へ約270m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15593/"
   },
   {
    "name": "『林業研究発祥の地』",
@@ -154165,6 +157949,23 @@
    "url": "https://www.memorial-object.jp/06000/"
   },
   {
+   "name": "『根岸 宮沢 辻標74番』",
+   "lat": 38.2405889,
+   "lng": 140.8840021,
+   "address": "宮城県仙台市太白区根岸町３",
+   "access": "河原町駅から西へ約340m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15604/"
+  },
+  {
    "name": "『根岸土地改良竣工記念碑』",
    "lat": 40.5172244,
    "lng": 141.426096,
@@ -154813,6 +158614,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08041/"
+  },
+  {
+   "name": "『桜清水地蔵』",
+   "lat": 40.2533142,
+   "lng": 141.3083272,
+   "address": "岩手県二戸市石切所",
+   "access": "二戸駅から約2.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "二戸市",
+    "地蔵",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15428/"
   },
   {
    "name": "『桜渕延命地蔵』",
@@ -155742,6 +159560,24 @@
    "url": "https://www.memorial-object.jp/03156/"
   },
   {
+   "name": "『椌木通 由来』",
+   "lat": 38.2486218,
+   "lng": 140.8996543,
+   "address": "宮城県仙台市若林区木ノ下４丁目８",
+   "access": "薬師堂駅から西へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15594/"
+  },
+  {
    "name": "『植木供養之碑』",
    "lat": 35.5339885,
    "lng": 139.7298517,
@@ -156331,6 +160167,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02153/"
+  },
+  {
+   "name": "『榴ヶ岡 二十人町 辻標61番』",
+   "lat": 38.2621161,
+   "lng": 140.894669,
+   "address": "宮城県仙台市宮城野区二十人町３",
+   "access": "榴ヶ岡駅から北へ約370m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙石線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15580/"
   },
   {
    "name": "『槍かけの松』",
@@ -159451,6 +163305,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13142/"
+  },
+  {
+   "name": "『歯の塚』",
+   "lat": 38.2614035,
+   "lng": 140.8702922,
+   "address": "宮城県仙台市青葉区国分町１丁目６",
+   "access": "青葉通一番町駅から北西へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15541/"
   },
   {
    "name": "『歯痛地蔵尊』",
@@ -165652,6 +169522,26 @@
    "url": "https://www.memorial-object.jp/02965/"
   },
   {
+   "name": "『法文学部発祥の地碑』",
+   "lat": 38.2531428,
+   "lng": 140.8740672,
+   "address": "宮城県仙台市青葉区片平２丁目１",
+   "access": "五橋駅から西へ約630m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "歴史",
+    "発祥の地",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15542/"
+  },
+  {
    "name": "『法泉坂』",
    "lat": 35.4463223,
    "lng": 139.5709083,
@@ -166805,6 +170695,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15131/"
+  },
+  {
+   "name": "『津波襲来の地』",
+   "lat": 38.43116,
+   "lng": 141.308544,
+   "address": "宮城県石巻市中央２丁目３",
+   "access": "石巻駅から南東へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15495/"
   },
   {
    "name": "『津波襲来の碑』",
@@ -169105,6 +173014,25 @@
    "url": "https://www.memorial-object.jp/06033/"
   },
   {
+   "name": "『海抜28.8m標』",
+   "lat": 38.2791241,
+   "lng": 140.9205986,
+   "address": "宮城県仙台市宮城野区東仙台１丁目１７",
+   "access": "東仙台駅から北へ約290m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙石東北ライン",
+    "宮城県",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15581/"
+  },
+  {
    "name": "『海抜3.1ｍ』",
    "lat": 34.6879382,
    "lng": 135.2744856,
@@ -170158,6 +174086,22 @@
    "url": "https://www.memorial-object.jp/13895/"
   },
   {
+   "name": "『消波ブロック』",
+   "lat": 38.2817889,
+   "lng": 140.9121408,
+   "address": "宮城県仙台市宮城野区東仙台７丁目３",
+   "access": "東仙台駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15638/"
+  },
+  {
    "name": "『消防救急発祥之地』",
    "lat": 35.4457133,
    "lng": 139.6432274,
@@ -170266,6 +174210,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02967/"
+  },
+  {
+   "name": "『消防義魂碑』",
+   "lat": 39.7008174,
+   "lng": 141.1506593,
+   "address": "岩手県盛岡市内丸",
+   "access": "盛岡駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15410/"
   },
   {
    "name": "『消防記念碑』",
@@ -171267,6 +175228,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08447/"
+  },
+  {
+   "name": "『清水小路 田町 辻標29番』",
+   "lat": 38.2496861,
+   "lng": 140.8804836,
+   "address": "宮城県仙台市青葉区五橋２丁目１１",
+   "access": "五橋駅から南へ約250m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15543/"
   },
   {
    "name": "『清水市指定眺望地点 薩埵峠』",
@@ -172486,6 +176464,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14725/"
+  },
+  {
+   "name": "『満海上人供養碑』",
+   "lat": 38.2504147,
+   "lng": 140.8664263,
+   "address": "宮城県仙台市青葉区霊屋下２３",
+   "access": "大町西公園駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "供養塔",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15631/"
   },
   {
    "name": "『満穂戰没者の碑』",
@@ -176223,6 +180219,22 @@
    "url": "https://www.memorial-object.jp/01919/"
   },
   {
+   "name": "『燕沢 比丘尼坂 辻標62番』",
+   "lat": 38.2847123,
+   "lng": 140.9249743,
+   "address": "宮城県仙台市宮城野区燕沢３丁目３",
+   "access": "東仙台駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15639/"
+  },
+  {
    "name": "『爆心地碑』",
    "lat": 32.7737573,
    "lng": 129.8632372,
@@ -176281,6 +180293,25 @@
    "url": "https://www.memorial-object.jp/07482/"
   },
   {
+   "name": "『片倉小十郎景綱公頌德碑』",
+   "lat": 38.0022307,
+   "lng": 140.6175391,
+   "address": "宮城県白石市益岡町１",
+   "access": "白石駅から西へ約790m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "宮城県",
+    "東北本線",
+    "白石市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15502/"
+  },
+  {
    "name": "『片岡源五右ヱ門宅阯』",
    "lat": 34.7478561,
    "lng": 134.3882928,
@@ -176319,6 +180350,22 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/02/00052_kataoka90th3.png",
    "url": "https://www.memorial-object.jp/00052_kataoka90th/"
+  },
+  {
+   "name": "『片平丁 琵琶首丁 辻標23番』",
+   "lat": 38.2576877,
+   "lng": 140.8649787,
+   "address": "宮城県仙台市青葉区大手町３",
+   "access": "大町西公園駅から南へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15544/"
   },
   {
    "name": "『片柳の筆塚』",
@@ -177331,6 +181378,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01404/"
+  },
+  {
+   "name": "『狐小路 南町通 辻標27番』",
+   "lat": 38.2571347,
+   "lng": 140.8692461,
+   "address": "宮城県仙台市青葉区一番町１丁目",
+   "access": "青葉通一番町駅から南西へ約370m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15712/"
   },
   {
    "name": "『狐石』",
@@ -180678,6 +184741,23 @@
    "url": "https://www.memorial-object.jp/01037/"
   },
   {
+   "name": "『瑞鳳殿』",
+   "lat": 38.2507946,
+   "lng": 140.8661876,
+   "address": "宮城県仙台市青葉区霊屋下２３",
+   "access": "大町西公園駅から約0.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15632/"
+  },
+  {
    "name": "『瑞鶴の図「一」双鶴飛立の図』",
    "lat": 35.717241,
    "lng": 139.8069851,
@@ -181358,6 +185438,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12264/"
+  },
+  {
+   "name": "『田んぼアート』",
+   "lat": 39.684229,
+   "lng": 141.105716,
+   "address": "岩手県盛岡市中太田",
+   "access": "盛岡駅から約3.2km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15411/"
   },
   {
    "name": "『田ノ原大黒天』",
@@ -183275,6 +187371,23 @@
    "url": "https://www.memorial-object.jp/14916/"
   },
   {
+   "name": "『畳屋町 穀町 辻標34番』",
+   "lat": 38.2453559,
+   "lng": 140.8892549,
+   "address": "宮城県仙台市若林区穀町１２",
+   "access": "河原町駅から北へ約530m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15595/"
+  },
+  {
    "name": "『當所干鰯屋址』",
    "lat": 34.7345769,
    "lng": 135.3359038,
@@ -184123,6 +188236,25 @@
    "url": "https://www.memorial-object.jp/10223/"
   },
   {
+   "name": "『白石城』",
+   "lat": 38.0021221,
+   "lng": 140.6174429,
+   "address": "宮城県白石市益岡町１",
+   "access": "白石駅から西へ約800m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "宮城県",
+    "東北本線",
+    "白石市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15503/"
+  },
+  {
    "name": "『白秋碑』",
    "lat": 35.1366736,
    "lng": 139.6217916,
@@ -184275,6 +188407,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03611/"
+  },
+  {
+   "name": "『白鳥のオブジェ』",
+   "lat": 38.6912055,
+   "lng": 141.189039,
+   "address": "宮城県登米市迫町佐沼６",
+   "access": "新田駅から約6.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "動物",
+    "宮城県",
+    "登米市",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15621/"
   },
   {
    "name": "『白鳥井』",
@@ -186229,6 +190379,23 @@
    "url": "https://www.memorial-object.jp/05657/"
   },
   {
+   "name": "『百騎丁 森徳横丁 辻標45番』",
+   "lat": 38.2637641,
+   "lng": 140.8725171,
+   "address": "宮城県仙台市青葉区一番町４丁目６",
+   "access": "広瀬通駅から西へ約280m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15546/"
+  },
+  {
    "name": "『的場上 馬頭観世音』",
    "lat": 35.9090425,
    "lng": 139.427964,
@@ -187489,6 +191656,24 @@
    "url": "https://www.memorial-object.jp/14113/"
   },
   {
+   "name": "『県庁前花時計』",
+   "lat": 38.2680185,
+   "lng": 140.8722691,
+   "address": "宮城県仙台市青葉区本町３丁目",
+   "access": "勾当台公園駅から北東へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "時計"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15713/"
+  },
+  {
    "name": "『県指定 川越城本丸御殿』",
    "lat": 35.924366,
    "lng": 139.4916916,
@@ -187630,6 +191815,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01811/"
+  },
+  {
+   "name": "『真島利行先生像』",
+   "lat": 38.2537364,
+   "lng": 140.8739892,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約650m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15714/"
   },
   {
    "name": "『真忠組志士の墓』",
@@ -188982,6 +193184,22 @@
    "url": "https://www.memorial-object.jp/00388/"
   },
   {
+   "name": "『石切町 覚性院丁 辻標38番』",
+   "lat": 38.2718769,
+   "lng": 140.8513749,
+   "address": "宮城県仙台市青葉区八幡２丁目１１",
+   "access": "東北福祉大前駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15633/"
+  },
+  {
    "name": "『石割の湯開削記念』",
    "lat": 35.4395907,
    "lng": 138.9079653,
@@ -189588,6 +193806,24 @@
    "url": "https://www.memorial-object.jp/14434/"
   },
   {
+   "name": "『石川善助の碑』",
+   "lat": 38.2456478,
+   "lng": 140.8768533,
+   "address": "宮城県仙台市太白区向山４丁目１７",
+   "access": "愛宕橋駅から南西へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15605/"
+  },
+  {
    "name": "『石川孫市碑』",
    "lat": 40.2667478,
    "lng": 140.551935,
@@ -189657,6 +193893,131 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13549/"
+  },
+  {
+   "name": "『石巻市北上地区慰霊碑及びモニュメント』",
+   "lat": 38.5759983,
+   "lng": 141.4516025,
+   "address": "宮城県石巻市北上町十三浜",
+   "access": "陸前戸倉駅から約8.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "2010年代後半",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15662/"
+  },
+  {
+   "name": "『石巻市慰霊碑』",
+   "lat": 38.420287,
+   "lng": 141.2997003,
+   "address": "宮城県石巻市門脇町５丁目１３",
+   "access": "石巻駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "宮城県",
+    "石巻市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15612/"
+  },
+  {
+   "name": "『石巻市民憲章』",
+   "lat": 38.4345496,
+   "lng": 141.3033618,
+   "address": "宮城県石巻市穀町５６",
+   "access": "石巻駅から南西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "市民憲章",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15496/"
+  },
+  {
+   "name": "『石巻市牡鹿地区慰霊碑及びモニュメント』",
+   "lat": 38.333293,
+   "lng": 141.474394,
+   "address": "宮城県石巻市大原浜",
+   "access": "浦宿駅から約12.4km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "2010年代後半",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15663/"
+  },
+  {
+   "name": "『石巻市雄勝地区慰霊碑及びモニュメント』",
+   "lat": 38.5226813,
+   "lng": 141.472071,
+   "address": "宮城県石巻市雄勝町雄勝",
+   "access": "女川駅から約8.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "2010年代後半",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15664/"
+  },
+  {
+   "name": "『石巻市震災遺構 大川小学校』",
+   "lat": 38.5462677,
+   "lng": 141.4284554,
+   "address": "宮城県石巻市釜谷",
+   "access": "女川駅から約11.1km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "学校",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15665/"
+  },
+  {
+   "name": "『石巻鋳銭場跡』",
+   "lat": 38.434384,
+   "lng": 141.3067618,
+   "address": "宮城県石巻市鋳銭場５",
+   "access": "石巻駅から東へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "歴史",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15497/"
   },
   {
    "name": "『石幢六角地蔵尊』",
@@ -194514,6 +198875,26 @@
    "url": "https://www.memorial-object.jp/06887/"
   },
   {
+   "name": "『禅昌寺 慰霊碑』",
+   "lat": 38.4350063,
+   "lng": 141.2962629,
+   "address": "宮城県石巻市山下町１丁目４",
+   "access": "石巻駅から西へ約660m",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15498/"
+  },
+  {
    "name": "『禅林院』",
    "lat": 35.161056,
    "lng": 136.0635924,
@@ -194956,6 +199337,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13641/"
+  },
+  {
+   "name": "『福祉観音』",
+   "lat": 38.2797297,
+   "lng": 140.8466818,
+   "address": "宮城県仙台市青葉区国見１丁目９",
+   "access": "東北福祉大前駅から東へ約370m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙山線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15547/"
   },
   {
    "name": "『福神殿』",
@@ -196825,6 +201224,23 @@
    "url": "https://www.memorial-object.jp/00433/"
   },
   {
+   "name": "『稲荷文庫』",
+   "lat": 40.2665468,
+   "lng": 141.2992493,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15429/"
+  },
+  {
    "name": "『稲荷橋』",
    "lat": 35.6541517,
    "lng": 139.6702637,
@@ -197216,6 +201632,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08967/"
+  },
+  {
+   "name": "『空へ』",
+   "lat": 38.2756227,
+   "lng": 140.7518915,
+   "address": "宮城県仙台市青葉区愛子中央４丁目１６",
+   "access": "愛子駅から約0.9km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15634/"
   },
   {
    "name": "『空をイメージしたモニュメント』",
@@ -198697,6 +203129,23 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00213_1.jpg",
    "url": "https://www.memorial-object.jp/00213/"
+  },
+  {
+   "name": "『竹屋横丁 南材木町 辻標56番』",
+   "lat": 38.2418484,
+   "lng": 140.8887194,
+   "address": "宮城県仙台市若林区南材木町１",
+   "access": "河原町駅から北東へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15596/"
   },
   {
    "name": "『竹村まや女史の歌碑』",
@@ -202118,6 +206567,24 @@
    "url": "https://www.memorial-object.jp/02515/"
   },
   {
+   "name": "『第二高等学校記念苑』",
+   "lat": 38.2524618,
+   "lng": 140.8728735,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約720m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "学校",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15715/"
+  },
+  {
    "name": "『第五十一番』",
    "lat": 34.7620514,
    "lng": 135.3539439,
@@ -205282,6 +209749,23 @@
    "url": "https://www.memorial-object.jp/15351/"
   },
   {
+   "name": "『粟野観音像』",
+   "lat": 38.2525231,
+   "lng": 140.8729059,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約720m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15716/"
+  },
+  {
    "name": "『粟鹿神社』",
    "lat": 35.3011706,
    "lng": 134.905366,
@@ -205360,6 +209844,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02169/"
+  },
+  {
+   "name": "『糠蔵丁 虎屋横丁 辻標67番』",
+   "lat": 38.2635572,
+   "lng": 140.8709945,
+   "address": "宮城県仙台市青葉区一番町４丁目５",
+   "access": "勾当台公園駅から南へ約360m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15548/"
   },
   {
    "name": "『糸より濱の大漁恵比寿像』",
@@ -207371,6 +211872,24 @@
    "url": "https://www.memorial-object.jp/02910/"
   },
   {
+   "name": "『縛り地蔵』",
+   "lat": 38.2473637,
+   "lng": 140.8727274,
+   "address": "宮城県仙台市青葉区米ケ袋３丁目５",
+   "access": "愛宕橋駅から西へ約780m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "地蔵",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15549/"
+  },
+  {
    "name": "『縣居神社遺址』",
    "lat": 34.699936,
    "lng": 137.7192557,
@@ -207566,6 +212085,23 @@
    "url": "https://www.memorial-object.jp/07671/"
   },
   {
+   "name": "『縣社呑香稲荷神社』",
+   "lat": 40.2670204,
+   "lng": 141.2986546,
+   "address": "岩手県二戸市福岡",
+   "access": "二戸駅から約1.3km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "二戸市",
+    "岩手県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15430/"
+  },
+  {
    "name": "『縣道開通記念碑』",
    "lat": 36.596302,
    "lng": 139.8195511,
@@ -207616,6 +212152,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11376/"
+  },
+  {
+   "name": "『織姫』",
+   "lat": 38.2667035,
+   "lng": 140.8708645,
+   "address": "宮城県仙台市青葉区国分町３丁目１",
+   "access": "勾当台公園駅から西へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15550/"
   },
   {
    "name": "『織田信長公本廟』",
@@ -207855,6 +212408,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10133/"
+  },
+  {
+   "name": "『美容院の壁にサイボーグ009の絵』",
+   "lat": 38.4328957,
+   "lng": 141.3048823,
+   "address": "宮城県石巻市立町２丁目７",
+   "access": "石巻駅から南へ約280m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15499/"
   },
   {
    "name": "『美寿々橋』",
@@ -210225,6 +214797,22 @@
    "url": "https://www.memorial-object.jp/11541/"
   },
   {
+   "name": "『至心道士塚』",
+   "lat": 38.8798919,
+   "lng": 141.1619947,
+   "address": "岩手県一関市滝沢",
+   "access": "清水原駅から約2.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15440/"
+  },
+  {
    "name": "『至誠の碑』",
    "lat": 33.3973456,
    "lng": 132.471986,
@@ -211854,6 +216442,31 @@
    "url": "https://www.memorial-object.jp/03356/"
   },
   {
+   "name": "『花京院通 東六番丁 辻標30番』",
+   "lat": 38.2654334,
+   "lng": 140.883407,
+   "address": "宮城県仙台市青葉区宮町１丁目",
+   "access": "仙台駅から北へ約570m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15717/"
+  },
+  {
    "name": "『花吉原名残碑』",
    "lat": 35.7218283,
    "lng": 139.7932657,
@@ -211952,6 +216565,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01827/"
+  },
+  {
+   "name": "『花壇川前丁 琵琶首新丁 辻標33番』",
+   "lat": 38.2566559,
+   "lng": 140.8623573,
+   "address": "宮城県仙台市青葉区大手町１０",
+   "access": "大町西公園駅から南西へ約320m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15551/"
   },
   {
    "name": "『花子と太郎』",
@@ -212920,6 +217549,26 @@
    "url": "https://www.memorial-object.jp/08317/"
   },
   {
+   "name": "『茂市ヶ坂 元寺小路 辻標41番』",
+   "lat": 38.2631718,
+   "lng": 140.87934,
+   "address": "宮城県仙台市青葉区中央１丁目６",
+   "access": "あおば通駅から北へ約280m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙石線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15552/"
+  },
+  {
    "name": "『茂木桔梗城跡詰』",
    "lat": 36.5369604,
    "lng": 140.1845055,
@@ -213610,6 +218259,22 @@
    "url": "https://www.memorial-object.jp/12635/"
   },
   {
+   "name": "『荒浜記憶の鐘』",
+   "lat": 38.2187162,
+   "lng": 140.9849151,
+   "address": "宮城県仙台市若林区荒浜３６",
+   "access": "荒井駅から約4.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15641/"
+  },
+  {
    "name": "『荒湯 湯村温泉』",
    "lat": 35.5548985,
    "lng": 134.4881058,
@@ -213675,6 +218340,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08528/"
+  },
+  {
+   "name": "『荒町 南鍛冶町 石垣町 辻標69番』",
+   "lat": 38.2484374,
+   "lng": 140.8863942,
+   "address": "宮城県仙台市若林区荒町１",
+   "access": "愛宕橋駅から東へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15597/"
   },
   {
    "name": "『荒磯碑』",
@@ -214144,6 +218826,24 @@
    "url": "https://www.memorial-object.jp/13692/"
   },
   {
+   "name": "『菊池知勇歌碑』",
+   "lat": 38.9850093,
+   "lng": 141.3840022,
+   "address": "岩手県一関市大東町曽慶",
+   "access": "摺沢駅から約5.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15441/"
+  },
+  {
    "name": "『菖蒲城阯』",
    "lat": 36.0616921,
    "lng": 139.5943176,
@@ -214551,6 +219251,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07526/"
+  },
+  {
+   "name": "『萬画神社』",
+   "lat": 38.429215,
+   "lng": 141.306522,
+   "address": "宮城県石巻市中央１丁目２",
+   "access": "石巻駅から南へ約710m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15500/"
   },
   {
    "name": "『萬華之塔』",
@@ -215810,6 +220529,22 @@
   },
   {
    "name": "『薬師如来』",
+   "lat": 38.1890137,
+   "lng": 140.8879362,
+   "address": "宮城県仙台市太白区中田７丁目２０",
+   "access": "南仙台駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15646/"
+  },
+  {
+   "name": "『薬師如来』",
    "lat": 34.2762426,
    "lng": 135.0758507,
    "address": "和歌山県和歌山市加太１５２１",
@@ -215992,6 +220727,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02531/"
+  },
+  {
+   "name": "『藤元地蔵尊』",
+   "lat": 38.2202454,
+   "lng": 140.8765916,
+   "address": "宮城県仙台市太白区長町南３丁目２７",
+   "access": "長町南駅から南へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "地蔵",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15606/"
   },
   {
    "name": "『藤原無然先生生誕之地』",
@@ -216838,23 +221591,6 @@
   },
   {
    "name": "『蛭子神社』",
-   "lat": 34.3049715,
-   "lng": 135.5574356,
-   "address": "和歌山県橋本市高野口町名倉５３３",
-   "access": "高野口駅から南へ約300m",
-   "categories": [
-    "寺社境内"
-   ],
-   "tags": [
-    "和歌山県",
-    "橋本市",
-    "碑文"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/14502/"
-  },
-  {
-   "name": "『蛭子神社』",
    "lat": 34.6694043,
    "lng": 135.1679636,
    "address": "兵庫県神戸市兵庫区西柳原町５",
@@ -216967,6 +221703,24 @@
    "url": "https://www.memorial-object.jp/01565/"
   },
   {
+   "name": "『蜂章の碑』",
+   "lat": 38.2524646,
+   "lng": 140.8728298,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約720m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15718/"
+  },
+  {
    "name": "『蜆塚地蔵尊』",
    "lat": 34.7122995,
    "lng": 137.7046414,
@@ -217016,6 +221770,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12734/"
+  },
+  {
+   "name": "『蝦夷塚』",
+   "lat": 38.8838456,
+   "lng": 141.1346573,
+   "address": "岩手県一関市真柴",
+   "access": "有壁駅から約2.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15442/"
   },
   {
    "name": "『融合と発展の像』",
@@ -217154,6 +221924,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06726/"
+  },
+  {
+   "name": "『行人坂 澱橋通 辻標71番』",
+   "lat": 38.2603413,
+   "lng": 140.8558729,
+   "address": "宮城県仙台市青葉区川内",
+   "access": "国際センター駅から西へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15719/"
+  },
+  {
+   "name": "『行人塚 古城 辻標81番』",
+   "lat": 38.2377759,
+   "lng": 140.8958919,
+   "address": "宮城県仙台市若林区古城１丁目３",
+   "access": "河原町駅から南東へ約770m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15598/"
   },
   {
    "name": "『行屋稲荷の庚申塔』",
@@ -217585,6 +222388,23 @@
    "url": "https://www.memorial-object.jp/08708/"
   },
   {
+   "name": "『表小路 勾当台通 辻標1番』",
+   "lat": 38.267444,
+   "lng": 140.8702007,
+   "address": "宮城県仙台市青葉区国分町３丁目７",
+   "access": "勾当台公園駅から北西へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15553/"
+  },
+  {
    "name": "『表彰状』",
    "lat": 34.6917318,
    "lng": 135.2010316,
@@ -217730,6 +222550,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05903/"
+  },
+  {
+   "name": "『表柴田町 元茶畑 辻標83番』",
+   "lat": 38.249111,
+   "lng": 140.8916826,
+   "address": "宮城県仙台市若林区元茶畑３０",
+   "access": "連坊駅から南西へ約270m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15599/"
   },
   {
    "name": "『衷魂碑』",
@@ -221098,6 +225934,22 @@
   },
   {
    "name": "『観音像』",
+   "lat": 38.9923147,
+   "lng": 141.3802546,
+   "address": "岩手県一関市大東町曽慶",
+   "access": "摺沢駅から約5.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15443/"
+  },
+  {
+   "name": "『観音像』",
    "lat": 34.0848072,
    "lng": 131.0721579,
    "address": "山口県下関市大字吉田",
@@ -221596,6 +226448,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02470/"
+  },
+  {
+   "name": "『角五郎丁 中島丁 辻標28番』",
+   "lat": 38.2667688,
+   "lng": 140.8551663,
+   "address": "宮城県仙台市青葉区角五郎１丁目１",
+   "access": "国際センター駅から北へ約740m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15554/"
   },
   {
    "name": "『角島大橋』",
@@ -222829,6 +227697,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04755/"
+  },
+  {
+   "name": "『詫間88か所第23番』",
+   "lat": 34.2245426,
+   "lng": 133.6551156,
+   "address": "香川県三豊市詫間町詫間４６７３",
+   "access": "詫間駅から直線で約3.5km（最寄りのバス停：詫間中学校前 約770m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "三豊市",
+    "香川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/04471/"
   },
   {
    "name": "『詫間88か所第23番』",
@@ -230027,6 +234911,22 @@
    "url": "https://www.memorial-object.jp/08319/"
   },
   {
+   "name": "『逓ー昨日・今日・明日ー』",
+   "lat": 38.2561633,
+   "lng": 140.8574091,
+   "address": "宮城県仙台市青葉区川内２６",
+   "access": "国際センター駅から南へ約460m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15556/"
+  },
+  {
    "name": "『逓魂之塔』",
    "lat": 26.0928374,
    "lng": 127.7248847,
@@ -230156,6 +235056,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13609/"
+  },
+  {
+   "name": "『速水史郎「天」』",
+   "lat": 38.2711757,
+   "lng": 140.816793,
+   "address": "宮城県仙台市青葉区郷六４２",
+   "access": "葛岡駅から北西へ約300m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙山線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15557/"
   },
   {
    "name": "『速玉大神』",
@@ -230941,6 +235859,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00920/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 38.2710146,
+   "lng": 140.7279401,
+   "address": "宮城県仙台市青葉区上愛子５",
+   "access": "陸前白沢駅から約2.4km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15635/"
   },
   {
    "name": "『道祖神』",
@@ -233048,6 +237983,25 @@
    "url": "https://www.memorial-object.jp/06983/"
   },
   {
+   "name": "『郷社神明社』",
+   "lat": 38.0031186,
+   "lng": 140.6177158,
+   "address": "宮城県白石市益岡町１",
+   "access": "白石駅から西へ約760m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "宮城県",
+    "東北本線",
+    "白石市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15504/"
+  },
+  {
    "name": "『郷社諏訪神社』",
    "lat": 35.2051423,
    "lng": 139.9258373,
@@ -235020,6 +239974,22 @@
    "url": "https://www.memorial-object.jp/12766/"
   },
   {
+   "name": "『金属工学科プレート・村上武次郎先生遺愛の石』",
+   "lat": 38.2539004,
+   "lng": 140.8442252,
+   "address": "宮城県仙台市青葉区荒巻",
+   "access": "青葉山駅から東へ約790m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15720/"
+  },
+  {
    "name": "『金山彦之大神 猿田彦之大神』",
    "lat": 34.7196979,
    "lng": 135.4126663,
@@ -236013,6 +240983,25 @@
    "url": "https://www.memorial-object.jp/06731/"
   },
   {
+   "name": "『金起林記念碑』",
+   "lat": 38.2533347,
+   "lng": 140.8741374,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約630m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15721/"
+  },
+  {
    "name": "『金銀石』",
    "lat": 34.8471013,
    "lng": 137.8994311,
@@ -236395,6 +241384,23 @@
    "url": "https://www.memorial-object.jp/03511/"
   },
   {
+   "name": "『鉄砲横丁 東三番丁 辻標2番』",
+   "lat": 38.2543368,
+   "lng": 140.8802171,
+   "address": "宮城県仙台市青葉区五橋１丁目",
+   "access": "五橋駅から北へ約280m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15722/"
+  },
+  {
    "name": "『鉄砲狐』",
    "lat": 35.7182443,
    "lng": 139.8029016,
@@ -236409,6 +241415,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02777/"
+  },
+  {
+   "name": "『鉄砲町 明神横丁 辻標51番』",
+   "lat": 38.2634383,
+   "lng": 140.8913809,
+   "address": "宮城県仙台市宮城野区鉄砲町中３７",
+   "access": "榴ヶ岡駅から北西へ約580m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙石線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15582/"
   },
   {
    "name": "『鉄腕アトム』",
@@ -237952,6 +242976,23 @@
    "url": "https://www.memorial-object.jp/07394/"
   },
   {
+   "name": "『長刀丁 外記丁 辻標11番』",
+   "lat": 38.2682094,
+   "lng": 140.8741916,
+   "address": "宮城県仙台市青葉区本町３丁目４",
+   "access": "勾当台公園駅から北東へ約310m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15558/"
+  },
+  {
    "name": "『長勢橋の碑』",
    "lat": 34.780144,
    "lng": 135.3973027,
@@ -238427,6 +243468,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15353/"
+  },
+  {
+   "name": "『長泉寺横丁 連坊小路 辻標35番』",
+   "lat": 38.2513882,
+   "lng": 140.8919809,
+   "address": "宮城県仙台市若林区連坊２丁目２",
+   "access": "連坊駅から西へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15600/"
   },
   {
    "name": "『長洲荘跡』",
@@ -241826,6 +246883,25 @@
    "url": "https://www.memorial-object.jp/08533/"
   },
   {
+   "name": "『阿部美樹志』",
+   "lat": 38.926986,
+   "lng": 141.1352534,
+   "address": "岩手県一関市大町",
+   "access": "一ノ関駅から西へ約320m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "一関市",
+    "岩手県",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15404/"
+  },
+  {
    "name": "『阿閇村道路元標』",
    "lat": 34.7270601,
    "lng": 134.8763267,
@@ -243322,6 +248398,23 @@
    "url": "https://www.memorial-object.jp/08156/"
   },
   {
+   "name": "『電気工学の一理塚　指向性短波長アンテナ』",
+   "lat": 38.2538445,
+   "lng": 140.874302,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "五橋駅から西へ約630m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15723/"
+  },
+  {
    "name": "『電気機関車 EF6418』",
    "lat": 35.6716604,
    "lng": 138.74292979999998,
@@ -243416,6 +248509,22 @@
    "url": "https://www.memorial-object.jp/02988/"
   },
   {
+   "name": "『電話横丁 南町 辻標20番』",
+   "lat": 38.2592361,
+   "lng": 140.8710145,
+   "address": "宮城県仙台市青葉区一番町２丁目",
+   "access": "青葉通一番町駅から南西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15724/"
+  },
+  {
    "name": "『電車開通記念碑』",
    "lat": 35.7037832,
    "lng": 139.4808763,
@@ -243434,6 +248543,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00508/"
+  },
+  {
+   "name": "『電電の杜』",
+   "lat": 38.2550698,
+   "lng": 140.8811698,
+   "address": "宮城県仙台市青葉区五橋１丁目",
+   "access": "五橋駅から北へ約360m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15725/"
   },
   {
    "name": "『電電公社ベンチ』",
@@ -243628,6 +248754,40 @@
    "url": "https://www.memorial-object.jp/12681/"
   },
   {
+   "name": "『震災遺構 仙台市立荒浜小学校』",
+   "lat": 38.2223376,
+   "lng": 140.9805636,
+   "address": "宮城県仙台市若林区荒浜９",
+   "access": "荒井駅から約3.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "学校",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15601/"
+  },
+  {
+   "name": "『震災遺構門脇小学校』",
+   "lat": 38.4213241,
+   "lng": 141.3046647,
+   "address": "宮城県石巻市門脇町４丁目２",
+   "access": "石巻駅から約1.5km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "学校",
+    "宮城県",
+    "石巻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15501/"
+  },
+  {
    "name": "『霊亀之墓』",
    "lat": 35.6915024,
    "lng": 135.0180486,
@@ -243675,6 +248835,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10216/"
+  },
+  {
+   "name": "『霊屋下 瑞鳳寺前丁 辻標47番』",
+   "lat": 38.253585,
+   "lng": 140.8672142,
+   "address": "宮城県仙台市青葉区霊屋下１９",
+   "access": "大町西公園駅から南へ約650m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15559/"
   },
   {
    "name": "『霊随上人六字名号塔』",
@@ -244168,6 +249344,24 @@
    "url": "https://www.memorial-object.jp/09394/"
   },
   {
+   "name": "『青柳文庫跡地』",
+   "lat": 38.2632304,
+   "lng": 140.8729416,
+   "address": "宮城県仙台市青葉区一番町４丁目１",
+   "access": "広瀬通駅から西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15560/"
+  },
+  {
    "name": "『青森桟橋記念碑』",
    "lat": 40.8309974,
    "lng": 140.735675,
@@ -244332,6 +249526,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02338/"
+  },
+  {
+   "name": "『青葉通 東二番丁 辻標25番』",
+   "lat": 38.259932,
+   "lng": 140.8745808,
+   "address": "宮城県仙台市青葉区一番町２丁目１",
+   "access": "青葉通一番町駅から東へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15561/"
   },
   {
    "name": "『青蛙神像』",
@@ -248969,6 +254179,23 @@
    "url": "https://www.memorial-object.jp/04424/"
   },
   {
+   "name": "『願わくばわれ　太平洋の橋　とならん　新渡戸稲造』",
+   "lat": 39.7007865,
+   "lng": 141.1502905,
+   "address": "岩手県盛岡市内丸",
+   "access": "盛岡駅から約1.2km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "岩手県",
+    "盛岡市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15412/"
+  },
+  {
    "name": "『願掛け地蔵』",
    "lat": 36.3300463,
    "lng": 138.9573341,
@@ -250737,6 +255964,25 @@
    "url": "https://www.memorial-object.jp/11529/"
   },
   {
+   "name": "『馬場德司氏記念植樹』",
+   "lat": 38.0019947,
+   "lng": 140.6176809,
+   "address": "宮城県白石市益岡町",
+   "access": "白石駅から西へ約780m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "宮城県",
+    "東北本線",
+    "白石市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15666/"
+  },
+  {
    "name": "『馬場跡』",
    "lat": 36.3264313,
    "lng": 138.4172781,
@@ -250791,6 +256037,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06783/"
+  },
+  {
+   "name": "『馬櫪神』",
+   "lat": 38.90252,
+   "lng": 141.1344064,
+   "address": "岩手県一関市真柴",
+   "access": "一ノ関駅から約2.7km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "一関市",
+    "岩手県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15444/"
   },
   {
    "name": "『馬洗池』",
@@ -250960,6 +256222,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14469/"
+  },
+  {
+   "name": "『馬頭観世音』",
+   "lat": 38.2717658,
+   "lng": 140.841774,
+   "address": "宮城県仙台市青葉区国見３丁目",
+   "access": "国見駅から南東へ約760m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙山線",
+    "宮城県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15726/"
+  },
+  {
+   "name": "『馬頭観世音』",
+   "lat": 38.2530073,
+   "lng": 140.9154,
+   "address": "宮城県仙台市宮城野区宮千代２丁目７",
+   "access": "卸町駅から西へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15583/"
   },
   {
    "name": "『馬頭観世音』",
@@ -252744,6 +258042,23 @@
   },
   {
    "name": "『馬頭観音』",
+   "lat": 35.7928075,
+   "lng": 139.3963375,
+   "address": "埼玉県所沢市堀之内１８６７",
+   "access": "狭山ヶ丘駅から直線で約2.7km（最寄りのバス停：堀之内 約310m）",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "埼玉県",
+    "所沢市",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/09923/"
+  },
+  {
+   "name": "『馬頭観音』",
    "lat": 35.790799,
    "lng": 139.4091642,
    "address": "埼玉県所沢市三ケ島３丁目８８５",
@@ -253652,6 +258967,24 @@
    "url": "https://www.memorial-object.jp/11927/"
   },
   {
+   "name": "『馬頭観音石碑』",
+   "lat": 38.3108326,
+   "lng": 140.8670318,
+   "address": "宮城県仙台市泉区上谷刈７１",
+   "access": "八乙女駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文",
+    "馬頭観音"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15650/"
+  },
+  {
    "name": "『馬頭観音碑』",
    "lat": 39.7286494,
    "lng": 140.2868165,
@@ -253887,6 +259220,31 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01205/"
+  },
+  {
+   "name": "『駅名票SENDAI』",
+   "lat": 38.2601308,
+   "lng": 140.8817902,
+   "address": "宮城県仙台市青葉区中央１丁目１",
+   "access": "仙台駅から南西へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15562/"
   },
   {
    "name": "『駅設置記念碑』",
@@ -254627,6 +259985,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00500/"
+  },
+  {
+   "name": "『高平小五郎』",
+   "lat": 38.9267314,
+   "lng": 141.1361445,
+   "address": "岩手県一関市大町",
+   "access": "一ノ関駅から西へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "一関市",
+    "岩手県",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15405/"
   },
   {
    "name": "『高座郡大野村在郷軍人会寄贈樹』",
@@ -257627,6 +263004,39 @@
    "url": "https://www.memorial-object.jp/07452/"
   },
   {
+   "name": "『魯迅の碑』",
+   "lat": 38.2553571,
+   "lng": 140.8573741,
+   "address": "宮城県仙台市青葉区川内",
+   "access": "国際センター駅から南へ約550m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15727/"
+  },
+  {
+   "name": "『魯迅先生像』",
+   "lat": 38.2538392,
+   "lng": 140.873701,
+   "address": "宮城県仙台市青葉区片平２丁目",
+   "access": "青葉通一番町駅から南へ約670m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15728/"
+  },
+  {
    "name": "『鮟鱇塚』",
    "lat": 35.6636,
    "lng": 139.771628,
@@ -259169,6 +264579,23 @@
    "url": "https://www.memorial-object.jp/15067/"
   },
   {
+   "name": "『鹿子清水通 米ヶ袋 辻標26番』",
+   "lat": 38.2502208,
+   "lng": 140.8748804,
+   "address": "宮城県仙台市青葉区米ケ袋２丁目",
+   "access": "五橋駅から西へ約570m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15729/"
+  },
+  {
    "name": "『鹿島安太郎翁顕彰碑』",
    "lat": 35.7521497,
    "lng": 139.6398654,
@@ -260145,6 +265572,22 @@
    "url": "https://www.memorial-object.jp/15213/"
   },
   {
+   "name": "『龍泉院 山門』",
+   "lat": 38.2564769,
+   "lng": 140.8871446,
+   "address": "宮城県仙台市若林区新寺２丁目２",
+   "access": "宮城野通駅から南東へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15602/"
+  },
+  {
    "name": "『龍田地蔵尊』",
    "lat": 34.7191829,
    "lng": 135.391494,
@@ -260893,6 +266336,24 @@
    "url": "https://www.memorial-object.jp/urawaunakochan_00002/"
   },
   {
+   "name": "アイリーン・マクドナー『蛍』",
+   "lat": 38.3188968,
+   "lng": 140.8790981,
+   "address": "宮城県仙台市泉区七北田",
+   "access": "泉中央駅から南へ約500m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "アイリーン・マクドナー",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15610/"
+  },
+  {
    "name": "アイワ広告『メタルミョウガ』",
    "lat": 35.5445387,
    "lng": 139.4451701,
@@ -261065,6 +266526,24 @@
    "url": "https://www.memorial-object.jp/09639/"
   },
   {
+   "name": "エミリオ・グレコ『夏の思い出』",
+   "lat": 38.2658175,
+   "lng": 140.8695837,
+   "address": "宮城県仙台市青葉区国分町２丁目１５",
+   "access": "勾当台公園駅から南西へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "エミリオ・グレコ",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15456/"
+  },
+  {
    "name": "エミリオ・グレコ『水浴の女』",
    "lat": 35.4667112,
    "lng": 139.6205563,
@@ -261099,6 +266578,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/07/00160_1.jpg",
    "url": "https://www.memorial-object.jp/00160/"
+  },
+  {
+   "name": "エミール・アントワーヌ・ブールデル『ペネロープ』",
+   "lat": 38.3187167,
+   "lng": 140.879838,
+   "address": "宮城県仙台市泉区七北田",
+   "access": "泉中央駅から南へ約500m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "エミール・アントワーヌ・ブールデル",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15607/"
   },
   {
    "name": "エミール＝アントワーヌ・ブールデル『サッフォー』",
@@ -261363,6 +266860,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14173/"
+  },
+  {
+   "name": "ジェラード・ハウエル『無題』",
+   "lat": 38.3190941,
+   "lng": 140.8791232,
+   "address": "宮城県仙台市泉区七北田",
+   "access": "泉中央駅から南へ約480m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "ジェラード・ハウエル",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15609/"
   },
   {
    "name": "ジャウメ・プレンサ『男木島の魂』",
@@ -261684,6 +267199,23 @@
    "url": "https://www.memorial-object.jp/09630/"
   },
   {
+   "name": "フランシスコ・スニガ『三世代』",
+   "lat": 38.2595742,
+   "lng": 140.856411,
+   "address": "宮城県仙台市青葉区青葉山",
+   "access": "国際センター駅から南西へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "フランシスコ・スニガ",
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15511/"
+  },
+  {
    "name": "マリナ・カエラ『A Place Beyond Down』",
    "lat": 35.456317,
    "lng": 139.634164,
@@ -261879,6 +267411,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04434/"
+  },
+  {
+   "name": "一色邦彦『季の杜に』",
+   "lat": 38.2666902,
+   "lng": 140.8716025,
+   "address": "宮城県仙台市青葉区本町３丁目",
+   "access": "勾当台公園駅から東へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "一色邦彦",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15528/"
   },
   {
    "name": "一色邦彦『彩湖』",
@@ -263721,6 +269271,25 @@
    "url": "https://www.memorial-object.jp/00220/"
   },
   {
+   "name": "佐藤忠良『ブーツの娘』",
+   "lat": 38.2606476,
+   "lng": 140.8958941,
+   "address": "宮城県仙台市宮城野区五輪１丁目",
+   "access": "榴ヶ岡駅から北東へ約250m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙石線",
+    "佐藤忠良",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15568/"
+  },
+  {
    "name": "佐藤忠良『女・夏』",
    "lat": 35.6811156,
    "lng": 139.7720795,
@@ -265151,6 +270720,120 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12422/"
+  },
+  {
+   "name": "古舘春一『ハイキュー!!デザインマンホール』",
+   "lat": 38.215597,
+   "lng": 140.8709302,
+   "address": "宮城県仙台市太白区富沢４丁目７",
+   "access": "富沢駅から北へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2020年代後半",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "古舘春一",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15448/"
+  },
+  {
+   "name": "古舘春一『ハイキュー!!デザインマンホール』",
+   "lat": 38.2159523,
+   "lng": 140.8709881,
+   "address": "宮城県仙台市太白区富沢４丁目７",
+   "access": "富沢駅から北へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2020年代後半",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "古舘春一",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15447/"
+  },
+  {
+   "name": "古舘春一『ハイキュー‼ 仙台観光特使就任記念モニュメント』",
+   "lat": 38.2815325,
+   "lng": 140.8714321,
+   "address": "宮城県仙台市青葉区堤町１丁目",
+   "access": "北仙台駅から東へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2020年代後半",
+    "JR東日本",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "古舘春一",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15463/"
+  },
+  {
+   "name": "古舘春一『ハイキュー‼ 仙台観光特使就任記念モニュメント』",
+   "lat": 38.2253501,
+   "lng": 140.7268129,
+   "address": "宮城県仙台市太白区秋保町湯元４０",
+   "access": "愛子駅から約6.1km",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "2020年代後半",
+    "仙台市",
+    "古舘春一",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15462/"
+  },
+  {
+   "name": "古舘春一『ハイキュー‼ 仙台観光特使就任記念モニュメント』",
+   "lat": 38.2172681,
+   "lng": 140.8700141,
+   "address": "宮城県仙台市太白区富沢１丁目２",
+   "access": "富沢駅から北へ約320m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2020年代前半",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "古舘春一",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15449/"
+  },
+  {
+   "name": "古舘春一『ハイキュー‼ 仙台観光特使就任記念モニュメント』",
+   "lat": 38.2561272,
+   "lng": 140.8572319,
+   "address": "宮城県仙台市青葉区川内２６",
+   "access": "国際センター駅から南へ約460m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2020年代前半",
+    "仙台市",
+    "古舘春一",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15445/"
   },
   {
    "name": "古藤 正雄『平和の乙女の像』",
@@ -267829,6 +273512,23 @@
    "url": "https://www.memorial-object.jp/01142/"
   },
   {
+   "name": "小室達『伊達政宗胸像』",
+   "lat": 38.2566855,
+   "lng": 140.8591406,
+   "address": "宮城県仙台市青葉区川内追廻５８８",
+   "access": "国際センター駅から南東へ約450m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "小室達"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15454/"
+  },
+  {
    "name": "小川正子歌碑",
    "lat": 35.673846224486915,
    "lng": 138.65907645600788,
@@ -268662,6 +274362,23 @@
    "url": "https://www.memorial-object.jp/09656/"
   },
   {
+   "name": "山本正道『「風の音」』",
+   "lat": 38.2398986,
+   "lng": 140.8728834,
+   "address": "宮城県仙台市太白区茂ケ崎２丁目",
+   "access": "愛宕橋駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "山本正道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15642/"
+  },
+  {
    "name": "山本正道『こだま』",
    "lat": 31.5903026,
    "lng": 130.5450049,
@@ -269187,6 +274904,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00509/"
+  },
+  {
+   "name": "岩野勇三『牧歌』",
+   "lat": 38.2953241,
+   "lng": 140.8830549,
+   "address": "宮城県仙台市青葉区台原森林公園",
+   "access": "旭ヶ丘駅から南西へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "岩野勇三"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15545/"
   },
   {
    "name": "岩野勇三『笹と少年』",
@@ -270410,6 +276145,24 @@
    "url": "https://www.memorial-object.jp/10549/"
   },
   {
+   "name": "新宮 晋『風景の記憶』",
+   "lat": 38.3184777,
+   "lng": 140.8785038,
+   "address": "宮城県仙台市泉区七北田",
+   "access": "泉中央駅から南へ約560m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "新宮晋"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15611/"
+  },
+  {
    "name": "新宮晋『光のリズムⅡ』",
    "lat": 43.0598525,
    "lng": 141.3309932,
@@ -270803,6 +276556,32 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10654/"
+  },
+  {
+   "name": "昆野 恒『青葉の風』",
+   "lat": 38.2609315,
+   "lng": 140.8814519,
+   "address": "宮城県仙台市青葉区中央１丁目１",
+   "access": "仙台駅から北西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "昆野恒",
+    "東北新幹線",
+    "東北本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15461/"
   },
   {
    "name": "明地信之『ヒポポタマス』",
@@ -272466,6 +278245,24 @@
    "url": "https://www.memorial-object.jp/10588/"
   },
   {
+   "name": "柳原 義達『集う－レジャーセンターの思い出』",
+   "lat": 38.2654604,
+   "lng": 140.8754254,
+   "address": "宮城県仙台市青葉区本町２丁目２１",
+   "access": "広瀬通駅から北へ約290m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "柳原義達"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15460/"
+  },
+  {
    "name": "柳原　義達『愛「仔馬の像」』",
    "lat": 34.686741,
    "lng": 135.197283,
@@ -272503,6 +278300,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12586/"
+  },
+  {
+   "name": "柳原義達『和むー公会堂の思い出』",
+   "lat": 38.2654102,
+   "lng": 140.8754052,
+   "address": "宮城県仙台市青葉区本町２丁目２１",
+   "access": "広瀬通駅から北へ約280m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "柳原義達"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15455/"
   },
   {
    "name": "柳原義達『道標・鴉』",
@@ -275160,6 +280975,24 @@
    "url": "https://www.memorial-object.jp/14257/"
   },
   {
+   "name": "田村史郎『いのり』",
+   "lat": 38.2663394,
+   "lng": 140.8749558,
+   "address": "宮城県仙台市青葉区本町２丁目２１",
+   "access": "勾当台公園駅から東へ約330m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "田村史郎"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15453/"
+  },
+  {
    "name": "田村能里子『季の風奏』",
    "lat": 35.457377,
    "lng": 139.635078,
@@ -276038,6 +281871,24 @@
    "url": "https://www.memorial-object.jp/10666/"
   },
   {
+   "name": "空充秋『天の花』",
+   "lat": 38.2638418,
+   "lng": 140.8724792,
+   "address": "宮城県仙台市青葉区一番町４丁目６",
+   "access": "広瀬通駅から北西へ約280m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "空充秋"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15457/"
+  },
+  {
    "name": "窪田 俊三『ストント』",
    "lat": 36.229942,
    "lng": 138.138425,
@@ -276584,6 +282435,42 @@
    "url": "https://www.memorial-object.jp/00129/"
   },
   {
+   "name": "翁 朝盛『平和祈念像』",
+   "lat": 38.2671405,
+   "lng": 140.8722102,
+   "address": "宮城県仙台市青葉区本町３丁目９",
+   "access": "勾当台公園駅から北東へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "翁朝盛"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15458/"
+  },
+  {
+   "name": "翁 観二『谷風梶之助等身像』",
+   "lat": 38.2665503,
+   "lng": 140.8721941,
+   "address": "宮城県仙台市青葉区本町３丁目",
+   "access": "勾当台公園駅から東へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "翁観二"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15555/"
+  },
+  {
    "name": "能島征二『愛』",
    "lat": 36.3944787,
    "lng": 140.5242313,
@@ -276754,6 +282641,82 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06359/"
+  },
+  {
+   "name": "芥見下々『呪術廻戦デザインマンホール』",
+   "lat": 38.3182588,
+   "lng": 140.8827468,
+   "address": "宮城県仙台市泉区七北田",
+   "access": "八乙女駅から北へ約570m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2020年代後半",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "芥見下々"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15468/"
+  },
+  {
+   "name": "芥見下々『呪術廻戦デザインマンホール』",
+   "lat": 38.3232191,
+   "lng": 140.8825856,
+   "address": "宮城県仙台市泉区泉中央１丁目４",
+   "access": "泉中央駅から東へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2020年代後半",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "芥見下々"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15452/"
+  },
+  {
+   "name": "芥見下々『呪術廻戦デザインマンホール』",
+   "lat": 38.3232132,
+   "lng": 140.8817999,
+   "address": "宮城県仙台市泉区泉中央１丁目３",
+   "access": "泉中央駅から東へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2020年代後半",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "芥見下々"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15451/"
+  },
+  {
+   "name": "芥見下々『呪術廻戦デザインマンホール』",
+   "lat": 38.3232153,
+   "lng": 140.8821851,
+   "address": "宮城県仙台市泉区泉中央１丁目３",
+   "access": "泉中央駅から東へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "2020年代後半",
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "芥見下々"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15450/"
   },
   {
    "name": "若林奮『Daisy Ⅲ-2』",
@@ -277148,6 +283111,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01210/"
+  },
+  {
+   "name": "菊池一雄『林子平像』",
+   "lat": 38.2682282,
+   "lng": 140.8706346,
+   "address": "宮城県仙台市青葉区本町３丁目",
+   "access": "勾当台公園駅から北へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "菊池一雄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15540/"
   },
   {
    "name": "菊竹 清文『Cosmos’85』",
@@ -277906,6 +283887,33 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10513/"
+  },
+  {
+   "name": "近岡善次郎『杜の讃歌』",
+   "lat": 38.2601309,
+   "lng": 140.8818312,
+   "address": "宮城県仙台市青葉区中央１丁目１",
+   "access": "仙台駅から南西へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1970年代後半",
+    "JR東日本",
+    "仙台市",
+    "仙台市営地下鉄東西線",
+    "仙台市地下鉄南北線",
+    "仙山線",
+    "仙石東北ライン",
+    "仙石線",
+    "宮城県",
+    "常磐線",
+    "東北新幹線",
+    "東北本線",
+    "近岡善次郎"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15446/"
   },
   {
    "name": "近持 イオリ『The Earth Vibration』",
@@ -278885,6 +284893,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01145/"
+  },
+  {
+   "name": "阿部 正基『のぞみ』",
+   "lat": 38.2671667,
+   "lng": 140.8712572,
+   "address": "宮城県仙台市青葉区本町３丁目",
+   "access": "勾当台公園駅から北へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "阿部正基"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15508/"
+  },
+  {
+   "name": "阿部 正基『志賀潔像』",
+   "lat": 38.2673999,
+   "lng": 140.8715071,
+   "address": "宮城県仙台市青葉区本町３丁目９",
+   "access": "勾当台公園駅から北東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "阿部正基"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15459/"
   },
   {
    "name": "阿部光成『想う人』",
@@ -280399,6 +286443,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13875/"
+  },
+  {
+   "name": "黒川晃彦『晴朗な日』",
+   "lat": 38.3197532,
+   "lng": 140.8792335,
+   "address": "宮城県仙台市泉区七北田",
+   "access": "泉中央駅から南へ約400m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "仙台市地下鉄南北線",
+    "宮城県",
+    "黒川晃彦"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15608/"
   },
   {
    "name": "黒川晃彦『木陰にて』",
