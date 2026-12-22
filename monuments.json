@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-22",
- "count": 15765,
+ "count": 16035,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -1237,6 +1237,24 @@
    "url": "https://www.memorial-object.jp/01135/"
   },
   {
+   "name": "HISOKA『巨大涅槃猫』",
+   "lat": 35.2264791,
+   "lng": 137.1035271,
+   "address": "愛知県瀬戸市薬師町１",
+   "access": "尾張瀬戸駅から東へ約630m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "HISOKA",
+    "名古屋鉄道瀬戸線",
+    "愛知県",
+    "瀬戸市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16084/"
+  },
+  {
    "name": "Haruyuki Uchida『重力環ー赤』",
    "lat": 35.7085249,
    "lng": 139.7414344,
@@ -1667,6 +1685,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11161/"
+  },
+  {
+   "name": "Keiji Ishida『千賀滉大デザインマンホール』",
+   "lat": 34.8372616,
+   "lng": 137.229528,
+   "address": "愛知県蒲郡市水竹町１５",
+   "access": "蒲郡駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2020年代後半",
+    "Keiji Ishida",
+    "愛知県",
+    "蒲郡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16086/"
   },
   {
    "name": "Koutetsu Okamura『Breakfast』",
@@ -5555,6 +5591,23 @@
    "url": "https://www.memorial-object.jp/08942/"
   },
   {
+   "name": "『JR金沢支社 最後の腕木式信号機』",
+   "lat": 35.9832564,
+   "lng": 136.4967805,
+   "address": "福井県大野市弥生町１",
+   "access": "越前大野駅から西へ約10m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大野市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15950/"
+  },
+  {
    "name": "『JR鉄道最高地点（1375m）』",
    "lat": 35.9449863,
    "lng": 138.4538444,
@@ -5858,6 +5911,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15469/"
+  },
+  {
+   "name": "『Keystone 82』",
+   "lat": 36.6944241,
+   "lng": 137.2102136,
+   "address": "富山県富山市安住町９",
+   "access": "電鉄富山駅から南西へ約780m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山地方鉄道本線",
+    "富山地方鉄道立山線",
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15857/"
   },
   {
    "name": "『King Kong』",
@@ -8241,6 +8313,23 @@
    "url": "https://www.memorial-object.jp/06058/"
   },
   {
+   "name": "『〇〇参道』",
+   "lat": 35.6541451,
+   "lng": 136.0755601,
+   "address": "福井県敦賀市曙町１１",
+   "access": "敦賀駅から約1.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15957/"
+  },
+  {
    "name": "『「HOPE SPRINGS ETERNAL」黒川晃彦』",
    "lat": 35.7203587,
    "lng": 139.7067198,
@@ -9006,6 +9095,23 @@
    "url": "https://www.memorial-object.jp/06890/"
   },
   {
+   "name": "『【おくのほそ道旧跡】芭蕉翁逗留出雲屋跡』",
+   "lat": 35.6557795,
+   "lng": 136.0698536,
+   "address": "福井県敦賀市相生町２",
+   "access": "敦賀駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "歴史",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15958/"
+  },
+  {
    "name": "『【市指定文化財】 粟野庚申講・粟野庚申塔群』",
    "lat": 35.7847037,
    "lng": 139.9991062,
@@ -9057,6 +9163,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14299/"
+  },
+  {
+   "name": "『あかぎれ地蔵』",
+   "lat": 38.3055819,
+   "lng": 140.9435412,
+   "address": "宮城県仙台市宮城野区岩切",
+   "access": "岩切駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "地蔵",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15834/"
   },
   {
    "name": "『あかりの木』",
@@ -9988,6 +10111,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03866/"
+  },
+  {
+   "name": "『おくのほそ道』",
+   "lat": 38.3058621,
+   "lng": 140.9435276,
+   "address": "宮城県仙台市宮城野区岩切",
+   "access": "岩切駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15835/"
   },
   {
    "name": "『おこけ石』",
@@ -11068,6 +11208,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09045/"
+  },
+  {
+   "name": "『お福池』",
+   "lat": 35.986259,
+   "lng": 136.4831687,
+   "address": "福井県大野市城町３",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15985/"
   },
   {
    "name": "『お稲荷さま』",
@@ -14961,6 +15118,23 @@
    "url": "https://www.memorial-object.jp/00448/"
   },
   {
+   "name": "『ねごりの子守唄の碑』",
+   "lat": 35.4379859,
+   "lng": 135.7823046,
+   "address": "福井県小浜市下根来",
+   "access": "新平野駅から約4.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小浜市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16061/"
+  },
+  {
    "name": "『ねずみ小僧次郎吉の墓』",
    "lat": 35.6934364,
    "lng": 139.7923525,
@@ -16065,6 +16239,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07453/"
+  },
+  {
+   "name": "『ふるさと眺望点』",
+   "lat": 36.694443,
+   "lng": 137.21048,
+   "address": "富山県富山市安住町",
+   "access": "電鉄富山駅から南西へ約770m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山地方鉄道本線",
+    "富山地方鉄道立山線",
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15869/"
   },
   {
    "name": "『ふれあい』",
@@ -18318,6 +18511,22 @@
    "url": "https://www.memorial-object.jp/04885/"
   },
   {
+   "name": "『アナライザー』",
+   "lat": 35.6535902,
+   "lng": 136.0730419,
+   "address": "福井県敦賀市本町１丁目９",
+   "access": "敦賀駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15959/"
+  },
+  {
    "name": "『アニメ聖地巡礼発祥の地』",
    "lat": 35.69497,
    "lng": 137.9326529,
@@ -18946,6 +19155,25 @@
    "url": "https://www.memorial-object.jp/09789/"
   },
   {
+   "name": "『イタイイタイ病　闘いの顕彰碑』",
+   "lat": 36.6749897,
+   "lng": 137.1716909,
+   "address": "富山県富山市婦中町田島４２２",
+   "access": "婦中鵜坂駅から南東へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "富山市",
+    "富山県",
+    "碑文",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15858/"
+  },
+  {
    "name": "『イメージキャラクター ひかる』",
    "lat": 36.0250027,
    "lng": 139.7691923,
@@ -19367,6 +19595,26 @@
    "url": "https://www.memorial-object.jp/08371/"
   },
   {
+   "name": "『エメラルダス』",
+   "lat": 35.6490361,
+   "lng": 136.0724766,
+   "address": "福井県敦賀市本町２丁目７",
+   "access": "敦賀駅から北西へ約580m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15928/"
+  },
+  {
    "name": "『エルヴィス・プレスリーの銅像』",
    "lat": 34.6785658,
    "lng": 135.1825243,
@@ -19558,6 +19806,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15614/"
+  },
+  {
+   "name": "『オバマ大統領』",
+   "lat": 35.4956873,
+   "lng": 135.7417283,
+   "address": "福井県小浜市小浜白鬚３９",
+   "access": "小浜駅から北西へ約560m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "小浜市",
+    "小浜線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15947/"
   },
   {
    "name": "『オバマ大統領』",
@@ -19787,6 +20053,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09319/"
+  },
+  {
+   "name": "『カッパのブロンズ像』",
+   "lat": 36.0156821,
+   "lng": 136.2750166,
+   "address": "福井県福井市安原町１",
+   "access": "越前東郷駅から南東へ約320m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR西日本",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15883/"
   },
   {
    "name": "『カッパの少女』",
@@ -20135,6 +20418,26 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00173_1.jpg",
    "url": "https://www.memorial-object.jp/00173/"
+  },
+  {
+   "name": "『ガラスのクレア』",
+   "lat": 35.6482901,
+   "lng": 136.0723338,
+   "address": "福井県敦賀市白銀町１０",
+   "access": "敦賀駅から北西へ約520m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15929/"
   },
   {
    "name": "『ガラスのピラミッド HIDAMARI』",
@@ -21655,6 +21958,46 @@
    "url": "https://www.memorial-object.jp/08383/"
   },
   {
+   "name": "『サーシャ』",
+   "lat": 35.6508697,
+   "lng": 136.0725557,
+   "address": "福井県敦賀市本町２丁目１０",
+   "access": "敦賀駅から北西へ約750m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15930/"
+  },
+  {
+   "name": "『サーシャの最期』",
+   "lat": 35.6500736,
+   "lng": 136.0724122,
+   "address": "福井県敦賀市本町２丁目１１",
+   "access": "敦賀駅から北西へ約680m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15931/"
+  },
+  {
    "name": "『サーラータイ』",
    "lat": 35.7165993,
    "lng": 139.7720468,
@@ -22335,6 +22678,26 @@
    "url": "https://www.memorial-object.jp/04214/"
   },
   {
+   "name": "『スカルダートの罠』",
+   "lat": 35.6490127,
+   "lng": 136.0722291,
+   "address": "福井県敦賀市白銀町",
+   "access": "敦賀駅から北西へ約590m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16017/"
+  },
+  {
    "name": "『スクリュー』",
    "lat": 33.2498524,
    "lng": 131.8650941,
@@ -22349,6 +22712,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12660/"
+  },
+  {
+   "name": "『スコミムス』",
+   "lat": 36.0623784,
+   "lng": 136.2226213,
+   "address": "福井県福井市中央１丁目",
+   "access": "福井駅から北東へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16001/"
   },
   {
    "name": "『スコープドッグ』",
@@ -22491,6 +22872,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15484/"
+  },
+  {
+   "name": "『スターシャ』",
+   "lat": 35.6518112,
+   "lng": 136.0727247,
+   "address": "福井県敦賀市本町１丁目１１",
+   "access": "敦賀駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15960/"
   },
   {
    "name": "『スッポン感謝之塔』",
@@ -22903,6 +23300,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02201/"
+  },
+  {
+   "name": "『タイムカプセル』",
+   "lat": 36.6933929,
+   "lng": 137.2094344,
+   "address": "富山県富山市本丸",
+   "access": "電鉄富山駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15872/"
   },
   {
    "name": "『タイムカプセル』",
@@ -23322,6 +23735,24 @@
    "url": "https://www.memorial-object.jp/03625/"
   },
   {
+   "name": "『ティラノサウルス』",
+   "lat": 36.0618276,
+   "lng": 136.2219715,
+   "address": "福井県福井市中央１丁目２",
+   "access": "福井駅から南西へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15884/"
+  },
+  {
    "name": "『テミス像』",
    "lat": 35.6683688,
    "lng": 139.7528054,
@@ -23573,6 +24004,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15616/"
+  },
+  {
+   "name": "『トリケラトプス』",
+   "lat": 36.061362,
+   "lng": 136.2239202,
+   "address": "福井県福井市手寄１丁目２",
+   "access": "福井駅から南東へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15885/"
   },
   {
    "name": "『トーテムポール』",
@@ -25024,6 +25473,60 @@
    "url": "https://www.memorial-object.jp/06319/"
   },
   {
+   "name": "『フクイサウルス』",
+   "lat": 36.0626509,
+   "lng": 136.2230616,
+   "address": "福井県福井市中央１丁目",
+   "access": "福井駅から北へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16002/"
+  },
+  {
+   "name": "『フクイティタン』",
+   "lat": 36.06256,
+   "lng": 136.2229184,
+   "address": "福井県福井市中央１丁目",
+   "access": "福井駅から北東へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16003/"
+  },
+  {
+   "name": "『フクイラプトル』",
+   "lat": 36.062703,
+   "lng": 136.2230618,
+   "address": "福井県福井市中央１丁目",
+   "access": "福井駅から北へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16004/"
+  },
+  {
    "name": "『フクロウ』",
    "lat": 35.6700302,
    "lng": 139.7570991,
@@ -25462,6 +25965,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02544/"
+  },
+  {
+   "name": "『プロメシューム』",
+   "lat": 35.6509132,
+   "lng": 136.0728105,
+   "address": "福井県敦賀市本町２丁目９",
+   "access": "敦賀駅から北西へ約740m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15932/"
   },
   {
    "name": "『プロメテウス』",
@@ -27146,6 +27669,26 @@
    "url": "https://www.memorial-object.jp/08401/"
   },
   {
+   "name": "『メーテルとの出会い』",
+   "lat": 35.6466451,
+   "lng": 136.0737842,
+   "address": "福井県敦賀市白銀町７",
+   "access": "敦賀駅から北西へ約300m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15933/"
+  },
+  {
    "name": "『モアイ像』",
    "lat": 34.3895988,
    "lng": 134.0527004,
@@ -27176,6 +27719,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14457/"
+  },
+  {
+   "name": "『モニュメント「福井豪雨の記憶」』",
+   "lat": 36.008384,
+   "lng": 136.351818,
+   "address": "福井県福井市獺ケ口町",
+   "access": "小和清水駅から約1.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "2000年代後半",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16005/"
   },
   {
    "name": "『モヤイ像』",
@@ -31392,6 +31952,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02207/"
+  },
+  {
+   "name": "『三姉妹像』",
+   "lat": 36.060291,
+   "lng": 136.2197513,
+   "address": "福井県福井市中央１丁目２１",
+   "access": "福井駅から南西へ約300m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15886/"
   },
   {
    "name": "『三字橋』",
@@ -36044,6 +36622,22 @@
    "url": "https://www.memorial-object.jp/07921/"
   },
   {
+   "name": "『世界人類が平和でありますように』",
+   "lat": 36.0620408,
+   "lng": 136.2282995,
+   "address": "福井県福井市日之出３丁目３",
+   "access": "新福井駅から南へ約350m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15887/"
+  },
+  {
    "name": "『世界平和を祈る 梛の御神木』",
    "lat": 33.7317162,
    "lng": 135.9839395,
@@ -39411,6 +40005,23 @@
    "url": "https://www.memorial-object.jp/03187/"
   },
   {
+   "name": "『九頭竜川震災復旧記念碑』",
+   "lat": 36.100967,
+   "lng": 136.2108544,
+   "address": "福井県福井市舟橋新１丁目１９０１",
+   "access": "中角駅から東へ約570m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15888/"
+  },
+  {
    "name": "『乾德山惠林禪寺』",
    "lat": 35.7266793,
    "lng": 138.7141185,
@@ -39576,6 +40187,23 @@
   },
   {
    "name": "『亀山公園』",
+   "lat": 35.9886455,
+   "lng": 136.4863746,
+   "address": "福井県大野市城町４",
+   "access": "北大野駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15986/"
+  },
+  {
+   "name": "『亀山公園』",
    "lat": 34.2841253,
    "lng": 133.8010492,
    "address": "香川県丸亀市一番丁",
@@ -39609,6 +40237,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04503/"
+  },
+  {
+   "name": "『亀山城改築記念植樹』",
+   "lat": 35.9863513,
+   "lng": 136.4831097,
+   "address": "福井県大野市城町３",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15987/"
   },
   {
    "name": "『亀岡町・山屋敷 辻標65番』",
@@ -40231,6 +40876,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07455/"
+  },
+  {
+   "name": "『二代大和田荘七翁寿像』",
+   "lat": 35.656543,
+   "lng": 136.0691327,
+   "address": "福井県敦賀市相生町７",
+   "access": "敦賀駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "歴史",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15961/"
   },
   {
    "name": "『二代将軍秀忠公小杉御殿跡』",
@@ -44035,6 +44697,23 @@
    "url": "https://www.memorial-object.jp/03416/"
   },
   {
+   "name": "『今井重助之碑』",
+   "lat": 35.6553081,
+   "lng": 136.063625,
+   "address": "福井県敦賀市結城町１４",
+   "access": "敦賀駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15962/"
+  },
+  {
    "name": "『今坂地蔵尊』",
    "lat": 35.6573428,
    "lng": 134.7506045,
@@ -44067,6 +44746,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13306/"
+  },
+  {
+   "name": "『今市 塩竈街道 辻標64番』",
+   "lat": 38.305258,
+   "lng": 140.9438073,
+   "address": "宮城県仙台市宮城野区岩切",
+   "access": "岩切駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15836/"
   },
   {
    "name": "『今松治郎之像』",
@@ -44950,6 +45645,23 @@
    "url": "https://www.memorial-object.jp/15682/"
   },
   {
+   "name": "『仙台港建設の碑』",
+   "lat": 38.27103,
+   "lng": 140.9983939,
+   "address": "宮城県仙台市宮城野区港２丁目",
+   "access": "中野栄駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15837/"
+  },
+  {
    "name": "『仙台白百合学園発祥の地』",
    "lat": 38.2649591,
    "lng": 140.8791746,
@@ -45005,6 +45717,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15571/"
+  },
+  {
+   "name": "『仙台電波高校・高専跡碑』",
+   "lat": 38.2447715,
+   "lng": 140.8665821,
+   "address": "宮城県仙台市太白区八木山緑町",
+   "access": "愛宕橋駅から約1.3km",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "仙台市",
+    "学校",
+    "宮城県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15845/"
   },
   {
    "name": "『仙台駅東第二土地区画整理事業 竣工記念』",
@@ -46420,6 +47151,24 @@
    "url": "https://www.memorial-object.jp/00191/"
   },
   {
+   "name": "『伊藤慎蔵先生顕彰碑』",
+   "lat": 35.9849224,
+   "lng": 136.4867719,
+   "address": "福井県大野市明倫町３",
+   "access": "越前大野駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15988/"
+  },
+  {
    "name": "『伊藤永之介 歌碑』",
    "lat": 39.7414409,
    "lng": 140.0788156,
@@ -47385,6 +48134,42 @@
    "url": "https://www.memorial-object.jp/04062/"
   },
   {
+   "name": "『佐佳枝廼社』",
+   "lat": 36.0636056,
+   "lng": 136.2182741,
+   "address": "福井県福井市大手３丁目９",
+   "access": "福井城址大名町駅から南東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15890/"
+  },
+  {
+   "name": "『佐佳枝廼社』",
+   "lat": 36.0645731,
+   "lng": 136.2185644,
+   "address": "福井県福井市大手３丁目１２",
+   "access": "福井城址大名町駅から北東へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15889/"
+  },
+  {
    "name": "『佐倉兵営跡』",
    "lat": 35.7201162,
    "lng": 140.2188586,
@@ -47545,6 +48330,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13392/"
+  },
+  {
+   "name": "『佐渡酒造』",
+   "lat": 35.6458283,
+   "lng": 136.07502,
+   "address": "福井県敦賀市白銀町５",
+   "access": "敦賀駅から北西へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15934/"
   },
   {
    "name": "『佐白山観光道路完成之碑』",
@@ -48478,6 +49283,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06743/"
+  },
+  {
+   "name": "『信じ合う愛』",
+   "lat": 35.6462642,
+   "lng": 136.074155,
+   "address": "福井県敦賀市白銀町５",
+   "access": "敦賀駅から北西へ約250m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15935/"
   },
   {
    "name": "『信仰碑』",
@@ -52274,6 +53099,23 @@
   },
   {
    "name": "『六地蔵』",
+   "lat": 36.0131482,
+   "lng": 136.2009946,
+   "address": "福井県福井市今市町２７",
+   "access": "ハーモニーホール駅から西へ約400m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15891/"
+  },
+  {
+   "name": "『六地蔵』",
    "lat": 34.7431209,
    "lng": 137.661847,
    "address": "静岡県浜松市中央区伊左地町",
@@ -52719,6 +53561,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02578/"
+  },
+  {
+   "name": "『六地蔵宝塔』",
+   "lat": 36.0581006,
+   "lng": 136.2094961,
+   "address": "福井県福井市足羽１丁目",
+   "access": "足羽山公園口駅から西へ約510m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16006/"
   },
   {
    "name": "『六地蔵尊』",
@@ -55630,6 +56489,22 @@
    "url": "https://www.memorial-object.jp/03141/"
   },
   {
+   "name": "『別れー出会い』",
+   "lat": 35.6516821,
+   "lng": 136.0727012,
+   "address": "福井県敦賀市本町１丁目１１",
+   "access": "敦賀駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15963/"
+  },
+  {
    "name": "『別れ道の地蔵』",
    "lat": 35.9056456,
    "lng": 139.400989,
@@ -55846,6 +56721,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07504/"
+  },
+  {
+   "name": "『別離』",
+   "lat": 35.6524956,
+   "lng": 136.0730921,
+   "address": "福井県敦賀市本町１丁目８",
+   "access": "敦賀駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15964/"
   },
   {
    "name": "『利休さん』",
@@ -56141,6 +57032,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13535/"
+  },
+  {
+   "name": "『前田正甫公像』",
+   "lat": 36.6937152,
+   "lng": 137.210906,
+   "address": "富山県富山市本丸１",
+   "access": "電鉄富山駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15866/"
   },
   {
    "name": "『前耕地観世音』",
@@ -58370,6 +59277,22 @@
    "url": "https://www.memorial-object.jp/15687/"
   },
   {
+   "name": "『北前船の帆モニュメント』",
+   "lat": 35.6602435,
+   "lng": 136.0718041,
+   "address": "福井県敦賀市桜町１",
+   "access": "敦賀駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15965/"
+  },
+  {
    "name": "『北千島慰霊之碑』",
    "lat": 43.0409839,
    "lng": 141.352458,
@@ -58706,6 +59629,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07417/"
+  },
+  {
+   "name": "『北庄城復元模型』",
+   "lat": 36.0601822,
+   "lng": 136.2198429,
+   "address": "福井県福井市中央１丁目２１",
+   "access": "福井駅から南西へ約300m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15892/"
   },
   {
    "name": "『北後野地蔵尊』",
@@ -63781,6 +64722,26 @@
    "url": "https://www.memorial-object.jp/00784/"
   },
   {
+   "name": "『友の眠る星』",
+   "lat": 35.6502414,
+   "lng": 136.0726885,
+   "address": "福井県敦賀市本町２丁目９",
+   "access": "敦賀駅から北西へ約680m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15936/"
+  },
+  {
    "name": "『友和』",
    "lat": 34.7125429,
    "lng": 137.7250625,
@@ -65084,6 +66045,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15380/"
+  },
+  {
+   "name": "『史跡 亀山城址』",
+   "lat": 35.9849853,
+   "lng": 136.4846731,
+   "address": "福井県大野市城町２",
+   "access": "越前大野駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大野市",
+    "歴史",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15989/"
   },
   {
    "name": "『史跡 五斗長垣内遺跡』",
@@ -67328,6 +68307,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00689/"
+  },
+  {
+   "name": "『史蹟　稲多宿場』",
+   "lat": 36.1019985,
+   "lng": 136.2246954,
+   "address": "福井県福井市稲多元町",
+   "access": "森田駅から約0.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "歴史",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16022/"
   },
   {
    "name": "『史蹟アメリカ領事館跡』",
@@ -72691,6 +73687,30 @@
    "url": "https://www.memorial-object.jp/06535/"
   },
   {
+   "name": "『国指定重要文化財 三光堂』",
+   "lat": 34.7171345,
+   "lng": 135.4141522,
+   "address": "兵庫県尼崎市開明町３丁目１",
+   "access": "尼崎駅から南西へ約330m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "兵庫県",
+    "宝塚線",
+    "尼崎市",
+    "東西線",
+    "碑文",
+    "神戸線",
+    "阪神なんば線",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/06535/"
+  },
+  {
    "name": "『国指定重要文化財 名草神社修理完成記念碑』",
    "lat": 35.4218648,
    "lng": 134.6565083,
@@ -73314,6 +74334,24 @@
   },
   {
    "name": "『圃場整備記念碑』",
+   "lat": 36.7405839,
+   "lng": 137.1853296,
+   "address": "富山県富山市布目",
+   "access": "呉羽駅から約2.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山市",
+    "富山県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15873/"
+  },
+  {
+   "name": "『圃場整備記念碑』",
    "lat": 32.8331312,
    "lng": 130.17187,
    "address": "長崎県雲仙市吾妻町阿母名",
@@ -73592,6 +74630,42 @@
    "url": "https://www.memorial-object.jp/13638/"
   },
   {
+   "name": "『國幣中社 若狭姫神社』",
+   "lat": 35.4791631,
+   "lng": 135.7810628,
+   "address": "福井県小浜市遠敷",
+   "access": "東小浜駅から南へ約670m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "小浜市",
+    "小浜線",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16020/"
+  },
+  {
+   "name": "『國幣中社 若狭彦神社』",
+   "lat": 35.4668614,
+   "lng": 135.779689,
+   "address": "福井県小浜市竜前",
+   "access": "東小浜駅から約2.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "小浜市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16062/"
+  },
+  {
    "name": "『國幣中社彌彦神社』",
    "lat": 37.7058902,
    "lng": 138.8279763,
@@ -73784,6 +74858,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13700/"
+  },
+  {
+   "name": "『土井利忠公像』",
+   "lat": 35.9852326,
+   "lng": 136.4822891,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16066/"
   },
   {
    "name": "『土井晩翠先生』",
@@ -74785,6 +75875,39 @@
    "url": "https://www.memorial-object.jp/06954/"
   },
   {
+   "name": "『地獄谷』",
+   "lat": 35.9859609,
+   "lng": 136.4829518,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16067/"
+  },
+  {
+   "name": "『地球と握手』",
+   "lat": 35.6629281,
+   "lng": 136.0724925,
+   "address": "福井県敦賀市金ケ崎町４４",
+   "access": "敦賀駅から約2.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15966/"
+  },
+  {
    "name": "『地球のうえにあそぶこどもたち』",
    "lat": 35.6592252,
    "lng": 139.7006309,
@@ -75256,6 +76379,57 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02384/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 36.0683769,
+   "lng": 136.2570024,
+   "address": "福井県福井市今泉町",
+   "access": "越前新保駅から約1.4km",
+   "categories": [
+    "田園・農地"
+   ],
+   "tags": [
+    "地蔵",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16024/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 36.0702006,
+   "lng": 136.2788611,
+   "address": "福井県福井市坂下町",
+   "access": "東藤島駅から約2.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16023/"
+  },
+  {
+   "name": "『地蔵』",
+   "lat": 36.086186,
+   "lng": 136.2730666,
+   "address": "福井県福井市上中町",
+   "access": "東藤島駅から東へ約290m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16007/"
   },
   {
    "name": "『地蔵』",
@@ -77549,6 +78723,23 @@
    "url": "https://www.memorial-object.jp/09370/"
   },
   {
+   "name": "『坂本弁護士一家 魚津メモリアル』",
+   "lat": 36.7535047,
+   "lng": 137.5039172,
+   "address": "富山県魚津市三ケ",
+   "access": "柳橋駅から約9.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "富山県",
+    "碑文",
+    "魚津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15880/"
+  },
+  {
    "name": "『坂本龍馬のぶーつ像』",
    "lat": 32.7489091,
    "lng": 129.8867522,
@@ -78337,6 +79528,27 @@
    "url": "https://www.memorial-object.jp/01244/"
   },
   {
+   "name": "『堀川改修記念碑』",
+   "lat": 35.4952246,
+   "lng": 135.7385264,
+   "address": "福井県小浜市小浜日吉",
+   "access": "小浜駅から北西へ約740m",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "1970年代後半",
+    "JR西日本",
+    "小浜市",
+    "小浜線",
+    "碑文",
+    "福井県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15982/"
+  },
+  {
    "name": "『堀田侯調練場跡』",
    "lat": 35.3852849,
    "lng": 136.295681,
@@ -78633,6 +79845,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03812/"
+  },
+  {
+   "name": "『堕涙碑』",
+   "lat": 36.062929,
+   "lng": 136.2140027,
+   "address": "福井県福井市中央３丁目５",
+   "access": "福井城址大名町駅から西へ約340m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15894/"
   },
   {
    "name": "『堤城の塩の道碑』",
@@ -79250,6 +80480,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14863/"
+  },
+  {
+   "name": "『塩硝櫓あと』",
+   "lat": 35.9868995,
+   "lng": 136.4828458,
+   "address": "福井県大野市城町３",
+   "access": "北大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15990/"
   },
   {
    "name": "『塩船平和観音』",
@@ -81808,6 +83055,23 @@
    "url": "https://www.memorial-object.jp/02245/"
   },
   {
+   "name": "『大和田莊一翁之像』",
+   "lat": 35.6592957,
+   "lng": 136.0716251,
+   "address": "福井県敦賀市桜町２",
+   "access": "敦賀駅から約1.7km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "敦賀市",
+    "歴史",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15967/"
+  },
+  {
    "name": "『大噴水建設記念碑』",
    "lat": 35.6833279,
    "lng": 139.7614646,
@@ -81924,6 +83188,24 @@
    "url": "https://www.memorial-object.jp/08506/"
   },
   {
+   "name": "『大土呂土地改良記念碑』",
+   "lat": 36.0068136,
+   "lng": 136.2123332,
+   "address": "福井県福井市大土呂町２６",
+   "access": "大土呂駅から南西へ約520m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15895/"
+  },
+  {
    "name": "『大地』",
    "lat": 31.8284405,
    "lng": 131.4465032,
@@ -81938,6 +83220,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12592/"
+  },
+  {
+   "name": "『大地からの円筒』",
+   "lat": 36.6945278,
+   "lng": 137.2116025,
+   "address": "富山県富山市新総曲輪",
+   "access": "電鉄富山駅から南西へ約720m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山地方鉄道本線",
+    "富山地方鉄道立山線",
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15870/"
   },
   {
    "name": "『大地のシンフォニー “豊穣への祈り”』",
@@ -83568,6 +84869,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01973/"
+  },
+  {
+   "name": "『大本営行在所記念碑』",
+   "lat": 36.0647319,
+   "lng": 136.2223202,
+   "address": "福井県福井市大手３丁目",
+   "access": "福井駅から北へ約290m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16008/"
   },
   {
    "name": "『大本山 大覺寺』",
@@ -85641,6 +86962,23 @@
    "url": "https://www.memorial-object.jp/07029/"
   },
   {
+   "name": "『大窪先生之碑』",
+   "lat": 36.0561421,
+   "lng": 136.2083096,
+   "address": "福井県福井市足羽上町",
+   "access": "商工会議所前駅から西へ約640m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16009/"
+  },
+  {
    "name": "『大経寺(顕本法華宗)』",
    "lat": 35.7603265,
    "lng": 140.2849702,
@@ -85937,6 +87275,24 @@
    "url": "https://www.memorial-object.jp/09054/"
   },
   {
+   "name": "『大谷吉継 敦賀城跡』",
+   "lat": 35.6550402,
+   "lng": 136.0634653,
+   "address": "福井県敦賀市結城町１４",
+   "access": "敦賀駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "歴史",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15968/"
+  },
+  {
    "name": "『大谷団体営土地改良総合整備事業竣工記念碑』",
    "lat": 35.9214583,
    "lng": 139.6743791,
@@ -86057,6 +87413,42 @@
    "url": "https://www.memorial-object.jp/07286/"
   },
   {
+   "name": "『大野中学校・大野高等学校跡』",
+   "lat": 35.9850125,
+   "lng": 136.4857106,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大野市",
+    "学校",
+    "歴史",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16068/"
+  },
+  {
+   "name": "『大野丸』",
+   "lat": 35.9851193,
+   "lng": 136.483098,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16069/"
+  },
+  {
    "name": "『大野伴睦記念碑』",
    "lat": 35.6548641,
    "lng": 139.747742,
@@ -86093,6 +87485,23 @@
    "url": "https://www.memorial-object.jp/12942/"
   },
   {
+   "name": "『大野市の花 コブシ』",
+   "lat": 35.985122,
+   "lng": 136.4830564,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16070/"
+  },
+  {
    "name": "『大野英令之墓』",
    "lat": 35.1581482,
    "lng": 139.8326889,
@@ -86107,6 +87516,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09554/"
+  },
+  {
+   "name": "『大野藩洋学館跡の碑』",
+   "lat": 35.9849175,
+   "lng": 136.486847,
+   "address": "福井県大野市明倫町３",
+   "access": "越前大野駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大野市",
+    "歴史",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15991/"
   },
   {
    "name": "『大門口』",
@@ -87380,6 +88807,24 @@
    "url": "https://www.memorial-object.jp/10891/"
   },
   {
+   "name": "『天守閣跡と福の井』",
+   "lat": 36.0655182,
+   "lng": 136.2210639,
+   "address": "福井県福井市大手３丁目１７",
+   "access": "福井城址大名町駅から北東へ約360m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15896/"
+  },
+  {
    "name": "『天平人の夢』",
    "lat": 35.6988027,
    "lng": 139.4655589,
@@ -88276,6 +89721,23 @@
    "url": "https://www.memorial-object.jp/02444/"
   },
   {
+   "name": "『天狗櫓化蔵』",
+   "lat": 35.9865083,
+   "lng": 136.4830685,
+   "address": "福井県大野市城町３",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15992/"
+  },
+  {
    "name": "『天王さま』",
    "lat": 35.671793,
    "lng": 139.5362826,
@@ -88597,6 +90059,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09496/"
+  },
+  {
+   "name": "『天皇陛下 皇后陛下 行幸啓記念』",
+   "lat": 35.6544633,
+   "lng": 136.0740313,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16033/"
   },
   {
    "name": "『天皇陛下　皇后陛下 百年行幸啓記念碑』",
@@ -92097,6 +93576,25 @@
    "url": "https://www.memorial-object.jp/05250/"
   },
   {
+   "name": "『姫宮を出て 彦宮へ秋日和』",
+   "lat": 35.4792863,
+   "lng": 135.7802338,
+   "address": "福井県小浜市遠敷",
+   "access": "東小浜駅から南へ約660m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "小浜市",
+    "小浜線",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16021/"
+  },
+  {
    "name": "『姫山公園』",
    "lat": 34.8393196,
    "lng": 134.6903803,
@@ -92869,6 +94367,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15648/"
+  },
+  {
+   "name": "『子安観音』",
+   "lat": 38.3020561,
+   "lng": 140.9391007,
+   "address": "宮城県仙台市宮城野区岩切",
+   "access": "岩切駅から約1.4km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15838/"
   },
   {
    "name": "『子安観音』",
@@ -94420,6 +95934,23 @@
    "url": "https://www.memorial-object.jp/08294/"
   },
   {
+   "name": "『宇野重吉演劇の碑』",
+   "lat": 36.0108719,
+   "lng": 136.23062,
+   "address": "福井県福井市太田町１５",
+   "access": "大土呂駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15951/"
+  },
+  {
    "name": "『守礼の門』",
    "lat": 36.8076762,
    "lng": 139.7117991,
@@ -94929,6 +96460,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04462/"
+  },
+  {
+   "name": "『安楽観音』",
+   "lat": 36.0537796,
+   "lng": 136.2168019,
+   "address": "福井県福井市西木田１丁目６",
+   "access": "商工会議所前駅から東へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15897/"
   },
   {
    "name": "『安産・子育て河童』",
@@ -95785,6 +97332,23 @@
    "url": "https://www.memorial-object.jp/07367/"
   },
   {
+   "name": "『官幣大社氣比神宮』",
+   "lat": 35.6543176,
+   "lng": 136.0737573,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16034/"
+  },
+  {
    "name": "『官幣大社竃山神社』",
    "lat": 34.1997399,
    "lng": 135.2052661,
@@ -95990,6 +97554,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10231/"
+  },
+  {
+   "name": "『宝くじ桜植栽地』",
+   "lat": 35.9852387,
+   "lng": 136.4831127,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16071/"
   },
   {
    "name": "『宝くじ桜植栽地』",
@@ -97511,6 +99092,25 @@
    "url": "https://www.memorial-object.jp/10016/"
   },
   {
+   "name": "『寄贈記念碑』",
+   "lat": 36.0655182,
+   "lng": 136.221101,
+   "address": "福井県福井市大手３丁目１７",
+   "access": "福井城址大名町駅から北東へ約360m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15898/"
+  },
+  {
    "name": "『寅』",
    "lat": 35.9918287,
    "lng": 139.4874821,
@@ -98089,6 +99689,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09378/"
+  },
+  {
+   "name": "『富山のくすりやさん』",
+   "lat": 36.7002257,
+   "lng": 137.21256,
+   "address": "富山県富山市新富町１丁目２",
+   "access": "富山駅から南西へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "富山地方鉄道富山港線",
+    "富山地方鉄道本線",
+    "富山地方鉄道立山線",
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15859/"
   },
   {
    "name": "『富山・散居村の民家』",
@@ -99211,6 +100831,23 @@
    "url": "https://www.memorial-object.jp/13846/"
   },
   {
+   "name": "『尊良親王御陵墓見込地』",
+   "lat": 35.6645673,
+   "lng": 136.0735139,
+   "address": "福井県敦賀市金ケ崎町１",
+   "access": "敦賀駅から約2.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15969/"
+  },
+  {
    "name": "『小中川土地改良区小中工区』",
    "lat": 35.5146291,
    "lng": 140.2964042,
@@ -100246,6 +101883,24 @@
    "url": "https://www.memorial-object.jp/04358/"
   },
   {
+   "name": "『小森翁崇德壽福碑』",
+   "lat": 35.6586825,
+   "lng": 136.0687866,
+   "address": "福井県敦賀市蓬萊町",
+   "access": "敦賀駅から約1.7km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "歴史",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16035/"
+  },
+  {
    "name": "『小江戸川越 山吹の里』",
    "lat": 35.9246722,
    "lng": 139.4919108,
@@ -101170,6 +102825,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15637/"
+  },
+  {
+   "name": "『少年 星野鉄郎』",
+   "lat": 35.6464097,
+   "lng": 136.0742757,
+   "address": "福井県敦賀市白銀町４",
+   "access": "敦賀駅から北西へ約250m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "少年",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15937/"
   },
   {
    "name": "『少年とボール』",
@@ -103722,6 +105398,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15255/"
+  },
+  {
+   "name": "『岡倉天心先生像』",
+   "lat": 36.064468,
+   "lng": 136.2188454,
+   "address": "福井県福井市大手３丁目１０",
+   "access": "福井城址大名町駅から北東へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15899/"
   },
   {
    "name": "『岡倉天心生誕之地』",
@@ -108050,6 +109743,26 @@
    "url": "https://www.memorial-object.jp/03279/"
   },
   {
+   "name": "『帰還』",
+   "lat": 35.6465236,
+   "lng": 136.0736018,
+   "address": "福井県敦賀市白銀町６",
+   "access": "敦賀駅から北西へ約310m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15938/"
+  },
+  {
    "name": "『常不軽菩薩』",
    "lat": 31.5777495,
    "lng": 130.5550761,
@@ -108271,6 +109984,23 @@
    "url": "https://www.memorial-object.jp/06767/"
   },
   {
+   "name": "『常燈』",
+   "lat": 36.0159875,
+   "lng": 136.2742036,
+   "address": "福井県福井市東郷二ケ町３６",
+   "access": "越前東郷駅から南へ約260m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR西日本",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15900/"
+  },
+  {
    "name": "『常燈明』",
    "lat": 35.7368654,
    "lng": 139.8955858,
@@ -108456,6 +110186,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03147/"
+  },
+  {
+   "name": "『幕末の大野藩に遊学した人々』",
+   "lat": 35.9849202,
+   "lng": 136.4868014,
+   "address": "福井県大野市明倫町３",
+   "access": "越前大野駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15993/"
   },
   {
    "name": "『幕末之劔豪櫛渕虚冲軒之碑』",
@@ -110840,6 +112587,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09893/"
+  },
+  {
+   "name": "『幸田文文学碑』",
+   "lat": 36.540058,
+   "lng": 137.5513778,
+   "address": "富山県富山市有峰",
+   "access": "水谷連絡所駅から約2.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山市",
+    "富山県",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15874/"
   },
   {
    "name": "『幸神』",
@@ -114843,6 +116608,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02626/"
+  },
+  {
+   "name": "『庚申塔』",
+   "lat": 35.7445024,
+   "lng": 139.6584761,
+   "address": "東京都練馬区桜台５丁目３９",
+   "access": "桜台駅から北西へ約730m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "庚申塔",
+    "東京都",
+    "東京都練馬区",
+    "碑文",
+    "西武池袋線",
+    "西武鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/02625/"
   },
   {
    "name": "『庚申塔』",
@@ -119208,6 +120993,23 @@
    "url": "https://www.memorial-object.jp/12926/"
   },
   {
+   "name": "『式内 大神下前神社』",
+   "lat": 35.6551947,
+   "lng": 136.0760808,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16036/"
+  },
+  {
    "name": "『式内 長田神社』",
    "lat": 34.6674691,
    "lng": 135.1513933,
@@ -119263,6 +121065,74 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08351/"
+  },
+  {
+   "name": "『式内攝社 天伊弉姫神社』",
+   "lat": 35.6548357,
+   "lng": 136.074382,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16037/"
+  },
+  {
+   "name": "『式内攝社 天伊弉彦神社』",
+   "lat": 35.6547974,
+   "lng": 136.0743888,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16038/"
+  },
+  {
+   "name": "『式内攝社 天利劔神社』",
+   "lat": 35.6548711,
+   "lng": 136.0743773,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16039/"
+  },
+  {
+   "name": "『式内攝社 角鹿神社』",
+   "lat": 35.6549894,
+   "lng": 136.0760634,
+   "address": "福井県敦賀市曙町１３",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15970/"
   },
   {
    "name": "『式内社 伊和志豆神社』",
@@ -119854,6 +121724,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05563/"
+  },
+  {
+   "name": "『弘法大師御舊跡』",
+   "lat": 35.6632968,
+   "lng": 136.0761626,
+   "address": "福井県敦賀市金ケ崎町１",
+   "access": "敦賀駅から約2.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "歴史",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15971/"
   },
   {
    "name": "『弘法大師爪彫り地蔵尊』",
@@ -121423,6 +123311,23 @@
    "url": "https://www.memorial-object.jp/08743/"
   },
   {
+   "name": "『御即位大典記念神苑』",
+   "lat": 35.6546189,
+   "lng": 136.0755336,
+   "address": "福井県敦賀市曙町１１",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15972/"
+  },
+  {
    "name": "『御即位御天禮奉賀記念樹』",
    "lat": 35.7000111,
    "lng": 139.2366321,
@@ -121850,6 +123755,23 @@
    "url": "https://www.memorial-object.jp/02268/"
   },
   {
+   "name": "『御大典記念 氣比の杜』",
+   "lat": 35.6553708,
+   "lng": 136.0752466,
+   "address": "福井県敦賀市曙町１１",
+   "access": "敦賀駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15973/"
+  },
+  {
    "name": "『御大典記念 見沼乃櫻』",
    "lat": 35.9142626,
    "lng": 139.6394774,
@@ -121987,6 +123909,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11332/"
+  },
+  {
+   "name": "『御大典記念参道改修』",
+   "lat": 35.6552298,
+   "lng": 136.0760909,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16040/"
   },
   {
    "name": "『御大典記念碑』",
@@ -122482,6 +124421,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12756/"
+  },
+  {
+   "name": "『御成婚記念植樹』",
+   "lat": 36.7584281,
+   "lng": 137.232711,
+   "address": "富山県富山市岩瀬白山町１０３",
+   "access": "競輪場前駅から北西へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山市",
+    "富山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15860/"
   },
   {
    "name": "『御成婚記念植樹』",
@@ -123000,6 +124957,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09946/"
+  },
+  {
+   "name": "『御祓車輌通路』",
+   "lat": 36.063624,
+   "lng": 136.2179603,
+   "address": "福井県福井市大手３丁目８",
+   "access": "福井城址大名町駅から南東へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15901/"
   },
   {
    "name": "『御神井道』",
@@ -123943,6 +125918,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03069/"
+  },
+  {
+   "name": "『御鷹道』",
+   "lat": 36.7575524,
+   "lng": 137.2288044,
+   "address": "富山県富山市東岩瀬町１５２",
+   "access": "競輪場前駅から西へ約450m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山市",
+    "富山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15861/"
   },
   {
    "name": "『復興のシンボル・オリーブの記念樹』",
@@ -126085,6 +128078,23 @@
   },
   {
    "name": "『忠霊塔』",
+   "lat": 36.7538287,
+   "lng": 137.2293429,
+   "address": "富山県富山市岩瀬御蔵町２７５",
+   "access": "東岩瀬駅から北西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "富山市",
+    "富山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15862/"
+  },
+  {
+   "name": "『忠霊塔』",
    "lat": 37.8507561,
    "lng": 136.920054,
    "address": "石川県輪島市海士町",
@@ -126597,6 +128607,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08173/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 35.9985495,
+   "lng": 136.2945601,
+   "address": "福井県福井市城戸ノ内町",
+   "access": "一乗谷駅から約1.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16025/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 36.0896336,
+   "lng": 136.2717747,
+   "address": "福井県福井市藤島町３７",
+   "access": "東藤島駅から北東へ約380m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15902/"
   },
   {
    "name": "『忠魂碑』",
@@ -129175,6 +131219,26 @@
    "url": "https://www.memorial-object.jp/11181/"
   },
   {
+   "name": "『惑星デザリアム』",
+   "lat": 35.6484798,
+   "lng": 136.0721386,
+   "address": "福井県敦賀市白銀町１１",
+   "access": "敦賀駅から北西へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15939/"
+  },
+  {
    "name": "『惜別の歌』",
    "lat": 36.3269148,
    "lng": 138.4201896,
@@ -129478,6 +131542,22 @@
    "url": "https://www.memorial-object.jp/05572/"
   },
   {
+   "name": "『愛宕坂』",
+   "lat": 36.0602476,
+   "lng": 136.2111709,
+   "address": "福井県福井市足羽１丁目３",
+   "access": "足羽山公園口駅から北西へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15903/"
+  },
+  {
    "name": "『愛宕大神』",
    "lat": 35.1412353,
    "lng": 136.0895478,
@@ -129583,6 +131663,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00865/"
+  },
+  {
+   "name": "『愛宕神社』",
+   "lat": 35.6638373,
+   "lng": 136.0752574,
+   "address": "福井県敦賀市金ケ崎町１",
+   "access": "敦賀駅から約2.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15974/"
   },
   {
    "name": "『愛宕神社』",
@@ -130450,6 +132547,25 @@
   },
   {
    "name": "『慰霊碑』",
+   "lat": 36.0582814,
+   "lng": 136.227951,
+   "address": "福井県福井市御幸１丁目１０",
+   "access": "福井駅から南東へ約560m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15904/"
+  },
+  {
+   "name": "『慰霊碑』",
    "lat": 33.994972,
    "lng": 135.5607507,
    "address": "和歌山県田辺市龍神村龍神",
@@ -130901,6 +133017,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00814/"
+  },
+  {
+   "name": "『慰霊碑跡』",
+   "lat": 36.7643526,
+   "lng": 137.5169296,
+   "address": "富山県魚津市二ケ",
+   "access": "柳橋駅から約7.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山県",
+    "歴史",
+    "魚津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15881/"
   },
   {
    "name": "『慰霊碑（戊辰・西南戦争戦死者）』",
@@ -132572,6 +134705,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13929/"
+  },
+  {
+   "name": "『戦災復興記念像』",
+   "lat": 36.6934635,
+   "lng": 137.2094571,
+   "address": "富山県富山市本丸",
+   "access": "電鉄富山駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15875/"
   },
   {
    "name": "『戦災復興記念碑』",
@@ -135119,6 +137268,22 @@
    "url": "https://www.memorial-object.jp/06505/"
   },
   {
+   "name": "『播隆上人像』",
+   "lat": 36.5656737,
+   "lng": 137.3931471,
+   "address": "富山県富山市亀谷",
+   "access": "本宮駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15876/"
+  },
+  {
    "name": "『攝政宮殿下御野立之跡』",
    "lat": 35.786369,
    "lng": 139.73019,
@@ -135156,6 +137321,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06067/"
+  },
+  {
+   "name": "『攝社 伊佐々別神社』",
+   "lat": 35.6547556,
+   "lng": 136.0744728,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16041/"
   },
   {
    "name": "『支倉常長像』",
@@ -136017,6 +138199,56 @@
    "url": "https://www.memorial-object.jp/08428/"
   },
   {
+   "name": "『敦賀城礎石』",
+   "lat": 35.6550361,
+   "lng": 136.06348,
+   "address": "福井県敦賀市結城町１４",
+   "access": "敦賀駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15975/"
+  },
+  {
+   "name": "『敦賀市指定文化財 天然記念物 気比神宮のユーカリノキ』",
+   "lat": 35.654523,
+   "lng": 136.0750414,
+   "address": "福井県敦賀市曙町１１",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15976/"
+  },
+  {
+   "name": "『敦賀市指定文化財 小刀根トンネル』",
+   "lat": 35.6029523,
+   "lng": 136.1362588,
+   "address": "福井県敦賀市刀根",
+   "access": "新疋田駅から約3.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16042/"
+  },
+  {
    "name": "『敬仰忠烈（忠霊塔）』",
    "lat": 35.68764,
    "lng": 139.5145918,
@@ -136615,6 +138847,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03029/"
+  },
+  {
+   "name": "『文珠地蔵』",
+   "lat": 35.4920972,
+   "lng": 135.7360203,
+   "address": "福井県小浜市小浜貴船１",
+   "access": "小浜駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "小浜市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15983/"
   },
   {
    "name": "『文珠菩薩』",
@@ -138633,6 +140882,26 @@
    "url": "https://www.memorial-object.jp/02808/"
   },
   {
+   "name": "『旅立ち』",
+   "lat": 35.6471153,
+   "lng": 136.0728608,
+   "address": "福井県敦賀市白銀町６",
+   "access": "敦賀駅から北西へ約400m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15940/"
+  },
+  {
    "name": "『旅籠屋(本金子屋)跡』",
    "lat": 35.444459,
    "lng": 139.5931207,
@@ -139438,6 +141707,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02146/"
+  },
+  {
+   "name": "『日朝親善紀念植樹』",
+   "lat": 35.6553228,
+   "lng": 136.0758783,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16043/"
   },
   {
    "name": "『日本で一番海から遠い地点』",
@@ -142444,6 +144730,23 @@
    "url": "https://www.memorial-object.jp/01778/"
   },
   {
+   "name": "『旧京町』",
+   "lat": 36.0645015,
+   "lng": 136.212042,
+   "address": "福井県福井市照手１丁目２",
+   "access": "福井城址大名町駅から西へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15905/"
+  },
+  {
    "name": "『旧今戸橋親柱』",
    "lat": 35.7172939,
    "lng": 139.8035308,
@@ -142777,6 +145080,23 @@
    "url": "https://www.memorial-object.jp/07881/"
   },
   {
+   "name": "『旧塩町』",
+   "lat": 36.0650348,
+   "lng": 136.2116403,
+   "address": "福井県福井市照手１丁目５",
+   "access": "福井城址大名町駅から西へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15906/"
+  },
+  {
    "name": "『旧多田院釈迦堂址』",
    "lat": 34.8604031,
    "lng": 135.402383,
@@ -142992,6 +145312,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10232/"
+  },
+  {
+   "name": "『旧山町』",
+   "lat": 36.0653328,
+   "lng": 136.2104478,
+   "address": "福井県福井市照手１丁目１５",
+   "access": "福井城址大名町駅から西へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15907/"
   },
   {
    "name": "『旧嵯峨立小学校跡』",
@@ -143345,6 +145682,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05584/"
+  },
+  {
+   "name": "『旧本町』",
+   "lat": 36.0635793,
+   "lng": 136.2139499,
+   "address": "福井県福井市順化２丁目１",
+   "access": "福井城址大名町駅から西へ約330m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15908/"
   },
   {
    "name": "『旧杉上西小学校創立百周年記念碑』",
@@ -144317,6 +146671,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09150/"
+  },
+  {
+   "name": "『旧飛騨街道起点』",
+   "lat": 36.688019,
+   "lng": 137.215012,
+   "address": "富山県富山市太田口通り１丁目２",
+   "access": "電鉄富山駅から約1.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15867/"
   },
   {
    "name": "『早尾今宮観音』",
@@ -145803,6 +148173,23 @@
    "url": "https://www.memorial-object.jp/08976/"
   },
   {
+   "name": "『明治天皇御駐輦之碑』",
+   "lat": 36.1020557,
+   "lng": 136.2247355,
+   "address": "福井県福井市稲多元町１",
+   "access": "森田駅から約0.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15952/"
+  },
+  {
    "name": "『明治天皇御駐輦阯』",
    "lat": 34.8147568,
    "lng": 138.1215562,
@@ -146602,6 +148989,23 @@
   },
   {
    "name": "『明治維新百年記念植樹』",
+   "lat": 35.6542702,
+   "lng": 136.0738626,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16044/"
+  },
+  {
+   "name": "『明治維新百年記念植樹』",
    "lat": 35.6681184,
    "lng": 139.7357599,
    "address": "東京都港区赤坂６丁目",
@@ -146905,6 +149309,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03284/"
+  },
+  {
+   "name": "『星野鉄郎とメーテル』",
+   "lat": 35.6455711,
+   "lng": 136.0752802,
+   "address": "福井県敦賀市鉄輪町１丁目",
+   "access": "敦賀駅から北西へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16018/"
   },
   {
    "name": "『春の歌／健康宣言都市』",
@@ -148207,6 +150631,22 @@
    "url": "https://www.memorial-object.jp/00275/"
   },
   {
+   "name": "『時空のたまご』",
+   "lat": 38.3500767,
+   "lng": 140.84362,
+   "address": "宮城県仙台市泉区明通２丁目",
+   "access": "泉中央駅から約4.4km",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15849/"
+  },
+  {
    "name": "『時空の蕾』",
    "lat": 31.9161352,
    "lng": 131.4263018,
@@ -148313,6 +150753,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10927/"
+  },
+  {
+   "name": "『時間城』",
+   "lat": 35.6494039,
+   "lng": 136.0725403,
+   "address": "福井県敦賀市本町２丁目８",
+   "access": "敦賀駅から北西へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15941/"
   },
   {
    "name": "『時雨桜の碑』",
@@ -149288,6 +151748,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13029/"
+  },
+  {
+   "name": "『月見御殿阯』",
+   "lat": 35.6662583,
+   "lng": 136.0743991,
+   "address": "福井県敦賀市泉",
+   "access": "敦賀駅から約2.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16045/"
   },
   {
    "name": "『有井翁頌徳碑』",
@@ -150380,6 +152857,22 @@
    "url": "https://www.memorial-object.jp/09782/"
   },
   {
+   "name": "『木材置き場』",
+   "lat": 35.430048,
+   "lng": 138.850467,
+   "address": "山梨県南都留郡山中湖村山中１４１９",
+   "access": "富士山駅から直線で約7.7km（最寄りのバス停：富士山山中湖 約460m）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "山中湖村",
+    "山梨県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/09782/"
+  },
+  {
    "name": "『木村勇樹君の碑』",
    "lat": 43.080095,
    "lng": 141.3318075,
@@ -150736,6 +153229,108 @@
    "url": "https://www.memorial-object.jp/06575/"
   },
   {
+   "name": "『末社 兒宮』",
+   "lat": 35.6551003,
+   "lng": 136.0760717,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16046/"
+  },
+  {
+   "name": "『末社 劔神社』",
+   "lat": 35.6550158,
+   "lng": 136.074355,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16047/"
+  },
+  {
+   "name": "『末社 擬領神社』",
+   "lat": 35.6547518,
+   "lng": 136.0744219,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16048/"
+  },
+  {
+   "name": "『末社 林神社』",
+   "lat": 35.6549447,
+   "lng": 136.0743661,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16049/"
+  },
+  {
+   "name": "『末社 金神社』",
+   "lat": 35.6549789,
+   "lng": 136.0743606,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16050/"
+  },
+  {
+   "name": "『末社 鏡神社』",
+   "lat": 35.6549102,
+   "lng": 136.0743715,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16051/"
+  },
+  {
    "name": "『本丸』",
    "lat": 39.7001746,
    "lng": 141.1501108,
@@ -150785,6 +153380,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13242/"
+  },
+  {
+   "name": "『本丸城門あと』",
+   "lat": 35.9868833,
+   "lng": 136.4840924,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16072/"
   },
   {
    "name": "『本丸虎口跡』",
@@ -152153,6 +154765,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03789/"
+  },
+  {
+   "name": "『杉田玄白之像』",
+   "lat": 35.494417,
+   "lng": 135.74564,
+   "address": "福井県小浜市大手町１",
+   "access": "小浜駅から北へ約310m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "JR西日本",
+    "小浜市",
+    "小浜線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15948/"
   },
   {
    "name": "『杉谷雪撨芦雁画碑』",
@@ -155539,6 +158169,23 @@
    "url": "https://www.memorial-object.jp/15711/"
   },
   {
+   "name": "『東升形』",
+   "lat": 35.9865474,
+   "lng": 136.4832321,
+   "address": "福井県大野市城町３",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15994/"
+  },
+  {
    "name": "『東南口』",
    "lat": 35.6896145,
    "lng": 139.7015889,
@@ -155889,6 +158536,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15764/"
+  },
+  {
+   "name": "『東日本大震災慰霊の塔』",
+   "lat": 38.2569206,
+   "lng": 141.0030153,
+   "address": "宮城県仙台市宮城野区蒲生５丁目",
+   "access": "中野栄駅から約3.1km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15839/"
   },
   {
    "name": "『東日本大震災慰霊碑』",
@@ -156446,23 +159109,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09989/"
-  },
-  {
-   "name": "『東館』",
-   "lat": 40.7182317,
-   "lng": 140.606712,
-   "address": "青森県青森市浪岡大字浪岡",
-   "access": "浪岡駅から約2.3km",
-   "categories": [
-    "公園"
-   ],
-   "tags": [
-    "碑文",
-    "青森市",
-    "青森県"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/11333/"
   },
   {
    "name": "『東館』",
@@ -157053,6 +159699,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04492/"
+  },
+  {
+   "name": "『松川磯部堤竣工記念碑』",
+   "lat": 36.6846204,
+   "lng": 137.2018937,
+   "address": "富山県富山市布瀬町１丁目３",
+   "access": "電鉄富山駅から約2.1km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "富山市",
+    "富山県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15868/"
+  },
+  {
+   "name": "『松平春嶽公像』",
+   "lat": 36.0658618,
+   "lng": 136.219473,
+   "address": "福井県福井市大手３丁目",
+   "access": "福井城址大名町駅から北東へ約280m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16010/"
   },
   {
    "name": "『松平頼壽伯胸像』",
@@ -158449,6 +161131,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11812/"
+  },
+  {
+   "name": "『柴田勝家像』",
+   "lat": 36.0602737,
+   "lng": 136.2197921,
+   "address": "福井県福井市中央１丁目２１",
+   "access": "福井駅から南西へ約300m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15909/"
   },
   {
    "name": "『柴田徳次郎像』",
@@ -161290,6 +163990,24 @@
    "url": "https://www.memorial-object.jp/01791/"
   },
   {
+   "name": "『榮稲荷大明神』",
+   "lat": 36.063876,
+   "lng": 136.218201,
+   "address": "福井県福井市大手３丁目９",
+   "access": "福井城址大名町駅から東へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15910/"
+  },
+  {
    "name": "『榮龍神』",
    "lat": 35.5630599,
    "lng": 139.7107616,
@@ -161581,6 +164299,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06264/"
+  },
+  {
+   "name": "『権現宮跡』",
+   "lat": 35.9867411,
+   "lng": 136.4830752,
+   "address": "福井県大野市城町３",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "歴史",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15995/"
   },
   {
    "name": "『権現様』",
@@ -162325,6 +165061,22 @@
    "url": "https://www.memorial-object.jp/14497/"
   },
   {
+   "name": "『橋本左内の墓』",
+   "lat": 36.0594981,
+   "lng": 136.2125875,
+   "address": "福井県福井市左内町７",
+   "access": "足羽山公園口駅から北西へ約280m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15911/"
+  },
+  {
    "name": "『橋本橋竣工記念碑』",
    "lat": 34.3150068,
    "lng": 135.612877,
@@ -162510,6 +165262,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13244/"
+  },
+  {
+   "name": "『機業記念碑』",
+   "lat": 36.1060794,
+   "lng": 136.2250194,
+   "address": "福井県福井市古市２丁目１",
+   "access": "森田駅から南東へ約450m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15912/"
   },
   {
    "name": "『機銃掃射の塀』",
@@ -163804,6 +166574,23 @@
    "url": "https://www.memorial-object.jp/12451/"
   },
   {
+   "name": "『武器櫓あと』",
+   "lat": 35.9861811,
+   "lng": 136.4829626,
+   "address": "福井県大野市城町３",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15996/"
+  },
+  {
    "name": "『武家屋敷公園』",
    "lat": 34.7478792,
    "lng": 134.3894504,
@@ -164128,6 +166915,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09850/"
+  },
+  {
+   "name": "『武者登り』",
+   "lat": 35.986609,
+   "lng": 136.4833947,
+   "address": "福井県大野市城町３",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15997/"
   },
   {
    "name": "『武蔵一之宮 小野神社』",
@@ -164985,6 +167789,23 @@
    "url": "https://www.memorial-object.jp/06186/"
   },
   {
+   "name": "『殉職警防員團之碑』",
+   "lat": 36.6936183,
+   "lng": 137.2104823,
+   "address": "富山県富山市本丸",
+   "access": "電鉄富山駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "富山市",
+    "富山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15877/"
+  },
+  {
    "name": "『殉難の碑』",
    "lat": 34.2628404,
    "lng": 133.5705292,
@@ -165143,6 +167964,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10217/"
+  },
+  {
+   "name": "『母との記憶』",
+   "lat": 35.6468363,
+   "lng": 136.0734221,
+   "address": "福井県敦賀市白銀町７",
+   "access": "敦賀駅から北西へ約340m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15942/"
   },
   {
    "name": "『母と子』",
@@ -165906,6 +168747,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03107/"
+  },
+  {
+   "name": "『氣比乃長命水』",
+   "lat": 35.6544889,
+   "lng": 136.0744292,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16052/"
   },
   {
    "name": "『氣生神社』",
@@ -168298,6 +171156,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02962/"
+  },
+  {
+   "name": "『永遠の星の海へ』",
+   "lat": 35.6475006,
+   "lng": 136.0722419,
+   "address": "福井県敦賀市白銀町１０",
+   "access": "敦賀駅から北西へ約470m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15943/"
   },
   {
    "name": "『求女塚之碑』",
@@ -171106,6 +173984,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09232/"
+  },
+  {
+   "name": "『波来の地 石碑』",
+   "lat": 38.2560172,
+   "lng": 140.9635332,
+   "address": "宮城県仙台市宮城野区岡田",
+   "access": "荒井駅から約1.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15840/"
   },
   {
    "name": "『波照間之碑』",
@@ -177365,6 +180260,24 @@
    "url": "https://www.memorial-object.jp/15153/"
   },
   {
+   "name": "『湊栄吉翁寿像』",
+   "lat": 36.7584574,
+   "lng": 137.2327365,
+   "address": "富山県富山市岩瀬白山町１０３",
+   "access": "競輪場前駅から北西へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山市",
+    "富山県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15863/"
+  },
+  {
    "name": "『湊町道路元標』",
    "lat": 35.2159321,
    "lng": 139.8704027,
@@ -180723,6 +183636,23 @@
    "url": "https://www.memorial-object.jp/13934/"
   },
   {
+   "name": "『焼米出土』",
+   "lat": 35.6647525,
+   "lng": 136.0752721,
+   "address": "福井県敦賀市泉",
+   "access": "敦賀駅から約2.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16053/"
+  },
+  {
    "name": "『焼米坂』",
    "lat": 35.8454357,
    "lng": 139.6586604,
@@ -181014,6 +183944,24 @@
    "url": "https://www.memorial-object.jp/06118/"
   },
   {
+   "name": "『熊谷三太郎翁像』",
+   "lat": 36.0645357,
+   "lng": 136.220051,
+   "address": "福井県福井市大手３丁目１１",
+   "access": "福井城址大名町駅から東へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "歴史",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15913/"
+  },
+  {
    "name": "『熊谷塚』",
    "lat": 34.7032699,
    "lng": 137.6775567,
@@ -181028,6 +183976,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13040/"
+  },
+  {
+   "name": "『熊谷太三郎先生像』",
+   "lat": 36.0645379,
+   "lng": 136.2199223,
+   "address": "福井県福井市大手３丁目１１",
+   "access": "福井城址大名町駅から東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15914/"
   },
   {
    "name": "『熊谷市立女子校等学校 開校記念碑』",
@@ -182279,6 +185244,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03038/"
+  },
+  {
+   "name": "『特別史跡 一乗谷朝倉氏遺跡』",
+   "lat": 35.9958809,
+   "lng": 136.2909123,
+   "address": "福井県福井市西新町",
+   "access": "一乗谷駅から約2.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16027/"
+  },
+  {
+   "name": "『特別史跡 一乗谷朝倉氏遺跡』",
+   "lat": 35.9997189,
+   "lng": 136.2952047,
+   "address": "福井県福井市城戸ノ内町",
+   "access": "一乗谷駅から約1.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16026/"
+  },
+  {
+   "name": "『特別史跡 一乗谷朝倉氏遺跡』",
+   "lat": 36.00891,
+   "lng": 136.3007775,
+   "address": "福井県福井市安波賀町",
+   "access": "一乗谷駅から南東へ約610m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "歴史",
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16011/"
   },
   {
    "name": "『特別史跡 五稜郭跡』",
@@ -183978,6 +186997,22 @@
    "url": "https://www.memorial-object.jp/08733/"
   },
   {
+   "name": "『献 櫻樹』",
+   "lat": 35.6547756,
+   "lng": 136.0753985,
+   "address": "福井県敦賀市曙町１１",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15977/"
+  },
+  {
    "name": "『献木　紀元二千六百年記念』",
    "lat": 35.6380738,
    "lng": 139.680102,
@@ -184693,6 +187728,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14574/"
+  },
+  {
+   "name": "『猿田彦神社』",
+   "lat": 35.6544483,
+   "lng": 136.0740698,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.1km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16054/"
   },
   {
    "name": "『猿田彦神社の塩の道碑』",
@@ -187369,6 +190421,23 @@
    "url": "https://www.memorial-object.jp/10099/"
   },
   {
+   "name": "『由利公正宅跡』",
+   "lat": 36.0601551,
+   "lng": 136.2154624,
+   "address": "福井県福井市毛矢２丁目１",
+   "access": "足羽山公園口駅から北へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "歴史",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15915/"
+  },
+  {
    "name": "『由利鎌之助像』",
    "lat": 36.3993613,
    "lng": 138.2549136,
@@ -188716,6 +191785,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04981/"
+  },
+  {
+   "name": "『疋田舟川』",
+   "lat": 35.6017947,
+   "lng": 136.1001959,
+   "address": "福井県敦賀市疋田",
+   "access": "新疋田駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16055/"
   },
   {
    "name": "『疏水豊穣』",
@@ -191645,6 +194731,23 @@
    "url": "https://www.memorial-object.jp/09561/"
   },
   {
+   "name": "『百閒坂（登り口）』",
+   "lat": 35.9856738,
+   "lng": 136.4837283,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16073/"
+  },
+  {
    "name": "『百閒蔵跡と都留穀留御番所跡』",
    "lat": 34.747782,
    "lng": 134.8060179,
@@ -192105,6 +195208,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01489/"
+  },
+  {
+   "name": "『皇太子殿下臺臨之碑』",
+   "lat": 35.6662234,
+   "lng": 136.0743025,
+   "address": "福井県敦賀市泉",
+   "access": "敦賀駅から約2.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16056/"
   },
   {
    "name": "『皇太子殿下行啓記念碑』",
@@ -192874,6 +195994,24 @@
    "url": "https://www.memorial-object.jp/11845/"
   },
   {
+   "name": "『県営北今泉土地改良記念碑』",
+   "lat": 36.0710071,
+   "lng": 136.2569666,
+   "address": "福井県福井市今泉町",
+   "access": "越前新保駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16028/"
+  },
+  {
    "name": "『県営千ヶ滝農業水利改良事業竣工記念碑』",
    "lat": 36.3305706,
    "lng": 138.526934,
@@ -193139,6 +196277,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01811/"
+  },
+  {
+   "name": "『真宗大谷派 眞願寺』",
+   "lat": 35.6553768,
+   "lng": 136.0636575,
+   "address": "福井県敦賀市結城町１４",
+   "access": "敦賀駅から約1.6km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15978/"
   },
   {
    "name": "『真山青果の碑』",
@@ -197069,6 +200224,24 @@
    "url": "https://www.memorial-object.jp/06197/"
   },
   {
+   "name": "『破堤復旧の碑』",
+   "lat": 36.052764,
+   "lng": 136.221376,
+   "address": "福井県福井市春日１丁目１６",
+   "access": "商工会議所前駅から東へ約590m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2000年代後半",
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15882/"
+  },
+  {
    "name": "『硯』",
    "lat": 34.7527809,
    "lng": 135.4156713,
@@ -199353,6 +202526,40 @@
    "url": "https://www.memorial-object.jp/10270/"
   },
   {
+   "name": "『神明社内宮』",
+   "lat": 35.6551415,
+   "lng": 136.0744106,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16057/"
+  },
+  {
+   "name": "『神明社外宮』",
+   "lat": 35.6551349,
+   "lng": 136.07435,
+   "address": "福井県敦賀市曙町",
+   "access": "敦賀駅から約1.2km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "敦賀市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16058/"
+  },
+  {
    "name": "『神明神社大榊』",
    "lat": 36.0457325,
    "lng": 139.5754312,
@@ -200318,6 +203525,97 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15278/"
+  },
+  {
+   "name": "『福井城墟碑』",
+   "lat": 36.0643887,
+   "lng": 136.2218176,
+   "address": "福井県福井市大手３丁目",
+   "access": "福井駅から北へ約250m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16012/"
+  },
+  {
+   "name": "『福井城郭の復元』",
+   "lat": 36.0589559,
+   "lng": 136.2105014,
+   "address": "福井県福井市足羽１丁目６",
+   "access": "足羽山公園口駅から西へ約430m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15916/"
+  },
+  {
+   "name": "『福井県庁』",
+   "lat": 36.064443,
+   "lng": 136.2215678,
+   "address": "福井県福井市大手３丁目",
+   "access": "福井駅から北へ約260m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16013/"
+  },
+  {
+   "name": "『福井県警察本部』",
+   "lat": 36.0645005,
+   "lng": 136.2213942,
+   "address": "福井県福井市大手３丁目",
+   "access": "福井駅から北へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16014/"
+  },
+  {
+   "name": "『福井駅前シンボルロード』",
+   "lat": 36.0626315,
+   "lng": 136.2224287,
+   "address": "福井県福井市大手２丁目６",
+   "access": "福井駅から北へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "ハピラインふくい線",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15917/"
   },
   {
    "name": "『福住』",
@@ -202520,6 +205818,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02318/"
+  },
+  {
+   "name": "『稲荷大神』",
+   "lat": 35.5141636,
+   "lng": 135.7502125,
+   "address": "福井県小浜市下竹原１",
+   "access": "小浜駅から約2.5km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "小浜市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15984/"
   },
   {
    "name": "『稲荷大神』",
@@ -210908,6 +214222,22 @@
    "url": "https://www.memorial-object.jp/07635/"
   },
   {
+   "name": "『簡易水道竣工記念』",
+   "lat": 35.4376669,
+   "lng": 135.7821322,
+   "address": "福井県小浜市下根来",
+   "access": "新平野駅から約4.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "小浜市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16063/"
+  },
+  {
    "name": "『簡易水道竣工記念碑』",
    "lat": 32.7281566,
    "lng": 130.7129924,
@@ -211605,6 +214935,43 @@
   },
   {
    "name": "『紀念碑』",
+   "lat": 36.6927809,
+   "lng": 137.2095568,
+   "address": "富山県富山市本丸",
+   "access": "電鉄富山駅から約1.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "富山市",
+    "富山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15878/"
+  },
+  {
+   "name": "『紀念碑』",
+   "lat": 36.698989,
+   "lng": 137.250473,
+   "address": "富山県富山市荒川２丁目３",
+   "access": "東新庄駅から西へ約250m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山地方鉄道本線",
+    "富山地方鉄道立山線",
+    "富山市",
+    "富山県",
+    "明治時代",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15855/"
+  },
+  {
+   "name": "『紀念碑』",
    "lat": 34.175992,
    "lng": 131.63861,
    "address": "山口県山口市徳地伊賀地",
@@ -211892,6 +215259,23 @@
    "url": "https://www.memorial-object.jp/14815/"
   },
   {
+   "name": "『紫山公園』",
+   "lat": 38.3485585,
+   "lng": 140.8249285,
+   "address": "宮城県仙台市泉区紫山５丁目",
+   "access": "泉中央駅から約5.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15850/"
+  },
+  {
    "name": "『紫峡と智壽子の句碑』",
    "lat": 34.6948993,
    "lng": 135.1901344,
@@ -212037,6 +215421,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12979/"
+  },
+  {
+   "name": "『細井順子碑』",
+   "lat": 36.0591532,
+   "lng": 136.210883,
+   "address": "福井県福井市足羽１丁目６",
+   "access": "足羽山公園口駅から西へ約400m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15918/"
   },
   {
    "name": "『細井魚袋歌碑』",
@@ -212321,6 +215722,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03249/"
+  },
+  {
+   "name": "『経塔』",
+   "lat": 38.2516356,
+   "lng": 140.8665675,
+   "address": "宮城県仙台市青葉区霊屋下",
+   "access": "大町西公園駅から約0.8km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15830/"
   },
   {
    "name": "『経塚』",
@@ -212631,6 +216049,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06123/"
+  },
+  {
+   "name": "『継体天皇御世系碑』",
+   "lat": 36.0580631,
+   "lng": 136.2099268,
+   "address": "福井県福井市足羽１丁目８",
+   "access": "足羽山公園口駅から西へ約470m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15919/"
   },
   {
    "name": "『継往開來』",
@@ -213424,6 +216859,23 @@
    "url": "https://www.memorial-object.jp/14659/"
   },
   {
+   "name": "『縣社 柳廼社』",
+   "lat": 35.9849873,
+   "lng": 136.4854959,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.0km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16074/"
+  },
+  {
    "name": "『縣社 柿本神社』",
    "lat": 34.6500512,
    "lng": 135.0016509,
@@ -213854,6 +217306,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14464/"
+  },
+  {
+   "name": "『美濃道』",
+   "lat": 35.9850168,
+   "lng": 136.4845544,
+   "address": "福井県大野市城町２",
+   "access": "越前大野駅から約1.1km",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15998/"
   },
   {
    "name": "『美濃部達吉生家跡』",
@@ -214435,6 +217904,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09732/"
+  },
+  {
+   "name": "『翔き』",
+   "lat": 35.6402919,
+   "lng": 136.0323062,
+   "address": "福井県敦賀市沓見",
+   "access": "粟野駅から約2.6km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16059/"
   },
   {
    "name": "『翔く』",
@@ -216099,6 +219584,23 @@
    "url": "https://www.memorial-object.jp/02608/"
   },
   {
+   "name": "『自然災害伝承碑』",
+   "lat": 38.2571287,
+   "lng": 141.0031531,
+   "address": "宮城県仙台市宮城野区蒲生５丁目",
+   "access": "中野栄駅から約3.0km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15841/"
+  },
+  {
    "name": "『自由の女神』",
    "lat": 32.7892863,
    "lng": 130.3677496,
@@ -216619,6 +220121,23 @@
    "url": "https://www.memorial-object.jp/02021/"
   },
   {
+   "name": "『舟橋の碑』",
+   "lat": 36.0997049,
+   "lng": 136.2269561,
+   "address": "福井県福井市舟橋町７",
+   "access": "森田駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15953/"
+  },
+  {
    "name": "『舟溝開砕記念の塔』",
    "lat": 24.3545484,
    "lng": 124.2454241,
@@ -216839,6 +220358,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13711/"
+  },
+  {
+   "name": "『船場跡』",
+   "lat": 36.0685927,
+   "lng": 136.2600361,
+   "address": "福井県福井市東今泉町１３",
+   "access": "越前新保駅から約1.5km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15954/"
   },
   {
    "name": "『船明の二本杉』",
@@ -217563,6 +221099,23 @@
    "url": "https://www.memorial-object.jp/00594/"
   },
   {
+   "name": "『芭蕉宿泊地洞哉宅跡』",
+   "lat": 36.0592648,
+   "lng": 136.2126558,
+   "address": "福井県福井市左内町７",
+   "access": "足羽山公園口駅から北西へ約260m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "歴史",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15920/"
+  },
+  {
    "name": "『芭蕉庵史跡』",
    "lat": 35.684061,
    "lng": 139.7943795,
@@ -218238,6 +221791,23 @@
    "url": "https://www.memorial-object.jp/05820/"
   },
   {
+   "name": "『芳の川樋門竣工の碑』",
+   "lat": 36.1020957,
+   "lng": 136.2247827,
+   "address": "福井県福井市稲多元町１",
+   "access": "森田駅から約0.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15955/"
+  },
+  {
    "name": "『芳烈平朽』",
    "lat": 34.6896682,
    "lng": 135.1911567,
@@ -218255,6 +221825,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06470/"
+  },
+  {
+   "name": "『芳賀矢一ゆかりの地』",
+   "lat": 36.0619989,
+   "lng": 136.2293416,
+   "address": "福井県福井市日之出３丁目１７",
+   "access": "新福井駅から南東へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15921/"
   },
   {
    "name": "『芳養一里塚』",
@@ -218649,6 +222235,23 @@
    "url": "https://www.memorial-object.jp/00123/"
   },
   {
+   "name": "『若林城跡』",
+   "lat": 38.2383191,
+   "lng": 140.9024232,
+   "address": "宮城県仙台市若林区古城２丁目",
+   "access": "河原町駅から約1.3km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15844/"
+  },
+  {
    "name": "『若柳観音菩薩』",
    "lat": 35.7264343,
    "lng": 139.77094,
@@ -218873,6 +222476,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05632/"
+  },
+  {
+   "name": "『英雄の丘』",
+   "lat": 35.6526476,
+   "lng": 136.0728729,
+   "address": "福井県敦賀市本町１丁目１０",
+   "access": "敦賀駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15979/"
   },
   {
    "name": "『英霊に捧ぐ』",
@@ -219229,6 +222848,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02564/"
+  },
+  {
+   "name": "『茶筅塚』",
+   "lat": 36.693795,
+   "lng": 137.2116168,
+   "address": "富山県富山市本丸１",
+   "access": "電鉄富山駅から南へ約790m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山地方鉄道本線",
+    "富山地方鉄道立山線",
+    "富山市",
+    "富山県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15864/"
   },
   {
    "name": "『茶筅塚』",
@@ -219833,6 +223472,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01054/"
+  },
+  {
+   "name": "『莨屋旅館跡』",
+   "lat": 36.0653446,
+   "lng": 136.21041,
+   "address": "福井県福井市照手１丁目１５",
+   "access": "福井城址大名町駅から西へ約670m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15922/"
   },
   {
    "name": "『菅公一千年奈』",
@@ -221133,6 +224790,23 @@
    "url": "https://www.memorial-object.jp/12815/"
   },
   {
+   "name": "『蒲生地蔵尊』",
+   "lat": 38.256159,
+   "lng": 141.0039393,
+   "address": "宮城県仙台市宮城野区蒲生",
+   "access": "中野栄駅から約3.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "地蔵",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15842/"
+  },
+  {
    "name": "『蒲田橋』",
    "lat": 35.5626262,
    "lng": 139.7206664,
@@ -221332,6 +225006,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09596/"
+  },
+  {
+   "name": "『蓮如上人御尊像』",
+   "lat": 36.0900712,
+   "lng": 136.2719348,
+   "address": "福井県福井市藤島町３７",
+   "access": "東藤島駅から北東へ約430m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15923/"
   },
   {
    "name": "『蓮如上人御旧跡』",
@@ -222247,6 +225937,23 @@
    "url": "https://www.memorial-object.jp/04958/"
   },
   {
+   "name": "『藤島城跡』",
+   "lat": 36.0898249,
+   "lng": 136.271438,
+   "address": "福井県福井市藤島町３７",
+   "access": "東藤島駅から北へ約380m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15924/"
+  },
+  {
    "name": "『藤崎願掛け地蔵』",
    "lat": 35.5291014,
    "lng": 139.7232554,
@@ -222500,6 +226207,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11269/"
+  },
+  {
+   "name": "『藺草記念碑』",
+   "lat": 36.0735303,
+   "lng": 136.2694718,
+   "address": "福井県福井市堅達町２４",
+   "access": "追分口駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15956/"
   },
   {
    "name": "『蘭渓燈籠』",
@@ -224255,6 +227980,23 @@
    "url": "https://www.memorial-object.jp/13401/"
   },
   {
+   "name": "『西升形』",
+   "lat": 35.9864432,
+   "lng": 136.4830068,
+   "address": "福井県大野市城町３",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15999/"
+  },
+  {
    "name": "『西南の役回顧之碑』",
    "lat": 32.8031898,
    "lng": 130.7042838,
@@ -224305,6 +228047,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14930/"
+  },
+  {
+   "name": "『西南戦争戦死者の弔魂碑』",
+   "lat": 38.251523,
+   "lng": 140.8656556,
+   "address": "宮城県仙台市青葉区霊屋下",
+   "access": "大町西公園駅から約0.8km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15831/"
   },
   {
    "name": "『西南戦争籠城将校家族避難跡』",
@@ -226968,6 +230727,22 @@
    "url": "https://www.memorial-object.jp/09169/"
   },
   {
+   "name": "『親鸞聖人之像』",
+   "lat": 36.0184315,
+   "lng": 136.2026735,
+   "address": "福井県福井市中荒井町",
+   "access": "ハーモニーホール駅から北西へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16015/"
+  },
+  {
    "name": "『親鸞聖人像』",
    "lat": 36.5629563,
    "lng": 136.5883165,
@@ -228247,6 +232022,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07817/"
+  },
+  {
+   "name": "『記念碑』",
+   "lat": 36.7585009,
+   "lng": 137.2327298,
+   "address": "富山県富山市岩瀬白山町１０３",
+   "access": "競輪場前駅から北西へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山市",
+    "富山県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15865/"
   },
   {
    "name": "『記念碑』",
@@ -231665,6 +235459,23 @@
    "url": "https://www.memorial-object.jp/10368/"
   },
   {
+   "name": "『諏訪館阯』",
+   "lat": 35.9976674,
+   "lng": 136.2946714,
+   "address": "福井県福井市城戸ノ内町",
+   "access": "一乗谷駅から約1.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16029/"
+  },
+  {
    "name": "『論理域』",
    "lat": 35.7213962,
    "lng": 139.6749722,
@@ -232226,6 +236037,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02876/"
+  },
+  {
+   "name": "『谷口地蔵尊』",
+   "lat": 35.4283757,
+   "lng": 135.7793973,
+   "address": "福井県小浜市下根来",
+   "access": "新平野駅から約5.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "小浜市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16064/"
   },
   {
    "name": "『谷津大観音』",
@@ -234036,6 +237864,26 @@
    "url": "https://www.memorial-object.jp/09089/"
   },
   {
+   "name": "『越中万葉の歌碑・歌石板①』",
+   "lat": 36.6947112,
+   "lng": 137.2127014,
+   "address": "富山県富山市新総曲輪",
+   "access": "電鉄富山駅から南へ約670m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山地方鉄道本線",
+    "富山地方鉄道立山線",
+    "富山市",
+    "富山県",
+    "歌碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15871/"
+  },
+  {
    "name": "『越中治郎兵衛盛嗣悪七兵衛景清 供養塔建立之跡』",
    "lat": 35.6657201,
    "lng": 134.7941368,
@@ -234052,6 +237900,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07677/"
+  },
+  {
+   "name": "『越前大野城』",
+   "lat": 35.9870157,
+   "lng": 136.4841306,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16075/"
   },
   {
    "name": "『越後　門出和紙』",
@@ -234106,6 +237971,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07378/"
+  },
+  {
+   "name": "『越路 鹿落坂 辻標3番』",
+   "lat": 38.2482978,
+   "lng": 140.8677716,
+   "address": "宮城県仙台市太白区向山１丁目",
+   "access": "愛宕橋駅から約1.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15846/"
   },
   {
    "name": "『越路吹雪の碑』",
@@ -234308,6 +238189,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02687/"
+  },
+  {
+   "name": "『足羽山の郷土歴史館跡』",
+   "lat": 36.0588875,
+   "lng": 136.2103644,
+   "address": "福井県福井市足羽１丁目８",
+   "access": "足羽山公園口駅から西へ約440m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "歴史",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15925/"
+  },
+  {
+   "name": "『足羽川用水完成記念碑』",
+   "lat": 36.0190469,
+   "lng": 136.2967005,
+   "address": "福井県福井市安波賀中島町",
+   "access": "一乗谷駅から北へ約600m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "碑文",
+    "福井市",
+    "福井県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16016/"
   },
   {
    "name": "『距日本橋三里十八丁』",
@@ -236056,6 +239973,26 @@
    "url": "https://www.memorial-object.jp/14610/"
   },
   {
+   "name": "『迷いの星』",
+   "lat": 35.6479142,
+   "lng": 136.0722721,
+   "address": "福井県敦賀市白銀町１０",
+   "access": "敦賀駅から北西へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15944/"
+  },
+  {
    "name": "『追分』",
    "lat": 35.4595034,
    "lng": 139.6064473,
@@ -236091,6 +240028,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13447/"
+  },
+  {
+   "name": "『追分地蔵尊』",
+   "lat": 38.2586428,
+   "lng": 140.9959171,
+   "address": "宮城県仙台市宮城野区蒲生",
+   "access": "中野栄駅から約2.6km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "地蔵",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15843/"
   },
   {
    "name": "『追分石』",
@@ -236711,6 +240665,22 @@
    "url": "https://www.memorial-object.jp/03407/"
   },
   {
+   "name": "『遊覽船』",
+   "lat": 35.4995975,
+   "lng": 135.7390139,
+   "address": "福井県小浜市川崎１丁目",
+   "access": "小浜駅から約1.1km",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "小浜市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16065/"
+  },
+  {
    "name": "『遍路大師』",
    "lat": 35.5341981,
    "lng": 139.7296705,
@@ -237268,6 +241238,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00920/"
+  },
+  {
+   "name": "『道祖神』",
+   "lat": 38.3208242,
+   "lng": 140.8420646,
+   "address": "宮城県仙台市泉区古内",
+   "access": "泉中央駅から約3.4km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "道祖神"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15851/"
   },
   {
    "name": "『道祖神』",
@@ -239589,6 +243576,26 @@
    "url": "https://www.memorial-object.jp/06242/"
   },
   {
+   "name": "『都怒我阿羅斯等像』",
+   "lat": 35.6455241,
+   "lng": 136.0761931,
+   "address": "福井県敦賀市白銀町１",
+   "access": "敦賀駅から北へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15945/"
+  },
+  {
    "name": "『都旧跡 北町奉行所跡』",
    "lat": 35.6815676,
    "lng": 139.769531,
@@ -239873,6 +243880,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12484/"
+  },
+  {
+   "name": "『酒生土地改良記念碑』",
+   "lat": 36.0356884,
+   "lng": 136.2727134,
+   "address": "福井県福井市荒木新保町",
+   "access": "越前東郷駅から約1.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16030/"
   },
   {
    "name": "『酒神 松尾神社』",
@@ -241492,6 +245517,22 @@
    "url": "https://www.memorial-object.jp/12195/"
   },
   {
+   "name": "『金崎古戦場』",
+   "lat": 35.6658791,
+   "lng": 136.0742153,
+   "address": "福井県敦賀市泉",
+   "access": "敦賀駅から約2.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16060/"
+  },
+  {
    "name": "『金川志ん馬之碑』",
    "lat": 35.4240504,
    "lng": 139.5973895,
@@ -241588,6 +245629,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15335/"
+  },
+  {
+   "name": "『金森長近公像』",
+   "lat": 35.9869809,
+   "lng": 136.4838691,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16076/"
   },
   {
    "name": "『金次郎さんの像』",
@@ -243121,6 +247178,26 @@
    "url": "https://www.memorial-object.jp/01417/"
   },
   {
+   "name": "『銀河鉄道９９９』",
+   "lat": 35.6459498,
+   "lng": 136.0751997,
+   "address": "福井県敦賀市白銀町４",
+   "access": "敦賀駅から北西へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15946/"
+  },
+  {
    "name": "『銀行発祥の地』",
    "lat": 35.682031,
    "lng": 139.777984,
@@ -244609,6 +248686,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06623/"
+  },
+  {
+   "name": "『長屋門あと』",
+   "lat": 35.9867769,
+   "lng": 136.4838383,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16077/"
   },
   {
    "name": "『長岡土木事務所栃尾分所跡』",
@@ -248105,6 +252199,22 @@
   },
   {
    "name": "『阿形』",
+   "lat": 38.3636248,
+   "lng": 140.6688126,
+   "address": "宮城県仙台市青葉区大倉",
+   "access": "作並駅から約6.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15832/"
+  },
+  {
+   "name": "『阿形』",
    "lat": 35.907103,
    "lng": 139.1893579,
    "address": "埼玉県飯能市大字南",
@@ -248325,6 +252435,23 @@
    "url": "https://www.memorial-object.jp/08533/"
   },
   {
+   "name": "『阿部みどり女碑』",
+   "lat": 38.238133,
+   "lng": 140.8728103,
+   "address": "宮城県仙台市太白区茂ケ崎３丁目",
+   "access": "愛宕橋駅から約1.3km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15847/"
+  },
+  {
    "name": "『阿部美樹志』",
    "lat": 38.926986,
    "lng": 141.1352534,
@@ -248413,6 +252540,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06733/"
+  },
+  {
+   "name": "『限りある命のための戦い』",
+   "lat": 35.6519812,
+   "lng": 136.0729976,
+   "address": "福井県敦賀市本町１丁目１１",
+   "access": "敦賀駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15980/"
   },
   {
    "name": "『陣場峠入口の秋葉常夜灯』",
@@ -249371,6 +253514,26 @@
    "url": "https://www.memorial-object.jp/00631/"
   },
   {
+   "name": "『雪とアルフォン』",
+   "lat": 35.647044,
+   "lng": 136.0725483,
+   "address": "福井県敦賀市白銀町",
+   "access": "敦賀駅から北西へ約420m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "北陸本線",
+    "小浜線",
+    "敦賀市",
+    "湖西線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16019/"
+  },
+  {
    "name": "『雪に耐えて梅花麗し』",
    "lat": 31.5835361,
    "lng": 130.5458634,
@@ -250076,6 +254239,40 @@
    "url": "https://www.memorial-object.jp/07988/"
   },
   {
+   "name": "『震災復興架橋記念碑』",
+   "lat": 36.1019203,
+   "lng": 136.2246411,
+   "address": "福井県福井市稲多元町",
+   "access": "森田駅から約0.9km",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16031/"
+  },
+  {
+   "name": "『震災復興記念碑』",
+   "lat": 36.0907342,
+   "lng": 136.2704935,
+   "address": "福井県福井市藤島町３６",
+   "access": "東藤島駅から北へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15926/"
+  },
+  {
    "name": "『震災慰霊碑』",
    "lat": 34.7201003,
    "lng": 135.2947766,
@@ -250137,6 +254334,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01151/"
+  },
+  {
+   "name": "『震災記念碑』",
+   "lat": 36.0645401,
+   "lng": 136.219878,
+   "address": "福井県福井市大手３丁目１１",
+   "access": "福井城址大名町駅から東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "碑文",
+    "福井市",
+    "福井県",
+    "福井鉄道福武線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15927/"
   },
   {
    "name": "『震災記念碑』",
@@ -250729,6 +254944,22 @@
    "url": "https://www.memorial-object.jp/00228/"
   },
   {
+   "name": "『青春の幻影』",
+   "lat": 35.6535673,
+   "lng": 136.0732873,
+   "address": "福井県敦賀市本町１丁目９",
+   "access": "敦賀駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "敦賀市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15981/"
+  },
+  {
    "name": "『青木昆陽之碑』",
    "lat": 35.917966,
    "lng": 139.630217,
@@ -251025,6 +255256,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08724/"
+  },
+  {
+   "name": "『青銅製龍頭彫刻瓦』",
+   "lat": 38.2504234,
+   "lng": 140.8665735,
+   "address": "宮城県仙台市青葉区霊屋下",
+   "access": "大町西公園駅から約1.0km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15833/"
   },
   {
    "name": "『青面金剛』",
@@ -252793,6 +257040,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08092/"
+  },
+  {
+   "name": "『静御前碑』",
+   "lat": 38.265706,
+   "lng": 140.655653,
+   "address": "宮城県仙台市太白区秋保町長袋",
+   "access": "熊ヶ根駅から約4.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "仙台市",
+    "宮城県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15848/"
   },
   {
    "name": "『静陵輝像』",
@@ -260914,6 +265178,23 @@
    "url": "https://www.memorial-object.jp/03882/"
   },
   {
+   "name": "『駕籠道』",
+   "lat": 35.9867644,
+   "lng": 136.483337,
+   "address": "福井県大野市城町３",
+   "access": "越前大野駅から約1.3km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16000/"
+  },
+  {
    "name": "『駿州赤心隊之碑』",
    "lat": 35.2271356,
    "lng": 138.6111103,
@@ -261466,6 +265747,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05555/"
+  },
+  {
+   "name": "『高木西部土地改良共同施行』",
+   "lat": 36.0961885,
+   "lng": 136.2250919,
+   "address": "福井県福井市高木町",
+   "access": "森田駅から約1.5km",
+   "categories": [
+    "田園・農地"
+   ],
+   "tags": [
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16032/"
   },
   {
    "name": "『高木馨先生の像』",
@@ -262070,6 +266367,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08726/"
+  },
+  {
+   "name": "『高見之通之像』",
+   "lat": 36.6940904,
+   "lng": 137.210523,
+   "address": "富山県富山市本丸",
+   "access": "電鉄富山駅から約0.8km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15879/"
   },
   {
    "name": "『高輪神社』",
@@ -264550,6 +268863,24 @@
    "url": "https://www.memorial-object.jp/02072/"
   },
   {
+   "name": "『鯖街道起点』",
+   "lat": 35.4953298,
+   "lng": 135.7426971,
+   "address": "福井県小浜市小浜広峰６",
+   "access": "小浜駅から北西へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "小浜市",
+    "小浜線",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15949/"
+  },
+  {
    "name": "『鯛のオブジェ』",
    "lat": 35.1283976,
    "lng": 140.1900831,
@@ -266172,6 +270503,23 @@
    "url": "https://www.memorial-object.jp/02991/"
   },
   {
+   "name": "『麻木櫓あと』",
+   "lat": 35.9870384,
+   "lng": 136.4845598,
+   "address": "福井県大野市城町",
+   "access": "越前大野駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大野市",
+    "碑文",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16078/"
+  },
+  {
    "name": "『麻生八幡宮』",
    "lat": 34.8028184,
    "lng": 134.7176231,
@@ -267730,6 +272078,25 @@
    "url": "https://www.memorial-object.jp/12678/"
   },
   {
+   "name": "たかはしさだこ『商売繁盛』",
+   "lat": 34.8903323,
+   "lng": 136.838718,
+   "address": "愛知県常滑市栄町２丁目１６",
+   "access": "常滑駅から東へ約300m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "たかはしさだこ",
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "常滑市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16095/"
+  },
+  {
    "name": "やなせたかし『浦和うなこちゃん』",
    "lat": 35.858762304305245,
    "lng": 139.65606936304772,
@@ -267798,6 +272165,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00343/"
+  },
+  {
+   "name": "アジト大首領『どこでもフェンス』",
+   "lat": 34.8270785,
+   "lng": 137.4024678,
+   "address": "愛知県豊川市東豊町３丁目１",
+   "access": "豊川駅から北東へ約700m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "アジト大首領",
+    "名古屋鉄道豊川線",
+    "愛知県",
+    "豊川市",
+    "飯田線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16085/"
   },
   {
    "name": "アルトゥロ　ベルネード『交流年』",
@@ -269545,6 +273932,23 @@
    "url": "https://www.memorial-object.jp/00512/"
   },
   {
+   "name": "中川敏之『希望』",
+   "lat": 36.6938586,
+   "lng": 137.2049915,
+   "address": "富山県富山市七軒町１",
+   "access": "富山駅から約1.1km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "中川敏之",
+    "富山市",
+    "富山県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15854/"
+  },
+  {
    "name": "中川村名瀬『山路開鑿　紀念碑』",
    "lat": 35.4255875,
    "lng": 139.5419709,
@@ -271074,6 +275478,65 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10644/"
+  },
+  {
+   "name": "八木麟太郎『クルミの中の誕生の出発点』",
+   "lat": 35.1683078,
+   "lng": 136.8887754,
+   "address": "愛知県名古屋市中村区名駅南１丁目１６",
+   "access": "国際センター駅から南へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代前半",
+    "八木麟太郎",
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16080/"
+  },
+  {
+   "name": "八木麟太郎『種子の中の萌芽』",
+   "lat": 35.1681225,
+   "lng": 136.8875065,
+   "address": "愛知県名古屋市中村区名駅南１丁目１７",
+   "access": "名鉄名古屋駅から南東へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代前半",
+    "JR東海",
+    "あおなみ線",
+    "中央西線",
+    "八木麟太郎",
+    "名古屋市",
+    "名古屋鉄道名古屋本線",
+    "愛知県",
+    "東海道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16081/"
+  },
+  {
+   "name": "八木麟太郎『誕生のすき間』",
+   "lat": 35.1683582,
+   "lng": 136.8887362,
+   "address": "愛知県名古屋市中村区名駅４丁目２３",
+   "access": "国際センター駅から南へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1990年代前半",
+    "八木麟太郎",
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16082/"
   },
   {
    "name": "八鳥治久『テルミヌスを迎える女神たち』",
@@ -273927,6 +278390,25 @@
    "url": "https://www.memorial-object.jp/10583/"
   },
   {
+   "name": "太田亜矢子『勝負事必勝』",
+   "lat": 34.8902948,
+   "lng": 136.8385508,
+   "address": "愛知県常滑市栄町２丁目１６",
+   "access": "常滑駅から東へ約280m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "太田亜矢子",
+    "常滑市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16093/"
+  },
+  {
    "name": "奈良美智『World is Yours』",
    "lat": 35.4082446,
    "lng": 139.5961421,
@@ -274658,6 +279140,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01256/"
+  },
+  {
+   "name": "家田六ツ枝『安産』",
+   "lat": 34.8897911,
+   "lng": 136.8376297,
+   "address": "愛知県常滑市北条３丁目１１５",
+   "access": "常滑駅から南東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "家田六ツ枝",
+    "常滑市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16098/"
   },
   {
    "name": "富松 幹夫『無目的ナ知覚作業ーIE・No.14－』",
@@ -275925,6 +280426,25 @@
    "url": "https://www.memorial-object.jp/06312/"
   },
   {
+   "name": "山本武士『健康長寿』",
+   "lat": 34.889779,
+   "lng": 136.8376069,
+   "address": "愛知県常滑市北条３丁目１１５",
+   "access": "常滑駅から南東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "山本武士",
+    "常滑市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16091/"
+  },
+  {
    "name": "山本眞輔『憧れ』",
    "lat": 35.6407234,
    "lng": 139.3383225,
@@ -276086,6 +280606,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03555/"
+  },
+  {
+   "name": "岡崎星秀『曼-0』",
+   "lat": 36.694419,
+   "lng": 137.2099547,
+   "address": "富山県富山市安住町９",
+   "access": "電鉄富山駅から南西へ約800m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山地方鉄道富山港線",
+    "富山地方鉄道本線",
+    "富山地方鉄道立山線",
+    "富山市",
+    "富山県",
+    "岡崎星秀"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15852/"
   },
   {
    "name": "岡本 勝利『単体から』",
@@ -279185,6 +283725,25 @@
    "url": "https://www.memorial-object.jp/04449/"
   },
   {
+   "name": "村田昭治『ぼけ封じ』",
+   "lat": 34.890326,
+   "lng": 136.8386853,
+   "address": "愛知県常滑市栄町２丁目１６",
+   "access": "常滑駅から東へ約300m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "常滑市",
+    "愛知県",
+    "村田昭治"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16087/"
+  },
+  {
    "name": "杭谷 一東『Rispetto 57』",
    "lat": 36.2273518,
    "lng": 138.1439192,
@@ -279320,6 +283879,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01084/"
+  },
+  {
+   "name": "松下昌司『大漁満足』",
+   "lat": 34.8899921,
+   "lng": 136.8379874,
+   "address": "愛知県常滑市栄町２丁目１",
+   "access": "常滑駅から東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "常滑市",
+    "愛知県",
+    "松下昌司"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16096/"
   },
   {
    "name": "松井如流『丹愚』",
@@ -280191,6 +284769,25 @@
    "url": "https://www.memorial-object.jp/12985/"
   },
   {
+   "name": "森遊子『ペット守護・供養』",
+   "lat": 34.8898535,
+   "lng": 136.8377497,
+   "address": "愛知県常滑市栄町２丁目１",
+   "access": "常滑駅から東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "常滑市",
+    "愛知県",
+    "森遊子"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16089/"
+  },
+  {
    "name": "植松奎二『浮くかたち―赤』",
    "lat": 35.37446676650178,
    "lng": 139.1840690003803,
@@ -280364,6 +284961,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10652/"
+  },
+  {
+   "name": "横山 善一『針葉樹林のように』",
+   "lat": 36.6944146,
+   "lng": 137.2096788,
+   "address": "富山県富山市安住町９",
+   "access": "電鉄富山駅から約0.8km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山市",
+    "富山県",
+    "横山善一"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15856/"
   },
   {
    "name": "横山大観『ガラパゴス祈亀』",
@@ -280716,6 +285330,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03563/"
+  },
+  {
+   "name": "水上峯山『交通安全』",
+   "lat": 34.89024,
+   "lng": 136.8384479,
+   "address": "愛知県常滑市栄町２丁目１６",
+   "access": "常滑駅から東へ約280m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "常滑市",
+    "愛知県",
+    "水上峯山"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16090/"
   },
   {
    "name": "水井 康雄『複揺』",
@@ -281075,6 +285708,24 @@
    "url": "https://www.memorial-object.jp/01075/"
   },
   {
+   "name": "池田真友『吉田正尚デザインマンホール』",
+   "lat": 36.0644655,
+   "lng": 136.1577885,
+   "address": "福井県福井市安田町",
+   "access": "日華化学前駅から約4.7km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2020年代後半",
+    "池田真友",
+    "福井市",
+    "福井県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15893/"
+  },
+  {
    "name": "沖藤友香『こまちゃん』",
    "lat": 34.7433685,
    "lng": 134.8038318,
@@ -281322,6 +285973,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10553/"
+  },
+  {
+   "name": "浜比嘉詩子『出世』",
+   "lat": 34.8899231,
+   "lng": 136.8378728,
+   "address": "愛知県常滑市栄町２丁目１",
+   "access": "常滑駅から東へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "常滑市",
+    "愛知県",
+    "浜比嘉詩子"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16092/"
   },
   {
    "name": "浜田剛爾(Goji Hamada)『月とメランコリア』",
@@ -283457,6 +288127,27 @@
    "url": "https://www.memorial-object.jp/14764/"
   },
   {
+   "name": "笈斗山人『浄瑠璃淵の句碑』",
+   "lat": 34.952638,
+   "lng": 137.1713515,
+   "address": "愛知県岡崎市吹矢町８９",
+   "access": "東岡崎駅から東へ約360m",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "句碑",
+    "名古屋鉄道名古屋本線",
+    "岡崎市",
+    "愛知県",
+    "歌碑",
+    "碑文",
+    "笈斗山人"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16083/"
+  },
+  {
    "name": "笹山　幸徳『小村寿太郎』",
    "lat": 31.9343642,
    "lng": 131.4165741,
@@ -283858,6 +288549,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/06/00129_1.png",
    "url": "https://www.memorial-object.jp/00129/"
+  },
+  {
+   "name": "羽田桂子『厄除け』",
+   "lat": 34.8903173,
+   "lng": 136.8386197,
+   "address": "愛知県常滑市栄町２丁目１６",
+   "access": "常滑駅から東へ約290m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "常滑市",
+    "愛知県",
+    "羽田桂子"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16094/"
   },
   {
    "name": "翁 朝盛『平和祈念像』",
@@ -286878,6 +291588,23 @@
    "url": "https://www.memorial-object.jp/00358/"
   },
   {
+   "name": "高橋勇『ながれ』",
+   "lat": 36.6942648,
+   "lng": 137.2069401,
+   "address": "富山県富山市七軒町３",
+   "access": "富山駅から約1.0km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "富山市",
+    "富山県",
+    "高橋勇"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15853/"
+  },
+  {
    "name": "高橋洋『ひざし』",
    "lat": 35.6589751,
    "lng": 139.335405,
@@ -287685,6 +292412,44 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/01/00043_tohonomon9.png",
    "url": "https://www.memorial-object.jp/00043_tohonomon/"
+  },
+  {
+   "name": "鯉江良二『まねきねこDEまねきねこ』",
+   "lat": 34.8897438,
+   "lng": 136.8375559,
+   "address": "愛知県常滑市北条３丁目１１５",
+   "access": "常滑駅から南東へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋鉄道常滑線",
+    "名古屋鉄道空港線",
+    "常滑市",
+    "愛知県",
+    "鯉江良二"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16088/"
+  },
+  {
+   "name": "鷲見香治『朝』",
+   "lat": 35.0525356,
+   "lng": 136.9962086,
+   "address": "愛知県豊明市前後町１７３７",
+   "access": "前後駅から北東へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "1980年代後半",
+    "名古屋鉄道名古屋本線",
+    "愛知県",
+    "豊明市",
+    "鷲見香治"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16079/"
   },
   {
    "name": "鷹尾 俊一『メタモルフォーゼ』",
