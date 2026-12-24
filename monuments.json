@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-23",
- "count": 16394,
+ "generated": "2026-12-24",
+ "count": 16441,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -10232,6 +10232,23 @@
    "url": "https://www.memorial-object.jp/00555/"
   },
   {
+   "name": "『おためし場 腑分けの場』",
+   "lat": 35.152473,
+   "lng": 136.9031568,
+   "address": "愛知県名古屋市中区橘１丁目２５",
+   "access": "東別院駅から北西へ約320m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16467/"
+  },
+  {
    "name": "『おだいもく岩』",
    "lat": 35.2969492,
    "lng": 136.1788798,
@@ -17589,6 +17606,28 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03899/"
+  },
+  {
+   "name": "『めいちはし』",
+   "lat": 35.1669102,
+   "lng": 136.8855975,
+   "address": "愛知県名古屋市中村区名駅南１丁目２３",
+   "access": "名鉄名古屋駅から南東へ約320m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東海",
+    "あおなみ線",
+    "中央西線",
+    "名古屋市",
+    "名古屋鉄道名古屋本線",
+    "愛知県",
+    "東海道本線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16462/"
   },
   {
    "name": "『めおと椰子』",
@@ -29254,6 +29293,32 @@
    "url": "https://www.memorial-object.jp/12661/"
   },
   {
+   "name": "『一の鳥居跡』",
+   "lat": 35.1395542,
+   "lng": 136.8990285,
+   "address": "愛知県名古屋市熱田区新尾頭３丁目１",
+   "access": "金山駅から南西へ約390m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東海",
+    "中央西線",
+    "動物",
+    "名古屋市",
+    "名古屋市営名城線",
+    "名古屋市営名港線",
+    "名古屋鉄道名古屋本線",
+    "名古屋鉄道常滑線",
+    "愛知県",
+    "東海道本線",
+    "歴史",
+    "鳥"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16501/"
+  },
+  {
    "name": "『一ツ木弘法道の碑』",
    "lat": 35.0274114,
    "lng": 137.0211948,
@@ -40745,6 +40810,23 @@
    "url": "https://www.memorial-object.jp/01957/"
   },
   {
+   "name": "『亀井水』",
+   "lat": 35.1183038,
+   "lng": 136.9301131,
+   "address": "愛知県名古屋市瑞穂区井戸田町４丁目８７",
+   "access": "妙音通駅から北へ約140m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16495/"
+  },
+  {
    "name": "『亀塚』",
    "lat": 34.757552,
    "lng": 137.6095486,
@@ -44886,6 +44968,24 @@
    "url": "https://www.memorial-object.jp/06952/"
   },
   {
+   "name": "『人形供養塔』",
+   "lat": 35.1596065,
+   "lng": 136.8989034,
+   "address": "愛知県名古屋市中区大須２丁目２４",
+   "access": "大須観音駅から南へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "供養塔",
+    "名古屋市",
+    "愛知県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16470/"
+  },
+  {
    "name": "『人形供養碑』",
    "lat": 35.9496655,
    "lng": 139.8620066,
@@ -49000,6 +49100,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12506/"
+  },
+  {
+   "name": "『佐久間灯籠』",
+   "lat": 35.124444,
+   "lng": 136.908908,
+   "address": "愛知県名古屋市熱田区神宮１丁目１",
+   "access": "神宮前駅から西へ約350m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋鉄道名古屋本線",
+    "名古屋鉄道常滑線",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16502/"
   },
   {
    "name": "『佐久間象山碑』",
@@ -58425,6 +58543,40 @@
    "url": "https://www.memorial-object.jp/12623/"
   },
   {
+   "name": "『創造の塔　土』",
+   "lat": 35.1306718,
+   "lng": 136.8988545,
+   "address": "愛知県名古屋市熱田区熱田西町１",
+   "access": "西高蔵駅から南西へ約520m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16503/"
+  },
+  {
+   "name": "『創造の塔　木』",
+   "lat": 35.1306731,
+   "lng": 136.8990982,
+   "address": "愛知県名古屋市熱田区熱田西町１",
+   "access": "西高蔵駅から南西へ約510m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16504/"
+  },
+  {
    "name": "『創造の塔』",
    "lat": 34.2938917,
    "lng": 133.7877229,
@@ -58925,6 +59077,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11590/"
+  },
+  {
+   "name": "『加藤高明伯銅像跡』",
+   "lat": 35.1557835,
+   "lng": 136.9226439,
+   "address": "愛知県名古屋市昭和区鶴舞１丁目１",
+   "access": "鶴舞駅から東へ約490m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "中央西線",
+    "名古屋市",
+    "愛知県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16492/"
   },
   {
    "name": "『加賀の千代女の碑』",
@@ -71263,6 +71434,60 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16439/"
+  },
+  {
+   "name": "『名古屋市道路元標』",
+   "lat": 35.1683478,
+   "lng": 136.9022951,
+   "address": "愛知県名古屋市中区栄３丁目１",
+   "access": "伏見駅から東へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16472/"
+  },
+  {
+   "name": "『名古屋発殿の礎福島正則公』",
+   "lat": 35.1667322,
+   "lng": 136.8921815,
+   "address": "愛知県名古屋市中区栄１丁目１",
+   "access": "伏見駅から南西へ約540m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16473/"
+  },
+  {
+   "name": "『名古屋逓信発祥之地』",
+   "lat": 35.1684966,
+   "lng": 136.903494,
+   "address": "愛知県名古屋市中区栄３丁目２",
+   "access": "栄駅から西へ約470m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "名古屋鉄道瀬戸線",
+    "愛知県",
+    "歴史",
+    "発祥の地",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16474/"
   },
   {
    "name": "『名城の石獅子 (シーサー)』",
@@ -84853,22 +85078,6 @@
    "url": "https://www.memorial-object.jp/09942/"
   },
   {
-   "name": "『大凧』",
-   "lat": 35.9894887,
-   "lng": 139.8023197,
-   "address": "埼玉県春日部市金崎７１８",
-   "access": "南桜井駅から約1.1km",
-   "categories": [
-    "公園"
-   ],
-   "tags": [
-    "埼玉県",
-    "春日部市"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/09942/"
-  },
-  {
    "name": "『大分の塔』",
    "lat": 26.0857871,
    "lng": 127.6923746,
@@ -88071,6 +88280,25 @@
    "url": "https://www.memorial-object.jp/14441/"
   },
   {
+   "name": "『大正琴発祥之地』",
+   "lat": 35.1594308,
+   "lng": 136.8989296,
+   "address": "愛知県名古屋市中区大須２丁目２４",
+   "access": "大須観音駅から南へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "歴史",
+    "発祥の地",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16475/"
+  },
+  {
    "name": "『大正記念坂の碑』",
    "lat": 35.804469,
    "lng": 139.9226552,
@@ -89109,6 +89337,22 @@
    "url": "https://www.memorial-object.jp/07256/"
   },
   {
+   "name": "『大秋城址』",
+   "lat": 35.1746755,
+   "lng": 136.8683234,
+   "address": "愛知県名古屋市中村区大秋町２丁目１０２",
+   "access": "本陣駅から南へ約280m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16463/"
+  },
+  {
    "name": "『大空に』",
    "lat": 34.7419533,
    "lng": 135.327941,
@@ -89968,6 +90212,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11582/"
+  },
+  {
+   "name": "『大須觀世音菩薩』",
+   "lat": 35.1591915,
+   "lng": 136.8995914,
+   "address": "愛知県名古屋市中区大須２丁目２６",
+   "access": "大須観音駅から南東へ約280m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16476/"
   },
   {
    "name": "『大願成就』",
@@ -91326,6 +91587,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12709/"
+  },
+  {
+   "name": "『天然記念物 名古屋城之榧』",
+   "lat": 35.1840426,
+   "lng": 136.8977212,
+   "address": "愛知県名古屋市中区本丸１",
+   "access": "浅間町駅から東へ約690m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16477/"
   },
   {
    "name": "『天然記念物 宮崎神宮のオオシラフヂ』",
@@ -96187,6 +96465,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05706/"
+  },
+  {
+   "name": "『子守地蔵尊』",
+   "lat": 35.1743097,
+   "lng": 136.8775434,
+   "address": "愛知県名古屋市中村区亀島２丁目１０",
+   "access": "亀島駅から南へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋市",
+    "地蔵",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16464/"
   },
   {
    "name": "『子守地蔵尊』",
@@ -101815,6 +102110,23 @@
    "url": "https://www.memorial-object.jp/08765/"
   },
   {
+   "name": "『富士淺間神社』",
+   "lat": 35.1592321,
+   "lng": 136.9010257,
+   "address": "愛知県名古屋市中区大須２丁目１７",
+   "access": "大須観音駅から南東へ約360m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16478/"
+  },
+  {
    "name": "『富士獄浅間大神』",
    "lat": 35.788691,
    "lng": 139.902758,
@@ -103318,6 +103630,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01456/"
+  },
+  {
+   "name": "『小出秀政出生地』",
+   "lat": 35.1738071,
+   "lng": 136.8555324,
+   "address": "愛知県名古屋市中村区中村町６４",
+   "access": "中村日赤駅から西へ約620m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16465/"
   },
   {
    "name": "『小判地蔵』",
@@ -111490,6 +111818,22 @@
    "url": "https://www.memorial-object.jp/15068/"
   },
   {
+   "name": "『市花の香』",
+   "lat": 35.1698483,
+   "lng": 136.8950365,
+   "address": "愛知県名古屋市中区錦１丁目１２",
+   "access": "伏見駅から西へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16479/"
+  },
+  {
    "name": "『市電』",
    "lat": 35.4471394,
    "lng": 139.6221585,
@@ -115163,6 +115507,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01290/"
+  },
+  {
+   "name": "『幸せのなでうさぎ』",
+   "lat": 35.1608334,
+   "lng": 136.9056265,
+   "address": "愛知県名古屋市中区大須３丁目９",
+   "access": "矢場町駅から南西へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "うさぎ",
+    "動物",
+    "名古屋市",
+    "名古屋市営名城線",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16480/"
   },
   {
    "name": "『幸せの鐘』",
@@ -125400,6 +125763,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11331/"
+  },
+  {
+   "name": "『後藤新平宅跡』",
+   "lat": 35.1618703,
+   "lng": 136.8946983,
+   "address": "愛知県名古屋市中区大須１丁目４",
+   "access": "大須観音駅から西へ約310m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16481/"
   },
   {
    "name": "『後藤是山句碑』",
@@ -147876,6 +148256,25 @@
    "url": "https://www.memorial-object.jp/14188/"
   },
   {
+   "name": "『旧動物園跡』",
+   "lat": 35.1537845,
+   "lng": 136.9174017,
+   "address": "愛知県名古屋市昭和区鶴舞１丁目１",
+   "access": "鶴舞駅から南へ約270m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "中央西線",
+    "名古屋市",
+    "愛知県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16493/"
+  },
+  {
    "name": "『旧北海道庁舎』",
    "lat": 36.8077415,
    "lng": 139.7118941,
@@ -148103,6 +148502,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03686/"
+  },
+  {
+   "name": "『旧大和生命ビル記念碑』",
+   "lat": 35.169124,
+   "lng": 136.9019891,
+   "address": "愛知県名古屋市中区錦２丁目２０",
+   "access": "伏見駅から東へ約420m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16482/"
   },
   {
    "name": "『旧大塚家住宅』",
@@ -156660,6 +157077,24 @@
    "url": "https://www.memorial-object.jp/06114/"
   },
   {
+   "name": "『本堂修復記念』",
+   "lat": 35.2152061,
+   "lng": 136.8795954,
+   "address": "愛知県名古屋市西区上小田井１丁目２６７",
+   "access": "中小田井駅から東へ約250m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋鉄道犬山線",
+    "愛知県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16458/"
+  },
+  {
    "name": "『本堂大修復完成記念』",
    "lat": 35.3710268,
    "lng": 136.2851175,
@@ -159600,6 +160035,28 @@
    "url": "https://www.memorial-object.jp/04192/"
   },
   {
+   "name": "『村社 須佐之男神社』",
+   "lat": 35.1652304,
+   "lng": 136.8871054,
+   "address": "愛知県名古屋市中村区名駅南２丁目１２",
+   "access": "名鉄名古屋駅から南東へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東海",
+    "あおなみ線",
+    "中央西線",
+    "名古屋市",
+    "名古屋鉄道名古屋本線",
+    "愛知県",
+    "東海道本線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16466/"
+  },
+  {
    "name": "『村社六所神社』",
    "lat": 34.6774924,
    "lng": 137.7076032,
@@ -161860,6 +162317,24 @@
   },
   {
    "name": "『東海の観光と史跡認定地』",
+   "lat": 35.159297,
+   "lng": 136.8993087,
+   "address": "愛知県名古屋市中区大須２丁目２４",
+   "access": "大須観音駅から南東へ約260m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16483/"
+  },
+  {
+   "name": "『東海の観光と史跡認定地』",
    "lat": 34.9560361,
    "lng": 137.1587089,
    "address": "愛知県岡崎市康生町５５９",
@@ -161964,6 +162439,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11810/"
+  },
+  {
+   "name": "『東海豪雨水害之碑』",
+   "lat": 35.212643,
+   "lng": 136.864892,
+   "address": "愛知県名古屋市西区あし原町３３１",
+   "access": "尾張星の宮駅から約0.9km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "2000年代前半",
+    "名古屋市",
+    "愛知県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16459/"
   },
   {
    "name": "『東海道 吉田宿』",
@@ -163420,26 +163913,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01479/"
-  },
-  {
-   "name": "『松竹橋』",
-   "lat": 35.6560584,
-   "lng": 139.6494484,
-   "address": "東京都世田谷区豪徳寺１丁目３５",
-   "access": "山下駅から北東へ約360m",
-   "categories": [
-    "水辺"
-   ],
-   "tags": [
-    "小田急小田原線",
-    "小田急電鉄",
-    "東京都",
-    "東京都世田谷区",
-    "東急世田谷線",
-    "東急電鉄"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/02284/"
   },
   {
    "name": "『松竹橋』",
@@ -170599,6 +171072,41 @@
    "url": "https://www.memorial-object.jp/15541/"
   },
   {
+   "name": "『歯歯塚』",
+   "lat": 35.1596882,
+   "lng": 136.8988974,
+   "address": "愛知県名古屋市中区大須２丁目２３",
+   "access": "大須観音駅から南へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16485/"
+  },
+  {
+   "name": "『歯痛地蔵』",
+   "lat": 35.118296,
+   "lng": 136.9302318,
+   "address": "愛知県名古屋市瑞穂区井戸田町４丁目８７",
+   "access": "妙音通駅から北東へ約140m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "地蔵",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16496/"
+  },
+  {
    "name": "『歯痛地蔵尊』",
    "lat": 34.3144113,
    "lng": 135.6113371,
@@ -172010,6 +172518,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13894/"
+  },
+  {
+   "name": "『民放第一聲の地』",
+   "lat": 35.1693691,
+   "lng": 136.9163356,
+   "address": "愛知県名古屋市中区新栄１丁目２",
+   "access": "新栄町駅から南西へ約380m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16486/"
   },
   {
    "name": "『民生委員の父　林市蔵翁』",
@@ -186817,6 +187341,23 @@
    "url": "https://www.memorial-object.jp/10020/"
   },
   {
+   "name": "『為麿塚』",
+   "lat": 35.1188777,
+   "lng": 136.9277093,
+   "address": "愛知県名古屋市瑞穂区井戸田町１丁目７１",
+   "access": "妙音通駅から北西へ約260m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16497/"
+  },
+  {
    "name": "『烈士脇光三碑』",
    "lat": 35.6275614,
    "lng": 139.2797754,
@@ -199452,6 +199993,24 @@
    "url": "https://www.memorial-object.jp/03223/"
   },
   {
+   "name": "『盲導犬サーブの像』",
+   "lat": 35.1687168,
+   "lng": 136.9089162,
+   "address": "愛知県名古屋市中区栄３丁目５",
+   "access": "栄駅から南へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "名古屋鉄道瀬戸線",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16487/"
+  },
+  {
    "name": "『盲杖塚』",
    "lat": 34.7725972,
    "lng": 135.3298625,
@@ -208865,6 +209424,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10343/"
+  },
+  {
+   "name": "『秋葉山』",
+   "lat": 35.1188891,
+   "lng": 136.9297338,
+   "address": "愛知県名古屋市瑞穂区井戸田町３丁目２４",
+   "access": "妙音通駅から北へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16498/"
   },
   {
    "name": "『秋葉山常夜灯』",
@@ -221189,6 +221765,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15550/"
+  },
+  {
+   "name": "『織田信長像』",
+   "lat": 35.1764286,
+   "lng": 136.8900407,
+   "address": "愛知県名古屋市西区那古野２丁目３",
+   "access": "国際センター駅から北へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16460/"
   },
   {
    "name": "『織田信長公 桶狭間出陣乃歌』",
@@ -240799,6 +241391,23 @@
    "url": "https://www.memorial-object.jp/07703/"
   },
   {
+   "name": "『豊島ビル公開跡地』",
+   "lat": 35.1701462,
+   "lng": 136.8994644,
+   "address": "愛知県名古屋市中区錦２丁目１５",
+   "access": "伏見駅から北東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16488/"
+  },
+  {
    "name": "『豊川●●尼真天』",
    "lat": 35.7470521,
    "lng": 139.7997707,
@@ -243276,6 +243885,23 @@
    "url": "https://www.memorial-object.jp/05567/"
   },
   {
+   "name": "『身代わり地蔵』",
+   "lat": 33.263898,
+   "lng": 132.7130409,
+   "address": "愛媛県北宇和郡鬼北町大字岩谷",
+   "access": "出目駅から直線で約2.4km（最寄りのバス停：岩谷 約470m）",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "地蔵",
+    "愛媛県",
+    "鬼北町"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/05567/"
+  },
+  {
    "name": "『身代わり地蔵尊』",
    "lat": 35.4911634,
    "lng": 139.628887,
@@ -245459,6 +246085,24 @@
    "url": "https://www.memorial-object.jp/04307/"
   },
   {
+   "name": "『道分地蔵』",
+   "lat": 35.1216822,
+   "lng": 136.9476779,
+   "address": "愛知県名古屋市瑞穂区田辺通６丁目４８",
+   "access": "瑞穂運動場東駅から南西へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "地蔵",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16499/"
+  },
+  {
    "name": "『道南口説節の碑』",
    "lat": 41.7741643,
    "lng": 140.7937075,
@@ -245581,6 +246225,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04103/"
+  },
+  {
+   "name": "『道標』",
+   "lat": 35.1173489,
+   "lng": 136.9302123,
+   "address": "愛知県名古屋市瑞穂区妙音通３丁目１３",
+   "access": "妙音通駅から北東へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "愛知県",
+    "碑文",
+    "道標"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16500/"
   },
   {
    "name": "『道標』",
@@ -252480,6 +253143,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03049/"
+  },
+  {
+   "name": "『錦通碑』",
+   "lat": 35.1692961,
+   "lng": 136.8939544,
+   "address": "愛知県名古屋市中区錦１丁目１７",
+   "access": "伏見駅から西へ約310m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16490/"
   },
   {
    "name": "『鍛冶曲輪』",
@@ -259850,6 +260530,24 @@
    "url": "https://www.memorial-object.jp/00414/"
   },
   {
+   "name": "『青年団令旨碑壇』",
+   "lat": 35.1533995,
+   "lng": 136.9198708,
+   "address": "愛知県名古屋市昭和区鶴舞１丁目１",
+   "access": "鶴舞駅から南東へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR東海",
+    "中央西線",
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16494/"
+  },
+  {
    "name": "『青年寄宿舎跡の碑』",
    "lat": 43.0657284,
    "lng": 141.3419791,
@@ -259980,6 +260678,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09394/"
+  },
+  {
+   "name": "『青松葉事件之遺跡』",
+   "lat": 35.1840158,
+   "lng": 136.9019061,
+   "address": "愛知県名古屋市中区二の丸１",
+   "access": "名古屋城駅から北西へ約420m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "名古屋市",
+    "名古屋市営名城線",
+    "愛知県",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16491/"
   },
   {
    "name": "『青柳文庫跡地』",
@@ -270624,6 +271341,23 @@
    "url": "https://www.memorial-object.jp/11508/"
   },
   {
+   "name": "『高崎だるま』",
+   "lat": 36.3316374,
+   "lng": 138.9540354,
+   "address": "群馬県高崎市鼻高町４８８",
+   "access": "群馬八幡駅から南西へ約740m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR東日本",
+    "群馬県",
+    "高崎市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/11508/"
+  },
+  {
    "name": "『高崎ロータリークラブ創立２０周年記念事業』",
    "lat": 36.3237275,
    "lng": 139.0041867,
@@ -274063,6 +274797,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06248/"
+  },
+  {
+   "name": "『鯱鉾と瓦のアート』",
+   "lat": 35.1872084,
+   "lng": 136.8958501,
+   "address": "愛知県名古屋市西区樋の口町５",
+   "access": "浅間町駅から北東へ約670m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16461/"
   },
   {
    "name": "『鰹塚』",
@@ -277973,6 +278723,23 @@
    "url": "https://www.memorial-object.jp/12587/"
   },
   {
+   "name": "セバスティアン『椰子』",
+   "lat": 35.1648036,
+   "lng": 136.9006661,
+   "address": "愛知県名古屋市中区栄２丁目",
+   "access": "大須観音駅から北東へ約450m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "セバスティアン",
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16484/"
+  },
+  {
    "name": "セルジオ・カペリーニ『ダンスのステップ』",
    "lat": 35.1884049,
    "lng": 136.9028428,
@@ -278229,6 +278996,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15511/"
+  },
+  {
+   "name": "ホルヘ・マリン『メキシコの翼』",
+   "lat": 35.1646831,
+   "lng": 136.9006466,
+   "address": "愛知県名古屋市中区栄２丁目",
+   "access": "大須観音駅から北東へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "ホルヘ・マリン",
+    "名古屋市",
+    "愛知県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16468/"
   },
   {
    "name": "マリナ・カエラ『A Place Beyond Down』",
@@ -296749,6 +297533,40 @@
    "url": "https://www.memorial-object.jp/14480/"
   },
   {
+   "name": "野水信『二つの石を貫く円筒』",
+   "lat": 35.1644618,
+   "lng": 136.9010275,
+   "address": "愛知県名古屋市中区栄２丁目",
+   "access": "大須観音駅から北東へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "野水信"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16469/"
+  },
+  {
+   "name": "野水信『跨ぐ放物線体』",
+   "lat": 35.1644532,
+   "lng": 136.900967,
+   "address": "愛知県名古屋市中区栄２丁目",
+   "access": "大須観音駅から北東へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "野水信"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16489/"
+  },
+  {
    "name": "金城実『抗議する農民』",
    "lat": 35.7681696,
    "lng": 140.3968909,
@@ -298869,6 +299687,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03528/"
+  },
+  {
+   "name": "高藤　鎮夫『加藤清正像』",
+   "lat": 35.181744,
+   "lng": 136.8966881,
+   "address": "愛知県名古屋市中区三の丸１丁目",
+   "access": "浅間町駅から東へ約610m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "名古屋市",
+    "愛知県",
+    "高藤鎮夫"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/16471/"
   },
   {
    "name": "高須賀昌志『家族の肖像』",
