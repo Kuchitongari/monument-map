@@ -9,7 +9,7 @@
   "names": []
  },
  "generated": "2026-12-26",
- "count": 17494,
+ "count": 17505,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -32059,6 +32059,22 @@
    "url": "https://www.memorial-object.jp/12272/"
   },
   {
+   "name": "『ヴォーリズ像』",
+   "lat": 35.139159,
+   "lng": 136.0894192,
+   "address": "滋賀県近江八幡市魚屋町元２１",
+   "access": "近江八幡駅から約2.2km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "滋賀県",
+    "近江八幡市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/12272/"
+  },
+  {
    "name": "『一の谷溜池改築記念碑』",
    "lat": 33.2041345,
    "lng": 131.656172,
@@ -49261,22 +49277,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15836/"
-  },
-  {
-   "name": "『今松治郎之像』",
-   "lat": 33.290592,
-   "lng": 132.6077787,
-   "address": "愛媛県宇和島市三間町宮野下８３５",
-   "access": "伊予宮野下駅から北東へ約270m",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "宇和島市",
-    "愛媛県"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/04897/"
   },
   {
    "name": "『今松治郎之像』",
@@ -71730,6 +71730,25 @@
    "url": "https://www.memorial-object.jp/12959/"
   },
   {
+   "name": "『参道改修記念』",
+   "lat": 34.7654203,
+   "lng": 135.5042041,
+   "address": "大阪府吹田市垂水町１丁目２６",
+   "access": "豊津駅から西へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17561/"
+  },
+  {
    "name": "『参道敷石』",
    "lat": 36.0453689,
    "lng": 139.5749097,
@@ -76509,6 +76528,25 @@
    "url": "https://www.memorial-object.jp/12553/"
   },
   {
+   "name": "『吉志部古墳』",
+   "lat": 34.7805751,
+   "lng": 135.5339684,
+   "address": "大阪府吹田市岸部北３丁目１",
+   "access": "岸辺駅から北西へ約790m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "吹田市",
+    "大阪府",
+    "東海道本線",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17562/"
+  },
+  {
    "name": "『吉田城大手門跡』",
    "lat": 34.7667222,
    "lng": 137.3917633,
@@ -77753,6 +77791,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16769/"
+  },
+  {
+   "name": "『吹田の清水』",
+   "lat": 34.7601501,
+   "lng": 135.5163896,
+   "address": "大阪府吹田市泉町１丁目５０",
+   "access": "吹田駅から北西へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17563/"
+  },
+  {
+   "name": "『吹田市制発足の地』",
+   "lat": 34.7576037,
+   "lng": 135.5272835,
+   "address": "大阪府吹田市南高浜町１",
+   "access": "相川駅から西へ約580m",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17564/"
   },
   {
    "name": "『吽』",
@@ -80905,6 +80979,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01166/"
+  },
+  {
+   "name": "『四辻地蔵尊』",
+   "lat": 34.763632,
+   "lng": 135.5077731,
+   "address": "大阪府吹田市垂水町２丁目３",
+   "access": "豊津駅から南西へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "地蔵",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17565/"
   },
   {
    "name": "『四郡境柱』",
@@ -91407,6 +91500,25 @@
    "url": "https://www.memorial-object.jp/04585/"
   },
   {
+   "name": "『大光寺』",
+   "lat": 34.780631,
+   "lng": 135.5390194,
+   "address": "大阪府吹田市岸部中５丁目１０",
+   "access": "岸辺駅から北西へ約450m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "吹田市",
+    "大阪府",
+    "東海道本線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17567/"
+  },
+  {
    "name": "『大光明』",
    "lat": 33.370106,
    "lng": 132.7075808,
@@ -92793,6 +92905,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07797/"
+  },
+  {
+   "name": "『大屋根』",
+   "lat": 34.8108516,
+   "lng": 135.5319588,
+   "address": "大阪府吹田市千里万博公園１０",
+   "access": "万博記念公園駅から北へ約470m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪モノレール国際文化公園都市モノレール線",
+    "大阪モノレール本線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17568/"
   },
   {
    "name": "『大屋橋夕照』",
@@ -96968,6 +97098,23 @@
    "url": "https://www.memorial-object.jp/14691/"
   },
   {
+   "name": "『大阪都市景観建築賞 大阪府知事賞』",
+   "lat": 34.7795377,
+   "lng": 135.4989304,
+   "address": "大阪府吹田市千里山西４丁目３９",
+   "access": "緑地公園駅から北東へ約560m",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "北大阪急行電鉄南北線",
+    "吹田市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17569/"
+  },
+  {
    "name": "『大阪開港の地』",
    "lat": 34.6819432,
    "lng": 135.4796806,
@@ -98412,6 +98559,24 @@
    "url": "https://www.memorial-object.jp/09055/"
   },
   {
+   "name": "『天満天神　豊受大神』",
+   "lat": 34.7588707,
+   "lng": 135.526621,
+   "address": "大阪府吹田市高浜町４",
+   "access": "吹田駅から南東へ約550m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17570/"
+  },
+  {
    "name": "『天満天神』",
    "lat": 35.6672596,
    "lng": 140.1974029,
@@ -99074,6 +99239,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03450/"
+  },
+  {
+   "name": "『天照皇大神宮』",
+   "lat": 34.7598291,
+   "lng": 135.5203255,
+   "address": "大阪府吹田市元町２６",
+   "access": "吹田駅から東へ約270m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17571/"
   },
   {
    "name": "『天照皇大神宮碑』",
@@ -140353,22 +140537,6 @@
    "url": "https://www.memorial-object.jp/12061/"
   },
   {
-   "name": "『忠臣烈士』",
-   "lat": 39.735688,
-   "lng": 140.1238478,
-   "address": "秋田県秋田市泉馬場",
-   "access": "泉外旭川駅から約1.0km",
-   "categories": [
-    "水辺"
-   ],
-   "tags": [
-    "秋田市",
-    "秋田県"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/12061/"
-  },
-  {
    "name": "『忠芬義芳の碑』",
    "lat": 31.5986353,
    "lng": 130.5530128,
@@ -170225,6 +170393,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05328/"
+  },
+  {
+   "name": "『村四国八十八ヶ所 66番』",
+   "lat": 33.3793101,
+   "lng": 132.8154568,
+   "address": "愛媛県西予市城川町川津南",
+   "access": "十川駅から直線で約16.5km（徒歩では遠く、車などでの移動が必要です）",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "愛媛県",
+    "西予市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/05329/"
   },
   {
    "name": "『村四国八十八ヶ所 66番』",
@@ -305552,6 +305736,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/07/00161_1.jpg",
    "url": "https://www.memorial-object.jp/00161/"
+  },
+  {
+   "name": "工藤健『壁訴訟』",
+   "lat": 34.8233011,
+   "lng": 135.5048521,
+   "address": "大阪府吹田市青山台４丁目",
+   "access": "北千里駅から北西へ約670m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "工藤健",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17566/"
   },
   {
    "name": "工藤健『愛の変容』",
