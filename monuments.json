@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-26",
- "count": 17505,
+ "generated": "2026-12-27",
+ "count": 17835,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -9809,6 +9809,23 @@
    "url": "https://www.memorial-object.jp/01571/"
   },
   {
+   "name": "『「旧毛馬洗堰と旧毛馬閘門」遺構』",
+   "lat": 34.8167387,
+   "lng": 135.6432152,
+   "address": "大阪府枚方市新町２丁目２",
+   "access": "枚方市駅から西へ約510m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "京阪電気鉄道交野線",
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17694/"
+  },
+  {
    "name": "『「早稲田大学校歌」の石碑』",
    "lat": 35.7088728,
    "lng": 139.720859,
@@ -10328,6 +10345,27 @@
    "url": "https://www.memorial-object.jp/00180/"
   },
   {
+   "name": "『あごなし地蔵尊』",
+   "lat": 34.6271979,
+   "lng": 135.5878842,
+   "address": "大阪府八尾市久宝寺３丁目２",
+   "access": "久宝寺駅から北東へ約630m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "地蔵",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17774/"
+  },
+  {
    "name": "『あさりのぽこちゃん』",
    "lat": 35.3816152,
    "lng": 139.9177892,
@@ -10487,6 +10525,24 @@
    "url": "https://www.memorial-object.jp/00439/"
   },
   {
+   "name": "『ありがとう富定の灯』",
+   "lat": 34.4972934,
+   "lng": 135.5987177,
+   "address": "大阪府富田林市谷川町４",
+   "access": "富田林西口駅から南東へ約430m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17821/"
+  },
+  {
    "name": "『あるけあるけ』",
    "lat": 35.6779799,
    "lng": 139.7187741,
@@ -10535,6 +10591,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15801/"
+  },
+  {
+   "name": "『あ産地蔵尊』",
+   "lat": 34.4998239,
+   "lng": 135.4082073,
+   "address": "大阪府泉大津市旭町１０",
+   "access": "泉大津駅から南へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17613/"
   },
   {
    "name": "『いいなり地蔵』",
@@ -12681,6 +12756,22 @@
    "url": "https://www.memorial-object.jp/12818/"
   },
   {
+   "name": "『お弓式』",
+   "lat": 34.7824297,
+   "lng": 135.6356078,
+   "address": "大阪府寝屋川市香里本通町１９",
+   "access": "香里園駅から南東へ約490m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17842/"
+  },
+  {
    "name": "『お授けいなり』",
    "lat": 35.4269383,
    "lng": 139.6082644,
@@ -12825,6 +12916,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01257/"
+  },
+  {
+   "name": "『お百度石』",
+   "lat": 34.7624818,
+   "lng": 135.6197656,
+   "address": "大阪府寝屋川市木田町６",
+   "access": "寝屋川市駅から南西へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17843/"
   },
   {
    "name": "『お百度石』",
@@ -13905,6 +14013,22 @@
    "url": "https://www.memorial-object.jp/16538/"
   },
   {
+   "name": "『からくり樋』",
+   "lat": 34.7456425,
+   "lng": 135.6192926,
+   "address": "大阪府寝屋川市萱島東３丁目１７",
+   "access": "萱島駅から東へ約790m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17844/"
+  },
+  {
    "name": "『からすの赤ちゃん』",
    "lat": 35.7209969,
    "lng": 139.7264939,
@@ -14280,6 +14404,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03009/"
+  },
+  {
+   "name": "『くつろぎの像』",
+   "lat": 34.8646215,
+   "lng": 135.6899111,
+   "address": "大阪府枚方市楠葉丘２丁目１",
+   "access": "樟葉駅から約1.4km",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "1980年代後半",
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17695/"
   },
   {
    "name": "『くにかぜ1号機』",
@@ -15919,6 +16060,25 @@
    "url": "https://www.memorial-object.jp/06518/"
   },
   {
+   "name": "『せき地蔵尊』",
+   "lat": 34.5063182,
+   "lng": 135.4170469,
+   "address": "大阪府泉大津市二田町２丁目９",
+   "access": "松ノ浜駅から南東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17614/"
+  },
+  {
    "name": "『せせらぎ』",
    "lat": 40.5967481,
    "lng": 140.4793476,
@@ -16433,6 +16593,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13206/"
+  },
+  {
+   "name": "『づつう地蔵尊』",
+   "lat": 34.5063096,
+   "lng": 135.4170375,
+   "address": "大阪府泉大津市二田町２丁目９",
+   "access": "松ノ浜駅から南東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17615/"
   },
   {
    "name": "『てすと』",
@@ -17125,6 +17304,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06337/"
+  },
+  {
+   "name": "『ねや川の戎さん』",
+   "lat": 34.7625985,
+   "lng": 135.6197009,
+   "address": "大阪府寝屋川市木田町１３",
+   "access": "寝屋川市駅から南西へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17845/"
   },
   {
    "name": "『のこぎり横丁』",
@@ -18054,6 +18249,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15670/"
+  },
+  {
+   "name": "『ふでづか』",
+   "lat": 34.7654558,
+   "lng": 135.623692,
+   "address": "大阪府寝屋川市八坂町１１",
+   "access": "寝屋川市駅から北東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17846/"
   },
   {
    "name": "『ふどうそんあと』",
@@ -20735,6 +20947,22 @@
    "url": "https://www.memorial-object.jp/04885/"
   },
   {
+   "name": "『アドバンスねやがわ』",
+   "lat": 34.7642569,
+   "lng": 135.6216564,
+   "address": "大阪府寝屋川市早子町２３",
+   "access": "寝屋川市駅から東へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17847/"
+  },
+  {
    "name": "『アナライザー』",
    "lat": 35.6535902,
    "lng": 136.0730419,
@@ -20889,6 +21117,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09199/"
+  },
+  {
+   "name": "『アルカスホール（寝屋川市立地域交流センター）』",
+   "lat": 34.7635501,
+   "lng": 135.6224428,
+   "address": "大阪府寝屋川市早子町１３",
+   "access": "寝屋川市駅から東へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17848/"
   },
   {
    "name": "『アルハンブラ宮殿』",
@@ -22358,6 +22602,25 @@
    "url": "https://www.memorial-object.jp/08373/"
   },
   {
+   "name": "『カタカナ地蔵尊』",
+   "lat": 34.5129727,
+   "lng": 135.4207089,
+   "address": "大阪府泉大津市東助松町４丁目６",
+   "access": "北助松駅から南西へ約300m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17616/"
+  },
+  {
    "name": "『カタツムリのように』",
    "lat": 36.5669511,
    "lng": 139.8665774,
@@ -23215,6 +23478,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08375/"
+  },
+  {
+   "name": "『ギャラリー Dai』",
+   "lat": 34.8364313,
+   "lng": 135.6000944,
+   "address": "大阪府高槻市登美の里町２",
+   "access": "摂津富田駅から東へ約640m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17643/"
   },
   {
    "name": "『ギャラリーあまるべ』",
@@ -24642,6 +24923,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04430/"
+  },
+  {
+   "name": "『シップス・キャット』",
+   "lat": 34.8163197,
+   "lng": 135.5694758,
+   "address": "大阪府茨木市駅前３丁目９",
+   "access": "茨木市駅から西へ約580m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17745/"
   },
   {
    "name": "『シティヒル東緑地』",
@@ -32059,22 +32358,6 @@
    "url": "https://www.memorial-object.jp/12272/"
   },
   {
-   "name": "『ヴォーリズ像』",
-   "lat": 35.139159,
-   "lng": 136.0894192,
-   "address": "滋賀県近江八幡市魚屋町元２１",
-   "access": "近江八幡駅から約2.2km",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "滋賀県",
-    "近江八幡市"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/12272/"
-  },
-  {
    "name": "『一の谷溜池改築記念碑』",
    "lat": 33.2041345,
    "lng": 131.656172,
@@ -32405,6 +32688,25 @@
    "url": "https://www.memorial-object.jp/01188/"
   },
   {
+   "name": "『一国一宇庚申』",
+   "lat": 34.4270616,
+   "lng": 135.5723831,
+   "address": "大阪府河内長野市石仏１１３６",
+   "access": "美加の台駅から北西へ約560m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海電気鉄道高野線",
+    "大阪府",
+    "庚申塔",
+    "河内長野市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17897/"
+  },
+  {
    "name": "『一宮寺』",
    "lat": 34.2864386,
    "lng": 134.0268791,
@@ -32534,6 +32836,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06362/"
+  },
+  {
+   "name": "『一山の蝉一山の声となる』",
+   "lat": 34.8295987,
+   "lng": 135.5814067,
+   "address": "大阪府茨木市総持寺１丁目６",
+   "access": "JR総持寺駅から東へ約380m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "碑文",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17746/"
   },
   {
    "name": "『一心不動参道』",
@@ -32789,6 +33109,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/07/00143_1.png",
    "url": "https://www.memorial-object.jp/00143/"
+  },
+  {
+   "name": "『一石一字大乘妙典塔』",
+   "lat": 34.6303719,
+   "lng": 135.598262,
+   "address": "大阪府八尾市本町５丁目８",
+   "access": "近鉄八尾駅から西へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17775/"
   },
   {
    "name": "『一級河川 神田川』",
@@ -34502,6 +34841,24 @@
    "url": "https://www.memorial-object.jp/12444/"
   },
   {
+   "name": "『丈乃神』",
+   "lat": 34.506301,
+   "lng": 135.4170291,
+   "address": "大阪府泉大津市二田町２丁目９",
+   "access": "松ノ浜駅から南東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17617/"
+  },
+  {
    "name": "『三つ山晴嵐』",
    "lat": 34.7100663,
    "lng": 137.6853757,
@@ -34851,6 +35208,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02205/"
+  },
+  {
+   "name": "『三井のお弓行事』",
+   "lat": 34.7824322,
+   "lng": 135.6356178,
+   "address": "大阪府寝屋川市香里本通町１９",
+   "access": "香里園駅から南東へ約490m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17849/"
   },
   {
    "name": "『三位一体』",
@@ -35637,6 +36011,25 @@
    "url": "https://www.memorial-object.jp/02425/"
   },
   {
+   "name": "『三宅幸四郎碑』",
+   "lat": 34.8018675,
+   "lng": 135.7021146,
+   "address": "大阪府枚方市津田元町４丁目４０",
+   "access": "津田駅から東へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17696/"
+  },
+  {
    "name": "『三宅雪嶺生家跡』",
    "lat": 36.555363,
    "lng": 136.656393,
@@ -36248,6 +36641,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14842/"
+  },
+  {
+   "name": "『三日市宿』",
+   "lat": 34.4371477,
+   "lng": 135.5707325,
+   "address": "大阪府河内長野市三日市町３２",
+   "access": "三日市町駅から北西へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "南海電気鉄道高野線",
+    "大阪府",
+    "河内長野市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17898/"
   },
   {
    "name": "『三日月村道路元標』",
@@ -37695,6 +38106,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08820/"
+  },
+  {
+   "name": "『上中木田町共同墓地』",
+   "lat": 34.7607008,
+   "lng": 135.6185006,
+   "address": "大阪府寝屋川市木田町１３",
+   "access": "寝屋川市駅から南西へ約430m",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17850/"
   },
   {
    "name": "『上之馬場』",
@@ -39460,6 +39888,43 @@
   },
   {
    "name": "『下馬』",
+   "lat": 34.8286029,
+   "lng": 135.5813688,
+   "address": "大阪府茨木市総持寺駅前町２",
+   "access": "総持寺駅から北西へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17748/"
+  },
+  {
+   "name": "『下馬』",
+   "lat": 34.8295943,
+   "lng": 135.5815408,
+   "address": "大阪府茨木市総持寺１丁目６",
+   "access": "JR総持寺駅から東へ約390m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "碑文",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17747/"
+  },
+  {
+   "name": "『下馬』",
    "lat": 33.7243787,
    "lng": 135.9842809,
    "address": "和歌山県新宮市神倉１丁目１３",
@@ -39709,6 +40174,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16632/"
+  },
+  {
+   "name": "『不動明王』",
+   "lat": 34.8247852,
+   "lng": 135.7129402,
+   "address": "大阪府枚方市長尾宮前２丁目２",
+   "access": "長尾駅から南へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17697/"
+  },
+  {
+   "name": "『不動明王』",
+   "lat": 34.5063537,
+   "lng": 135.4170876,
+   "address": "大阪府泉大津市二田町２丁目９",
+   "access": "松ノ浜駅から南東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17618/"
   },
   {
    "name": "『不動明王』",
@@ -40319,6 +40820,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14579/"
+  },
+  {
+   "name": "『不許葷酒入山門』",
+   "lat": 34.8249194,
+   "lng": 135.7123136,
+   "address": "大阪府枚方市長尾宮前２丁目１",
+   "access": "長尾駅から南西へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17698/"
   },
   {
    "name": "『不許葷酒入山門』",
@@ -43598,6 +44118,25 @@
    "url": "https://www.memorial-object.jp/10164/"
   },
   {
+   "name": "『久寶寺城址』",
+   "lat": 34.6298274,
+   "lng": 135.5865049,
+   "address": "大阪府八尾市久宝寺６丁目６",
+   "access": "久宝寺口駅から南西へ約650m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17776/"
+  },
+  {
    "name": "『久左衛門橋』",
    "lat": 35.6713891,
    "lng": 139.6514989,
@@ -46579,6 +47118,24 @@
    "url": "https://www.memorial-object.jp/01878/"
   },
   {
+   "name": "『二月堂灯籠』",
+   "lat": 34.7508773,
+   "lng": 135.646289,
+   "address": "大阪府寝屋川市高倉１丁目１３",
+   "access": "忍ヶ丘駅から北へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17851/"
+  },
+  {
    "name": "『二本木上宿の道標』",
    "lat": 35.7942032,
    "lng": 139.3570664,
@@ -48213,6 +48770,25 @@
   },
   {
    "name": "『交通安全地蔵尊』",
+   "lat": 34.5063931,
+   "lng": 135.4170617,
+   "address": "大阪府泉大津市二田町２丁目９",
+   "access": "松ノ浜駅から南東へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17619/"
+  },
+  {
+   "name": "『交通安全地蔵尊』",
    "lat": 34.727886,
    "lng": 135.3421641,
    "address": "兵庫県西宮市石在町",
@@ -48535,6 +49111,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08406/"
+  },
+  {
+   "name": "『京都王仁ライオンズクラブ 百済門建立５周年記念』",
+   "lat": 34.8202195,
+   "lng": 135.7127595,
+   "address": "大阪府枚方市藤阪東町２丁目１７",
+   "access": "長尾駅から南へ約660m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17699/"
   },
   {
    "name": "『人々の門』",
@@ -52465,6 +53060,22 @@
    "url": "https://www.memorial-object.jp/14442/"
   },
   {
+   "name": "『伏越樋（久左衛門樋）』",
+   "lat": 34.7606999,
+   "lng": 135.6185072,
+   "address": "大阪府寝屋川市木田町１３",
+   "access": "寝屋川市駅から南西へ約430m",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17852/"
+  },
+  {
    "name": "『休天神社』",
    "lat": 34.6473146,
    "lng": 135.0018407,
@@ -52518,6 +53129,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14849/"
+  },
+  {
+   "name": "『伝 阿弖流為 母禮 之塚』",
+   "lat": 34.8422325,
+   "lng": 135.6682925,
+   "address": "大阪府枚方市牧野阪２丁目１５",
+   "access": "牧野駅から南東へ約310m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17700/"
+  },
+  {
+   "name": "『伝 阿弖流為 母禮 之塚記念植樹』",
+   "lat": 34.8422163,
+   "lng": 135.6682895,
+   "address": "大阪府枚方市牧野阪２丁目１５",
+   "access": "牧野駅から南東へ約310m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17701/"
   },
   {
    "name": "『伝アインシュタイン・エレベーターの昇降装置(1926年3月竣工)』",
@@ -52939,6 +53584,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14044/"
+  },
+  {
+   "name": "『住吉神社』",
+   "lat": 34.7622162,
+   "lng": 135.6195018,
+   "address": "大阪府寝屋川市木田町６",
+   "access": "寝屋川市駅から南西へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17853/"
+  },
+  {
+   "name": "『住吉神社（ねや川戎）』",
+   "lat": 34.7621787,
+   "lng": 135.6196275,
+   "address": "大阪府寝屋川市木田町６",
+   "access": "寝屋川市駅から南西へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17854/"
   },
   {
    "name": "『住宅団地発祥の地』",
@@ -53782,6 +54460,25 @@
   },
   {
    "name": "『佛足石』",
+   "lat": 34.3850332,
+   "lng": 135.3131707,
+   "address": "大阪府泉佐野市長滝７６９",
+   "access": "長滝駅から北西へ約720m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "泉佐野市",
+    "碑文",
+    "阪和線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17813/"
+  },
+  {
+   "name": "『佛足石』",
    "lat": 34.1898463,
    "lng": 131.4719973,
    "address": "山口県山口市香山町７",
@@ -54179,6 +54876,24 @@
    "url": "https://www.memorial-object.jp/04182/"
   },
   {
+   "name": "『供養燈』",
+   "lat": 34.4990536,
+   "lng": 135.6001459,
+   "address": "大阪府富田林市富田林町２",
+   "access": "富田林西口駅から南東へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17822/"
+  },
+  {
    "name": "『供養碑』",
    "lat": 35.6915056,
    "lng": 139.7002379,
@@ -54231,6 +54946,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00813/"
+  },
+  {
+   "name": "『依り代』",
+   "lat": 34.5050323,
+   "lng": 135.601246,
+   "address": "大阪府富田林市若松町西１丁目１８６９",
+   "access": "富田林駅から北へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17823/"
   },
   {
    "name": "『依佐美第三尋常小学校跡地』",
@@ -56810,6 +57543,24 @@
    "url": "https://www.memorial-object.jp/08771/"
   },
   {
+   "name": "『八まん』",
+   "lat": 34.8693046,
+   "lng": 135.684538,
+   "address": "大阪府枚方市楠葉野田３丁目１１",
+   "access": "樟葉駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "江戸時代",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17702/"
+  },
+  {
    "name": "『八ツ崎貝塚』",
    "lat": 35.0117484,
    "lng": 137.0000683,
@@ -56875,6 +57626,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06967/"
+  },
+  {
+   "name": "『八丁松原』",
+   "lat": 34.8515661,
+   "lng": 135.626391,
+   "address": "大阪府高槻市八丁畷町７",
+   "access": "高槻市駅から北東へ約340m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17644/"
   },
   {
    "name": "『八上一里塚』",
@@ -57123,6 +57893,39 @@
    "url": "https://www.memorial-object.jp/13128/"
   },
   {
+   "name": "『八坂神社』",
+   "lat": 34.7654993,
+   "lng": 135.622884,
+   "address": "大阪府寝屋川市八坂町１３",
+   "access": "寝屋川市駅から北東へ約250m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17855/"
+  },
+  {
+   "name": "『八坂神社のクスの木』",
+   "lat": 34.7656772,
+   "lng": 135.6236579,
+   "address": "大阪府寝屋川市八坂町１０",
+   "access": "寝屋川市駅から北東へ約310m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17856/"
+  },
+  {
    "name": "『八坂神社御跡地』",
    "lat": 35.8322097,
    "lng": 139.9316647,
@@ -57320,6 +58123,46 @@
    "url": "https://www.memorial-object.jp/06139/"
   },
   {
+   "name": "『八尾地蔵尊』",
+   "lat": 34.6301797,
+   "lng": 135.5986778,
+   "address": "大阪府八尾市本町５丁目８",
+   "access": "近鉄八尾駅から西へ約420m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "八尾市",
+    "地蔵",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17777/"
+  },
+  {
+   "name": "『八尾市指定保存樹木 くすのき』",
+   "lat": 34.6260655,
+   "lng": 135.5861304,
+   "address": "大阪府八尾市久宝寺５丁目５",
+   "access": "久宝寺駅から北東へ約450m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17778/"
+  },
+  {
    "name": "『八幡下圦樋』",
    "lat": 35.6139327,
    "lng": 139.5830412,
@@ -57352,6 +58195,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07885/"
+  },
+  {
+   "name": "『八幡大神宮』",
+   "lat": 34.842891,
+   "lng": 135.6251239,
+   "address": "大阪府高槻市八幡町２",
+   "access": "高槻市駅から南へ約790m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17645/"
   },
   {
    "name": "『八幡大神社御由緒』",
@@ -57512,6 +58374,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10847/"
+  },
+  {
+   "name": "『八幡山興禅寺略縁起』",
+   "lat": 34.4271193,
+   "lng": 135.5798373,
+   "address": "大阪府河内長野市美加の台１丁目２５",
+   "access": "美加の台駅から北東へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "南海電気鉄道高野線",
+    "大阪府",
+    "河内長野市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17899/"
   },
   {
    "name": "『八幡様通』",
@@ -58697,6 +59577,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17095/"
+  },
+  {
+   "name": "『六地蔵』",
+   "lat": 34.4649254,
+   "lng": 135.5669296,
+   "address": "大阪府河内長野市木戸西町１丁目５",
+   "access": "千代田駅から南へ約440m",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "南海電気鉄道高野線",
+    "地蔵",
+    "大阪府",
+    "河内長野市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17900/"
   },
   {
    "name": "『六地蔵』",
@@ -60322,6 +61220,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05986/"
+  },
+  {
+   "name": "『内務省』",
+   "lat": 34.8781716,
+   "lng": 135.6818926,
+   "address": "大阪府枚方市楠葉中之芝２丁目４６",
+   "access": "橋本駅から南西へ約440m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海電気鉄道高野線",
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17703/"
   },
   {
    "name": "『内務省表彰紀念』",
@@ -63320,6 +64235,46 @@
    "url": "https://www.memorial-object.jp/05184/"
   },
   {
+   "name": "『創立百周年記念碑』",
+   "lat": 34.49735,
+   "lng": 135.5987261,
+   "address": "大阪府富田林市谷川町４",
+   "access": "富田林西口駅から南東へ約430m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "碑文",
+    "記念碑",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17824/"
+  },
+  {
+   "name": "『創立百年記念碑 毛榮組』",
+   "lat": 34.5020424,
+   "lng": 135.6005577,
+   "address": "大阪府富田林市本町７",
+   "access": "富田林駅から南へ約280m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "碑文",
+    "記念碑",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17825/"
+  },
+  {
    "name": "『創立者の像』",
    "lat": 35.6131107,
    "lng": 139.549522,
@@ -64101,6 +65056,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03143/"
+  },
+  {
+   "name": "『助松村境石造物群』",
+   "lat": 34.5125458,
+   "lng": 135.4172462,
+   "address": "大阪府泉大津市助松町３丁目２",
+   "access": "松ノ浜駅から北東へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17620/"
   },
   {
    "name": "『助郷会所跡』",
@@ -65031,6 +66004,24 @@
    "url": "https://www.memorial-object.jp/01721/"
   },
   {
+   "name": "『勢至菩薩』",
+   "lat": 34.8247843,
+   "lng": 135.7129764,
+   "address": "大阪府枚方市長尾宮前２丁目２",
+   "access": "長尾駅から南へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17704/"
+  },
+  {
    "name": "『勢至菩薩像』",
    "lat": 31.6242877,
    "lng": 130.536652,
@@ -65546,6 +66537,25 @@
    "url": "https://www.memorial-object.jp/14022/"
   },
   {
+   "name": "『北之口地蔵尊』",
+   "lat": 34.8321351,
+   "lng": 135.5968616,
+   "address": "大阪府高槻市富田町５丁目６",
+   "access": "富田駅から南東へ約510m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17646/"
+  },
+  {
    "name": "『北五十人町 滝前丁 辻標21番』",
    "lat": 38.2679418,
    "lng": 140.8440572,
@@ -65720,6 +66730,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02707/"
+  },
+  {
+   "name": "『北口地蔵尊』",
+   "lat": 34.5021417,
+   "lng": 135.6023865,
+   "address": "大阪府富田林市本町１１",
+   "access": "富田林駅から南東へ約290m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "富田林市",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17826/"
+  },
+  {
+   "name": "『北口延命地蔵尊』",
+   "lat": 34.6293219,
+   "lng": 135.5872491,
+   "address": "大阪府八尾市久宝寺６丁目５",
+   "access": "久宝寺口駅から南西へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八尾市",
+    "地蔵",
+    "大阪府",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17779/"
   },
   {
    "name": "『北向き地蔵』",
@@ -65955,6 +67003,25 @@
    "url": "https://www.memorial-object.jp/01889/"
   },
   {
+   "name": "『北向子安地蔵尊・北向願掛地蔵尊』",
+   "lat": 34.4991781,
+   "lng": 135.6003038,
+   "address": "大阪府富田林市富田林町２",
+   "access": "富田林西口駅から南東へ約380m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "富田林市",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17827/"
+  },
+  {
    "name": "『北山ダム』",
    "lat": 34.7718738,
    "lng": 135.323523,
@@ -66057,6 +67124,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13331/"
+  },
+  {
+   "name": "『北方多聞天』",
+   "lat": 34.8250154,
+   "lng": 135.712406,
+   "address": "大阪府枚方市長尾宮前２丁目３",
+   "access": "長尾駅から南西へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17705/"
   },
   {
    "name": "『北村木町 跡付丁 辻標58番』",
@@ -67632,6 +68717,25 @@
    "url": "https://www.memorial-object.jp/04291/"
   },
   {
+   "name": "『十六日講地蔵尊』",
+   "lat": 34.8317741,
+   "lng": 135.5825333,
+   "address": "大阪府茨木市三島丘２丁目２０",
+   "access": "総持寺駅から北へ約570m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17749/"
+  },
+  {
    "name": "『十六番 揚柳十一面千手千眼観世音』",
    "lat": 35.5062433,
    "lng": 134.6731992,
@@ -67731,6 +68835,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14857/"
+  },
+  {
+   "name": "『十方法界 供養塔』",
+   "lat": 34.50084,
+   "lng": 135.600271,
+   "address": "大阪府富田林市富田林町７",
+   "access": "富田林西口駅から東へ約330m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "供養塔",
+    "大阪府",
+    "富田林市",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17828/"
   },
   {
    "name": "『十日市場駅開設記念碑』",
@@ -68320,6 +69444,24 @@
   },
   {
    "name": "『千手観音菩薩』",
+   "lat": 34.8247829,
+   "lng": 135.713076,
+   "address": "大阪府枚方市長尾宮前２丁目２",
+   "access": "長尾駅から南へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17706/"
+  },
+  {
+   "name": "『千手観音菩薩』",
    "lat": 35.7930695,
    "lng": 139.2549138,
    "address": "東京都青梅市仲町",
@@ -68352,6 +69494,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14686/"
+  },
+  {
+   "name": "『千日隔夜宝篋印塔』",
+   "lat": 34.3989399,
+   "lng": 135.3861733,
+   "address": "大阪府貝塚市水間６３５",
+   "access": "水間観音駅から南へ約490m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "貝塚市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17676/"
   },
   {
    "name": "『千曲川信濃川水源地標』",
@@ -68849,6 +70008,27 @@
    "url": "https://www.memorial-object.jp/10344/"
   },
   {
+   "name": "『南中城青少年團記念碑』",
+   "lat": 34.8272679,
+   "lng": 135.5850074,
+   "address": "大阪府茨木市中総持寺町９",
+   "access": "総持寺駅から北東へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "少年",
+    "碑文",
+    "茨木市",
+    "記念碑",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17750/"
+  },
+  {
    "name": "『南串村庄屋屋敷跡 南串山町立第一小学校発祥之地』",
    "lat": 32.6834422,
    "lng": 130.1665751,
@@ -68883,6 +70063,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12388/"
+  },
+  {
+   "name": "『南元阿彌陀佛』",
+   "lat": 34.7990058,
+   "lng": 135.6336786,
+   "address": "大阪府枚方市北中振１丁目１３",
+   "access": "光善寺駅から東へ約340m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17707/"
   },
   {
    "name": "『南冥の塔』",
@@ -69930,6 +71126,26 @@
   },
   {
    "name": "『南無地蔵尊』",
+   "lat": 34.6285644,
+   "lng": 135.5897411,
+   "address": "大阪府八尾市久宝寺２丁目４",
+   "access": "久宝寺口駅から南へ約670m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八尾市",
+    "地蔵",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17780/"
+  },
+  {
+   "name": "『南無地蔵尊』",
    "lat": 36.3511072,
    "lng": 139.9395655,
    "address": "栃木県真岡市古山１３５６",
@@ -70793,6 +72009,28 @@
    "url": "https://www.memorial-object.jp/07361/"
   },
   {
+   "name": "『南髙安小学校（旧恩智小学）発祥の地』",
+   "lat": 34.6064814,
+   "lng": 135.6334566,
+   "address": "大阪府八尾市恩智中町５丁目１５２",
+   "access": "恩智駅から南東へ約750m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "学校",
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17781/"
+  },
+  {
    "name": "『南飯田神田囃子』",
    "lat": 36.25801672569218,
    "lng": 139.76074173545945,
@@ -70965,6 +72203,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06381/"
+  },
+  {
+   "name": "『即如御門主組巡教記念植樹』",
+   "lat": 34.8375059,
+   "lng": 135.5996855,
+   "address": "大阪府高槻市東五百住町３丁目４",
+   "access": "摂津富田駅から東へ約580m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17647/"
   },
   {
    "name": "『厄割桃』",
@@ -71145,6 +72401,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04388/"
+  },
+  {
+   "name": "『厄除桃』",
+   "lat": 34.5049966,
+   "lng": 135.4048594,
+   "address": "大阪府泉大津市若宮町４",
+   "access": "泉大津駅から北西へ約250m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17621/"
   },
   {
    "name": "『厄除祭再興記念』",
@@ -71933,6 +73207,57 @@
    "url": "https://www.memorial-object.jp/15936/"
   },
   {
+   "name": "『友呂岐神社』",
+   "lat": 34.7820717,
+   "lng": 135.6346918,
+   "address": "大阪府寝屋川市香里本通町１８",
+   "access": "香里園駅から南東へ約450m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17858/"
+  },
+  {
+   "name": "『友呂岐神社』",
+   "lat": 34.782406,
+   "lng": 135.6356661,
+   "address": "大阪府寝屋川市香里本通町１９",
+   "access": "香里園駅から南東へ約500m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17857/"
+  },
+  {
+   "name": "『友呂岐神社御由緒』",
+   "lat": 34.7822981,
+   "lng": 135.6356433,
+   "address": "大阪府寝屋川市香里本通町１９",
+   "access": "香里園駅から南東へ約500m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17859/"
+  },
+  {
    "name": "『友和』",
    "lat": 34.7125429,
    "lng": 137.7250625,
@@ -72407,6 +73732,25 @@
    "url": "https://www.memorial-object.jp/00832/"
   },
   {
+   "name": "『古きより踊の寺と親しまれ 美典』",
+   "lat": 34.6305097,
+   "lng": 135.5983361,
+   "address": "大阪府八尾市本町５丁目８",
+   "access": "近鉄八尾駅から西へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17782/"
+  },
+  {
    "name": "『古事記橋』",
    "lat": 35.6565333,
    "lng": 139.6531417,
@@ -72457,6 +73801,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14625/"
+  },
+  {
+   "name": "『古代寺院 高柳廃寺跡』",
+   "lat": 34.765035,
+   "lng": 135.6121502,
+   "address": "大阪府寝屋川市高柳１丁目１",
+   "access": "寝屋川市駅から西へ約800m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17860/"
   },
   {
    "name": "『古代神』",
@@ -73387,6 +74749,26 @@
    "url": "https://www.memorial-object.jp/15690/"
   },
   {
+   "name": "『史跡 伝王仁墓』",
+   "lat": 34.8201757,
+   "lng": 135.7128212,
+   "address": "大阪府枚方市藤阪東町２丁目１７",
+   "access": "長尾駅から南へ約670m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "歴史",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17708/"
+  },
+  {
    "name": "『史跡 八王子城千疊敷』",
    "lat": 35.6531129,
    "lng": 139.257121,
@@ -74273,6 +75655,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02547/"
+  },
+  {
+   "name": "『史跡の道』",
+   "lat": 34.6065201,
+   "lng": 135.6330623,
+   "address": "大阪府八尾市恩智中町５丁目１９４",
+   "access": "恩智駅から南東へ約720m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "歴史",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17783/"
   },
   {
    "name": "『史跡キリシタン墓碑』",
@@ -76057,6 +77459,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01011/"
+  },
+  {
+   "name": "『右 光善寺 左 大阪』",
+   "lat": 34.7988995,
+   "lng": 135.6272038,
+   "address": "大阪府枚方市北中振４丁目８",
+   "access": "光善寺駅から北西へ約300m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17709/"
   },
   {
    "name": "『右 青梅道 左 高尾山』",
@@ -80387,6 +81805,24 @@
    "url": "https://www.memorial-object.jp/02232/"
   },
   {
+   "name": "『四ツ辻(東高野街道)』",
+   "lat": 34.7562152,
+   "lng": 135.6537102,
+   "address": "大阪府寝屋川市打上元町１３",
+   "access": "寝屋川公園駅から北東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17861/"
+  },
+  {
    "name": "『四ヶ所順拝供養塔』",
    "lat": 33.6321602,
    "lng": 132.6387662,
@@ -80474,6 +81910,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02233/"
+  },
+  {
+   "name": "『四十箇橋』",
+   "lat": 34.7471461,
+   "lng": 135.6111863,
+   "address": "大阪府寝屋川市萱島本町２１",
+   "access": "萱島駅から南東へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17862/"
   },
   {
    "name": "『四国のみち 石碑』",
@@ -82931,6 +84384,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12960/"
+  },
+  {
+   "name": "『圓養寺本堂再建 門徒懇志芳名』",
+   "lat": 34.796353,
+   "lng": 135.6306437,
+   "address": "大阪府枚方市北中振２丁目４",
+   "access": "光善寺駅から南へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17710/"
   },
   {
    "name": "『團子地蔵尊』",
@@ -86080,6 +87549,171 @@
   },
   {
    "name": "『地蔵尊』",
+   "lat": 34.763193,
+   "lng": 135.6236068,
+   "address": "大阪府寝屋川市早子町７",
+   "access": "寝屋川市駅から東へ約270m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17863/"
+  },
+  {
+   "name": "『地蔵尊』",
+   "lat": 34.6285471,
+   "lng": 135.5854016,
+   "address": "大阪府八尾市久宝寺６丁目４",
+   "access": "久宝寺駅から北へ約690m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "地蔵",
+    "大和路線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17784/"
+  },
+  {
+   "name": "『地蔵尊』",
+   "lat": 34.8323486,
+   "lng": 135.5747827,
+   "address": "大阪府茨木市西河原２丁目１９",
+   "access": "JR総持寺駅から北西へ約500m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪府",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17756/"
+  },
+  {
+   "name": "『地蔵尊』",
+   "lat": 34.8273811,
+   "lng": 135.5847901,
+   "address": "大阪府茨木市総持寺駅前町７",
+   "access": "総持寺駅から北へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17755/"
+  },
+  {
+   "name": "『地蔵尊』",
+   "lat": 34.8299846,
+   "lng": 135.5740731,
+   "address": "大阪府茨木市西河原２丁目６",
+   "access": "JR総持寺駅から北西へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪府",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17754/"
+  },
+  {
+   "name": "『地蔵尊』",
+   "lat": 34.8205866,
+   "lng": 135.5860269,
+   "address": "大阪府茨木市橋の内１丁目４",
+   "access": "総持寺駅から南へ約720m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17753/"
+  },
+  {
+   "name": "『地蔵尊』",
+   "lat": 34.8307327,
+   "lng": 135.5855556,
+   "address": "大阪府茨木市総持寺２丁目６",
+   "access": "総持寺駅から北へ約420m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17752/"
+  },
+  {
+   "name": "『地蔵尊』",
+   "lat": 34.8333605,
+   "lng": 135.5810714,
+   "address": "大阪府茨木市三島丘２丁目９",
+   "access": "JR総持寺駅から北東へ約640m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪府",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17751/"
+  },
+  {
+   "name": "『地蔵尊』",
+   "lat": 34.3989322,
+   "lng": 135.3861924,
+   "address": "大阪府貝塚市水間６１９",
+   "access": "水間観音駅から南へ約490m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "貝塚市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17677/"
+  },
+  {
+   "name": "『地蔵尊』",
    "lat": 34.9539493,
    "lng": 137.1710739,
    "address": "愛知県岡崎市菅生町３９",
@@ -86665,6 +88299,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03715/"
+  },
+  {
+   "name": "『地蔵菩薩』",
+   "lat": 34.7819921,
+   "lng": 135.6705294,
+   "address": "大阪府枚方市茄子作南町２１０",
+   "access": "交野市駅から南西へ約720m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "京阪電気鉄道交野線",
+    "地蔵",
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17711/"
+  },
+  {
+   "name": "『地蔵菩薩』",
+   "lat": 34.8463911,
+   "lng": 135.6179828,
+   "address": "大阪府高槻市城北町１丁目１４",
+   "access": "高槻駅から南へ約580m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪府",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17649/"
   },
   {
    "name": "『地蔵菩薩』",
@@ -89526,6 +91196,22 @@
    "url": "https://www.memorial-object.jp/11705/"
   },
   {
+   "name": "『境内地三十三坪也』",
+   "lat": 34.7928407,
+   "lng": 135.6320751,
+   "address": "大阪府枚方市南中振１丁目１２",
+   "access": "光善寺駅から南へ約580m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17712/"
+  },
+  {
    "name": "『境内地擴張記念』",
    "lat": 35.4607923,
    "lng": 134.87517,
@@ -90708,6 +92394,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16508/"
+  },
+  {
+   "name": "『夜泣き地蔵』",
+   "lat": 34.8284167,
+   "lng": 135.5828459,
+   "address": "大阪府茨木市総持寺駅前町４",
+   "access": "総持寺駅から北西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17757/"
   },
   {
    "name": "『夜泣き石』",
@@ -92123,6 +93828,22 @@
    "url": "https://www.memorial-object.jp/01280/"
   },
   {
+   "name": "『大国』",
+   "lat": 34.7655445,
+   "lng": 135.6235947,
+   "address": "大阪府寝屋川市八坂町１０",
+   "access": "寝屋川市駅から北東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17864/"
+  },
+  {
    "name": "『大国主命』",
    "lat": 31.6242204,
    "lng": 130.5365708,
@@ -92325,6 +94046,22 @@
    "url": "https://www.memorial-object.jp/11230/"
   },
   {
+   "name": "『大地の安らぎ』",
+   "lat": 34.7324914,
+   "lng": 135.5764781,
+   "address": "大阪府守口市菊水通１丁目１１",
+   "access": "西三荘駅から南へ約540m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "守口市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17685/"
+  },
+  {
    "name": "『大地の手』",
    "lat": 43.055222,
    "lng": 141.4962602,
@@ -92467,6 +94204,25 @@
    "url": "https://www.memorial-object.jp/10318/"
   },
   {
+   "name": "『大塚切れ洪水記念碑』",
+   "lat": 34.81923,
+   "lng": 135.636025,
+   "address": "大阪府高槻市大塚町３丁目３５",
+   "access": "枚方公園駅から約0.9km",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "1930年代",
+    "大阪府",
+    "碑文",
+    "記念碑",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17650/"
+  },
+  {
    "name": "『大塚古墳』",
    "lat": 34.9645556,
    "lng": 134.7576967,
@@ -92543,6 +94299,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05603/"
+  },
+  {
+   "name": "『大塩平八郎ゆかりの書院跡』",
+   "lat": 34.7393514,
+   "lng": 135.5663028,
+   "address": "大阪府守口市竜田通１丁目７",
+   "access": "守口駅から北東へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "守口市",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17686/"
   },
   {
    "name": "『大壇林』",
@@ -93192,6 +94966,26 @@
    "url": "https://www.memorial-object.jp/04191/"
   },
   {
+   "name": "『大峯登山供養塔』",
+   "lat": 34.4991216,
+   "lng": 135.599988,
+   "address": "大阪府富田林市富田林町２",
+   "access": "富田林西口駅から南東へ約360m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "供養塔",
+    "大阪府",
+    "富田林市",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17829/"
+  },
+  {
    "name": "『大島文化会館』",
    "lat": 34.7345515,
    "lng": 135.4674172,
@@ -93548,6 +95342,24 @@
    "url": "https://www.memorial-object.jp/13006/"
   },
   {
+   "name": "『大慈水徳浄行菩薩』",
+   "lat": 34.5107063,
+   "lng": 135.412707,
+   "address": "大阪府泉大津市松之浜町２丁目１８",
+   "access": "松ノ浜駅から北西へ約270m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17622/"
+  },
+  {
    "name": "『大成至聖先師孔子造像』",
    "lat": 26.2149127,
    "lng": 127.6770475,
@@ -93712,6 +95524,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14095/"
+  },
+  {
+   "name": "『大日如来』",
+   "lat": 34.8247848,
+   "lng": 135.7129583,
+   "address": "大阪府枚方市長尾宮前２丁目２",
+   "access": "長尾駅から南へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17713/"
   },
   {
    "name": "『大日如来』",
@@ -95909,6 +97739,24 @@
    "url": "https://www.memorial-object.jp/11385/"
   },
   {
+   "name": "『大界外相』",
+   "lat": 34.8781694,
+   "lng": 135.6818759,
+   "address": "大阪府枚方市楠葉中之芝２丁目４６",
+   "access": "橋本駅から南西へ約440m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海電気鉄道高野線",
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17714/"
+  },
+  {
    "name": "『大石主税像』",
    "lat": 34.748604,
    "lng": 134.3880178,
@@ -97007,6 +98855,25 @@
    "url": "https://www.memorial-object.jp/01975/"
   },
   {
+   "name": "『大阪みどりの百選 萱島駅の大楠』",
+   "lat": 34.7470844,
+   "lng": 135.6109234,
+   "address": "大阪府寝屋川市萱島本町２１",
+   "access": "萱島駅から南へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "木",
+    "植物",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17865/"
+  },
+  {
    "name": "『大阪みどりの百選』",
    "lat": 34.4592475,
    "lng": 135.3704047,
@@ -97061,6 +98928,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17367/"
+  },
+  {
+   "name": "『大阪府指定史跡 伝王仁墓』",
+   "lat": 34.820146,
+   "lng": 135.7127417,
+   "address": "大阪府枚方市藤阪東町２丁目１７",
+   "access": "長尾駅から南へ約670m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "歴史",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17715/"
   },
   {
    "name": "『大阪府立和泉高校開創の地』",
@@ -99277,6 +101164,25 @@
    "url": "https://www.memorial-object.jp/11995/"
   },
   {
+   "name": "『天照皇大神宮遥拝所』",
+   "lat": 34.8232932,
+   "lng": 135.7123927,
+   "address": "大阪府枚方市長尾宮前１丁目１１",
+   "access": "長尾駅から南へ約330m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17716/"
+  },
+  {
    "name": "『天狗』",
    "lat": 40.5097865,
    "lng": 141.4910974,
@@ -101383,6 +103289,22 @@
    "url": "https://www.memorial-object.jp/08979/"
   },
   {
+   "name": "『太陽の子』",
+   "lat": 34.7319466,
+   "lng": 135.576506,
+   "address": "大阪府守口市菊水通１丁目１３",
+   "access": "西三荘駅から南へ約600m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "守口市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17687/"
+  },
+  {
    "name": "『太陽の広場と噴水彫刻』",
    "lat": 36.37874999827316,
    "lng": 139.04698426959544,
@@ -102042,6 +103964,24 @@
   },
   {
    "name": "『奉納』",
+   "lat": 34.7588676,
+   "lng": 135.526986,
+   "address": "大阪府吹田市高浜町５",
+   "access": "吹田駅から南東へ約570m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17572/"
+  },
+  {
+   "name": "『奉納』",
    "lat": 43.0553309,
    "lng": 141.3083665,
    "address": "北海道札幌市中央区宮ケ丘",
@@ -102602,6 +104542,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02830/"
+  },
+  {
+   "name": "『奥津比古神　奥津比賣神』",
+   "lat": 34.7588593,
+   "lng": 135.526622,
+   "address": "大阪府吹田市高浜町４",
+   "access": "吹田駅から南東へ約550m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17573/"
   },
   {
    "name": "『奥町道路元標』",
@@ -103711,6 +105669,24 @@
    "url": "https://www.memorial-object.jp/04396/"
   },
   {
+   "name": "『婦人の家』",
+   "lat": 34.7802617,
+   "lng": 135.5014946,
+   "address": "大阪府吹田市千里山西５丁目４６",
+   "access": "千里山駅から西へ約380m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17574/"
+  },
+  {
    "name": "『婦人像・昼』",
    "lat": 43.828835,
    "lng": 142.372209,
@@ -104046,6 +106022,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01594/"
+  },
+  {
+   "name": "『子安地蔵尊』",
+   "lat": 34.5063276,
+   "lng": 135.4170575,
+   "address": "大阪府泉大津市二田町２丁目９",
+   "access": "松ノ浜駅から南東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17623/"
   },
   {
    "name": "『子安地蔵尊』",
@@ -104481,6 +106476,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05536/"
+  },
+  {
+   "name": "『子安踏地蔵尊』",
+   "lat": 34.429446,
+   "lng": 135.3381938,
+   "address": "大阪府泉佐野市鶴原４丁目３",
+   "access": "鶴原駅から北へ約310m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉佐野市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17814/"
   },
   {
    "name": "『子宝観世音菩薩』",
@@ -106015,6 +108029,41 @@
    "url": "https://www.memorial-object.jp/15951/"
   },
   {
+   "name": "『守口土地區划整理 竣工記念碑』",
+   "lat": 34.7346168,
+   "lng": 135.5604606,
+   "address": "大阪府守口市豊秀町２丁目１１",
+   "access": "土居駅から北へ約440m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "守口市",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17688/"
+  },
+  {
+   "name": "『守口市民憲章』",
+   "lat": 34.733011,
+   "lng": 135.57646,
+   "address": "大阪府守口市菊水通１丁目２",
+   "access": "西三荘駅から南へ約490m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "守口市",
+    "市民憲章"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17689/"
+  },
+  {
    "name": "『守山城址』",
    "lat": 35.1977448,
    "lng": 136.9496902,
@@ -106449,6 +108498,24 @@
    "url": "https://www.memorial-object.jp/12508/"
   },
   {
+   "name": "『安心安全の都市づくり宣言』",
+   "lat": 34.7603868,
+   "lng": 135.5155314,
+   "address": "大阪府吹田市泉町２丁目１７",
+   "access": "吹田駅から北西へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17576/"
+  },
+  {
    "name": "『安志藩陣屋跡』",
    "lat": 34.9902916,
    "lng": 134.5942874,
@@ -106712,6 +108779,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03635/"
+  },
+  {
+   "name": "『安産地蔵尊』",
+   "lat": 34.6276973,
+   "lng": 135.5878403,
+   "address": "大阪府八尾市久宝寺３丁目４",
+   "access": "久宝寺駅から北東へ約680m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "地蔵",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17785/"
   },
   {
    "name": "『安産地蔵尊』",
@@ -110231,6 +112319,24 @@
    "url": "https://www.memorial-object.jp/06763/"
   },
   {
+   "name": "『富榮橋』",
+   "lat": 34.5042393,
+   "lng": 135.6012457,
+   "address": "大阪府富田林市本町１８",
+   "access": "富田林駅から南東へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17830/"
+  },
+  {
    "name": "『富水の井戸』",
    "lat": 35.29608167862367,
    "lng": 139.14521031009036,
@@ -110347,6 +112453,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06706/"
+  },
+  {
+   "name": "『富田林開基證秀上人紀念碑』",
+   "lat": 34.5001817,
+   "lng": 135.6024471,
+   "address": "大阪府富田林市富田林町１３",
+   "access": "富田林駅から南へ約500m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17831/"
   },
   {
    "name": "『富貴には遠し年々牡丹見る』",
@@ -110581,6 +112706,59 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01749/"
+  },
+  {
+   "name": "『寝屋川の船運碑』",
+   "lat": 34.7644775,
+   "lng": 135.6204629,
+   "address": "大阪府寝屋川市東大利町１",
+   "access": "寝屋川市駅から北西へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17866/"
+  },
+  {
+   "name": "『寝屋川市指定文化財 明光寺雷神石』",
+   "lat": 34.7544811,
+   "lng": 135.6573554,
+   "address": "大阪府寝屋川市打上元町３１",
+   "access": "寝屋川公園駅から東へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17867/"
+  },
+  {
+   "name": "『寝屋神社の自然林』",
+   "lat": 34.7687771,
+   "lng": 135.6552734,
+   "address": "大阪府寝屋川市寝屋南２丁目１４",
+   "access": "星田駅から西へ約800m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17868/"
   },
   {
    "name": "『寶ノ海神社』",
@@ -111093,6 +113271,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02082/"
+  },
+  {
+   "name": "『寿老人』",
+   "lat": 34.765545,
+   "lng": 135.6236012,
+   "address": "大阪府寝屋川市八坂町１０",
+   "access": "寝屋川市駅から北東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17869/"
   },
   {
    "name": "『寿老人』",
@@ -114939,6 +117133,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03146/"
+  },
+  {
+   "name": "『山下翁 石碑』",
+   "lat": 34.8046799,
+   "lng": 135.6985389,
+   "address": "大阪府枚方市津田西町２丁目３５",
+   "access": "津田駅から北へ約390m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "歴史",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17717/"
   },
   {
    "name": "『山之内一次誕生地』",
@@ -120183,6 +122397,25 @@
    "url": "https://www.memorial-object.jp/08218/"
   },
   {
+   "name": "『市指定文化財 雷神石』",
+   "lat": 34.7544899,
+   "lng": 135.6573642,
+   "address": "大阪府寝屋川市打上元町３１",
+   "access": "寝屋川公園駅から東へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17870/"
+  },
+  {
    "name": "『市政30周年句碑』",
    "lat": 35.8163973,
    "lng": 139.6760023,
@@ -120555,6 +122788,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00454/"
+  },
+  {
+   "name": "『布留魂大神』",
+   "lat": 34.7588826,
+   "lng": 135.5266197,
+   "address": "大阪府吹田市高浜町４",
+   "access": "吹田駅から南東へ約550m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17577/"
+  },
+  {
+   "name": "『布袋』",
+   "lat": 34.7655455,
+   "lng": 135.6236077,
+   "address": "大阪府寝屋川市八坂町１０",
+   "access": "寝屋川市駅から北東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17871/"
   },
   {
    "name": "『布袋』",
@@ -121293,6 +123560,25 @@
    "url": "https://www.memorial-object.jp/14880/"
   },
   {
+   "name": "『常光寺』",
+   "lat": 34.6301849,
+   "lng": 135.5986821,
+   "address": "大阪府八尾市本町５丁目８",
+   "access": "近鉄八尾駅から西へ約420m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17786/"
+  },
+  {
    "name": "『常吉小学校跡』",
    "lat": 35.5503192,
    "lng": 135.0768761,
@@ -121704,6 +123990,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06944/"
+  },
+  {
+   "name": "『常見寺 東へ三町』",
+   "lat": 34.8364572,
+   "lng": 135.5935931,
+   "address": "大阪府高槻市富田町１丁目１２",
+   "access": "摂津富田駅から南へ約130m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17653/"
+  },
+  {
+   "name": "『常見寺』",
+   "lat": 34.8375498,
+   "lng": 135.5998965,
+   "address": "大阪府高槻市東五百住町３丁目３",
+   "access": "摂津富田駅から東へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17652/"
   },
   {
    "name": "『常識門』",
@@ -122236,6 +124560,24 @@
    "url": "https://www.memorial-object.jp/08812/"
   },
   {
+   "name": "『平和と健康の鐘』",
+   "lat": 34.7648902,
+   "lng": 135.5158091,
+   "address": "大阪府吹田市出口町１８",
+   "access": "吹田駅から北へ約600m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17578/"
+  },
+  {
    "name": "『平和のモニュメント』",
    "lat": 32.8196507,
    "lng": 129.8833685,
@@ -122339,6 +124681,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17483/"
+  },
+  {
+   "name": "『平和の塔』",
+   "lat": 34.7627831,
+   "lng": 135.5242643,
+   "address": "大阪府吹田市朝日町４",
+   "access": "吹田駅から南東へ約70m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17579/"
   },
   {
    "name": "『平和の塔』",
@@ -123576,6 +125936,24 @@
    "url": "https://www.memorial-object.jp/14697/"
   },
   {
+   "name": "『平成28年度全建賞受賞事業』",
+   "lat": 34.7788069,
+   "lng": 135.5057734,
+   "address": "大阪府吹田市千里山霧が丘２２",
+   "access": "千里山駅から南東へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17580/"
+  },
+  {
    "name": "『平成30年7月豪雨災害　復興祈念碑』",
    "lat": 33.377769,
    "lng": 132.646571,
@@ -123892,6 +126270,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00494/"
+  },
+  {
+   "name": "『平池家住宅』",
+   "lat": 34.7688851,
+   "lng": 135.6231211,
+   "address": "大阪府寝屋川市平池町１２",
+   "access": "寝屋川市駅から北へ約570m",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17872/"
   },
   {
    "name": "『平清盛公遺愛時雨之松碑』",
@@ -124788,6 +127182,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16456/"
+  },
+  {
+   "name": "『庄地蔵尊』",
+   "lat": 34.824642,
+   "lng": 135.5795847,
+   "address": "大阪府茨木市庄１丁目５",
+   "access": "JR総持寺駅から南東へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪府",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17758/"
   },
   {
    "name": "『床次竹二郎之像』",
@@ -131368,6 +133780,82 @@
   },
   {
    "name": "『延命地蔵尊』",
+   "lat": 34.5125321,
+   "lng": 135.4173632,
+   "address": "大阪府泉大津市助松町３丁目２",
+   "access": "松ノ浜駅から北東へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17625/"
+  },
+  {
+   "name": "『延命地蔵尊』",
+   "lat": 34.4918357,
+   "lng": 135.422015,
+   "address": "大阪府泉大津市豊中町３丁目１４",
+   "access": "和泉府中駅から北へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪府",
+    "泉大津市",
+    "阪和線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17624/"
+  },
+  {
+   "name": "『延命地蔵尊』",
+   "lat": 34.7795936,
+   "lng": 135.5350631,
+   "address": "大阪府吹田市岸部中３丁目２４",
+   "access": "岸辺駅から北西へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "吹田市",
+    "地蔵",
+    "大阪府",
+    "東海道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17582/"
+  },
+  {
+   "name": "『延命地蔵尊』",
+   "lat": 34.7815915,
+   "lng": 135.5375349,
+   "address": "大阪府吹田市岸部中４丁目１８",
+   "access": "岸辺駅から北西へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "吹田市",
+    "地蔵",
+    "大阪府",
+    "東海道本線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17581/"
+  },
+  {
+   "name": "『延命地蔵尊』",
    "lat": 34.4623723,
    "lng": 135.3688292,
    "address": "大阪府岸和田市大手町４",
@@ -131580,6 +134068,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07381/"
+  },
+  {
+   "name": "『延命地蔵尊』",
+   "lat": 34.7597854,
+   "lng": 135.3619443,
+   "address": "兵庫県西宮市下大市東町２３",
+   "access": "門戸厄神駅から北東へ約410m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "兵庫県",
+    "地蔵",
+    "西宮市",
+    "阪急今津線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/07037/"
   },
   {
    "name": "『延命地蔵尊』",
@@ -132397,6 +134904,22 @@
    "url": "https://www.memorial-object.jp/00948/"
   },
   {
+   "name": "『建築費中 一金参百圓』",
+   "lat": 34.7927592,
+   "lng": 135.6319743,
+   "address": "大阪府枚方市南中振１丁目１２",
+   "access": "光善寺駅から南へ約590m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17718/"
+  },
+  {
    "name": "『建設省安倍川砂防五十周年記念碑』",
    "lat": 35.265143,
    "lng": 138.329684,
@@ -132826,6 +135349,41 @@
    "url": "https://www.memorial-object.jp/10171/"
   },
   {
+   "name": "『弁財天参道』",
+   "lat": 34.3850971,
+   "lng": 135.3131647,
+   "address": "大阪府泉佐野市長滝７６９",
+   "access": "長滝駅から北西へ約720m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "泉佐野市",
+    "碑文",
+    "阪和線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17815/"
+  },
+  {
+   "name": "『弁財天女』",
+   "lat": 34.765546,
+   "lng": 135.6236143,
+   "address": "大阪府寝屋川市八坂町１０",
+   "access": "寝屋川市駅から北東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17873/"
+  },
+  {
    "name": "『弁財天石造』",
    "lat": 35.6943957,
    "lng": 139.7023689,
@@ -132953,6 +135511,25 @@
    "url": "https://www.memorial-object.jp/08351/"
   },
   {
+   "name": "『式内大社 垂水神社御由緒』",
+   "lat": 34.7660645,
+   "lng": 135.5041775,
+   "address": "大阪府吹田市垂水町１丁目２３",
+   "access": "豊津駅から西へ約500m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17583/"
+  },
+  {
    "name": "『式内攝社 天伊弉姫神社』",
    "lat": 35.6548357,
    "lng": 136.074382,
@@ -133054,6 +135631,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16224/"
+  },
+  {
+   "name": "『式内社 許麻神社』",
+   "lat": 34.6261448,
+   "lng": 135.5865508,
+   "address": "大阪府八尾市久宝寺５丁目５",
+   "access": "久宝寺駅から北東へ約470m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17787/"
+  },
+  {
+   "name": "『式内野身神社 野見宿禰墳』",
+   "lat": 34.8568112,
+   "lng": 135.6179677,
+   "address": "大阪府高槻市天神町１丁目１４",
+   "access": "高槻駅から北へ約580m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "碑文",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17654/"
   },
   {
    "name": "『弓削大師堂松精霊碑』",
@@ -133250,6 +135865,24 @@
    "url": "https://www.memorial-object.jp/09846/"
   },
   {
+   "name": "『弘法井戸』",
+   "lat": 34.7572909,
+   "lng": 135.655613,
+   "address": "大阪府寝屋川市打上元町１１",
+   "access": "寝屋川公園駅から北東へ約280m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17874/"
+  },
+  {
    "name": "『弘法大師 修行御影』",
    "lat": 34.7466144,
    "lng": 134.7997557,
@@ -133267,6 +135900,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05645/"
+  },
+  {
+   "name": "『弘法大師』",
+   "lat": 34.506337,
+   "lng": 135.4170682,
+   "address": "大阪府泉大津市二田町２丁目９",
+   "access": "松ノ浜駅から南東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17626/"
   },
   {
    "name": "『弘法大師』",
@@ -134440,6 +137091,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06279/"
+  },
+  {
+   "name": "『役行者』",
+   "lat": 34.5020432,
+   "lng": 135.6005896,
+   "address": "大阪府富田林市本町７",
+   "access": "富田林駅から南へ約280m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17832/"
+  },
+  {
+   "name": "『役行者』",
+   "lat": 34.5063618,
+   "lng": 135.4170952,
+   "address": "大阪府泉大津市二田町２丁目９",
+   "access": "松ノ浜駅から南東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17627/"
   },
   {
    "name": "『役行者』",
@@ -135756,6 +138443,24 @@
    "url": "https://www.memorial-object.jp/00547/"
   },
   {
+   "name": "『御坊之内』",
+   "lat": 34.8284157,
+   "lng": 135.5942824,
+   "address": "大阪府高槻市富田町６丁目１０",
+   "access": "富田駅から南へ約760m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17655/"
+  },
+  {
    "name": "『御城下舟着場跡』",
    "lat": 34.9552286,
    "lng": 137.1595898,
@@ -136666,6 +139371,23 @@
    "url": "https://www.memorial-object.jp/12895/"
   },
   {
+   "name": "『御所水』",
+   "lat": 34.7821505,
+   "lng": 135.6349996,
+   "address": "大阪府寝屋川市香里本通町１９",
+   "access": "香里園駅から南東へ約470m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17875/"
+  },
+  {
    "name": "『御所浦北中学校閉校記念碑』",
    "lat": 32.3712006,
    "lng": 130.3435475,
@@ -136822,6 +139544,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12541/"
+  },
+  {
+   "name": "『御本尊 十一面観世音菩薩』",
+   "lat": 34.6278126,
+   "lng": 135.5878269,
+   "address": "大阪府八尾市久宝寺３丁目４",
+   "access": "久宝寺駅から北東へ約690m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17788/"
   },
   {
    "name": "『御本殿御造営記念』",
@@ -140573,6 +143315,24 @@
   },
   {
    "name": "『忠霊塔』",
+   "lat": 34.5074449,
+   "lng": 135.4089289,
+   "address": "大阪府泉大津市春日町１９",
+   "access": "泉大津駅から北東へ約510m",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17628/"
+  },
+  {
+   "name": "『忠霊塔』",
    "lat": 36.7538287,
    "lng": 137.2293429,
    "address": "富山県富山市岩瀬御蔵町２７５",
@@ -141102,6 +143862,79 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08173/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.3848736,
+   "lng": 135.3131519,
+   "address": "大阪府泉佐野市長滝７６９",
+   "access": "長滝駅から北西へ約710m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "泉佐野市",
+    "碑文",
+    "阪和線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17816/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.8318669,
+   "lng": 135.579623,
+   "address": "大阪府茨木市三島町８",
+   "access": "JR総持寺駅から北東へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "碑文",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17759/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.7989082,
+   "lng": 135.6291235,
+   "address": "大阪府枚方市北中振３丁目１９",
+   "access": "光善寺駅から北西へ約150m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17719/"
+  },
+  {
+   "name": "『忠魂碑』",
+   "lat": 34.5107912,
+   "lng": 135.4127389,
+   "address": "大阪府泉大津市松之浜町２丁目１８",
+   "access": "松ノ浜駅から北西へ約280m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17629/"
   },
   {
    "name": "『忠魂碑』",
@@ -143000,6 +145833,26 @@
    "url": "https://www.memorial-object.jp/09702/"
   },
   {
+   "name": "『念仏寺前地蔵尊』",
+   "lat": 34.6276968,
+   "lng": 135.5878268,
+   "address": "大阪府八尾市久宝寺３丁目４",
+   "access": "久宝寺駅から北東へ約680m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "地蔵",
+    "大和路線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17789/"
+  },
+  {
    "name": "『念仏講中二拾四人』",
    "lat": 35.9103775,
    "lng": 139.6993899,
@@ -143358,6 +146211,64 @@
    "url": "https://www.memorial-object.jp/07766/"
   },
   {
+   "name": "『恩智城址』",
+   "lat": 34.6064934,
+   "lng": 135.6332187,
+   "address": "大阪府八尾市恩智中町５丁目１９４",
+   "access": "恩智駅から南東へ約730m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17790/"
+  },
+  {
+   "name": "『恩智城趾』",
+   "lat": 34.6064654,
+   "lng": 135.6334546,
+   "address": "大阪府八尾市恩智中町５丁目１５２",
+   "access": "恩智駅から南東へ約750m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17791/"
+  },
+  {
+   "name": "『恩智左近之舊跡』",
+   "lat": 34.6072422,
+   "lng": 135.6321353,
+   "address": "大阪府八尾市恩智中町５丁目２２",
+   "access": "恩智駅から南東へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "歴史",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17792/"
+  },
+  {
    "name": "『恩誠』",
    "lat": 34.7277962,
    "lng": 135.2347408,
@@ -143683,6 +146594,22 @@
   },
   {
    "name": "『恵比須』",
+   "lat": 34.7655475,
+   "lng": 135.6236338,
+   "address": "大阪府寝屋川市八坂町１０",
+   "access": "寝屋川市駅から北東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17876/"
+  },
+  {
+   "name": "『恵比須』",
    "lat": 34.9726527,
    "lng": 139.0939257,
    "address": "静岡県伊東市猪戸１丁目４",
@@ -143958,6 +146885,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10694/"
+  },
+  {
+   "name": "『惡水井路』",
+   "lat": 34.7635179,
+   "lng": 135.6189098,
+   "address": "大阪府寝屋川市東大利町１３",
+   "access": "寝屋川市駅から西へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17877/"
   },
   {
    "name": "『想い』",
@@ -148835,6 +151779,43 @@
    "url": "https://www.memorial-object.jp/07767/"
   },
   {
+   "name": "『打上の自然』",
+   "lat": 34.7529797,
+   "lng": 135.6574674,
+   "address": "大阪府寝屋川市梅が丘１丁目１０",
+   "access": "寝屋川公園駅から南東へ約500m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17878/"
+  },
+  {
+   "name": "『打上古墳群』",
+   "lat": 34.7545121,
+   "lng": 135.6513064,
+   "address": "大阪府寝屋川市打上宮前町７",
+   "access": "寝屋川公園駅から南西へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "歴史",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17879/"
+  },
+  {
    "name": "『打出天神社』",
    "lat": 34.733317,
    "lng": 135.3154344,
@@ -149721,6 +152702,25 @@
    "url": "https://www.memorial-object.jp/04866/"
   },
   {
+   "name": "『掘出地蔵尊』",
+   "lat": 34.8404226,
+   "lng": 135.5865703,
+   "address": "大阪府高槻市宮田町１丁目４",
+   "access": "摂津富田駅から北西へ約690m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17656/"
+  },
+  {
    "name": "『掘切地蔵』",
    "lat": 34.329496,
    "lng": 134.8596083,
@@ -150044,6 +153044,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15620/"
+  },
+  {
+   "name": "『揺拝所』",
+   "lat": 34.7932761,
+   "lng": 135.5545916,
+   "address": "大阪府茨木市蔵垣内３丁目５",
+   "access": "千里丘駅から北東へ約330m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "東海道本線",
+    "碑文",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17760/"
   },
   {
    "name": "『搦手口』",
@@ -151587,6 +154606,24 @@
    "url": "https://www.memorial-object.jp/13360/"
   },
   {
+   "name": "『敬神講創立紀念』",
+   "lat": 34.51578,
+   "lng": 135.4231965,
+   "address": "大阪府泉大津市助松町１丁目３",
+   "access": "北助松駅から北へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17630/"
+  },
+  {
    "name": "『数鹿流崩之碑』",
    "lat": 32.8838803,
    "lng": 130.987045,
@@ -152102,6 +155139,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11374/"
+  },
+  {
+   "name": "『文殊菩薩』",
+   "lat": 34.8247838,
+   "lng": 135.7130398,
+   "address": "大阪府枚方市長尾宮前２丁目２",
+   "access": "長尾駅から南へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17720/"
   },
   {
    "name": "『文殊菩薩』",
@@ -156805,6 +159860,23 @@
    "url": "https://www.memorial-object.jp/01300/"
   },
   {
+   "name": "『日根野谷喜平彰徳碑』",
+   "lat": 34.3991821,
+   "lng": 135.3854283,
+   "address": "大阪府貝塚市水間６３５",
+   "access": "水間観音駅から南へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "貝塚市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17678/"
+  },
+  {
    "name": "『日比友愛の碑』",
    "lat": 35.7061443,
    "lng": 140.8533719,
@@ -158449,6 +161521,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15905/"
+  },
+  {
+   "name": "『旧京街道』",
+   "lat": 34.8649549,
+   "lng": 135.6780705,
+   "address": "大阪府枚方市町楠葉１丁目２３",
+   "access": "樟葉駅から北東へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17721/"
   },
   {
    "name": "『旧今代』",
@@ -161194,6 +164283,25 @@
    "url": "https://www.memorial-object.jp/02557/"
   },
   {
+   "name": "『明治三十七八年戦役紀念碑』",
+   "lat": 34.5045958,
+   "lng": 135.405018,
+   "address": "大阪府泉大津市若宮町４",
+   "access": "泉大津駅から北西へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17631/"
+  },
+  {
    "name": "『明治三十七八年戦役記念碑』",
    "lat": 35.0175889,
    "lng": 137.0243604,
@@ -162823,6 +165931,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04330/"
+  },
+  {
+   "name": "『明治戊辰唐崎築堤碑』",
+   "lat": 34.809113,
+   "lng": 135.615503,
+   "address": "大阪府高槻市唐崎南３丁目５",
+   "access": "光善寺駅から約1.8km",
+   "categories": [
+    "その他"
+   ],
+   "tags": [
+    "大阪府",
+    "明治時代",
+    "碑文",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17657/"
   },
   {
    "name": "『明治橋』",
@@ -164738,6 +167864,24 @@
    "url": "https://www.memorial-object.jp/14701/"
   },
   {
+   "name": "『昴』",
+   "lat": 34.5049923,
+   "lng": 135.6011994,
+   "address": "大阪府富田林市若松町西１丁目１８６９",
+   "access": "富田林駅から北へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17833/"
+  },
+  {
    "name": "『昼さがり』",
    "lat": 35.736629300000004,
    "lng": 140.27009479999998,
@@ -165051,6 +168195,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14106/"
+  },
+  {
+   "name": "『普賢菩薩』",
+   "lat": 34.8247843,
+   "lng": 135.7130217,
+   "address": "大阪府枚方市長尾宮前２丁目２",
+   "access": "長尾駅から南へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17722/"
   },
   {
    "name": "『普賢菩薩』",
@@ -165479,6 +168641,25 @@
    "url": "https://www.memorial-object.jp/08249/"
   },
   {
+   "name": "『曹洞宗長尾山 正俊寺』",
+   "lat": 34.8249938,
+   "lng": 135.7123552,
+   "address": "大阪府枚方市長尾宮前２丁目３",
+   "access": "長尾駅から南西へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17723/"
+  },
+  {
    "name": "『曼珠沙華 幼き記憶 みな持てり』",
    "lat": 34.8856658,
    "lng": 134.6619873,
@@ -165736,6 +168917,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09363/"
+  },
+  {
+   "name": "『月の舟』",
+   "lat": 34.7315768,
+   "lng": 135.5765328,
+   "address": "大阪府守口市菊水通２丁目１",
+   "access": "西三荘駅から南へ約640m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "守口市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17690/"
   },
   {
    "name": "『月光仮面の像』",
@@ -168177,6 +171374,25 @@
    "url": "https://www.memorial-object.jp/12343/"
   },
   {
+   "name": "『本尊掛松遺跡』",
+   "lat": 34.7821296,
+   "lng": 135.6705965,
+   "address": "大阪府枚方市茄子作南町２１０",
+   "access": "交野市駅から南西へ約700m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "京阪電気鉄道交野線",
+    "大阪府",
+    "枚方市",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17724/"
+  },
+  {
    "name": "『本尊薬師如来安置大佛師松久宗琳作』",
    "lat": 34.7465638,
    "lng": 134.7998824,
@@ -168525,6 +171741,24 @@
    "url": "https://www.memorial-object.jp/07241/"
   },
   {
+   "name": "『本照寺本堂大棟旧獅子口（鬼瓦）修復展示』",
+   "lat": 34.8307084,
+   "lng": 135.5942595,
+   "address": "大阪府高槻市富田町４丁目４",
+   "access": "富田駅から南へ約510m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17659/"
+  },
+  {
    "name": "『本牧村道路元標』",
    "lat": 36.2655184,
    "lng": 138.3620422,
@@ -168574,6 +171808,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12631/"
+  },
+  {
+   "name": "『本町西地蔵』",
+   "lat": 34.7658515,
+   "lng": 135.6262144,
+   "address": "大阪府寝屋川市本町１７",
+   "access": "寝屋川市駅から東へ約530m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17880/"
   },
   {
    "name": "『本町２丁目 延命地蔵尊』",
@@ -168862,6 +172113,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05617/"
+  },
+  {
+   "name": "『札の辻地蔵尊』",
+   "lat": 34.6274381,
+   "lng": 135.5903029,
+   "address": "大阪府八尾市久宝寺１丁目４",
+   "access": "久宝寺口駅から南へ約800m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "八尾市",
+    "地蔵",
+    "大阪府",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17793/"
   },
   {
    "name": "『札ノ辻跡』",
@@ -170411,22 +173681,6 @@
    "url": "https://www.memorial-object.jp/05329/"
   },
   {
-   "name": "『村四国八十八ヶ所 66番』",
-   "lat": 33.3793101,
-   "lng": 132.8154568,
-   "address": "愛媛県西予市城川町川津南",
-   "access": "十川駅から直線で約16.5km（徒歩では遠く、車などでの移動が必要です）",
-   "categories": [
-    "山林・山道"
-   ],
-   "tags": [
-    "愛媛県",
-    "西予市"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/05329/"
-  },
-  {
    "name": "『村四国八十八ヶ所 67番』",
    "lat": 33.3793717,
    "lng": 132.8154393,
@@ -171718,6 +174972,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05387/"
+  },
+  {
+   "name": "『条南町安全地蔵尊』",
+   "lat": 34.5082813,
+   "lng": 135.4188848,
+   "address": "大阪府泉大津市条南町７",
+   "access": "松ノ浜駅から東へ約380m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17632/"
   },
   {
    "name": "『条里制遺跡』",
@@ -173103,6 +176376,22 @@
    "url": "https://www.memorial-object.jp/14555/"
   },
   {
+   "name": "『東山御廟茶所』",
+   "lat": 34.7988529,
+   "lng": 135.6335909,
+   "address": "大阪府枚方市北中振１丁目１３",
+   "access": "光善寺駅から東へ約330m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17725/"
+  },
+  {
    "name": "『東山道清水駅跡』",
    "lat": 36.337674,
    "lng": 138.4108473,
@@ -174183,6 +177472,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00585/"
+  },
+  {
+   "name": "『松原公園』",
+   "lat": 34.8533888,
+   "lng": 135.6263338,
+   "address": "大阪府高槻市八丁畷町４",
+   "access": "高槻市駅から北東へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17660/"
   },
   {
    "name": "『松原小学校跡』",
@@ -175660,6 +178967,41 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00749/"
+  },
+  {
+   "name": "『枚方宿』",
+   "lat": 34.8110313,
+   "lng": 135.6389063,
+   "address": "大阪府枚方市堤町３",
+   "access": "枚方公園駅から南西へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17726/"
+  },
+  {
+   "name": "『枚方市 歴史街道』",
+   "lat": 34.8154929,
+   "lng": 135.6490986,
+   "address": "大阪府枚方市岡東町１２",
+   "access": "枚方市駅から南東へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "京阪電気鉄道交野線",
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17727/"
   },
   {
    "name": "『枝折元橋記念碑』",
@@ -177352,6 +180694,24 @@
    "url": "https://www.memorial-object.jp/11813/"
   },
   {
+   "name": "『桜地蔵』",
+   "lat": 34.8240965,
+   "lng": 135.5788798,
+   "address": "大阪府茨木市庄１丁目６",
+   "access": "JR総持寺駅から南へ約500m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪府",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17761/"
+  },
+  {
    "name": "『桜子ちゃんの観音さん』",
    "lat": 34.7305519,
    "lng": 135.2935972,
@@ -177565,6 +180925,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09849/"
+  },
+  {
+   "name": "『桜街道』",
+   "lat": 34.8523532,
+   "lng": 135.6173067,
+   "address": "大阪府高槻市芥川町１丁目４",
+   "access": "高槻駅から北へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "碑文",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17661/"
   },
   {
    "name": "『桜道』",
@@ -178571,6 +181949,24 @@
    "url": "https://www.memorial-object.jp/15594/"
   },
   {
+   "name": "『植場平翁之像』",
+   "lat": 34.857214,
+   "lng": 135.61802,
+   "address": "大阪府高槻市天神町１丁目１４",
+   "access": "高槻駅から北へ約620m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "歴史",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17662/"
+  },
+  {
    "name": "『植木供養之碑』",
    "lat": 35.5339885,
    "lng": 139.7298517,
@@ -178885,6 +182281,27 @@
    "url": "https://www.memorial-object.jp/08720/"
   },
   {
+   "name": "『楠子安地蔵尊』",
+   "lat": 34.513241,
+   "lng": 135.4258621,
+   "address": "大阪府泉大津市東助松町２丁目１０",
+   "access": "北助松駅から南東へ約300m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "木",
+    "植物",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17633/"
+  },
+  {
    "name": "『楠守大神』",
    "lat": 34.2291266,
    "lng": 135.1736772,
@@ -178958,6 +182375,27 @@
    "url": "https://www.memorial-object.jp/01096/"
   },
   {
+   "name": "『楠氏遺跡里程標』",
+   "lat": 34.5043619,
+   "lng": 135.6013726,
+   "address": "大阪府富田林市本町１８",
+   "access": "富田林駅から南東へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "木",
+    "植物",
+    "歴史",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17834/"
+  },
+  {
    "name": "『楠甫大普請完成之碑』",
    "lat": 32.5085962,
    "lng": 130.3716155,
@@ -178975,6 +182413,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13796/"
+  },
+  {
+   "name": "『楠葉野田の道標』",
+   "lat": 34.8692996,
+   "lng": 135.6845225,
+   "address": "大阪府枚方市楠葉野田１丁目５０",
+   "access": "樟葉駅から約1.2km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "大阪府",
+    "木",
+    "枚方市",
+    "植物",
+    "江戸時代",
+    "碑文",
+    "道標"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17728/"
   },
   {
    "name": "『楡影寮の碑』",
@@ -179289,6 +182748,25 @@
    "url": "https://www.memorial-object.jp/10222/"
   },
   {
+   "name": "『樋之上地蔵尊』",
+   "lat": 34.6285474,
+   "lng": 135.5897672,
+   "address": "大阪府八尾市久宝寺２丁目４",
+   "access": "久宝寺口駅から南へ約680m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "八尾市",
+    "地蔵",
+    "大阪府",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17794/"
+  },
+  {
    "name": "『樋口一葉』",
    "lat": 35.7269053,
    "lng": 139.7902191,
@@ -179434,6 +182912,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14901/"
+  },
+  {
+   "name": "『樟葉宮舊跡』",
+   "lat": 34.8669609,
+   "lng": 135.689025,
+   "address": "大阪府枚方市楠葉丘２丁目１８",
+   "access": "樟葉駅から約1.4km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "1920年代",
+    "大阪府",
+    "枚方市",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17729/"
   },
   {
    "name": "『権作栄吉大明神碑』",
@@ -181560,6 +185057,25 @@
    "url": "https://www.memorial-object.jp/07839/"
   },
   {
+   "name": "『正縁寺十三仏板碑』",
+   "lat": 34.7505864,
+   "lng": 135.6455044,
+   "address": "大阪府寝屋川市高倉１丁目８",
+   "access": "忍ヶ丘駅から北へ約520m",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17881/"
+  },
+  {
    "name": "『正覚殿』",
    "lat": 34.9843658,
    "lng": 134.7252432,
@@ -182911,6 +186427,25 @@
    "url": "https://www.memorial-object.jp/07599/"
   },
   {
+   "name": "『歴史の道 河内街道』",
+   "lat": 34.6308909,
+   "lng": 135.5995599,
+   "address": "大阪府八尾市本町７丁目１３",
+   "access": "近鉄八尾駅から西へ約360m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17795/"
+  },
+  {
    "name": "『歴史の道 高野街道』",
    "lat": 34.4510263,
    "lng": 135.5720139,
@@ -182929,6 +186464,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17324/"
+  },
+  {
+   "name": "『歴史街道 枚方宿』",
+   "lat": 34.8111921,
+   "lng": 135.638919,
+   "address": "大阪府枚方市堤町３",
+   "access": "枚方公園駅から南西へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17730/"
   },
   {
    "name": "『歴史館碑』",
@@ -183891,6 +187443,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02088/"
+  },
+  {
+   "name": "『毘沙門』",
+   "lat": 34.7655465,
+   "lng": 135.6236208,
+   "address": "大阪府寝屋川市八坂町１０",
+   "access": "寝屋川市駅から北東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17882/"
   },
   {
    "name": "『毘沙門天』",
@@ -184887,6 +188455,44 @@
   },
   {
    "name": "『水子地蔵尊』",
+   "lat": 34.5009533,
+   "lng": 135.6002763,
+   "address": "大阪府富田林市富田林町７",
+   "access": "富田林西口駅から東へ約330m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪府",
+    "富田林市",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17835/"
+  },
+  {
+   "name": "『水子地蔵尊』",
+   "lat": 34.6304158,
+   "lng": 135.5984476,
+   "address": "大阪府八尾市本町５丁目８",
+   "access": "近鉄八尾駅から西へ約450m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "八尾市",
+    "地蔵",
+    "大阪府",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17796/"
+  },
+  {
+   "name": "『水子地蔵尊』",
    "lat": 34.7025735,
    "lng": 137.6889588,
    "address": "静岡県浜松市中央区入野町",
@@ -185609,6 +189215,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07047/"
+  },
+  {
+   "name": "『水本村役場跡』",
+   "lat": 34.756978,
+   "lng": 135.6500662,
+   "address": "大阪府寝屋川市打上新町１２",
+   "access": "寝屋川公園駅から北西へ約310m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "寝屋川市",
+    "歴史",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17883/"
   },
   {
    "name": "『水村仁平先生像』",
@@ -186860,6 +190485,25 @@
    "url": "https://www.memorial-object.jp/02962/"
   },
   {
+   "name": "『永遠の友好』",
+   "lat": 34.8427584,
+   "lng": 135.6225461,
+   "address": "大阪府高槻市城内町３",
+   "access": "高槻市駅から南へ約790m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17663/"
+  },
+  {
    "name": "『永遠の星の海へ』",
    "lat": 35.6475006,
    "lng": 136.0722419,
@@ -187065,6 +190709,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03286/"
+  },
+  {
+   "name": "『江坂土地区画整理事業完成記念』",
+   "lat": 34.7690346,
+   "lng": 135.4991537,
+   "address": "大阪府吹田市江坂町５丁目３",
+   "access": "関大前駅から西へ約670m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "吹田市",
+    "土地区画整理事業",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17588/"
   },
   {
    "name": "『江島大神　厳島大神』",
@@ -188373,6 +192036,27 @@
    "url": "https://www.memorial-object.jp/12770/"
   },
   {
+   "name": "『河内最古之音頭発祥地』",
+   "lat": 34.6301853,
+   "lng": 135.5985653,
+   "address": "大阪府八尾市本町５丁目８",
+   "access": "近鉄八尾駅から西へ約430m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "歴史",
+    "発祥の地",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17797/"
+  },
+  {
    "name": "『河北湖』",
    "lat": 39.7446914,
    "lng": 140.3434818,
@@ -189211,6 +192895,26 @@
    "url": "https://www.memorial-object.jp/09993/"
   },
   {
+   "name": "『泉大津駅東地区第一種市街地再開発事業完成記念』",
+   "lat": 34.50231,
+   "lng": 135.4064757,
+   "address": "大阪府泉大津市旭町１８",
+   "access": "泉大津駅から南へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "土地区画整理事業",
+    "大阪府",
+    "泉大津市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17634/"
+  },
+  {
    "name": "『泉州球葱栽培之祖碑』",
    "lat": 34.3931905,
    "lng": 135.2870524,
@@ -189228,6 +192932,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17332/"
+  },
+  {
+   "name": "『泉湧き 古神水の湯屋か谷 民の恵みに 弘法の跡』",
+   "lat": 34.7831716,
+   "lng": 135.6340434,
+   "address": "大阪府寝屋川市郡元町１２",
+   "access": "香里園駅から南東へ約330m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17884/"
   },
   {
    "name": "『泉生山酒見寺』",
@@ -190581,6 +194303,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12531/"
+  },
+  {
+   "name": "『津くよみの池』",
+   "lat": 34.7664951,
+   "lng": 135.5038376,
+   "address": "大阪府吹田市垂水町１丁目２４",
+   "access": "関大前駅から南へ約550m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17589/"
   },
   {
    "name": "『津久野荘苑』",
@@ -196861,6 +200602,39 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06620/"
+  },
+  {
+   "name": "『湯屋か谷 大師堂』",
+   "lat": 34.7831369,
+   "lng": 135.6339649,
+   "address": "大阪府寝屋川市郡元町１２",
+   "access": "香里園駅から南東へ約330m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17885/"
+  },
+  {
+   "name": "『湯屋が谷弘法井戸』",
+   "lat": 34.7830779,
+   "lng": 135.6338288,
+   "address": "大阪府寝屋川市郡元町１２",
+   "access": "香里園駅から南東へ約320m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17886/"
   },
   {
    "name": "『湯峯王子』",
@@ -204214,6 +207988,22 @@
    "url": "https://www.memorial-object.jp/03396/"
   },
   {
+   "name": "『献馬』",
+   "lat": 34.3987836,
+   "lng": 135.3861393,
+   "address": "大阪府貝塚市水間６１９",
+   "access": "水間観音駅から南へ約510m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "貝塚市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17679/"
+  },
+  {
    "name": "『献馬記念誌』",
    "lat": 34.7586256,
    "lng": 135.5270438,
@@ -205227,6 +209017,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03916/"
+  },
+  {
+   "name": "『玉垣改修 記念碑』",
+   "lat": 34.6260494,
+   "lng": 135.5865448,
+   "address": "大阪府八尾市久宝寺５丁目５",
+   "access": "久宝寺駅から北東へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17798/"
   },
   {
    "name": "『玉垣改装記念塔』",
@@ -206310,6 +210121,24 @@
    "url": "https://www.memorial-object.jp/10078/"
   },
   {
+   "name": "『環界』",
+   "lat": 34.7741385,
+   "lng": 135.502536,
+   "address": "大阪府吹田市千里山西３丁目５",
+   "access": "関大前駅から北西へ約470m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17591/"
+  },
+  {
    "name": "『環界・ⅣΦ３００㎝８７』",
    "lat": 35.4921055,
    "lng": 134.9943139,
@@ -207076,6 +210905,25 @@
    "url": "https://www.memorial-object.jp/13273/"
   },
   {
+   "name": "『田中家住宅』",
+   "lat": 34.5143972,
+   "lng": 135.4197408,
+   "address": "大阪府泉大津市助松町２丁目８",
+   "access": "北助松駅から西へ約320m",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17635/"
+  },
+  {
    "name": "『田中支隊忠魂碑』",
    "lat": 35.6953649,
    "lng": 139.7473014,
@@ -207710,6 +211558,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12977/"
+  },
+  {
+   "name": "『由緒』",
+   "lat": 34.3855498,
+   "lng": 135.3132532,
+   "address": "大阪府泉佐野市長滝７６９",
+   "access": "長滝駅から北西へ約740m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "泉佐野市",
+    "碑文",
+    "阪和線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17817/"
   },
   {
    "name": "『由緒』",
@@ -210653,6 +214520,266 @@
   },
   {
    "name": "『百度石』",
+   "lat": 34.7655357,
+   "lng": 135.6236403,
+   "address": "大阪府寝屋川市八坂町１１",
+   "access": "寝屋川市駅から北東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17887/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.4992006,
+   "lng": 135.6001858,
+   "address": "大阪府富田林市富田林町２",
+   "access": "富田林西口駅から南東へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17836/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.3849959,
+   "lng": 135.3132118,
+   "address": "大阪府泉佐野市長滝７６９",
+   "access": "長滝駅から北西へ約710m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "泉佐野市",
+    "碑文",
+    "阪和線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17818/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.6303711,
+   "lng": 135.5982422,
+   "address": "大阪府八尾市本町５丁目８",
+   "access": "近鉄八尾駅から西へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17803/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.6278355,
+   "lng": 135.5877545,
+   "address": "大阪府八尾市久宝寺３丁目４",
+   "access": "久宝寺駅から北東へ約690m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17802/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.6285601,
+   "lng": 135.5897425,
+   "address": "大阪府八尾市久宝寺２丁目４",
+   "access": "久宝寺口駅から南へ約670m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17801/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.6260521,
+   "lng": 135.5862799,
+   "address": "大阪府八尾市久宝寺５丁目５",
+   "access": "久宝寺駅から北東へ約450m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17800/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.6262398,
+   "lng": 135.5859651,
+   "address": "大阪府八尾市久宝寺５丁目４",
+   "access": "久宝寺駅から北東へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17799/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.823347,
+   "lng": 135.7122038,
+   "address": "大阪府枚方市長尾宮前１丁目１２",
+   "access": "長尾駅から南へ約330m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17732/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.8417259,
+   "lng": 135.6676578,
+   "address": "大阪府枚方市牧野阪２丁目２１",
+   "access": "牧野駅から南東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17731/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.3988989,
+   "lng": 135.3861238,
+   "address": "大阪府貝塚市水間６３５",
+   "access": "水間観音駅から南へ約500m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "貝塚市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17680/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.8299685,
+   "lng": 135.5936197,
+   "address": "大阪府高槻市富田町４丁目１４",
+   "access": "富田駅から南へ約580m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17665/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.504848,
+   "lng": 135.4047619,
+   "address": "大阪府泉大津市若宮町４",
+   "access": "泉大津駅から北西へ約250m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17636/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.7586745,
+   "lng": 135.5269874,
+   "address": "大阪府吹田市高浜町５",
+   "access": "吹田駅から南東へ約590m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17592/"
+  },
+  {
+   "name": "『百度石』",
    "lat": 34.7346923,
    "lng": 135.467445,
    "address": "大阪府豊中市大島町２丁目７",
@@ -212526,6 +216653,42 @@
    "url": "https://www.memorial-object.jp/01639/"
   },
   {
+   "name": "『皇大神宮遥拝所』",
+   "lat": 34.8416963,
+   "lng": 135.6678251,
+   "address": "大阪府枚方市牧野阪２丁目２１",
+   "access": "牧野駅から南東へ約310m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17733/"
+  },
+  {
+   "name": "『皇太子御成婚記念』",
+   "lat": 34.8188204,
+   "lng": 135.5702417,
+   "address": "大阪府茨木市元町５",
+   "access": "茨木市駅から北西へ約560m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17762/"
+  },
+  {
    "name": "『皇太子徳仁親王殿下御成婚』",
    "lat": 32.5074823,
    "lng": 130.5993191,
@@ -213580,6 +217743,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10220/"
+  },
+  {
+   "name": "『相生地蔵尊』",
+   "lat": 34.8523914,
+   "lng": 135.6162441,
+   "address": "大阪府高槻市芥川町１丁目５",
+   "access": "高槻駅から北西へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪府",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17666/"
   },
   {
    "name": "『相生松』",
@@ -214872,6 +219053,47 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15797/"
+  },
+  {
+   "name": "『石上露子歌碑』",
+   "lat": 34.5025443,
+   "lng": 135.6010394,
+   "address": "大阪府富田林市本町８",
+   "access": "富田林駅から南へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "歌碑",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17837/"
+  },
+  {
+   "name": "『石上露子詩碑『小板橋』』",
+   "lat": 34.5026951,
+   "lng": 135.6010159,
+   "address": "大阪府富田林市本町８",
+   "access": "富田林駅から南へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "歌碑",
+    "碑文",
+    "詩碑",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17838/"
   },
   {
    "name": "『石下の歴史』",
@@ -217197,6 +221419,23 @@
   },
   {
    "name": "『石灯籠』",
+   "lat": 34.8321669,
+   "lng": 135.5735387,
+   "address": "大阪府茨木市西河原２丁目３",
+   "access": "JR総持寺駅から北西へ約550m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17763/"
+  },
+  {
+   "name": "『石灯籠』",
    "lat": 31.5914842,
    "lng": 130.5577388,
    "address": "鹿児島県鹿児島市大黒町１",
@@ -218261,6 +222500,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15882/"
+  },
+  {
+   "name": "『破魔地蔵尊』",
+   "lat": 34.5113329,
+   "lng": 135.4095095,
+   "address": "大阪府泉大津市松之浜町２丁目３４",
+   "access": "松ノ浜駅から北西へ約550m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17637/"
   },
   {
    "name": "『硯』",
@@ -220977,6 +225235,22 @@
    "url": "https://www.memorial-object.jp/13179/"
   },
   {
+   "name": "『神田の囲い堤防と耕地整理』",
+   "lat": 34.7523103,
+   "lng": 135.6131691,
+   "address": "大阪府寝屋川市東神田町３６",
+   "access": "萱島駅から北へ約590m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17888/"
+  },
+  {
    "name": "『神田上水石樋』",
    "lat": 35.703326,
    "lng": 139.7602054,
@@ -221142,6 +225416,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08188/"
+  },
+  {
+   "name": "『神社再興前の社殿・大楠』",
+   "lat": 34.7470883,
+   "lng": 135.6108644,
+   "address": "大阪府寝屋川市萱島本町２１",
+   "access": "萱島駅から南へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "木",
+    "植物",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17889/"
   },
   {
    "name": "『神社合祀記念碑』",
@@ -221676,6 +225969,24 @@
   },
   {
    "name": "『神馬像』",
+   "lat": 34.7586251,
+   "lng": 135.5270428,
+   "address": "大阪府吹田市高浜町５",
+   "access": "吹田駅から南東へ約590m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17593/"
+  },
+  {
+   "name": "『神馬像』",
    "lat": 33.2295394,
    "lng": 132.5652053,
    "address": "愛媛県宇和島市和霊町",
@@ -221924,6 +226235,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12405/"
+  },
+  {
+   "name": "『福うさぎ』",
+   "lat": 34.7586817,
+   "lng": 135.5270071,
+   "address": "大阪府吹田市高浜町５",
+   "access": "吹田駅から南東へ約590m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "うさぎ",
+    "動物",
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17594/"
   },
   {
    "name": "『福井之塔（福井県）』",
@@ -222559,6 +226890,22 @@
   },
   {
    "name": "『福禄寿』",
+   "lat": 34.765547,
+   "lng": 135.6236273,
+   "address": "大阪府寝屋川市八坂町１０",
+   "access": "寝屋川市駅から北東へ約300m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17890/"
+  },
+  {
+   "name": "『福禄寿』",
    "lat": 35.7192322,
    "lng": 140.2269899,
    "address": "千葉県佐倉市鏑木町",
@@ -222958,6 +227305,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05900/"
+  },
+  {
+   "name": "『秋吉号』",
+   "lat": 34.8230038,
+   "lng": 135.7119864,
+   "address": "大阪府枚方市長尾宮前１丁目１１",
+   "access": "長尾駅から南へ約370m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17734/"
   },
   {
    "name": "『秋宮恵比寿社』",
@@ -227595,6 +231960,23 @@
    "url": "https://www.memorial-object.jp/04700/"
   },
   {
+   "name": "『第27回大阪建築コンクール 優秀作品賞』",
+   "lat": 34.7795598,
+   "lng": 135.4988614,
+   "address": "大阪府吹田市千里山西４丁目３９",
+   "access": "緑地公園駅から北東へ約560m",
+   "categories": [
+    "住宅地"
+   ],
+   "tags": [
+    "北大阪急行電鉄南北線",
+    "吹田市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17596/"
+  },
+  {
    "name": "『第27番札所(爺神山ミニ四国八十八ヶ所)』",
    "lat": 34.187912,
    "lng": 133.6999954,
@@ -232177,6 +236559,23 @@
   },
   {
    "name": "『筆塚』",
+   "lat": 34.3987391,
+   "lng": 135.3864003,
+   "address": "大阪府貝塚市水間６１９",
+   "access": "水間観音駅から南へ約520m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "筆塚",
+    "貝塚市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17681/"
+  },
+  {
+   "name": "『筆塚』",
    "lat": 31.6194515,
    "lng": 130.5797888,
    "address": "鹿児島県鹿児島市吉野町",
@@ -234500,6 +238899,25 @@
    "url": "https://www.memorial-object.jp/17540/"
   },
   {
+   "name": "『素盞烏尊神社』",
+   "lat": 34.7640676,
+   "lng": 135.5197524,
+   "address": "大阪府吹田市片山町２丁目２",
+   "access": "吹田駅から西へ約360m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17597/"
+  },
+  {
    "name": "『紡績所址』",
    "lat": 31.6160784,
    "lng": 130.5757727,
@@ -234816,6 +239234,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13681/"
+  },
+  {
+   "name": "『細川晴元の墓』",
+   "lat": 34.8306963,
+   "lng": 135.5925228,
+   "address": "大阪府高槻市富田町４丁目１５",
+   "access": "富田駅から南へ約490m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17667/"
   },
   {
    "name": "『細川村道路元標』",
@@ -235687,6 +240123,24 @@
    "url": "https://www.memorial-object.jp/14396/"
   },
   {
+   "name": "『総持寺奥の院 石碑』",
+   "lat": 34.831453,
+   "lng": 135.5810307,
+   "address": "大阪府茨木市三島町８",
+   "access": "JR総持寺駅から北東へ約470m",
+   "categories": [
+    "霊園・墓地"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "碑文",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17764/"
+  },
+  {
    "name": "『緑のリズム』",
    "lat": 35.1672205,
    "lng": 134.7933317,
@@ -235808,6 +240262,24 @@
    "url": "https://www.memorial-object.jp/11870/"
   },
   {
+   "name": "『緬羊』",
+   "lat": 34.503486,
+   "lng": 135.4062235,
+   "address": "大阪府泉大津市田中町３",
+   "access": "泉大津駅から北西へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17638/"
+  },
+  {
    "name": "『緯経度標』",
    "lat": 35.856989,
    "lng": 139.6503655,
@@ -235871,6 +240343,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02875/"
+  },
+  {
+   "name": "『縁結び 愛染明王 由来』",
+   "lat": 34.3983023,
+   "lng": 135.3860036,
+   "address": "大阪府貝塚市水間６１９",
+   "access": "水間観音駅から南へ約560m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "歴史",
+    "貝塚市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17682/"
   },
   {
    "name": "『縁結びの石』",
@@ -236434,6 +240923,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15550/"
+  },
+  {
+   "name": "『織田作之助と富田林』",
+   "lat": 34.5026498,
+   "lng": 135.6010133,
+   "address": "大阪府富田林市本町８",
+   "access": "富田林駅から南へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17839/"
   },
   {
    "name": "『織田信長像』",
@@ -237053,6 +241561,25 @@
    "url": "https://www.memorial-object.jp/07787/"
   },
   {
+   "name": "『義民弥治右衛門碑』",
+   "lat": 34.7459792,
+   "lng": 135.597329,
+   "address": "大阪府守口市藤田町３丁目４",
+   "access": "大和田駅から北西へ約600m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "守口市",
+    "東武アーバンパークライン",
+    "東武鉄道",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17691/"
+  },
+  {
    "name": "『義烈空挺隊慰霊塔』",
    "lat": 26.0916367,
    "lng": 127.7213445,
@@ -237471,6 +241998,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07143/"
+  },
+  {
+   "name": "『老梅樹』",
+   "lat": 34.7927646,
+   "lng": 135.6320884,
+   "address": "大阪府枚方市南中振１丁目１２",
+   "access": "光善寺駅から南へ約590m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17735/"
   },
   {
    "name": "『考える人』",
@@ -238005,6 +242548,25 @@
    "url": "https://www.memorial-object.jp/15334/"
   },
   {
+   "name": "『聖徳太子　七歳尊像』",
+   "lat": 34.7806844,
+   "lng": 135.5390871,
+   "address": "大阪府吹田市岸部中５丁目７",
+   "access": "岸辺駅から北西へ約450m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "吹田市",
+    "大阪府",
+    "東海道本線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17599/"
+  },
+  {
    "name": "『聖徳太子』",
    "lat": 35.3826129,
    "lng": 136.2753907,
@@ -238488,6 +243050,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14027/"
+  },
+  {
+   "name": "『聖観音』",
+   "lat": 34.3988113,
+   "lng": 135.38642,
+   "address": "大阪府貝塚市水間６１９",
+   "access": "水間観音駅から南へ約510m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "貝塚市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17683/"
   },
   {
    "name": "『聖観音』",
@@ -240342,6 +244920,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01929/"
+  },
+  {
+   "name": "『芥川一里塚 三宝大荒神』",
+   "lat": 34.8520391,
+   "lng": 135.6131676,
+   "address": "大阪府高槻市芥川町３丁目５",
+   "access": "高槻駅から西へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "一里塚",
+    "大阪府",
+    "歴史",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17669/"
+  },
+  {
+   "name": "『芥川一里塚』",
+   "lat": 34.8520339,
+   "lng": 135.6131275,
+   "address": "大阪府高槻市芥川町３丁目５",
+   "access": "高槻駅から西へ約420m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "一里塚",
+    "大阪府",
+    "歴史",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17668/"
   },
   {
    "name": "『芥川龍之介の随筆『蜜柑』の文学碑』",
@@ -242626,6 +247242,81 @@
    "url": "https://www.memorial-object.jp/08123/"
   },
   {
+   "name": "『茨木市民憲章』",
+   "lat": 34.831025,
+   "lng": 135.5746111,
+   "address": "大阪府茨木市西河原２丁目５",
+   "access": "JR総持寺駅から北西へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "市民憲章",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17766/"
+  },
+  {
+   "name": "『茨木市民憲章』",
+   "lat": 34.8169892,
+   "lng": 135.5766612,
+   "address": "大阪府茨木市双葉町１",
+   "access": "茨木市駅から北東へ約80m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "市民憲章",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17765/"
+  },
+  {
+   "name": "『茨木市民憲章の塔』",
+   "lat": 34.8171307,
+   "lng": 135.5754901,
+   "address": "大阪府茨木市永代町５",
+   "access": "茨木市駅から北西へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "市民憲章",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17767/"
+  },
+  {
+   "name": "『茨木神社』",
+   "lat": 34.8170965,
+   "lng": 135.5701203,
+   "address": "大阪府茨木市元町４",
+   "access": "茨木市駅から西へ約520m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17768/"
+  },
+  {
    "name": "『茶屋下橋』",
    "lat": 35.6402185,
    "lng": 139.6691711,
@@ -243487,6 +248178,25 @@
    "url": "https://www.memorial-object.jp/11878/"
   },
   {
+   "name": "『菅原神社』",
+   "lat": 34.8244086,
+   "lng": 135.7119676,
+   "address": "大阪府枚方市長尾宮前１丁目１",
+   "access": "長尾駅から南西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17736/"
+  },
+  {
    "name": "『菅原道真公之像』",
    "lat": 34.7630213,
    "lng": 135.4762259,
@@ -243772,6 +248482,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13608/"
+  },
+  {
+   "name": "『菊水橋』",
+   "lat": 34.7309811,
+   "lng": 135.5766535,
+   "address": "大阪府守口市菊水通２丁目３",
+   "access": "西三荘駅から南へ約710m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "守口市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17692/"
   },
   {
    "name": "『菊池寛の石碑』",
@@ -244340,6 +249067,39 @@
    "url": "https://www.memorial-object.jp/12733/"
   },
   {
+   "name": "『萱島神社』",
+   "lat": 34.7470844,
+   "lng": 135.6109167,
+   "address": "大阪府寝屋川市萱島本町２１",
+   "access": "萱島駅から南へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17891/"
+  },
+  {
+   "name": "『萱島神社のクスの木』",
+   "lat": 34.7470775,
+   "lng": 135.6108594,
+   "address": "大阪府寝屋川市萱島本町２１",
+   "access": "萱島駅から南へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17892/"
+  },
+  {
    "name": "『落幡村村名保存碑』",
    "lat": 35.3812924,
    "lng": 139.2780666,
@@ -244361,6 +249121,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00252_1.jpg",
    "url": "https://www.memorial-object.jp/00252/"
+  },
+  {
+   "name": "『落泊地蔵尊』",
+   "lat": 34.4484036,
+   "lng": 135.3593078,
+   "address": "大阪府貝塚市北町３",
+   "access": "貝塚駅から北東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "貝塚市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17684/"
   },
   {
    "name": "『落馬止め天神』",
@@ -244978,6 +249757,43 @@
    "url": "https://www.memorial-object.jp/09596/"
   },
   {
+   "name": "『蓮如上人』",
+   "lat": 34.6268103,
+   "lng": 135.5878644,
+   "address": "大阪府八尾市久宝寺４丁目１",
+   "access": "久宝寺駅から北東へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17804/"
+  },
+  {
+   "name": "『蓮如上人の腰掛石』",
+   "lat": 34.8327767,
+   "lng": 135.5964048,
+   "address": "大阪府高槻市富田町５丁目６",
+   "access": "富田駅から南東へ約430m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17670/"
+  },
+  {
    "name": "『蓮如上人御尊像』",
    "lat": 36.0900712,
    "lng": 136.2719348,
@@ -244992,6 +249808,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15923/"
+  },
+  {
+   "name": "『蓮如上人御廟』",
+   "lat": 34.7986455,
+   "lng": 135.6335493,
+   "address": "大阪府枚方市北中振１丁目１３",
+   "access": "光善寺駅から東へ約320m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17737/"
   },
   {
    "name": "『蓮如上人御旧跡』",
@@ -245028,6 +249860,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12231/"
+  },
+  {
+   "name": "『蓮正寺本堂再建之碑』",
+   "lat": 34.5166408,
+   "lng": 135.4208679,
+   "address": "大阪府泉大津市助松町１丁目１２",
+   "access": "北助松駅から北西へ約290m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17639/"
+  },
+  {
+   "name": "『蓮池地蔵尊』",
+   "lat": 34.5150521,
+   "lng": 135.4234124,
+   "address": "大阪府泉大津市東助松町１丁目１２",
+   "access": "北助松駅から北東へ約40m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17640/"
   },
   {
    "name": "『蓮沼村閉村記念碑』",
@@ -246390,6 +251260,24 @@
   },
   {
    "name": "『虚空蔵菩薩』",
+   "lat": 34.8247834,
+   "lng": 135.7130579,
+   "address": "大阪府枚方市長尾宮前２丁目２",
+   "access": "長尾駅から南へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17738/"
+  },
+  {
+   "name": "『虚空蔵菩薩』",
    "lat": 34.7020837,
    "lng": 137.6979883,
    "address": "静岡県浜松市中央区入野町１９００",
@@ -246561,6 +251449,24 @@
    "url": "https://www.memorial-object.jp/06472/"
   },
   {
+   "name": "『虹の塔』",
+   "lat": 34.8170607,
+   "lng": 135.5768681,
+   "address": "大阪府茨木市双葉町１",
+   "access": "茨木市駅から北東へ約100m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17769/"
+  },
+  {
    "name": "『虹の石』",
    "lat": 34.687428,
    "lng": 135.197227,
@@ -246577,6 +251483,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06473/"
+  },
+  {
+   "name": "『虹の約束の塔』",
+   "lat": 34.7587478,
+   "lng": 135.52623,
+   "address": "大阪府吹田市高浜町４",
+   "access": "吹田駅から南東へ約550m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17600/"
   },
   {
    "name": "『蚕神』",
@@ -248062,6 +252986,25 @@
    "url": "https://www.memorial-object.jp/13938/"
   },
   {
+   "name": "『裏参道改築寄付者』",
+   "lat": 34.7671414,
+   "lng": 135.5048119,
+   "address": "大阪府吹田市円山町１４",
+   "access": "関大前駅から南へ約450m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17601/"
+  },
+  {
    "name": "『裏御門跡』",
    "lat": 34.7703886,
    "lng": 137.3937203,
@@ -248095,6 +253038,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16673/"
+  },
+  {
+   "name": "『補陀落山総持寺』",
+   "lat": 34.828837,
+   "lng": 135.5811375,
+   "address": "大阪府茨木市総持寺１丁目６",
+   "access": "JR総持寺駅から東へ約340m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "碑文",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17770/"
   },
   {
    "name": "『裸の塔』",
@@ -248433,6 +253394,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08345/"
+  },
+  {
+   "name": "『西口地蔵尊』",
+   "lat": 34.6265791,
+   "lng": 135.5869126,
+   "address": "大阪府八尾市久宝寺４丁目４",
+   "access": "久宝寺駅から北東へ約530m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "地蔵",
+    "大和路線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17805/"
   },
   {
    "name": "『西国三十一番札所 長命寺』",
@@ -249241,6 +254222,24 @@
    "url": "https://www.memorial-object.jp/12361/"
   },
   {
+   "name": "『西國二十二番總持寺』",
+   "lat": 34.8288236,
+   "lng": 135.5813142,
+   "address": "大阪府茨木市総持寺１丁目６",
+   "access": "JR総持寺駅から東へ約350m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "碑文",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17771/"
+  },
+  {
    "name": "『西國二十五番清水寺』",
    "lat": 34.9740652,
    "lng": 135.0834013,
@@ -249724,6 +254723,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05409/"
+  },
+  {
+   "name": "『西方広目天』",
+   "lat": 34.8249327,
+   "lng": 135.7123202,
+   "address": "大阪府枚方市長尾宮前２丁目１",
+   "access": "長尾駅から南西へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17739/"
   },
   {
    "name": "『西明寺遺跡』",
@@ -251101,6 +256118,25 @@
   },
   {
    "name": "『親鸞聖人』",
+   "lat": 34.6269157,
+   "lng": 135.5878665,
+   "address": "大阪府八尾市久宝寺４丁目１",
+   "access": "久宝寺駅から北東へ約610m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17806/"
+  },
+  {
+   "name": "『親鸞聖人』",
    "lat": 35.3799886,
    "lng": 139.9217114,
    "address": "千葉県木更津市富士見２丁目９",
@@ -251176,6 +256212,60 @@
   },
   {
    "name": "『親鸞聖人御像』",
+   "lat": 34.7587219,
+   "lng": 135.5263031,
+   "address": "大阪府吹田市高浜町４",
+   "access": "吹田駅から南東へ約550m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17604/"
+  },
+  {
+   "name": "『親鸞聖人御像』",
+   "lat": 34.7589775,
+   "lng": 135.5300521,
+   "address": "大阪府吹田市南高浜町２５",
+   "access": "相川駅から北西へ約360m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17603/"
+  },
+  {
+   "name": "『親鸞聖人御像』",
+   "lat": 34.7775789,
+   "lng": 135.5053493,
+   "address": "大阪府吹田市千里山西１丁目３７",
+   "access": "千里山駅から南へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17602/"
+  },
+  {
+   "name": "『親鸞聖人御像』",
    "lat": 35.3710932,
    "lng": 136.2850062,
    "address": "滋賀県長浜市勝町７７３",
@@ -251205,6 +256295,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14934/"
+  },
+  {
+   "name": "『観世貴菩薩』",
+   "lat": 34.5063459,
+   "lng": 135.4170794,
+   "address": "大阪府泉大津市二田町２丁目９",
+   "access": "松ノ浜駅から南東へ約360m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17641/"
   },
   {
    "name": "『観世音』",
@@ -252449,6 +257557,46 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07817/"
+  },
+  {
+   "name": "『記念碑』",
+   "lat": 34.762766,
+   "lng": 135.508349,
+   "address": "大阪府吹田市垂水町２丁目１１",
+   "access": "豊津駅から南西へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "記念碑",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17606/"
+  },
+  {
+   "name": "『記念碑』",
+   "lat": 34.7639316,
+   "lng": 135.5087554,
+   "address": "大阪府吹田市垂水町２丁目１",
+   "access": "豊津駅から南西へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "記念碑",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17605/"
   },
   {
    "name": "『記念碑』",
@@ -253877,6 +259025,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04774/"
+  },
+  {
+   "name": "『詫間88か所第83番』",
+   "lat": 34.2404418,
+   "lng": 133.6672909,
+   "address": "香川県三豊市詫間町詫間",
+   "access": "詫間駅から直線で約3.2km（最寄りのバス停：高谷 約220m）",
+   "categories": [
+    "海浜"
+   ],
+   "tags": [
+    "三豊市",
+    "香川県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/04775/"
   },
   {
    "name": "『詫間88か所第83番』",
@@ -255960,6 +261124,25 @@
    "url": "https://www.memorial-object.jp/03295/"
   },
   {
+   "name": "『諦徳地蔵尊』",
+   "lat": 34.4298566,
+   "lng": 135.3390599,
+   "address": "大阪府泉佐野市鶴原４丁目３",
+   "access": "鶴原駅から北へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉佐野市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17819/"
+  },
+  {
    "name": "『諫早大水害復興記念碑』",
    "lat": 32.845416,
    "lng": 130.050538,
@@ -256726,6 +261909,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16488/"
+  },
+  {
+   "name": "『豊嶋郡条里の東限水路跡』",
+   "lat": 34.7602716,
+   "lng": 135.5155025,
+   "address": "大阪府吹田市泉町２丁目１７",
+   "access": "吹田駅から西へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "歴史",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17607/"
   },
   {
    "name": "『豊川●●尼真天』",
@@ -257759,6 +262961,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08299/"
+  },
+  {
+   "name": "『贈従五位 安井道頓 道卜 出生地』",
+   "lat": 34.6273524,
+   "lng": 135.5875919,
+   "address": "大阪府八尾市久宝寺３丁目３",
+   "access": "久宝寺駅から北東へ約630m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17807/"
   },
   {
    "name": "『贈従五位濱田彌兵衛之碑』",
@@ -260903,6 +266124,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10314/"
+  },
+  {
+   "name": "『追憶』",
+   "lat": 34.8246905,
+   "lng": 135.7128795,
+   "address": "大阪府枚方市長尾宮前２丁目２",
+   "access": "長尾駅から南へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17740/"
   },
   {
    "name": "『退筆塚』",
@@ -264323,6 +269563,62 @@
    "url": "https://www.memorial-object.jp/07548/"
   },
   {
+   "name": "『郷社 垂水神社』",
+   "lat": 34.7671404,
+   "lng": 135.5048397,
+   "address": "大阪府吹田市円山町１４",
+   "access": "関大前駅から南へ約450m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17608/"
+  },
+  {
+   "name": "『郷社 片埜神社』",
+   "lat": 34.8418498,
+   "lng": 135.6681718,
+   "address": "大阪府枚方市牧野阪２丁目２１",
+   "access": "牧野駅から南東へ約320m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17741/"
+  },
+  {
+   "name": "『郷社 許麻神社』",
+   "lat": 34.6260968,
+   "lng": 135.5867983,
+   "address": "大阪府八尾市久宝寺５丁目５",
+   "access": "久宝寺駅から北東へ約480m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17808/"
+  },
+  {
    "name": "『郷社 高天神社』",
    "lat": 34.6995964,
    "lng": 138.0348303,
@@ -264338,6 +269634,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13257/"
+  },
+  {
+   "name": "『郷社井於神社』",
+   "lat": 34.7933224,
+   "lng": 135.5550389,
+   "address": "大阪府茨木市蔵垣内３丁目５",
+   "access": "千里丘駅から北東へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "東海道本線",
+    "碑文",
+    "茨木市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17772/"
   },
   {
    "name": "『郷社八幡神社』",
@@ -264374,6 +269689,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15504/"
+  },
+  {
+   "name": "『郷社許麻神社』",
+   "lat": 34.6260858,
+   "lng": 135.5865475,
+   "address": "大阪府八尾市久宝寺５丁目５",
+   "access": "久宝寺駅から北東へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17809/"
   },
   {
    "name": "『郷社諏訪神社』",
@@ -265029,6 +270364,24 @@
   },
   {
    "name": "『釈迦如来』",
+   "lat": 34.8305664,
+   "lng": 135.5929036,
+   "address": "大阪府高槻市富田町４丁目１０",
+   "access": "富田駅から南へ約510m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17671/"
+  },
+  {
+   "name": "『釈迦如来』",
    "lat": 34.76818,
    "lng": 137.6129188,
    "address": "静岡県浜松市中央区舘山寺町２２２４",
@@ -265670,6 +271023,22 @@
    "url": "https://www.memorial-object.jp/07178/"
   },
   {
+   "name": "『野ざき』",
+   "lat": 34.7980786,
+   "lng": 135.6311599,
+   "address": "大阪府枚方市北中振１丁目２０",
+   "access": "光善寺駅から東へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "枚方市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17742/"
+  },
+  {
    "name": "『野上陳令句碑』",
    "lat": 39.7021562,
    "lng": 140.1294303,
@@ -266130,6 +271499,22 @@
    "url": "https://www.memorial-object.jp/10083/"
   },
   {
+   "name": "『野神さん（池田）』",
+   "lat": 34.7685213,
+   "lng": 135.6168082,
+   "address": "大阪府寝屋川市池田東町１０",
+   "access": "寝屋川市駅から北西へ約620m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17893/"
+  },
+  {
    "name": "『野菊のこみち碑』",
    "lat": 35.7597481,
    "lng": 139.8857032,
@@ -266390,6 +271775,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10274/"
+  },
+  {
+   "name": "『金刀比羅宮』",
+   "lat": 34.6277017,
+   "lng": 135.5887563,
+   "address": "大阪府八尾市久宝寺３丁目５",
+   "access": "久宝寺駅から北東へ約730m",
+   "categories": [
+    "水辺"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17810/"
   },
   {
    "name": "『金刀比羅神社 新築記念碑』",
@@ -270273,6 +275678,25 @@
    "url": "https://www.memorial-object.jp/12454/"
   },
   {
+   "name": "『長曽我部物見松遺址』",
+   "lat": 34.6285641,
+   "lng": 135.5898223,
+   "address": "大阪府八尾市久宝寺２丁目４",
+   "access": "久宝寺口駅から南へ約670m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "八尾市",
+    "大阪府",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道大阪線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17811/"
+  },
+  {
    "name": "『長曽根・中百舌鳥（中百舌鳥駅前）土地区画整理事業竣功記念碑』",
    "lat": 34.5561265,
    "lng": 135.5053963,
@@ -271469,6 +276893,26 @@
    "url": "https://www.memorial-object.jp/14353/"
   },
   {
+   "name": "『開校記念』",
+   "lat": 34.8164141,
+   "lng": 135.6995829,
+   "address": "大阪府枚方市藤阪南町１丁目４０",
+   "access": "藤阪駅から北西へ約370m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "学校",
+    "枚方市",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17743/"
+  },
+  {
    "name": "『開港百五十周年記念　神奈川台場跡』",
    "lat": 35.4710631,
    "lng": 139.6372452,
@@ -271645,6 +277089,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16579/"
+  },
+  {
+   "name": "『開運子安地蔵尊』",
+   "lat": 34.5019663,
+   "lng": 135.399224,
+   "address": "大阪府泉大津市下之町２",
+   "access": "泉大津駅から西へ約690m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "地蔵",
+    "大阪府",
+    "泉大津市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17642/"
   },
   {
    "name": "『開運蛸杉』",
@@ -272855,6 +278318,25 @@
    "url": "https://www.memorial-object.jp/02761/"
   },
   {
+   "name": "『防火水槽』",
+   "lat": 34.5026022,
+   "lng": 135.601171,
+   "address": "大阪府富田林市本町８",
+   "access": "富田林駅から南へ約210m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "碑文",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17840/"
+  },
+  {
    "name": "『防長英霊の塔（山口県）』",
    "lat": 26.0915918,
    "lng": 127.7218885,
@@ -273588,6 +279070,42 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10142/"
+  },
+  {
+   "name": "『阿弥陀如来』",
+   "lat": 34.8247857,
+   "lng": 135.7129221,
+   "address": "大阪府枚方市長尾宮前２丁目２",
+   "access": "長尾駅から南へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪府",
+    "枚方市",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17744/"
+  },
+  {
+   "name": "『阿弥陀如来』",
+   "lat": 34.831086,
+   "lng": 135.5943346,
+   "address": "大阪府高槻市富田町４丁目４",
+   "access": "富田駅から南へ約470m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17672/"
   },
   {
    "name": "『阿弥陀如来』",
@@ -274834,6 +280352,25 @@
    "url": "https://www.memorial-object.jp/13184/"
   },
   {
+   "name": "『雉子畷碑』",
+   "lat": 34.7649162,
+   "lng": 135.5054314,
+   "address": "大阪府吹田市垂水町１丁目１９",
+   "access": "豊津駅から西へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "碑文",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17610/"
+  },
+  {
    "name": "『雉本博士銅像』",
    "lat": 35.0911025,
    "lng": 136.9432421,
@@ -275090,6 +280627,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14833/"
+  },
+  {
+   "name": "『雪の輝き』",
+   "lat": 34.7311371,
+   "lng": 135.576626,
+   "address": "大阪府守口市菊水通２丁目３",
+   "access": "西三荘駅から南へ約690m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "守口市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17693/"
   },
   {
    "name": "『雪中庵梅年句碑』",
@@ -276922,6 +282475,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08724/"
+  },
+  {
+   "name": "『青谷東寿翁記念碑』",
+   "lat": 34.5006714,
+   "lng": 135.5998498,
+   "address": "大阪府富田林市常盤町１３",
+   "access": "富田林西口駅から東へ約290m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "富田林市",
+    "歴史",
+    "碑文",
+    "記念碑",
+    "近畿日本鉄道",
+    "近畿日本鉄道長野線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17841/"
   },
   {
    "name": "『青銅製龍頭彫刻瓦』",
@@ -278774,6 +284348,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12884/"
+  },
+  {
+   "name": "『非核平和都市宣言　吹田市』",
+   "lat": 34.7604242,
+   "lng": 135.5157445,
+   "address": "大阪府吹田市泉町２丁目１６",
+   "access": "吹田駅から北西へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17611/"
   },
   {
    "name": "『面高唐人墓』",
@@ -281301,6 +286893,24 @@
   },
   {
    "name": "『顕彰碑』",
+   "lat": 34.765745,
+   "lng": 135.6237672,
+   "address": "大阪府寝屋川市八坂町１０",
+   "access": "寝屋川市駅から北東へ約330m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市",
+    "碑文",
+    "顕彰碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17894/"
+  },
+  {
+   "name": "『顕彰碑』",
    "lat": 34.7901728,
    "lng": 135.4654212,
    "address": "大阪府豊中市本町７丁目２",
@@ -281532,6 +287142,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13575/"
+  },
+  {
+   "name": "『顕証寺』",
+   "lat": 34.6270796,
+   "lng": 135.58802,
+   "address": "大阪府八尾市久宝寺４丁目１",
+   "access": "久宝寺駅から北東へ約630m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "おおさか東線",
+    "八尾市",
+    "大和路線",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17812/"
   },
   {
    "name": "『願い石』",
@@ -282121,6 +287751,22 @@
   },
   {
    "name": "『飛翔』",
+   "lat": 34.7638627,
+   "lng": 135.6213237,
+   "address": "大阪府寝屋川市早子町２３",
+   "access": "寝屋川市駅から南東へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17895/"
+  },
+  {
+   "name": "『飛翔』",
    "lat": 35.1515221,
    "lng": 138.6511544,
    "address": "静岡県富士市本町",
@@ -282696,6 +288342,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08301/"
+  },
+  {
+   "name": "『養魚供養碑』",
+   "lat": 35.2836885,
+   "lng": 138.3441775,
+   "address": "静岡県静岡市葵区梅ヶ島",
+   "access": "内船駅から約10.9km",
+   "categories": [
+    "山林・山道"
+   ],
+   "tags": [
+    "供養塔",
+    "碑文",
+    "静岡市",
+    "静岡県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/13391/"
   },
   {
    "name": "『養魚供養碑』",
@@ -287586,6 +293250,24 @@
    "url": "https://www.memorial-object.jp/00936/"
   },
   {
+   "name": "『高山右近』",
+   "lat": 34.8431322,
+   "lng": 135.6220297,
+   "address": "大阪府高槻市城内町３",
+   "access": "高槻市駅から南へ約760m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17673/"
+  },
+  {
    "name": "『高島平緑地』",
    "lat": 35.7870773,
    "lng": 139.667147,
@@ -288065,6 +293747,45 @@
    "url": "https://www.memorial-object.jp/13453/"
   },
   {
+   "name": "『高槻の水道発祥の地』",
+   "lat": 34.8487801,
+   "lng": 135.6245526,
+   "address": "大阪府高槻市京口町８",
+   "access": "高槻市駅から南東へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "歴史",
+    "発祥の地",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17674/"
+  },
+  {
+   "name": "『高槻を花でいっぱいにする会』",
+   "lat": 34.8428784,
+   "lng": 135.6229253,
+   "address": "大阪府高槻市城内町３",
+   "access": "高槻市駅から南へ約780m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "碑文",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17675/"
+  },
+  {
    "name": "『高橋の塩の道碑』",
    "lat": 34.6987268,
    "lng": 138.1226069,
@@ -288314,6 +294035,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11443/"
+  },
+  {
+   "name": "『高瀬川せせらぎのプロムナード』",
+   "lat": 34.8178894,
+   "lng": 135.5748006,
+   "address": "大阪府茨木市別院町１",
+   "access": "茨木市駅から北西へ約170m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "茨木市",
+    "阪急京都本線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17773/"
   },
   {
    "name": "『高燈篭』",
@@ -293197,6 +298936,22 @@
   },
   {
    "name": "『黎明』",
+   "lat": 34.7643773,
+   "lng": 135.6203556,
+   "address": "大阪府寝屋川市東大利町１",
+   "access": "寝屋川市駅から北西へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "寝屋川市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17896/"
+  },
+  {
+   "name": "『黎明』",
    "lat": 35.1514838,
    "lng": 138.6511544,
    "address": "静岡県富士市本町",
@@ -293409,6 +299164,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14766/"
+  },
+  {
+   "name": "『黒永大明神 柳大明神』",
+   "lat": 34.4294412,
+   "lng": 135.3382303,
+   "address": "大阪府泉佐野市鶴原４丁目３",
+   "access": "鶴原駅から北へ約310m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "南海本線",
+    "南海空港線",
+    "大阪府",
+    "泉佐野市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17820/"
   },
   {
    "name": "『黒沼笠原沼用水路竣功記念碑』",
@@ -293856,6 +299629,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10139/"
+  },
+  {
+   "name": "『龍の手水』",
+   "lat": 34.758673,
+   "lng": 135.5270429,
+   "address": "大阪府吹田市高浜町５",
+   "access": "吹田駅から南東へ約590m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17612/"
   },
   {
    "name": "『龍の泉』",
@@ -294979,6 +300770,78 @@
    "url": "https://www.memorial-object.jp/14223/"
   },
   {
+   "name": "イサム・ノグチ『宇宙船』",
+   "lat": 34.8112397,
+   "lng": 135.5338941,
+   "address": "大阪府吹田市千里万博公園",
+   "access": "公園東口駅から西へ約520m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "イサム・ノグチ",
+    "吹田市",
+    "大阪モノレール国際文化公園都市モノレール線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17575/"
+  },
+  {
+   "name": "イサム・ノグチ『彗星』",
+   "lat": 34.811703,
+   "lng": 135.535428,
+   "address": "大阪府吹田市千里万博公園",
+   "access": "公園東口駅から西へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "イサム・ノグチ",
+    "吹田市",
+    "大阪モノレール国際文化公園都市モノレール線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17584/"
+  },
+  {
+   "name": "イサム・ノグチ『惑星』",
+   "lat": 34.8112122,
+   "lng": 135.5357139,
+   "address": "大阪府吹田市千里万博公園",
+   "access": "公園東口駅から西へ約360m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "イサム・ノグチ",
+    "吹田市",
+    "大阪モノレール国際文化公園都市モノレール線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17585/"
+  },
+  {
+   "name": "イサム・ノグチ『星雲』",
+   "lat": 34.8113178,
+   "lng": 135.5348377,
+   "address": "大阪府吹田市千里万博公園",
+   "access": "公園東口駅から西へ約440m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "イサム・ノグチ",
+    "吹田市",
+    "大阪モノレール国際文化公園都市モノレール線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17587/"
+  },
+  {
    "name": "イサム・ノグチ『月の世界』",
    "lat": 34.8123631,
    "lng": 135.5323759,
@@ -295862,6 +301725,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17550/"
+  },
+  {
+   "name": "フィリップ・キング『空』",
+   "lat": 34.8120126,
+   "lng": 135.5292757,
+   "address": "大阪府吹田市千里万博公園",
+   "access": "万博記念公園駅から北へ約580m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "フィリップ・キング",
+    "吹田市",
+    "大阪モノレール国際文化公園都市モノレール線",
+    "大阪モノレール本線",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17595/"
   },
   {
    "name": "フェルナンド•ボテロ『横たわる人物』",
@@ -297806,6 +303688,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17211/"
+  },
+  {
+   "name": "今村輝久『翼のある車輪』",
+   "lat": 34.8168873,
+   "lng": 135.5160641,
+   "address": "大阪府吹田市藤白台１丁目",
+   "access": "北千里駅から南東へ約570m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "今村輝久",
+    "吹田市",
+    "大阪府",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17598/"
   },
   {
    "name": "今野朋子『平安』",
@@ -306602,6 +312503,25 @@
    "url": "https://www.memorial-object.jp/00063_owl/"
   },
   {
+   "name": "手島秀作『未来のゆりかご』",
+   "lat": 34.8427282,
+   "lng": 135.6234527,
+   "address": "大阪府高槻市城内町",
+   "access": "高槻市駅から南へ約790m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "手島秀作",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17658/"
+  },
+  {
    "name": "掛井 五郎『蝶』",
    "lat": 36.2309493,
    "lng": 138.1367074,
@@ -308959,6 +314879,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09638/"
+  },
+  {
+   "name": "松村外次郎『燈籠』",
+   "lat": 34.7970467,
+   "lng": 135.5074391,
+   "address": "大阪府吹田市津雲台１丁目",
+   "access": "南千里駅から北へ約520m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "松村外次郎",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17590/"
   },
   {
    "name": "松田光司『歓喜の時』",
@@ -311663,6 +317602,42 @@
    "url": "https://www.memorial-object.jp/17279/"
   },
   {
+   "name": "淀川河川公園『噴水広場』",
+   "lat": 34.8141457,
+   "lng": 135.6372312,
+   "address": "大阪府高槻市大字大塚",
+   "access": "枚方公園駅から北西へ約360m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "淀川河川公園",
+    "碑文",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17648/"
+  },
+  {
+   "name": "淀川河川公園『安藤広重とくらわんか船』",
+   "lat": 34.814083,
+   "lng": 135.6369261,
+   "address": "大阪府高槻市大字大塚",
+   "access": "枚方公園駅から北西へ約370m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪府",
+    "淀川河川公園",
+    "碑文",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17651/"
+  },
+  {
    "name": "深井隆『風と物語』",
    "lat": 35.685391,
    "lng": 139.7886077,
@@ -312510,6 +318485,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17277/"
+  },
+  {
+   "name": "玉児 康兵『湧知』",
+   "lat": 34.835533,
+   "lng": 135.5949629,
+   "address": "大阪府高槻市西五百住町",
+   "access": "富田駅から東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪府",
+    "玉児康兵",
+    "阪急京都本線",
+    "阪急電鉄",
+    "高槻市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17664/"
   },
   {
    "name": "玉野勢三『おもう』",
@@ -314481,6 +320475,25 @@
    "url": "https://www.memorial-object.jp/10642/"
   },
   {
+   "name": "綿引考司『間』",
+   "lat": 34.7967373,
+   "lng": 135.5076992,
+   "address": "大阪府吹田市津雲台１丁目",
+   "access": "南千里駅から北へ約480m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "綿引考司",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17609/"
+  },
+  {
    "name": "綿引道郎『詩人－心魅かれるものそれは』",
    "lat": 35.5406752,
    "lng": 139.4503482,
@@ -316118,6 +322131,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10544/"
+  },
+  {
+   "name": "辻晋堂『日と風と雨に』",
+   "lat": 34.7949514,
+   "lng": 135.5087771,
+   "address": "大阪府吹田市津雲台１丁目",
+   "access": "南千里駅から北へ約270m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "吹田市",
+    "大阪府",
+    "辻晋堂",
+    "阪急千里線",
+    "阪急電鉄"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/17586/"
   },
   {
    "name": "辻畑 隆子『動いた夜』",
