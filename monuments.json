@@ -8,8 +8,8 @@
   "photos": 0,
   "names": []
  },
- "generated": "2026-12-28",
- "count": 18195,
+ "generated": "2026-12-29",
+ "count": 18306,
  "items": [
   {
    "name": "???wako Shintani『MAN』",
@@ -1783,6 +1783,57 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10497/"
+  },
+  {
+   "name": "J.SEWARD JOHNSON JR『変ってきた時代』",
+   "lat": 34.6851589,
+   "lng": 135.4940088,
+   "address": "大阪府大阪市西区靱本町１丁目",
+   "access": "本町駅から北西へ約370m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "J.SEWARD JOHNSON JR",
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18349/"
+  },
+  {
+   "name": "J.SEWARD JOHNSON JR『姉』",
+   "lat": 34.6851492,
+   "lng": 135.4941582,
+   "address": "大阪府大阪市西区靱本町１丁目",
+   "access": "本町駅から北西へ約360m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "J.SEWARD JOHNSON JR",
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18355/"
+  },
+  {
+   "name": "J.SEWARD JOHNSON JR『始めての自転車』",
+   "lat": 34.6850563,
+   "lng": 135.4940638,
+   "address": "大阪府大阪市西区靱本町１丁目",
+   "access": "本町駅から北西へ約360m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "J.SEWARD JOHNSON JR",
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18356/"
   },
   {
    "name": "James Turrell『Blue Planet Sky』",
@@ -14579,6 +14630,27 @@
    "url": "https://www.memorial-object.jp/06096/"
   },
   {
+   "name": "『くりんさま』",
+   "lat": 34.698555,
+   "lng": 135.4827463,
+   "address": "大阪府大阪市福島区鷺洲２丁目１４",
+   "access": "福島駅から西へ約400m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18283/"
+  },
+  {
    "name": "『くるりん』",
    "lat": 35.69882046748666,
    "lng": 139.4132298720476,
@@ -19158,6 +19230,27 @@
    "url": "https://www.memorial-object.jp/00542/"
   },
   {
+   "name": "『まおさま』",
+   "lat": 34.6985399,
+   "lng": 135.4827467,
+   "address": "大阪府大阪市福島区鷺洲２丁目１４",
+   "access": "福島駅から西へ約400m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18284/"
+  },
+  {
    "name": "『まことちゃん像』",
    "lat": 34.3180238,
    "lng": 135.6147395,
@@ -20548,6 +20641,28 @@
    "url": "https://www.memorial-object.jp/02192/"
   },
   {
+   "name": "『よなおし地蔵』",
+   "lat": 34.6985475,
+   "lng": 135.4827465,
+   "address": "大阪府大阪市福島区鷺洲２丁目１４",
+   "access": "福島駅から西へ約400m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18285/"
+  },
+  {
    "name": "『よろこび』",
    "lat": 35.6802117,
    "lng": 139.403441,
@@ -20842,6 +20957,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02363/"
+  },
+  {
+   "name": "『ゑみすのみや』",
+   "lat": 34.6885607,
+   "lng": 135.479584,
+   "address": "大阪府大阪市福島区玉川４丁目１",
+   "access": "玉川駅から東へ約330m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18286/"
   },
   {
    "name": "『をぐら』",
@@ -27718,6 +27852,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08389/"
+  },
+  {
+   "name": "『ノモの国』",
+   "lat": 34.694301,
+   "lng": 135.4727689,
+   "address": "大阪府大阪市福島区大開１丁目１５",
+   "access": "海老江駅から南へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18287/"
   },
   {
    "name": "『ノモンハン戦没勇士 慰霊碑』",
@@ -42287,6 +42440,23 @@
    "url": "https://www.memorial-object.jp/06523/"
   },
   {
+   "name": "『中天游邸跡』",
+   "lat": 34.6856051,
+   "lng": 135.4901497,
+   "address": "大阪府大阪市西区京町堀２丁目１２",
+   "access": "阿波座駅から北へ約510m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18340/"
+  },
+  {
    "name": "『中央広場モニュメント』",
    "lat": 31.8248102,
    "lng": 131.4466081,
@@ -45015,6 +45185,22 @@
    "url": "https://www.memorial-object.jp/15379/"
   },
   {
+   "name": "『九条島 朝鮮通信使』",
+   "lat": 34.6769407,
+   "lng": 135.4814646,
+   "address": "大阪府大阪市西区千代崎１丁目１",
+   "access": "西長堀駅から西へ約520m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18341/"
+  },
+  {
    "name": "『九条武子歌碑』",
    "lat": 43.7327804,
    "lng": 142.2015275,
@@ -46269,6 +46455,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03339/"
+  },
+  {
+   "name": "『二十一人討死墓』",
+   "lat": 34.6884229,
+   "lng": 135.4784548,
+   "address": "大阪府大阪市福島区玉川４丁目３",
+   "access": "玉川駅から南東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18288/"
   },
   {
    "name": "『二十七番 書寫山』",
@@ -49844,6 +50049,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06011/"
+  },
+  {
+   "name": "『人討死之碑』",
+   "lat": 34.6896575,
+   "lng": 135.4789183,
+   "address": "大阪府大阪市福島区玉川４丁目５",
+   "access": "玉川駅から東へ約250m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18289/"
   },
   {
    "name": "『人道之礎』",
@@ -56068,6 +56292,26 @@
    "url": "https://www.memorial-object.jp/10793/"
   },
   {
+   "name": "『信愛院殿御旧跡』",
+   "lat": 34.6890138,
+   "lng": 135.479421,
+   "address": "大阪府大阪市福島区玉川４丁目１",
+   "access": "玉川駅から東へ約300m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18290/"
+  },
+  {
    "name": "『信濃 善光寺』",
    "lat": 34.5697164,
    "lng": 135.5961917,
@@ -56100,6 +56344,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15241/"
+  },
+  {
+   "name": "『信濃橋洋画研究所跡』",
+   "lat": 34.6838856,
+   "lng": 135.4967656,
+   "address": "大阪府大阪市西区靱本町１丁目１１",
+   "access": "本町駅から北へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18342/"
   },
   {
    "name": "『信玄塚』",
@@ -56323,6 +56585,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/06528/"
+  },
+  {
+   "name": "『俱利伽羅不動明王』",
+   "lat": 34.6987276,
+   "lng": 135.4710536,
+   "address": "大阪府大阪市福島区海老江６丁目４",
+   "access": "海老江駅から北西へ約380m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18291/"
   },
   {
    "name": "『俳人塚』",
@@ -56916,6 +57196,26 @@
    "url": "https://www.memorial-object.jp/14852/"
   },
   {
+   "name": "『備前橋跡』",
+   "lat": 34.687763,
+   "lng": 135.4478617,
+   "address": "大阪府大阪市此花区伝法５丁目７",
+   "access": "伝法駅から西へ約390m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史",
+    "碑文",
+    "阪神阪神なんば線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18334/"
+  },
+  {
    "name": "『備後一里塚跡』",
    "lat": 35.9620423,
    "lng": 139.7723559,
@@ -57506,6 +57806,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00561/"
+  },
+  {
+   "name": "『先賢景仰碑』",
+   "lat": 34.6885508,
+   "lng": 135.4938267,
+   "address": "大阪府大阪市西区江戸堀１丁目２１",
+   "access": "肥後橋駅から南西へ約400m",
+   "categories": [
+    "学校"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18343/"
   },
   {
    "name": "『先達之碑』",
@@ -58958,6 +59275,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17778/"
+  },
+  {
+   "name": "『八州軒の跡』",
+   "lat": 34.6791369,
+   "lng": 135.4571772,
+   "address": "大阪府大阪市此花区春日出南１丁目３",
+   "access": "千鳥橋駅から南へ約700m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史",
+    "阪神阪神なんば線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18335/"
   },
   {
    "name": "『八幡下圦樋』",
@@ -61398,6 +61734,23 @@
    "url": "https://www.memorial-object.jp/02432/"
   },
   {
+   "name": "『六軒屋閘門』",
+   "lat": 34.6820761,
+   "lng": 135.4850745,
+   "address": "大阪府大阪市西区江之子島２丁目１",
+   "access": "阿波座駅から北西へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18344/"
+  },
+  {
    "name": "『六道の辻 辻標43番』",
    "lat": 38.2566419,
    "lng": 140.881882,
@@ -61555,6 +61908,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02113/"
+  },
+  {
+   "name": "『共同荷揚場』",
+   "lat": 34.6821191,
+   "lng": 135.4851902,
+   "address": "大阪府大阪市西区江之子島２丁目１",
+   "access": "阿波座駅から北西へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18345/"
   },
   {
    "name": "『共楽館跡』",
@@ -63877,6 +64247,29 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/05876/"
+  },
+  {
+   "name": "『初代 大坂船奉行所跡』",
+   "lat": 34.6839807,
+   "lng": 135.4623297,
+   "address": "大阪府大阪市此花区梅香１丁目２６",
+   "access": "西九条駅から北西へ約350m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "桜島線",
+    "歴史",
+    "碑文",
+    "阪神阪神なんば線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18336/"
   },
   {
    "name": "『初代中村吉右衛門句碑』",
@@ -75084,6 +75477,24 @@
    "url": "https://www.memorial-object.jp/08109/"
   },
   {
+   "name": "『古川跡』",
+   "lat": 34.6818583,
+   "lng": 135.4797342,
+   "address": "大阪府大阪市西区川口２丁目９",
+   "access": "阿波座駅から西へ約600m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18346/"
+  },
+  {
    "name": "『古市公威像』",
    "lat": 35.7132963,
    "lng": 139.7595407,
@@ -79410,6 +79821,23 @@
    "url": "https://www.memorial-object.jp/02941/"
   },
   {
+   "name": "『吉祥地蔵尊, 延命地蔵尊, 栄地蔵尊』",
+   "lat": 34.6851298,
+   "lng": 135.4878449,
+   "address": "大阪府大阪市西区京町堀３丁目１",
+   "access": "阿波座駅から北へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18347/"
+  },
+  {
    "name": "『吉祥妙童子』",
    "lat": 35.6284874,
    "lng": 139.2517311,
@@ -79478,6 +79906,28 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15017/"
+  },
+  {
+   "name": "『吉高稲荷神社社殿』",
+   "lat": 34.6949021,
+   "lng": 135.4871137,
+   "address": "大阪府大阪市福島区福島２丁目８",
+   "access": "福島駅から南西へ約110m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18292/"
   },
   {
    "name": "『名勝 和歌山城西の丸庭園（紅葉渓庭園）』",
@@ -82626,6 +83076,22 @@
    "url": "https://www.memorial-object.jp/03754/"
   },
   {
+   "name": "『問屋橋親柱』",
+   "lat": 34.675596,
+   "lng": 135.4904718,
+   "address": "大阪府大阪市西区新町３丁目５",
+   "access": "西長堀駅から東へ約330m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18348/"
+  },
+  {
    "name": "『問答河岸跡』",
    "lat": 35.6224592,
    "lng": 139.7397892,
@@ -82731,6 +83197,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/08292/"
+  },
+  {
+   "name": "『善源寺跡』",
+   "lat": 34.7118112,
+   "lng": 135.5239759,
+   "address": "大阪府大阪市都島区善源寺町１丁目１１",
+   "access": "都島駅から北西へ約360m",
+   "categories": [
+    "公共施設"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18261/"
   },
   {
    "name": "『喜代住稲荷大神』",
@@ -84287,6 +84770,25 @@
    "url": "https://www.memorial-object.jp/05600/"
   },
   {
+   "name": "『国家安全五穀成就』",
+   "lat": 34.6880312,
+   "lng": 135.4791062,
+   "address": "大阪府大阪市福島区玉川４丁目２",
+   "access": "玉川駅から南東へ約310m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18293/"
+  },
+  {
    "name": "『国富在豊』",
    "lat": 43.0704657,
    "lng": 141.2620193,
@@ -85342,6 +85844,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/14045/"
+  },
+  {
+   "name": "『國威宣揚』",
+   "lat": 34.6886437,
+   "lng": 135.4794998,
+   "address": "大阪府大阪市福島区玉川４丁目１",
+   "access": "玉川駅から東へ約320m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18294/"
   },
   {
    "name": "『國學院大学 開校の地』",
@@ -94858,6 +95379,27 @@
    "url": "https://www.memorial-object.jp/02618/"
   },
   {
+   "name": "『大典記念碑』",
+   "lat": 34.6753531,
+   "lng": 135.4720025,
+   "address": "大阪府大阪市西区九条２丁目１９",
+   "access": "九条駅から西へ約140m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "京都市営地下鉄烏丸線",
+    "大阪市",
+    "大阪府",
+    "碑文",
+    "記念碑",
+    "阪神阪神なんば線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18350/"
+  },
+  {
    "name": "『大兼久馬場跡／大兼久節の碑』",
    "lat": 26.5905584,
    "lng": 127.9831642,
@@ -95330,6 +95872,156 @@
    "url": "https://www.memorial-object.jp/15967/"
   },
   {
+   "name": "『大和田街道 梅田街道』",
+   "lat": 34.6978268,
+   "lng": 135.4719622,
+   "address": "大阪府大阪市福島区海老江６丁目１",
+   "access": "海老江駅から北へ約250m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18300/"
+  },
+  {
+   "name": "『大和田街道 梅田街道』",
+   "lat": 34.6980684,
+   "lng": 135.4812854,
+   "address": "大阪府大阪市福島区鷺洲２丁目１２",
+   "access": "福島駅から西へ約520m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18299/"
+  },
+  {
+   "name": "『大和田街道 梅田街道』",
+   "lat": 34.6980597,
+   "lng": 135.4803622,
+   "address": "大阪府大阪市福島区鷺洲２丁目６",
+   "access": "野田駅から北東へ約560m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18298/"
+  },
+  {
+   "name": "『大和田街道 梅田街道』",
+   "lat": 34.6975473,
+   "lng": 135.4838893,
+   "address": "大阪府大阪市福島区福島８丁目１８",
+   "access": "福島駅から西へ約270m",
+   "categories": [
+    "商業地"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18297/"
+  },
+  {
+   "name": "『大和田街道 梅田街道』",
+   "lat": 34.6977222,
+   "lng": 135.4828199,
+   "address": "大阪府大阪市福島区鷺洲２丁目９",
+   "access": "福島駅から西へ約370m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18296/"
+  },
+  {
+   "name": "『大和田街道 梅田街道』",
+   "lat": 34.6973279,
+   "lng": 135.4864925,
+   "address": "大阪府大阪市福島区福島７丁目１",
+   "access": "福島駅から西へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18295/"
+  },
+  {
+   "name": "『大和田街道・梅田街道』",
+   "lat": 34.6974524,
+   "lng": 135.4849078,
+   "address": "大阪府大阪市福島区福島７丁目７",
+   "access": "福島駅から西へ約180m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18301/"
+  },
+  {
    "name": "『大噴水建設記念碑』",
    "lat": 35.6833279,
    "lng": 139.7614646,
@@ -95681,6 +96373,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17989/"
+  },
+  {
+   "name": "『大坂船手会所跡の碑』",
+   "lat": 34.6830033,
+   "lng": 135.4822516,
+   "address": "大阪府大阪市西区川口１丁目３",
+   "access": "阿波座駅から北西へ約400m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18351/"
   },
   {
    "name": "『大坪岩次郎邸跡』",
@@ -97752,6 +98462,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17366/"
+  },
+  {
+   "name": "『大村益次郎寓居跡』",
+   "lat": 34.6876157,
+   "lng": 135.4898983,
+   "address": "大阪府大阪市西区江戸堀２丁目６",
+   "access": "中之島駅から南東へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18352/"
   },
   {
    "name": "『大村益次郎生誕宅跡』",
@@ -100306,6 +101033,26 @@
    "url": "https://www.memorial-object.jp/03021/"
   },
   {
+   "name": "『大野周君記念之碑銘』",
+   "lat": 34.70086,
+   "lng": 135.5234059,
+   "address": "大阪府大阪市都島区中野町１丁目１２",
+   "access": "桜ノ宮駅から南東へ約530m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18262/"
+  },
+  {
    "name": "『大野命山』",
    "lat": 34.6785657,
    "lng": 137.949595,
@@ -100633,6 +101380,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17367/"
+  },
+  {
+   "name": "『大阪市電創業の地の碑』",
+   "lat": 34.6742049,
+   "lng": 135.4776685,
+   "address": "大阪府大阪市西区千代崎２丁目８",
+   "access": "ドーム前千代崎駅から北西へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文",
+    "阪神阪神なんば線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18353/"
   },
   {
    "name": "『大阪府指定史跡 伝王仁墓』",
@@ -102374,6 +103140,23 @@
    "url": "https://www.memorial-object.jp/14097/"
   },
   {
+   "name": "『天満宮神幸御上陸地碑』",
+   "lat": 34.6822036,
+   "lng": 135.483496,
+   "address": "大阪府大阪市西区江之子島２丁目２",
+   "access": "阿波座駅から西へ約260m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18354/"
+  },
+  {
    "name": "『天満宮行宮』",
    "lat": 34.6726823,
    "lng": 135.4789875,
@@ -103674,6 +104457,25 @@
    "url": "https://www.memorial-object.jp/07030/"
   },
   {
+   "name": "『天皇陛下御在位六十年記念』",
+   "lat": 34.6988161,
+   "lng": 135.4711106,
+   "address": "大阪府大阪市福島区海老江６丁目４",
+   "access": "海老江駅から北西へ約390m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18302/"
+  },
+  {
    "name": "『天皇陛下御展望之趾』",
    "lat": 32.5083181,
    "lng": 130.5990348,
@@ -103870,6 +104672,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/02386/"
+  },
+  {
+   "name": "『天神社』",
+   "lat": 34.6884952,
+   "lng": 135.4827272,
+   "address": "大阪府大阪市福島区玉川１丁目３",
+   "access": "中之島駅から南西へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18303/"
   },
   {
    "name": "『天神社総代永年記念』",
@@ -108242,6 +109061,27 @@
    "url": "https://www.memorial-object.jp/01530/"
   },
   {
+   "name": "『子安地蔵尊・延命地蔵尊』",
+   "lat": 34.7034192,
+   "lng": 135.5314461,
+   "address": "大阪府大阪市都島区都島中通２丁目９",
+   "access": "京橋駅から北へ約660m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18263/"
+  },
+  {
    "name": "『子安地蔵菩薩』",
    "lat": 34.7820038,
    "lng": 135.5496327,
@@ -110324,6 +111164,27 @@
    "url": "https://www.memorial-object.jp/01595/"
   },
   {
+   "name": "『安全地蔵尊』",
+   "lat": 34.7025118,
+   "lng": 135.5282111,
+   "address": "大阪府大阪市都島区都島南通１丁目２０",
+   "access": "京橋駅から北へ約590m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18264/"
+  },
+  {
    "name": "『安全運転誓いの塔』",
    "lat": 34.7606112,
    "lng": 138.7770374,
@@ -110787,6 +111648,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15897/"
+  },
+  {
+   "name": "『安治川橋之碑』",
+   "lat": 34.6834486,
+   "lng": 135.480909,
+   "address": "大阪府大阪市西区川口２丁目１",
+   "access": "阿波座駅から西へ約530m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18357/"
   },
   {
    "name": "『安産・子育て河童』",
@@ -113056,6 +113934,22 @@
    "url": "https://www.memorial-object.jp/12510/"
   },
   {
+   "name": "『宮武外骨ゆかりの地』",
+   "lat": 34.6868903,
+   "lng": 135.4881824,
+   "address": "大阪府大阪市西区江戸堀２丁目７",
+   "access": "中之島駅から南へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18358/"
+  },
+  {
    "name": "『宮水発祥の碑』",
    "lat": 34.7321892,
    "lng": 135.3402379,
@@ -114885,6 +115779,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17868/"
+  },
+  {
+   "name": "『寳珠地藏尊』",
+   "lat": 34.6872802,
+   "lng": 135.4952866,
+   "address": "大阪府大阪市西区京町堀１丁目９",
+   "access": "肥後橋駅から南へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18359/"
   },
   {
    "name": "『寶ノ海神社』",
@@ -117377,6 +118287,23 @@
    "url": "https://www.memorial-object.jp/07034/"
   },
   {
+   "name": "『小説「泥の河」舞台の地』",
+   "lat": 34.685348,
+   "lng": 135.4841566,
+   "address": "大阪府大阪市西区土佐堀３丁目５",
+   "access": "阿波座駅から北西へ約450m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18360/"
+  },
+  {
    "name": "『小諸ふるさと遺産No.1802 旧南大井小学校の二宮金次郎像』",
    "lat": 36.303197,
    "lng": 138.4685875,
@@ -118131,6 +119058,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16234/"
+  },
+  {
+   "name": "『尻無川跡』",
+   "lat": 34.6781903,
+   "lng": 135.4819038,
+   "address": "大阪府大阪市西区本田１丁目４",
+   "access": "西長堀駅から北西へ約530m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18361/"
   },
   {
    "name": "『尼女・市尼発祥の地』",
@@ -121365,6 +122310,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07682/"
+  },
+  {
+   "name": "『岩崎家舊邸阯』",
+   "lat": 34.6748562,
+   "lng": 135.485457,
+   "address": "大阪府大阪市西区北堀江４丁目９",
+   "access": "西長堀駅から南西へ約160m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18362/"
   },
   {
    "name": "『岩崎彌太郎之像』",
@@ -135863,6 +136825,25 @@
    "url": "https://www.memorial-object.jp/16802/"
   },
   {
+   "name": "『廣教小学校跡記念碑』",
+   "lat": 34.6804572,
+   "lng": 135.4873835,
+   "address": "大阪府大阪市西区立売堀４丁目９",
+   "access": "阿波座駅から南西へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "学校",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18363/"
+  },
+  {
    "name": "『廣瀬村 道路元標』",
    "lat": 38.2715793,
    "lng": 140.7671461,
@@ -139883,6 +140864,25 @@
    "url": "https://www.memorial-object.jp/14237/"
   },
   {
+   "name": "『往来安全』",
+   "lat": 34.7009669,
+   "lng": 135.5237348,
+   "address": "大阪府大阪市都島区中野町１丁目１２",
+   "access": "桜ノ宮駅から南東へ約530m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18265/"
+  },
+  {
    "name": "『征清従軍者旌功紀念碑』",
    "lat": 33.9986977,
    "lng": 130.9564117,
@@ -143595,6 +144595,23 @@
    "url": "https://www.memorial-object.jp/14378/"
   },
   {
+   "name": "『御鎮座八百二十周年記念奉祝委員』",
+   "lat": 34.7089735,
+   "lng": 135.5231012,
+   "address": "大阪府大阪市都島区都島本通１丁目５",
+   "access": "都島駅から西へ約250m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18266/"
+  },
+  {
    "name": "『御鎮座千二百五十年奉賛事業記念碑』",
    "lat": 33.2917802,
    "lng": 132.6084995,
@@ -143687,6 +144704,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/10251/"
+  },
+  {
+   "name": "『御霊宮旧蹟』",
+   "lat": 34.6842486,
+   "lng": 135.492584,
+   "address": "大阪府大阪市西区靱本町２丁目１",
+   "access": "本町駅から北西へ約430m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18364/"
   },
   {
    "name": "『御願塚』",
@@ -157985,6 +159018,25 @@
    "url": "https://www.memorial-object.jp/15822/"
   },
   {
+   "name": "『文徳延命地蔵尊』",
+   "lat": 34.68517,
+   "lng": 135.4548645,
+   "address": "大阪府大阪市此花区四貫島２丁目１９",
+   "access": "千鳥橋駅から西へ約290m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪市",
+    "大阪府",
+    "阪神阪神なんば線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18337/"
+  },
+  {
    "name": "『文房至宝』",
    "lat": 35.7028196,
    "lng": 139.8209663,
@@ -159567,6 +160619,23 @@
    "url": "https://www.memorial-object.jp/12858/"
   },
   {
+   "name": "『新町演舞場跡地』",
+   "lat": 34.6767627,
+   "lng": 135.4924977,
+   "address": "大阪府大阪市西区新町２丁目５",
+   "access": "西大橋駅から北西へ約230m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18365/"
+  },
+  {
    "name": "『新白岡駅開業記念』",
    "lat": 36.038727998279604,
    "lng": 139.67186726959443,
@@ -159900,6 +160969,25 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2025/12/00033_shiraokaeki2.png",
    "url": "https://www.memorial-object.jp/00033_shiraokaeki/"
+  },
+  {
+   "name": "『新道君紀功碑銘』",
+   "lat": 34.7003159,
+   "lng": 135.5237905,
+   "address": "大阪府大阪市都島区中野町１丁目９",
+   "access": "桜ノ宮駅から南東へ約600m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18267/"
   },
   {
    "name": "『新道橋』",
@@ -161915,26 +163003,6 @@
    "url": "https://www.memorial-object.jp/03683/"
   },
   {
-   "name": "『日本写真の開祖 写真し師・下岡蓮杖顕彰碑』",
-   "lat": 35.4484915,
-   "lng": 139.6364375,
-   "address": "神奈川県横浜市中区弁天通４丁目５３",
-   "access": "馬車道駅から南へ約180m",
-   "categories": [
-    "駅前"
-   ],
-   "tags": [
-    "みなとみらい線",
-    "横浜市",
-    "横浜高速鉄道",
-    "碑文",
-    "神奈川県",
-    "顕彰碑"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/03683/"
-  },
-  {
    "name": "『日本列島中心の碑』",
    "lat": 37.5289246,
    "lng": 137.3254345,
@@ -163093,6 +164161,22 @@
    "url": "https://www.memorial-object.jp/06711/"
   },
   {
+   "name": "『日空樹海』",
+   "lat": 34.685109,
+   "lng": 135.4964574,
+   "address": "大阪府大阪市西区靱本町１丁目１０",
+   "access": "本町駅から北へ約260m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18366/"
+  },
+  {
    "name": "『日米友好ガールスカウトの像』",
    "lat": 35.4456547,
    "lng": 139.6506041,
@@ -163535,6 +164619,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07663/"
+  },
+  {
+   "name": "『日限地蔵尊』",
+   "lat": 34.7096974,
+   "lng": 135.5211123,
+   "address": "大阪府大阪市都島区都島本通１丁目１６",
+   "access": "都島駅から西へ約440m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18268/"
   },
   {
    "name": "『日限地蔵尊』",
@@ -167447,6 +168548,25 @@
   },
   {
    "name": "『明治三十七八年戦役記念碑』",
+   "lat": 34.6989128,
+   "lng": 135.4711578,
+   "address": "大阪府大阪市福島区海老江６丁目４",
+   "access": "海老江駅から北西へ約390m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18304/"
+  },
+  {
+   "name": "『明治三十七八年戦役記念碑』",
    "lat": 35.0175889,
    "lng": 137.0243604,
    "address": "愛知県刈谷市一ツ木町５丁目",
@@ -168604,6 +169724,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/11607/"
+  },
+  {
+   "name": "『明治天皇聖躅』",
+   "lat": 34.6873391,
+   "lng": 135.487794,
+   "address": "大阪府大阪市西区土佐堀２丁目４",
+   "access": "中之島駅から南へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18367/"
   },
   {
    "name": "『明治天皇聖躅』",
@@ -169929,6 +171065,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17976/"
+  },
+  {
+   "name": "『春日大社』",
+   "lat": 36.807895,
+   "lng": 139.7124792,
+   "address": "栃木県日光市鬼怒川温泉大原",
+   "access": "東武ワールドスクウェア駅から東へ約290m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "日光市",
+    "東武鉄道",
+    "栃木県"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/08435/"
   },
   {
    "name": "『春日大社』",
@@ -171658,6 +172811,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16892/"
+  },
+  {
+   "name": "『暴風水害記念誌』",
+   "lat": 34.6753593,
+   "lng": 135.4729535,
+   "address": "大阪府大阪市西区九条２丁目５",
+   "access": "九条駅から西へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "京都市営地下鉄烏丸線",
+    "大阪市",
+    "大阪府",
+    "阪神阪神なんば線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18368/"
   },
   {
    "name": "『曙小学校校歌碑』",
@@ -173711,6 +174883,40 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03388/"
+  },
+  {
+   "name": "『木村蒹葭堂邸跡』",
+   "lat": 34.6734458,
+   "lng": 135.4866455,
+   "address": "大阪府大阪市西区北堀江４丁目４",
+   "access": "西長堀駅から南西へ約60m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "歴史"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18369/"
+  },
+  {
+   "name": "『木津川橋』",
+   "lat": 34.6829772,
+   "lng": 135.48375,
+   "address": "大阪府大阪市西区江之子島１丁目９",
+   "access": "阿波座駅から北西へ約270m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18370/"
   },
   {
    "name": "『木津村道路元標』",
@@ -180569,6 +181775,27 @@
    "url": "https://www.memorial-object.jp/16372/"
   },
   {
+   "name": "『東都島都保美地蔵尊』",
+   "lat": 34.7023871,
+   "lng": 135.5336908,
+   "address": "大阪府大阪市都島区都島南通２丁目１１",
+   "access": "京橋駅から北東へ約610m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18269/"
+  },
+  {
    "name": "『東雲不動尊』",
    "lat": 35.8333835,
    "lng": 139.5816298,
@@ -181730,6 +182957,47 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07511/"
+  },
+  {
+   "name": "『松瀬青々句碑』",
+   "lat": 34.6987011,
+   "lng": 135.4710318,
+   "address": "大阪府大阪市福島区海老江６丁目４",
+   "access": "海老江駅から北西へ約380m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "句碑",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "歌碑",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18305/"
+  },
+  {
+   "name": "『松瀬青々旧跡』",
+   "lat": 34.6996673,
+   "lng": 135.4722332,
+   "address": "大阪府大阪市福島区海老江４丁目１０",
+   "access": "海老江駅から北へ約450m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18306/"
   },
   {
    "name": "『松田甲斎墓』",
@@ -183974,6 +185242,26 @@
    "url": "https://www.memorial-object.jp/03436/"
   },
   {
+   "name": "『桜の宮水源地跡地』",
+   "lat": 34.7066412,
+   "lng": 135.5206507,
+   "address": "大阪府大阪市都島区中野町５丁目１４",
+   "access": "桜ノ宮駅から北へ約200m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18270/"
+  },
+  {
    "name": "『桜の由来』",
    "lat": 35.376545,
    "lng": 139.6282076,
@@ -184615,6 +185903,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/04259/"
+  },
+  {
+   "name": "『梅花女学校発祥の地』",
+   "lat": 34.6915301,
+   "lng": 135.4961075,
+   "address": "大阪府大阪市西区江戸堀１丁目１３",
+   "access": "肥後橋駅から西へ約20m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "学校",
+    "歴史",
+    "発祥の地"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18371/"
   },
   {
    "name": "『梅野木峠』",
@@ -185825,6 +187132,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17728/"
+  },
+  {
+   "name": "『楠街道開鑿記念碑』",
+   "lat": 34.7117923,
+   "lng": 135.5233089,
+   "address": "大阪府大阪市都島区善源寺町１丁目１１",
+   "access": "都島駅から北西へ約390m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "木",
+    "植物",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18271/"
   },
   {
    "name": "『楡影寮の碑』",
@@ -188012,6 +189339,28 @@
   },
   {
    "name": "『歓喜天』",
+   "lat": 34.6980966,
+   "lng": 135.4829498,
+   "address": "大阪府大阪市福島区鷺洲２丁目１０",
+   "access": "福島駅から西へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18307/"
+  },
+  {
+   "name": "『歓喜天』",
    "lat": 35.8035732,
    "lng": 140.0345006,
    "address": "千葉県白井市富塚６９３",
@@ -188757,6 +190106,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/16993/"
+  },
+  {
+   "name": "『此花ビリケン像』",
+   "lat": 34.6824501,
+   "lng": 135.4496906,
+   "address": "大阪府大阪市此花区春日出北１丁目１４",
+   "access": "伝法駅から南へ約760m",
+   "categories": [
+    "広場・通り"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "阪神阪神なんば線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18338/"
   },
   {
    "name": "『此花町小学校跡地』",
@@ -193569,6 +194936,27 @@
   },
   {
    "name": "『水防碑』",
+   "lat": 34.6920153,
+   "lng": 135.4730766,
+   "address": "大阪府大阪市福島区吉野３丁目２６",
+   "access": "野田阪神駅から南西へ約310m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18308/"
+  },
+  {
+   "name": "『水防碑』",
    "lat": 34.7114456,
    "lng": 135.4882596,
    "address": "大阪府大阪市北区中津７丁目２",
@@ -195425,6 +196813,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15188/"
+  },
+  {
+   "name": "『沖縄平和祈念堂』",
+   "lat": 26.0977652,
+   "lng": 127.7238849,
+   "address": "沖縄県糸満市字摩文仁４４７",
+   "access": "赤嶺駅から直線で約12.3km（最寄りのバス停：平和祈念公園入口 約250m）",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "沖縄県",
+    "碑文",
+    "糸満市"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/15167/"
   },
   {
    "name": "『沖縄平和祈念堂』",
@@ -197459,6 +198864,26 @@
    "url": "https://www.memorial-object.jp/01196/"
   },
   {
+   "name": "『波除碑』",
+   "lat": 35.6683916,
+   "lng": 139.8015488,
+   "address": "東京都江東区牡丹３丁目３３",
+   "access": "木場駅から西へ約460m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "東京メトロ",
+    "東京メトロ東西線",
+    "東京都",
+    "東京都江東区",
+    "江戸時代",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/01196/"
+  },
+  {
    "name": "『波除鳥居』",
    "lat": 35.9990307,
    "lng": 138.1184896,
@@ -199374,24 +200799,6 @@
    "url": "https://www.memorial-object.jp/12945/"
   },
   {
-   "name": "『浅羽佐喜太郎記念碑』",
-   "lat": 34.6891279,
-   "lng": 137.9361544,
-   "address": "静岡県袋井市梅山１０２",
-   "access": "御厨駅から約5.7km",
-   "categories": [
-    "寺社境内"
-   ],
-   "tags": [
-    "碑文",
-    "袋井市",
-    "記念碑",
-    "静岡県"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/12945/"
-  },
-  {
    "name": "『浅草・鳥越きりしたん殉教記念碑』",
    "lat": 35.7014476,
    "lng": 139.7818929,
@@ -200130,6 +201537,28 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07334/"
+  },
+  {
+   "name": "『浦江名所かきつばた』",
+   "lat": 34.6985426,
+   "lng": 135.4832023,
+   "address": "大阪府大阪市福島区鷺洲２丁目１４",
+   "access": "福島駅から北西へ約360m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18309/"
   },
   {
    "name": "『浦賀港引揚記念の碑』",
@@ -203996,6 +205425,23 @@
    "url": "https://www.memorial-object.jp/08310/"
   },
   {
+   "name": "『渡辺綱之舊蹟』",
+   "lat": 34.7117463,
+   "lng": 135.5232889,
+   "address": "大阪府大阪市都島区善源寺町１丁目１１",
+   "access": "都島駅から北西へ約390m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18272/"
+  },
+  {
    "name": "『渡邉熊四郎』",
    "lat": 41.7655025,
    "lng": 140.7093357,
@@ -205913,6 +207359,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03831/"
+  },
+  {
+   "name": "『澱河洪水紀念碑銘』",
+   "lat": 34.7004534,
+   "lng": 135.5236996,
+   "address": "大阪府大阪市都島区中野町１丁目９",
+   "access": "桜ノ宮駅から南東へ約580m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18273/"
   },
   {
    "name": "『激戦地　グアム　サイパン　パラオ　戦跡巡拝供養塔』",
@@ -213034,6 +214499,26 @@
    "url": "https://www.memorial-object.jp/01806/"
   },
   {
+   "name": "『玉川古跡』",
+   "lat": 34.6895288,
+   "lng": 135.4797947,
+   "address": "大阪府大阪市福島区玉川２丁目１",
+   "access": "玉川駅から東へ約330m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18310/"
+  },
+  {
    "name": "『玉手山横穴』",
    "lat": 34.5636077,
    "lng": 135.6288667,
@@ -217620,6 +219105,25 @@
    "url": "https://www.memorial-object.jp/15133/"
   },
   {
+   "name": "『白浪龍神大神』",
+   "lat": 34.6622498,
+   "lng": 135.427946,
+   "address": "大阪府大阪市此花区桜島３丁目５",
+   "access": "桜島駅から西へ約390m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "桜島線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18339/"
+  },
+  {
    "name": "『白滝不動尊の大震災記念碑』",
    "lat": 35.4192671,
    "lng": 139.6406123,
@@ -217812,6 +219316,24 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17915/"
+  },
+  {
+   "name": "『白藤大神』",
+   "lat": 34.6895477,
+   "lng": 135.4798241,
+   "address": "大阪府大阪市福島区玉川２丁目１",
+   "access": "玉川駅から東へ約330m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18311/"
   },
   {
    "name": "『白藤龍王 白高大神 鎮座』",
@@ -218533,6 +220055,64 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/18180/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.6884761,
+   "lng": 135.4826747,
+   "address": "大阪府大阪市福島区玉川１丁目３",
+   "access": "中之島駅から南西へ約460m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18314/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.6989531,
+   "lng": 135.4710998,
+   "address": "大阪府大阪市福島区海老江６丁目４",
+   "access": "海老江駅から北西へ約400m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18313/"
+  },
+  {
+   "name": "『百度石』",
+   "lat": 34.698423,
+   "lng": 135.4829294,
+   "address": "大阪府大阪市福島区鷺洲２丁目１４",
+   "access": "福島駅から西へ約380m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18312/"
   },
   {
    "name": "『百度石』",
@@ -222585,6 +224165,26 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15978/"
+  },
+  {
+   "name": "『真実の口』",
+   "lat": 34.6988301,
+   "lng": 135.533197,
+   "address": "大阪府大阪市都島区東野田町５丁目２",
+   "access": "京橋駅から北東へ約220m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "片町線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18274/"
   },
   {
    "name": "『真山青果の碑』",
@@ -228693,6 +230293,26 @@
    "url": "https://www.memorial-object.jp/05547/"
   },
   {
+   "name": "『神域拡張記念の碑』",
+   "lat": 34.6885902,
+   "lng": 135.4795994,
+   "address": "大阪府大阪市福島区玉川４丁目１",
+   "access": "玉川駅から東へ約330m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18315/"
+  },
+  {
    "name": "『神変大菩薩』",
    "lat": 35.7066012,
    "lng": 139.7177452,
@@ -231284,6 +232904,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/15279/"
+  },
+  {
+   "name": "『福島天満宮』",
+   "lat": 34.6911549,
+   "lng": 135.4837223,
+   "address": "大阪府大阪市福島区福島４丁目１",
+   "access": "中之島駅から西へ約280m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18316/"
   },
   {
    "name": "『福島稲荷 御旅所』",
@@ -248057,6 +249694,28 @@
    "url": "https://www.memorial-object.jp/01494/"
   },
   {
+   "name": "『聖天尊』",
+   "lat": 34.6982584,
+   "lng": 135.482915,
+   "address": "大阪府大阪市福島区鷺洲２丁目１４",
+   "access": "福島駅から西へ約380m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18317/"
+  },
+  {
    "name": "『聖寿奉祝の碑』",
    "lat": 24.0478509,
    "lng": 123.7948503,
@@ -251020,6 +252679,30 @@
    "url": "https://www.memorial-object.jp/02022/"
   },
   {
+   "name": "『芭蕉杜若句碑』",
+   "lat": 34.6985713,
+   "lng": 135.4831463,
+   "address": "大阪府大阪市福島区鷺洲２丁目１４",
+   "access": "福島駅から北西へ約370m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "句碑",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "歌碑",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18318/"
+  },
+  {
    "name": "『芭蕉翁』",
    "lat": 35.7298044,
    "lng": 138.7134795,
@@ -252948,6 +254631,27 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17768/"
+  },
+  {
+   "name": "『茶園地蔵』",
+   "lat": 34.693799,
+   "lng": 135.4741306,
+   "address": "大阪府大阪市福島区大開１丁目１４",
+   "access": "野田阪神駅から南西へ約90m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "地蔵",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18319/"
   },
   {
    "name": "『茶屋下橋』",
@@ -255878,6 +257582,27 @@
    "url": "https://www.memorial-object.jp/05576/"
   },
   {
+   "name": "『蕪村のふるさと 都島』",
+   "lat": 34.7014611,
+   "lng": 135.5283642,
+   "address": "大阪府大阪市都島区中野町２丁目１６",
+   "access": "京橋駅から北西へ約480m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "片町線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18275/"
+  },
+  {
    "name": "『薄橋』",
    "lat": 35.6383144,
    "lng": 139.6752506,
@@ -256584,6 +258309,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/03402/"
+  },
+  {
+   "name": "『藤庵』",
+   "lat": 34.6909423,
+   "lng": 135.4833549,
+   "address": "大阪府大阪市福島区福島４丁目１",
+   "access": "中之島駅から西へ約310m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18320/"
   },
   {
    "name": "『藤村旧栖の地』",
@@ -257371,6 +259113,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12297/"
+  },
+  {
+   "name": "『蛭兒宮』",
+   "lat": 34.688623,
+   "lng": 135.4795391,
+   "address": "大阪府大阪市福島区玉川４丁目１",
+   "access": "玉川駅から東へ約320m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18321/"
   },
   {
    "name": "『蛭子神社』",
@@ -258457,6 +260218,28 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/12875/"
+  },
+  {
+   "name": "『表忠碑』",
+   "lat": 34.6947643,
+   "lng": 135.4872004,
+   "address": "大阪府大阪市福島区福島２丁目８",
+   "access": "福島駅から南へ約120m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "碑文",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18322/"
   },
   {
    "name": "『表忠碑』",
@@ -260497,6 +262280,25 @@
    "url": "https://www.memorial-object.jp/06237/"
   },
   {
+   "name": "『西成大橋』",
+   "lat": 34.6986843,
+   "lng": 135.4710153,
+   "address": "大阪府大阪市福島区海老江６丁目４",
+   "access": "海老江駅から北西へ約380m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18323/"
+  },
+  {
    "name": "『西捨て曲輪』",
    "lat": 33.0785385,
    "lng": 130.5948109,
@@ -262015,6 +263817,24 @@
    ],
    "image": "https://www.memorial-object.jp/wp-content/uploads/2026/08/00236_1.jpg",
    "url": "https://www.memorial-object.jp/00236/"
+  },
+  {
+   "name": "『親鸞聖人』",
+   "lat": 34.6883385,
+   "lng": 135.4784032,
+   "address": "大阪府大阪市福島区玉川４丁目３",
+   "access": "玉川駅から南東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18324/"
   },
   {
    "name": "『親鸞聖人』",
@@ -267614,6 +269434,23 @@
    "url": "https://www.memorial-object.jp/01657/"
   },
   {
+   "name": "『護願地蔵尊』",
+   "lat": 34.7124634,
+   "lng": 135.5394328,
+   "address": "大阪府大阪市都島区内代町２丁目１０",
+   "access": "野江内代駅から北へ約350m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "地蔵",
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18276/"
+  },
+  {
    "name": "『譽田八幡宮』",
    "lat": 34.558244,
    "lng": 135.6105318,
@@ -267800,6 +269637,23 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17522/"
+  },
+  {
+   "name": "『豊光神社』",
+   "lat": 34.6883576,
+   "lng": 135.4826229,
+   "address": "大阪府大阪市福島区玉川１丁目３",
+   "access": "中之島駅から南西へ約470m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18325/"
   },
   {
    "name": "『豊前街道山鹿宿』",
@@ -271566,6 +273420,22 @@
    "url": "https://www.memorial-object.jp/10289/"
   },
   {
+   "name": "『農業用水門』",
+   "lat": 34.7091357,
+   "lng": 135.5263312,
+   "address": "大阪府大阪市都島区都島北通１丁目１",
+   "access": "都島駅から北東へ約50m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18277/"
+  },
+  {
    "name": "『農道拡幅記念』",
    "lat": 32.6194938,
    "lng": 130.2126114,
@@ -272866,6 +274736,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07385/"
+  },
+  {
+   "name": "『道』",
+   "lat": 34.6942294,
+   "lng": 135.4706144,
+   "address": "大阪府大阪市福島区大開１丁目１８",
+   "access": "海老江駅から南西へ約270m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18326/"
   },
   {
    "name": "『道中安全見守大師』",
@@ -275041,6 +276930,24 @@
    "url": "https://www.memorial-object.jp/09565/"
   },
   {
+   "name": "『遙拝所』",
+   "lat": 34.7009512,
+   "lng": 135.5237415,
+   "address": "大阪府大阪市都島区中野町１丁目１２",
+   "access": "桜ノ宮駅から南東へ約530m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18278/"
+  },
+  {
    "name": "『遠州入野御所跡』",
    "lat": 34.7030208,
    "lng": 137.6890799,
@@ -275143,6 +277050,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17396/"
+  },
+  {
+   "name": "『遥拝所』",
+   "lat": 34.6987439,
+   "lng": 135.4710623,
+   "address": "大阪府大阪市福島区海老江６丁目４",
+   "access": "海老江駅から北西へ約380m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18327/"
   },
   {
    "name": "『遥拝所』",
@@ -275589,6 +277515,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/09186/"
+  },
+  {
+   "name": "『郭公塚』",
+   "lat": 34.6993015,
+   "lng": 135.4716665,
+   "address": "大阪府大阪市福島区海老江４丁目８",
+   "access": "海老江駅から北へ約420m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18328/"
   },
   {
    "name": "『郭馬出』",
@@ -276063,6 +278008,44 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/13554/"
+  },
+  {
+   "name": "『都島区由来記』",
+   "lat": 34.6968511,
+   "lng": 135.5241588,
+   "address": "大阪府大阪市都島区網島町１１",
+   "access": "大阪城北詰駅から北西へ約370m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18279/"
+  },
+  {
+   "name": "『都島土地区割整理記念碑』",
+   "lat": 34.7057018,
+   "lng": 135.530776,
+   "address": "大阪府大阪市都島区都島中通２丁目２２",
+   "access": "都島駅から南東へ約580m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府",
+    "碑文",
+    "記念碑"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18280/"
   },
   {
    "name": "『都市公園コンクール　建設大臣賞』",
@@ -277726,6 +279709,65 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/01414/"
+  },
+  {
+   "name": "『野田の藤跡』",
+   "lat": 34.6897791,
+   "lng": 135.4798953,
+   "address": "大阪府大阪市福島区玉川２丁目２",
+   "access": "玉川駅から東へ約340m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18329/"
+  },
+  {
+   "name": "『野田城址』",
+   "lat": 34.6883254,
+   "lng": 135.4783839,
+   "address": "大阪府大阪市福島区玉川４丁目３",
+   "access": "玉川駅から南東へ約240m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18330/"
+  },
+  {
+   "name": "『野田城跡』",
+   "lat": 34.689463,
+   "lng": 135.476478,
+   "address": "大阪府大阪市福島区玉川４丁目１１",
+   "access": "玉川駅から東へ約30m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "歴史",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18331/"
   },
   {
    "name": "『野田尻宿』",
@@ -279661,24 +281703,6 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/00642/"
-  },
-  {
-   "name": "『釣り (夏の川)』",
-   "lat": 35.656541,
-   "lng": 139.4809672,
-   "address": "東京都府中市是政６丁目１５",
-   "access": "是政駅から西へ約750m",
-   "categories": [
-    "道路沿い"
-   ],
-   "tags": [
-    "府中市(東京)",
-    "東京都",
-    "西武多摩川線",
-    "西武鉄道"
-   ],
-   "image": "",
-   "url": "https://www.memorial-object.jp/00434/"
   },
   {
    "name": "『釣り (夏の川)』",
@@ -285694,6 +287718,27 @@
    "url": "https://www.memorial-object.jp/01848/"
   },
   {
+   "name": "『阿弥陀如来尊』",
+   "lat": 34.6985688,
+   "lng": 135.4832241,
+   "address": "大阪府大阪市福島区鷺洲２丁目１４",
+   "access": "福島駅から北西へ約360m",
+   "categories": [
+    "寺社境内"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "大阪環状線",
+    "東西線",
+    "阪神本線",
+    "阪神電気鉄道"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18332/"
+  },
+  {
    "name": "『阿弥陀如来尊像』",
    "lat": 35.6937246,
    "lng": 139.6817053,
@@ -288432,6 +290477,25 @@
    "url": "https://www.memorial-object.jp/13683/"
   },
   {
+   "name": "『青々先生』",
+   "lat": 34.6992717,
+   "lng": 135.4716611,
+   "address": "大阪府大阪市福島区海老江４丁目８",
+   "access": "海老江駅から北へ約410m",
+   "categories": [
+    "道路沿い"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18333/"
+  },
+  {
    "name": "『青い目の人形』",
    "lat": 35.4433746,
    "lng": 139.6521173,
@@ -288931,6 +290995,25 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/07683/"
+  },
+  {
+   "name": "『青湾』",
+   "lat": 34.6992974,
+   "lng": 135.523823,
+   "address": "大阪府大阪市都島区中野町１丁目１０",
+   "access": "大阪城北詰駅から北へ約630m",
+   "categories": [
+    "公園"
+   ],
+   "tags": [
+    "JR西日本",
+    "大阪市",
+    "大阪府",
+    "東西線",
+    "碑文"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18281/"
   },
   {
    "name": "『青砥史蹟復興之碑』",
@@ -304820,6 +306903,22 @@
    ],
    "image": "",
    "url": "https://www.memorial-object.jp/17541/"
+  },
+  {
+   "name": "『鵺塚』",
+   "lat": 34.7074752,
+   "lng": 135.5269518,
+   "address": "大阪府大阪市都島区都島本通３丁目１８",
+   "access": "都島駅から南東へ約190m",
+   "categories": [
+    "駅前"
+   ],
+   "tags": [
+    "大阪市",
+    "大阪府"
+   ],
+   "image": "",
+   "url": "https://www.memorial-object.jp/18282/"
   },
   {
    "name": "『鶏』",
